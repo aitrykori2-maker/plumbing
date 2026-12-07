@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2345,
+    "rank": 2345,
+    "city": "Ashland",
+    "slug": "ashland",
+    "state": "Ohio",
+    "stateSlug": "ohio",
+    "stateCode": "OH",
+    "county": "Ashland",
+    "population": 20275,
+    "lat": 40.8668,
+    "lon": -82.3156,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-832c34c2-2b67-46a3-a4de-7a1f003cab7e",
+      "name": "Comfort Control",
+      "niche": "plumbing",
+      "citySlug": "ashland",
+      "stateCode": "OH",
+      "address": "805 E Main St, Ashland, OH, 44805",
+      "phone": "(419) 451-4218",
+      "email": null,
+      "website": "http://www.ashlandcomfortcontrol.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.86,
+      "openingHours": null,
+      "lat": 40.86583,
+      "lon": -82.29929,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/148141810737557",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-4c9b3b97-3214-41b0-a804-85167b31e06c",
+      "name": "Ashland Drain Cleaning & Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "ashland",
+      "stateCode": "OH",
+      "address": "1027 Bank St, Ashland, OH, 44805",
+      "phone": "(419) 289-3080",
+      "email": "ashlanddraincleaning@gmail.com",
+      "website": "https://ashlanddraincleani.wixsite.com/ashlanddraincleaning",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.38,
+      "openingHours": null,
+      "lat": 40.86189,
+      "lon": -82.29693,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1867793149922832",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-cfa70ac2-563f-4f3f-9c5f-12726aed3c1c",
+      "name": "Mansfield Plumbing Products",
+      "niche": "plumbing",
+      "citySlug": "ashland",
+      "stateCode": "OH",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "website": "http://mansfieldplumbingproducts.placeweb.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.85,
+      "openingHours": null,
+      "lat": 40.8531,
+      "lon": -82.28203,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1377457309179174",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

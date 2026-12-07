@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2652,
+    "rank": 2652,
+    "city": "Madison",
+    "slug": "madison",
+    "state": "New Jersey",
+    "stateSlug": "new-jersey",
+    "stateCode": "NJ",
+    "county": "Morris",
+    "population": 17654,
+    "lat": 40.7586,
+    "lon": -74.417,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-544f57ab-e334-4ad3-a1bd-87752f2c8bfc",
+      "name": "Richard Taylo Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "NJ",
+      "address": "192 Main St, Madison, NJ, 07940-2171",
+      "phone": "(973) 377-0160",
+      "email": null,
+      "website": "https://tayloplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.41,
+      "openingHours": null,
+      "lat": 40.75475,
+      "lon": -74.40777,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-f65d5cb9-7b14-4154-80ee-3d58d19db003",
+      "name": "Gatti Plumbing, Heating and Drain Cleaning LLC",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "NJ",
+      "address": "153 Main St, Madison, NJ, 07940",
+      "phone": "(201) 365-7444",
+      "email": null,
+      "website": "https://www.gattiplumbingnj.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.53,
+      "openingHours": null,
+      "lat": 40.75547,
+      "lon": -74.40966,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-9ecc639e-2b5b-4ed3-81c1-b16e87be8757",
+      "name": "Lepore's Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "NJ",
+      "address": "29 Samson Ave, Madison, NJ, 07940-2261",
+      "phone": "(973) 615-6294",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.39,
+      "openingHours": null,
+      "lat": 40.75164,
+      "lon": -74.40835,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

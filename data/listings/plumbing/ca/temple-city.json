@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1362,
+    "rank": 1362,
+    "city": "Temple City",
+    "slug": "temple-city",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Los Angeles",
+    "population": 35811,
+    "lat": 34.1021,
+    "lon": -118.0579,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-b881f2da-af9b-40b9-abd0-1d442a1a792e",
+      "name": "Shilo Plumbing",
+      "niche": "plumbing",
+      "citySlug": "temple-city",
+      "stateCode": "CA",
+      "address": "5801 Golden West Ave, Temple City, CA, 91780",
+      "phone": "(626) 355-2861",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.56,
+      "openingHours": null,
+      "lat": 34.1056,
+      "lon": -118.05642,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/329788984377677",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-31113405-4952-4ddc-a3e4-8eeac95adae3",
+      "name": "Agosta Plumbing",
+      "niche": "plumbing",
+      "citySlug": "temple-city",
+      "stateCode": "CA",
+      "address": "5929 Oak Ave, Temple City, CA, 91780-2028",
+      "phone": "(626) 286-9500",
+      "email": null,
+      "website": "https://agostaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.41,
+      "openingHours": null,
+      "lat": 34.107,
+      "lon": -118.06576,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-6f54adac-f470-4d56-b9dd-e3e129981374",
+      "name": "Mr Drain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "temple-city",
+      "stateCode": "CA",
+      "address": "9237 Lower Azusa Rd Ste N, Temple City, CA, 91780-3754",
+      "phone": "(626) 380-0143",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.33,
+      "openingHours": null,
+      "lat": 34.08856,
+      "lon": -118.06537,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

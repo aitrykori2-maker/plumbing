@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2685,
+    "rank": 2685,
+    "city": "Woodmere",
+    "slug": "woodmere",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Nassau",
+    "population": 17470,
+    "lat": 40.6374,
+    "lon": -73.7219,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-dd6d5f09-3c5b-4aca-9d0a-3a08ccd454be",
+      "name": "Pipe Doctor Plumbing, Heating & Air Conditioning, Inc.",
+      "niche": "plumbing",
+      "citySlug": "woodmere",
+      "stateCode": "NY",
+      "address": "200 Woodmere Blvd, Woodmere, NY, 11598",
+      "phone": "(516) 295-2448",
+      "email": null,
+      "website": "https://www.pipedoc.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.43,
+      "openingHours": null,
+      "lat": 40.63261,
+      "lon": -73.71264,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-75acb7b9-3e95-4851-a0d0-ffc91c20ad8c",
+      "name": "A. Montilli Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "woodmere",
+      "stateCode": "NY",
+      "address": "205 Irving Pl, Woodmere, NY, 11598-1639",
+      "phone": "(516) 766-7684",
+      "email": null,
+      "website": "http://amontilliplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.5,
+      "openingHours": null,
+      "lat": 40.63385,
+      "lon": -73.71108,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-e5c74e25-c74a-4118-b623-4001a2a5d1b3",
+      "name": "HBS MECHANICAL LLC",
+      "niche": "plumbing",
+      "citySlug": "woodmere",
+      "stateCode": "NY",
+      "address": "132 Franklin Pl Ste 24, Woodmere, NY, 11598",
+      "phone": "(347) 319-5300",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.48,
+      "openingHours": null,
+      "lat": 40.6333,
+      "lon": -73.70858,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

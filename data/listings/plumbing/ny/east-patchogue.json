@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2161,
+    "rank": 2161,
+    "city": "East Patchogue",
+    "slug": "east-patchogue",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Suffolk",
+    "population": 22172,
+    "lat": 40.7704,
+    "lon": -72.9817,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-436533c3-253b-4ac3-9fb8-a0b4932d8eb7",
+      "name": "Hilltop Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "east-patchogue",
+      "stateCode": "NY",
+      "address": "95 Hewlett Ave, East Patchogue, NY, 11772",
+      "phone": "(631) 422-9565",
+      "email": null,
+      "website": "http://hilltopplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.56,
+      "openingHours": null,
+      "lat": 40.77091,
+      "lon": -72.98613,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-12854fcb-006b-4dda-91df-b81657d0062a",
+      "name": "Water-Lou Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "east-patchogue",
+      "stateCode": "NY",
+      "address": "35 Woodberry Rd, East Patchogue, NY, 11772",
+      "phone": "(631) 375-5575",
+      "email": null,
+      "website": "http://www.waterlouplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.27,
+      "openingHours": null,
+      "lat": 40.74707,
+      "lon": -72.95893,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-5b2739fe-372f-41f9-bc64-f5e7c51a3238",
+      "name": "Allied/all-city",
+      "niche": "plumbing",
+      "citySlug": "east-patchogue",
+      "stateCode": "NY",
+      "address": "1260 Montauk Hwy, East Patchogue, NY, 11772-5422",
+      "phone": "(800) 479-5325",
+      "email": null,
+      "website": "https://alliedallcityinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.37,
+      "openingHours": null,
+      "lat": 40.76991,
+      "lon": -72.96641,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

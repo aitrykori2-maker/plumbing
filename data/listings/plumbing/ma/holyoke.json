@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1214,
+    "rank": 1214,
+    "city": "Holyoke",
+    "slug": "holyoke",
+    "state": "Massachusetts",
+    "stateSlug": "massachusetts",
+    "stateCode": "MA",
+    "county": "Hampden",
+    "population": 40117,
+    "lat": 42.2125,
+    "lon": -72.6411,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-428f3088-a105-452a-977d-e4606b4b0e34",
+      "name": "Mr. Rooter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "holyoke",
+      "stateCode": "MA",
+      "address": "109 Lyman St Ste A, Holyoke, MA, 01040",
+      "phone": "(413) 747-3800",
+      "email": "davet@mrrooter.org",
+      "website": "http://mrrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.77,
+      "openingHours": null,
+      "lat": 42.20788,
+      "lon": -72.6021,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-ebfac5e1-03ed-4fbd-b987-a08f9fcc022c",
+      "name": "Jatc Plumbers-pipefitters",
+      "niche": "plumbing",
+      "citySlug": "holyoke",
+      "stateCode": "MA",
+      "address": "86 Lower Westfield Rd, Holyoke, MA, 01040-2712",
+      "phone": "(413) 594-4600",
+      "email": null,
+      "website": "https://ualocal104.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.07,
+      "openingHours": null,
+      "lat": 42.17385,
+      "lon": -72.63897,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-aeb69bd2-fd05-48f3-8568-ce82cde68315",
+      "name": "Action Plumbing",
+      "niche": "plumbing",
+      "citySlug": "holyoke",
+      "stateCode": "MA",
+      "address": "360 Dwight St, Holyoke, MA, 01040-5838",
+      "phone": "(413) 536-0367",
+      "email": null,
+      "website": "https://actionplumbingboys.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.18,
+      "openingHours": null,
+      "lat": 42.20456,
+      "lon": -72.60333,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1503,
+    "rank": 1503,
+    "city": "Rome",
+    "slug": "rome",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Oneida",
+    "population": 32148,
+    "lat": 43.226,
+    "lon": -75.4909,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-8cff939a-d752-4601-b66f-845d61360b1d",
+      "name": "Mondrick Plumbing Heating & Ac",
+      "niche": "plumbing",
+      "citySlug": "rome",
+      "stateCode": "NY",
+      "address": "102 S Levitt St Ste 6, Rome, NY, 13440",
+      "phone": "(315) 337-8863",
+      "email": null,
+      "website": "http://mondrickplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.47,
+      "openingHours": null,
+      "lat": 43.21983,
+      "lon": -75.47796,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-cf76052b-794f-46d1-b27d-d72b17af47c5",
+      "name": "Rizio And Calandra Plumbing/excavation",
+      "niche": "plumbing",
+      "citySlug": "rome",
+      "stateCode": "NY",
+      "address": "1020 Railroad St, Rome, NY, 13440-6949",
+      "phone": "(315) 337-3937",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.11,
+      "openingHours": null,
+      "lat": 43.20284,
+      "lon": -75.43995,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-03ce2c92-85a6-4d74-ae3f-e95238851679",
+      "name": "Ralphs Plumbing Service Inc",
+      "niche": "plumbing",
+      "citySlug": "rome",
+      "stateCode": "NY",
+      "address": "304 N George St, Rome, NY, 13440-5074",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.22,
+      "openingHours": null,
+      "lat": 43.21537,
+      "lon": -75.45901,
+      "categories": [
+        "health_care"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

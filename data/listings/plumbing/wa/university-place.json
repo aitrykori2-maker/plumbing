@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1435,
+    "rank": 1435,
+    "city": "University Place",
+    "slug": "university-place",
+    "state": "Washington",
+    "stateSlug": "washington",
+    "stateCode": "WA",
+    "county": "Pierce",
+    "population": 34001,
+    "lat": 47.2147,
+    "lon": -122.5461,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-48bec949-6d23-4ded-a918-cbfd13bcc4e3",
+      "name": "All Purpose Plumbing",
+      "niche": "plumbing",
+      "citySlug": "university-place",
+      "stateCode": "WA",
+      "address": "7406 27th St W Ste 31, University Place, WA, 98466",
+      "phone": "(253) 473-5100",
+      "email": null,
+      "website": "https://www.allpurposeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.36,
+      "openingHours": null,
+      "lat": 47.23487,
+      "lon": -122.53544,
+      "categories": [
+        "water_heater_installation_repair"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-3945d2d8-bf9a-4afc-b17e-3f60fa10984c",
+      "name": "At Your Service Plumbing",
+      "niche": "plumbing",
+      "citySlug": "university-place",
+      "stateCode": "WA",
+      "address": "3036 68th Ave Ct W Ste F, University Place, WA, 98466",
+      "phone": "(253) 448-8136",
+      "email": null,
+      "website": "https://www.atyourserviceplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.36,
+      "openingHours": null,
+      "lat": 47.23234,
+      "lon": -122.52815,
+      "categories": [
+        "hydraulic_equipment_supplier"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-e9e28e61-3633-4f26-9ce9-c16b643c889d",
+      "name": "Resicon Heating and Air, Plumbing & Electrical",
+      "niche": "plumbing",
+      "citySlug": "university-place",
+      "stateCode": "WA",
+      "address": "6910 27th St W, University Place, WA, 98466",
+      "phone": "(253) 625-7952",
+      "email": null,
+      "website": "https://www.resiconllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.34,
+      "openingHours": null,
+      "lat": 47.23544,
+      "lon": -122.53011,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

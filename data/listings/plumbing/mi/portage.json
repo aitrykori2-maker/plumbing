@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1002,
+    "rank": 1002,
+    "city": "Portage",
+    "slug": "portage",
+    "state": "Michigan",
+    "stateSlug": "michigan",
+    "stateCode": "MI",
+    "county": "Kalamazoo",
+    "population": 49445,
+    "lat": 42.2,
+    "lon": -85.5906,
+    "timezone": "America/Detroit"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-fa90716b-48cd-498f-959c-7826e43e2444",
+      "name": "Drain Monkeys",
+      "niche": "plumbing",
+      "citySlug": "portage",
+      "stateCode": "MI",
+      "address": "8322 Newells Ln, Portage, MI, 49002",
+      "phone": "(269) 366-8087",
+      "email": null,
+      "website": "https://drainmonkeys.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.43,
+      "openingHours": null,
+      "lat": 42.19629,
+      "lon": -85.57042,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-06dee95c-7a33-42f5-821d-ec114b510573",
+      "name": "Residential Plumbing, Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "portage",
+      "stateCode": "MI",
+      "address": "2332 Byrd Dr, Portage, MI, 49002",
+      "phone": "(269) 383-0313",
+      "email": null,
+      "website": "https://www.residentialplumbingexperts.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.09,
+      "openingHours": null,
+      "lat": 42.24024,
+      "lon": -85.56136,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-78df8e70-a5ae-480a-aff3-074440da96cc",
+      "name": "Dan Wood Company",
+      "niche": "plumbing",
+      "citySlug": "portage",
+      "stateCode": "MI",
+      "address": "3950 E Milham Ave, Portage, MI, 49002-9386",
+      "phone": "(269) 216-0002",
+      "email": null,
+      "website": "https://www.danwoodco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.08,
+      "openingHours": null,
+      "lat": 42.22981,
+      "lon": -85.54243,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

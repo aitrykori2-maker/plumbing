@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2731,
+    "rank": 2731,
+    "city": "Yelm",
+    "slug": "yelm",
+    "state": "Washington",
+    "stateSlug": "washington",
+    "stateCode": "WA",
+    "county": "Thurston",
+    "population": 17103,
+    "lat": 46.9398,
+    "lon": -122.6261,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-61362d90-2a55-432c-8e1d-8ca15cb9fe33",
+      "name": "A Affordable Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "yelm",
+      "stateCode": "WA",
+      "address": "15805 105th Way SE # 98597-8402, Yelm, WA, 98597",
+      "phone": "(360) 458-9362",
+      "email": "affordableplumbingco@yahoo.com",
+      "website": "http://aaffordableplumbingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.33,
+      "openingHours": null,
+      "lat": 46.93433,
+      "lon": -122.60487,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-dcd19850-3dac-4f07-8b9e-3815a1ba0c8f",
+      "name": "Top Notch Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "yelm",
+      "stateCode": "WA",
+      "address": "13831 148th Ave SE, Yelm, WA, 98597",
+      "phone": "(360) 446-0803",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.82,
+      "openingHours": null,
+      "lat": 46.87173,
+      "lon": -122.64657,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-1fe0a7d7-32e8-44dd-bb0e-df2b214c2983",
+      "name": "Nerd Plumbing and Drain",
+      "niche": "plumbing",
+      "citySlug": "yelm",
+      "stateCode": "WA",
+      "address": "10339 3rd St SE, Yelm, WA, 98597",
+      "phone": "(360) 402-2983",
+      "email": "nerdplumbing101@gmail.com",
+      "website": "https://yelmchamber.com/user/720/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.5,
+      "openingHours": null,
+      "lat": 46.93638,
+      "lon": -122.60693,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/940462742481568",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

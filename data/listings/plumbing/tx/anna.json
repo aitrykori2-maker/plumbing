@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2439,
+    "rank": 2439,
+    "city": "Anna",
+    "slug": "anna",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Collin",
+    "population": 19541,
+    "lat": 33.347,
+    "lon": -96.5503,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-d0b21f17-82a1-41a2-ae1b-41d193a8d33f",
+      "name": "Spencer Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "anna",
+      "stateCode": "TX",
+      "address": "1002 S Powell Pkwy, Anna, TX, 75409-2566",
+      "phone": null,
+      "email": null,
+      "website": "https://spencer-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.43,
+      "openingHours": null,
+      "lat": 33.34129,
+      "lon": -96.55251,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-701f785d-5859-45fc-b3c0-30f7c9418eb4",
+      "name": "Evans Professional Plumbing",
+      "niche": "plumbing",
+      "citySlug": "anna",
+      "stateCode": "TX",
+      "address": "937 Hazel's Way, Anna, TX, 75409-5114",
+      "phone": "(972) 832-5121",
+      "email": "jevansplumbing79@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.56,
+      "openingHours": null,
+      "lat": 33.34068,
+      "lon": -96.55679,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/459270270818025",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-4907cb4e-94b6-44e3-b19d-b216564d7522",
+      "name": "Umbrella Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "anna",
+      "stateCode": "TX",
+      "address": null,
+      "phone": "(972) 207-9237",
+      "email": "support@umbrellaplumbingcompany.com",
+      "website": "https://umbrellaplumbingcompany.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.78,
+      "openingHours": null,
+      "lat": 33.35046,
+      "lon": -96.56277,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/100116218496567",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

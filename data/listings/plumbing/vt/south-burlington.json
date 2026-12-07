@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2442,
+    "rank": 2442,
+    "city": "South Burlington",
+    "slug": "south-burlington",
+    "state": "Vermont",
+    "stateSlug": "vermont",
+    "stateCode": "VT",
+    "county": "Chittenden",
+    "population": 19509,
+    "lat": 44.4622,
+    "lon": -73.2203,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-17b1fd64-d87e-4ead-98e4-76d8b4b794ef",
+      "name": "Benoure Plumbing, Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "south-burlington",
+      "stateCode": "VT",
+      "address": "34 Commerce Ave, South Burlington, VT, 05403-5851",
+      "phone": "(802) 864-7156",
+      "email": null,
+      "website": "https://benoure.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.04,
+      "openingHours": null,
+      "lat": 44.48235,
+      "lon": -73.15596,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-cbfb9c07-6886-4b63-aebe-b7e2c401c91a",
+      "name": "Oakes Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "south-burlington",
+      "stateCode": "VT",
+      "address": "12 Woodland Pl, South Burlington, VT, 05403-6519",
+      "phone": "(802) 999-1948",
+      "email": "ophdesk@gmail.com",
+      "website": "http://topplumbingandheat.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.35,
+      "openingHours": null,
+      "lat": 44.45754,
+      "lon": -73.16627,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/103438456388023",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-06c19c3c-d728-49da-a2b4-2d7eadb4cc2d",
+      "name": "Thomas Mechanical Inc",
+      "niche": "plumbing",
+      "citySlug": "south-burlington",
+      "stateCode": "VT",
+      "address": "90 Ethan Allen Dr, South Burlington, VT, 05403-5853",
+      "phone": "(802) 865-9119",
+      "email": null,
+      "website": "https://www.thomasmech.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.93,
+      "openingHours": null,
+      "lat": 44.48334,
+      "lon": -73.15452,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

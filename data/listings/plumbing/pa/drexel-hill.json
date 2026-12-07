@@ -1,0 +1,118 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1705,
+    "rank": 1705,
+    "city": "Drexel Hill",
+    "slug": "drexel-hill",
+    "state": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "stateCode": "PA",
+    "county": "Delaware",
+    "population": 27939,
+    "lat": 39.9495,
+    "lon": -75.3039,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-956c2ec6-ef9d-4cf8-9bca-13cff997f505",
+      "name": "Walsh Brothers Plumbing and Mechanical Services, Inc.",
+      "niche": "plumbing",
+      "citySlug": "drexel-hill",
+      "stateCode": "PA",
+      "address": "3617 Garrett Rd, Drexel Hill, PA, 19026",
+      "phone": "(610) 623-2789",
+      "email": null,
+      "website": "https://www.walshbrothersinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.55,
+      "openingHours": null,
+      "lat": 39.95979,
+      "lon": -75.33966,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-1661f0c1-a66a-4b3d-9802-7ce05a0fb591",
+      "name": "J R Cras Inc",
+      "niche": "plumbing",
+      "citySlug": "drexel-hill",
+      "stateCode": "PA",
+      "address": "4605 State Rd, Drexel Hill, PA, 19026-4423",
+      "phone": "(610) 626-5630",
+      "email": null,
+      "website": "https://www.cashadvancenow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.65,
+      "openingHours": null,
+      "lat": 39.95054,
+      "lon": -75.31203,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-aa9076cc-f06e-495a-8cd3-bfc84de05fa9",
+      "name": "Max Quality Plumbing, Drain Cleaning and Excavating",
+      "niche": "plumbing",
+      "citySlug": "drexel-hill",
+      "stateCode": "PA",
+      "address": "4436 Rosemont Ave, Drexel Hill, PA, 19026",
+      "phone": "(610) 624-4583",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.5,
+      "openingHours": null,
+      "lat": 39.94143,
+      "lon": -75.30703,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "osm-node-13794032167",
+      "name": "MVP Plumbing",
+      "niche": "plumbing",
+      "citySlug": "drexel-hill",
+      "stateCode": "PA",
+      "address": "5201 Bella Vista Road, Drexel Hill, PA 19026",
+      "phone": null,
+      "email": null,
+      "website": "https://callmvpplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.32,
+      "openingHours": "24/7",
+      "lat": 39.94834,
+      "lon": -75.32463,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13794032167",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

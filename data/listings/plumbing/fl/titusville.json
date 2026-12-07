@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 856,
+    "rank": 856,
+    "city": "Titusville",
+    "slug": "titusville",
+    "state": "Florida",
+    "stateSlug": "florida",
+    "stateCode": "FL",
+    "county": "Brevard",
+    "population": 57891,
+    "lat": 28.5727,
+    "lon": -80.8193,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-88d6c85d-a08e-4ded-9d32-b114ed400374",
+      "name": "A&W Plumbing",
+      "niche": "plumbing",
+      "citySlug": "titusville",
+      "stateCode": "FL",
+      "address": "2023 Sherry St, Titusville, FL, 32780",
+      "phone": "(321) 603-7843",
+      "email": "aandwplumbingservice@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.27,
+      "openingHours": null,
+      "lat": 28.60121,
+      "lon": -80.82591,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/113065153447437",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-83a23217-5a2b-4f9a-b234-554247f381bc",
+      "name": "Orange Plumbing",
+      "niche": "plumbing",
+      "citySlug": "titusville",
+      "stateCode": "FL",
+      "address": "4295 S Hopkins Ave, Titusville, FL, 32780-6607",
+      "phone": "(321) 268-1043",
+      "email": null,
+      "website": "https://orangeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.4,
+      "openingHours": null,
+      "lat": 28.56315,
+      "lon": -80.8018,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-31452e90-c01f-4bb9-9eb0-e20aa7b821fd",
+      "name": "A Great Plumber INC",
+      "niche": "plumbing",
+      "citySlug": "titusville",
+      "stateCode": "FL",
+      "address": "3206 S Hopkins Ave 64, Titusville, FL, 32780",
+      "phone": "(321) 543-4660",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.34,
+      "openingHours": null,
+      "lat": 28.57979,
+      "lon": -80.80495,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

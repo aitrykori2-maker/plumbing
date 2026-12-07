@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2300,
+    "rank": 2300,
+    "city": "Olean",
+    "slug": "olean",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Cattaraugus",
+    "population": 20755,
+    "lat": 42.0819,
+    "lon": -78.4321,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "osm-node-7428176910",
+      "name": "ASAP Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "olean",
+      "stateCode": "NY",
+      "address": "149 Adams Street, Olean, NY 14760",
+      "phone": "(585) 933-0125",
+      "email": "asapplumbing247@gmail.com",
+      "website": "https://www.asapdraincleaningllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.41,
+      "openingHours": "24/7",
+      "lat": 42.07545,
+      "lon": -78.425,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/7428176910",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-89fe06ad-2890-4c4a-b53f-7bfd89146c61",
+      "name": "Anderson Shortell, Inc.",
+      "niche": "plumbing",
+      "citySlug": "olean",
+      "stateCode": "NY",
+      "address": "2105 Hastings Rd, Olean, NY, 14760",
+      "phone": "(716) 372-3456",
+      "email": "office@andersonshortell.com",
+      "website": "http://www.andersonshortell.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.44,
+      "openingHours": null,
+      "lat": 42.11866,
+      "lon": -78.42138,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1486474911649575",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-aba8ad80-dc12-4a25-b22a-61299fa804bb",
+      "name": "Nick Shembeda Plumbing and HVAC",
+      "niche": "plumbing",
+      "citySlug": "olean",
+      "stateCode": "NY",
+      "address": "1201 NY-16, Olean, NY, 14760",
+      "phone": "(716) 790-8975",
+      "email": null,
+      "website": "https://www.nshembedaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.23,
+      "openingHours": null,
+      "lat": 42.04909,
+      "lon": -78.43961,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

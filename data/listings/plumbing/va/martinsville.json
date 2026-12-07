@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1518,
+    "rank": 1518,
+    "city": "Martinsville",
+    "slug": "martinsville",
+    "state": "Virginia",
+    "stateSlug": "virginia",
+    "stateCode": "VA",
+    "county": "Martinsville",
+    "population": 31871,
+    "lat": 36.6827,
+    "lon": -79.8636,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-da84cccb-e571-400b-ba18-7276a144879d",
+      "name": "Whitlock Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "martinsville",
+      "stateCode": "VA",
+      "address": "524 Wingfield Orchard Rd, Martinsville, VA, 24112",
+      "phone": "(276) 673-1249",
+      "email": "whitelock.kim.1963@gmail.com",
+      "website": "http://www.zipweb.com/?businessname=whitlockplumbingheating",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.28,
+      "openingHours": null,
+      "lat": 36.68755,
+      "lon": -80.0108,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/110955898966925",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-e5b39c90-117d-40c2-a2ee-f3f0396041e0",
+      "name": "Bryant's Plumbing, Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "martinsville",
+      "stateCode": "VA",
+      "address": "395 Green Hill Dr, Martinsville, VA, 24112",
+      "phone": "(276) 638-2321",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.98,
+      "openingHours": null,
+      "lat": 36.71536,
+      "lon": -79.80735,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-d0cea1a8-9da1-4151-86c5-467162f5d24b",
+      "name": "Lester Mechanical Services",
+      "niche": "plumbing",
+      "citySlug": "martinsville",
+      "stateCode": "VA",
+      "address": "101 Ivy St, Martinsville, VA, 24112-4802",
+      "phone": "(276) 638-3370",
+      "email": null,
+      "website": "https://www.lestermechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.35,
+      "openingHours": null,
+      "lat": 36.67407,
+      "lon": -79.87705,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

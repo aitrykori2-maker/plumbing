@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1195,
+    "rank": 1195,
+    "city": "Pottsville",
+    "slug": "pottsville",
+    "state": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "stateCode": "PA",
+    "county": "Schuylkill",
+    "population": 40685,
+    "lat": 40.6798,
+    "lon": -76.2092,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-a0639906-23fd-41cf-824c-0aa7e6cd90a8",
+      "name": "Joe Moore Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "pottsville",
+      "stateCode": "PA",
+      "address": "193 Main St, Pottsville, PA, 17901-4018",
+      "phone": "(570) 628-2023",
+      "email": "info@joemooreplumbing.com",
+      "website": "http://www.joemooreplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.45,
+      "openingHours": null,
+      "lat": 40.67214,
+      "lon": -76.19467,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/863901730367492",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-0a4ed6c7-e403-4312-8c08-f85050b068c5",
+      "name": "Rosenberger Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "pottsville",
+      "stateCode": "PA",
+      "address": "500 W Arch St, Pottsville, PA, 17901",
+      "phone": "(570) 622-6541",
+      "email": "rphservice101@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.5,
+      "openingHours": null,
+      "lat": 40.68503,
+      "lon": -76.19969,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/145795102249892",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-5842208728",
+      "name": "Ray W. Wildermuth",
+      "niche": "plumbing",
+      "citySlug": "pottsville",
+      "stateCode": "PA",
+      "address": "714 West Arch Street, Pottsville, PA 17901",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.42,
+      "openingHours": null,
+      "lat": 40.68407,
+      "lon": -76.20115,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/5842208728",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

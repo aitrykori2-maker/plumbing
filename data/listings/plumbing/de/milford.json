@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2168,
+    "rank": 2168,
+    "city": "Milford",
+    "slug": "milford",
+    "state": "Delaware",
+    "stateSlug": "delaware",
+    "stateCode": "DE",
+    "county": "Sussex",
+    "population": 22102,
+    "lat": 38.9091,
+    "lon": -75.4224,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-3eb8c33a-ff8f-4c52-b5e4-4d0766ba01b6",
+      "name": "Benjamin Franklin Plumbing of Milford",
+      "niche": "plumbing",
+      "citySlug": "milford",
+      "stateCode": "DE",
+      "address": "1573 Bay Rd, Milford, DE, 19963",
+      "phone": "(302) 444-8502",
+      "email": null,
+      "website": "http://www.benjaminfranklinplumbing.com/milford",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.84,
+      "openingHours": null,
+      "lat": 38.96067,
+      "lon": -75.43078,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-e90242e0-cf73-48c9-9a91-86d9367ae2c7",
+      "name": "Air Temp Solutions - HVAC & Plumbing Contractor Milford, DE",
+      "niche": "plumbing",
+      "citySlug": "milford",
+      "stateCode": "DE",
+      "address": "329 S Rehoboth Blvd, Milford, DE, 19963",
+      "phone": "(302) 219-3973",
+      "email": null,
+      "website": "https://www.airtempandplumbing.com/milford/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.52,
+      "openingHours": null,
+      "lat": 38.90908,
+      "lon": -75.41296,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-dc362788-8bd1-43f5-a756-c652ba8c756e",
+      "name": "Jack Donovan Plumbing Heating and AC",
+      "niche": "plumbing",
+      "citySlug": "milford",
+      "stateCode": "DE",
+      "address": "717 S Washington St, Milford, DE, 19963",
+      "phone": "(302) 422-6445",
+      "email": null,
+      "website": "http://www.jackdonovanheatingandac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.51,
+      "openingHours": null,
+      "lat": 38.90201,
+      "lon": -75.42669,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

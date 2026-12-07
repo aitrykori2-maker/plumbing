@@ -1,0 +1,118 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2233,
+    "rank": 2233,
+    "city": "Eustis",
+    "slug": "eustis",
+    "state": "Florida",
+    "stateSlug": "florida",
+    "stateCode": "FL",
+    "county": "Lake",
+    "population": 21303,
+    "lat": 28.856,
+    "lon": -81.6781,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-ce10c083-2d76-4e87-b007-67fcc4c1267d",
+      "name": "F & W Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "eustis",
+      "stateCode": "FL",
+      "address": "1320 Morin St, Eustis, FL, 32726-5417",
+      "phone": "(855) 600-0357",
+      "email": null,
+      "website": "https://frankwplumbingca.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.4,
+      "openingHours": null,
+      "lat": 28.84029,
+      "lon": -81.68681,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "osm-node-13389686177",
+      "name": "Austin The Plumber",
+      "niche": "plumbing",
+      "citySlug": "eustis",
+      "stateCode": "FL",
+      "address": "2911 Ruleme Street, Eustis, FL 32726-8307",
+      "phone": "(352) 460-6473",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.13,
+      "openingHours": "24/7",
+      "lat": 28.8245,
+      "lon": -81.68891,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13389686177",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-0c9d6cd3-e3a5-49f0-9f56-2e13cf04fdaa",
+      "name": "Drains & Things Inc",
+      "niche": "plumbing",
+      "citySlug": "eustis",
+      "stateCode": "FL",
+      "address": "30 E Saint Louis Ave, Eustis, FL, 32726-6343",
+      "phone": "(352) 483-0861",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.26,
+      "openingHours": null,
+      "lat": 28.83565,
+      "lon": -81.68501,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-5f106fbb-03c5-438e-8012-9d5c7801e675",
+      "name": "Aquarian Plumbing",
+      "niche": "plumbing",
+      "citySlug": "eustis",
+      "stateCode": "FL",
+      "address": "3105 Kurt St, Eustis, FL, 32726-6528",
+      "phone": "(352) 589-6088",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.1,
+      "openingHours": null,
+      "lat": 28.82244,
+      "lon": -81.69141,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1322,
+    "rank": 1322,
+    "city": "Commack",
+    "slug": "commack",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Suffolk",
+    "population": 36953,
+    "lat": 40.8443,
+    "lon": -73.2834,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-2170d67f-5a56-4b5e-bbc8-ad88db655c6a",
+      "name": "Behlen Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "commack",
+      "stateCode": "NY",
+      "address": "42 Sheldon Pl, Commack, NY, 11725",
+      "phone": "(631) 514-4095",
+      "email": null,
+      "website": "https://behlenplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.85,
+      "openingHours": null,
+      "lat": 40.83729,
+      "lon": -73.30695,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d30dbeb5-3175-4f59-a786-574692c89fc1",
+      "name": "Victor's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "commack",
+      "stateCode": "NY",
+      "address": "4 Diellen Ct, Commack, NY, 11725",
+      "phone": "(631) 462-5437",
+      "email": null,
+      "website": "http://www.victorsplumbingservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.47,
+      "openingHours": null,
+      "lat": 40.83876,
+      "lon": -73.29719,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-6dff04de-b9b6-4f2f-b7e6-f90706a649da",
+      "name": "Benjamin Franklin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "commack",
+      "stateCode": "NY",
+      "address": "169 Commack Rd, Commack, NY, 11725-3442",
+      "phone": "(631) 256-8071",
+      "email": null,
+      "website": "https://www.plumbing-longisland.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.38,
+      "openingHours": null,
+      "lat": 40.83858,
+      "lon": -73.2949,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

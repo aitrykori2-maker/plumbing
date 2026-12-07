@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2091,
+    "rank": 2091,
+    "city": "Blue Island",
+    "slug": "blue-island",
+    "state": "Illinois",
+    "stateSlug": "illinois",
+    "stateCode": "IL",
+    "county": "Cook",
+    "population": 22899,
+    "lat": 41.6578,
+    "lon": -87.6812,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-e4fde852-7591-4005-a1c8-80c12f8e1fe9",
+      "name": "South Park Plumbing, Inc",
+      "niche": "plumbing",
+      "citySlug": "blue-island",
+      "stateCode": "IL",
+      "address": "12451 Vincennes Rd, Blue Island, IL, 60406-1640",
+      "phone": "(708) 388-9878",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.39,
+      "openingHours": null,
+      "lat": 41.66706,
+      "lon": -87.67558,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-2856aec8-b837-4f95-a122-e6f7b8dee1e3",
+      "name": "FLO - TEC PLUMBING & SEWAGE CO",
+      "niche": "plumbing",
+      "citySlug": "blue-island",
+      "stateCode": "IL",
+      "address": "14139 Western Ave, Blue Island, IL, 60406",
+      "phone": "(708) 552-7579",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.25,
+      "openingHours": null,
+      "lat": 41.63515,
+      "lon": -87.67758,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-way-1231788883",
+      "name": "Ferguson",
+      "niche": "plumbing",
+      "citySlug": "blue-island",
+      "stateCode": "IL",
+      "address": "12431 Vincennes Avenue, Blue Island, IL 60406",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.38,
+      "openingHours": null,
+      "lat": 41.66739,
+      "lon": -87.67499,
+      "categories": [
+        "trade"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/1231788883",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

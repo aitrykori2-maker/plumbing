@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 287,
+    "rank": 287,
+    "city": "Port Arthur",
+    "slug": "port-arthur",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Jefferson",
+    "population": 154468,
+    "lat": 29.8554,
+    "lon": -93.9264,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-b4615305-4e6f-4ed2-8427-f7aab5395beb",
+      "name": "Beaumont-Plumbers Local Union 68",
+      "niche": "plumbing",
+      "citySlug": "port-arthur",
+      "stateCode": "TX",
+      "address": "925 Jade Ave, Port Arthur, TX, 77640-1373",
+      "phone": "(409) 842-3680",
+      "email": "bgranger@plu68.com",
+      "website": "http://plu68.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.44,
+      "openingHours": null,
+      "lat": 29.92858,
+      "lon": -94.02779,
+      "categories": [
+        "labor_union"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1307540202670611",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-5653ec98-54b3-4640-b84b-a06971cee6f4",
+      "name": "Killian Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "port-arthur",
+      "stateCode": "TX",
+      "address": "6279 Pat Ave, Port Arthur, TX, 77640",
+      "phone": "(409) 736-2792",
+      "email": null,
+      "website": "http://www.tsbpe.state.tx.us/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.41,
+      "openingHours": null,
+      "lat": 29.90147,
+      "lon": -94.0373,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-35db66a4-6cd4-46d1-a6da-7ee813dad33e",
+      "name": "Amlon Golden Triangle",
+      "niche": "plumbing",
+      "citySlug": "port-arthur",
+      "stateCode": "TX",
+      "address": "6200 Procter Ext, Port Arthur, TX, 77642-0921",
+      "phone": "(409) 962-7469",
+      "email": null,
+      "website": "https://www.amlongroup.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.65,
+      "openingHours": null,
+      "lat": 29.92368,
+      "lon": -93.88719,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

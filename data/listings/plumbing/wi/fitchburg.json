@@ -1,0 +1,118 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1565,
+    "rank": 1565,
+    "city": "Fitchburg",
+    "slug": "fitchburg",
+    "state": "Wisconsin",
+    "stateSlug": "wisconsin",
+    "stateCode": "WI",
+    "county": "Dane",
+    "population": 30792,
+    "lat": 42.9859,
+    "lon": -89.4255,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-8a3c1fc9-2c66-4338-967d-1999b1a642da",
+      "name": "Benjamin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "fitchburg",
+      "stateCode": "WI",
+      "address": "2870 Commerce Park Dr, Fitchburg, WI, 53719-5129",
+      "phone": "(608) 271-7071",
+      "email": null,
+      "website": "https://www.benjaminplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.5,
+      "openingHours": "Mo-Fr 07:00-16:00",
+      "lat": 43.00965,
+      "lon": -89.46741,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-e13efd74-d585-4642-98c6-b4c57249f71b",
+      "name": "Cardinal Heating, Cooling, Plumbing, & Electric",
+      "niche": "plumbing",
+      "citySlug": "fitchburg",
+      "stateCode": "WI",
+      "address": "6120 Cottonwood Dr, Fitchburg, WI, 53719-5122",
+      "phone": "(608) 422-4761",
+      "email": null,
+      "website": "https://www.cardinalhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.13,
+      "openingHours": null,
+      "lat": 43.01352,
+      "lon": -89.46863,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-e31f659e-7b98-4f26-8a11-98be12282bb9",
+      "name": "Madison Association Of Plumbing Contractor",
+      "niche": "plumbing",
+      "citySlug": "fitchburg",
+      "stateCode": "WI",
+      "address": "5940 Seminole Centre Ct Ste 102, Fitchburg, WI, 53711-5136",
+      "phone": "(608) 288-1414",
+      "email": null,
+      "website": "https://www.mechanicalindustries.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.1,
+      "openingHours": null,
+      "lat": 43.01484,
+      "lon": -89.45378,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "osm-node-4620099503",
+      "name": "Fitchburg Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "fitchburg",
+      "stateCode": "WI",
+      "address": "5241 Dommers Drive, Fitchburg, WI 53711",
+      "phone": "(608) 274-1884",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.27,
+      "openingHours": null,
+      "lat": 42.99928,
+      "lon": -89.40384,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/4620099503",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2360,
+    "rank": 2360,
+    "city": "Pleasantville",
+    "slug": "pleasantville",
+    "state": "New Jersey",
+    "stateSlug": "new-jersey",
+    "stateCode": "NJ",
+    "county": "Atlantic",
+    "population": 20149,
+    "lat": 39.39,
+    "lon": -74.5169,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-f22895db-e85e-4454-928a-13d0e7a40076",
+      "name": "Benjamin Franklin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pleasantville",
+      "stateCode": "NJ",
+      "address": "200 Cambria Ave Ste F, Pleasantville, NJ, 08232",
+      "phone": "(609) 641-7986",
+      "email": null,
+      "website": "http://www.benfranklinplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.9,
+      "openingHours": null,
+      "lat": 39.39986,
+      "lon": -74.53557,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-49617a74-85e3-44e7-9cc0-ee89bfe4a755",
+      "name": "Jenkins and Sons Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "pleasantville",
+      "stateCode": "NJ",
+      "address": "103 S Franklin Blvd, Pleasantville, NJ, 08232",
+      "phone": "(609) 804-5250",
+      "email": null,
+      "website": "https://jenkinsandsons.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.57,
+      "openingHours": null,
+      "lat": 39.38955,
+      "lon": -74.52042,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-de8c4afb-0823-4f67-b970-9a2169a99733",
+      "name": "David G Foss Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "pleasantville",
+      "stateCode": "NJ",
+      "address": "509 Richmond Ave, Pleasantville, NJ, 08232",
+      "phone": "(609) 272-1155",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.4,
+      "openingHours": null,
+      "lat": 39.40682,
+      "lon": -74.52213,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

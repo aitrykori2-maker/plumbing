@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2818,
+    "rank": 2818,
+    "city": "Mount Pleasant",
+    "slug": "mount-pleasant",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Titus",
+    "population": 16412,
+    "lat": 33.1613,
+    "lon": -94.9717,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-1d14e834-c2d9-4b0f-b7e2-8efffda35d85",
+      "name": "Phillip Browns Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mount-pleasant",
+      "stateCode": "TX",
+      "address": "412 W 12th St, Mount Pleasant, TX, 75455",
+      "phone": "(903) 563-6296",
+      "email": "phillees.plumbing@gmail.com",
+      "website": "http://phillipbrownsplumbingtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.54,
+      "openingHours": null,
+      "lat": 33.16668,
+      "lon": -94.97192,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-18a9d803-ab86-4866-82a1-f2f7e9b131c1",
+      "name": "A. Poll Plumbing, LLC.",
+      "niche": "plumbing",
+      "citySlug": "mount-pleasant",
+      "stateCode": "TX",
+      "address": "901 County Rd 4220, Mt Pleasant, TX, 75455",
+      "phone": "(903) 305-4032",
+      "email": "ap@apollplumbing.com",
+      "website": "https://apollplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.85,
+      "openingHours": null,
+      "lat": 33.16873,
+      "lon": -94.89223,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1717057561861318",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-7348c53c-708b-4a25-8319-b8fcac802fbc",
+      "name": "Wood Air Conditioning & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mount-pleasant",
+      "stateCode": "TX",
+      "address": "1164 US-67, Mount Pleasant, TX, 75455",
+      "phone": "(903) 285-6550",
+      "email": null,
+      "website": "https://woodac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.59,
+      "openingHours": null,
+      "lat": 33.1742,
+      "lon": -94.94472,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

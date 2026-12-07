@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2031,
+    "rank": 2031,
+    "city": "Palatka",
+    "slug": "palatka",
+    "state": "Florida",
+    "stateSlug": "florida",
+    "stateCode": "FL",
+    "county": "Putnam",
+    "population": 23738,
+    "lat": 29.6493,
+    "lon": -81.6705,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-ecad3dd9-b81d-42f0-90a1-5d052ca6e8af",
+      "name": "Thomas Wall Plumbing Contractor",
+      "niche": "plumbing",
+      "citySlug": "palatka",
+      "stateCode": "FL",
+      "address": "111 Phillips Dairy Rd, Palatka, FL, 32177-8620",
+      "phone": "(386) 336-9050",
+      "email": "tomwallplumbing@gmail.com",
+      "website": "https://www.tomwallplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 29.65882,
+      "lon": -81.66658,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/104245948053363",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d5d62438-b2c2-49b2-9bae-fcf4cde90c4d",
+      "name": "Bramlitt's Plumbing & Electric",
+      "niche": "plumbing",
+      "citySlug": "palatka",
+      "stateCode": "FL",
+      "address": "110 N State Road 19, Palatka, FL, 32177",
+      "phone": "(386) 328-1520",
+      "email": null,
+      "website": "http://bramlitts.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.5,
+      "openingHours": null,
+      "lat": 29.64958,
+      "lon": -81.67381,
+      "categories": [
+        "home_improvement_store"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-87104501-0096-4cc7-92e6-3fd544fa47b0",
+      "name": "Bellamy Plumbing",
+      "niche": "plumbing",
+      "citySlug": "palatka",
+      "stateCode": "FL",
+      "address": "6695 Crill Ave, Palatka, FL, 32177-3885",
+      "phone": "(386) 328-2172",
+      "email": null,
+      "website": "http://www.bellamyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.38,
+      "openingHours": null,
+      "lat": 29.64029,
+      "lon": -81.69088,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

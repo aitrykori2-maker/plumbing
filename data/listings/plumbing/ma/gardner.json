@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2306,
+    "rank": 2306,
+    "city": "Gardner",
+    "slug": "gardner",
+    "state": "Massachusetts",
+    "stateSlug": "massachusetts",
+    "stateCode": "MA",
+    "county": "Worcester",
+    "population": 20683,
+    "lat": 42.5845,
+    "lon": -71.9867,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-300e795a-8273-42c9-9928-df85e3bd13f9",
+      "name": "Cdill Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "gardner",
+      "stateCode": "MA",
+      "address": "106 Racette Ave, Gardner, MA, 01440",
+      "phone": "(978) 652-6306",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.47,
+      "openingHours": null,
+      "lat": 42.58489,
+      "lon": -72.00272,
+      "categories": [
+        "hydraulic_equipment_supplier"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-8fb79cc0-62b5-477c-b298-bd0a2bb62ff8",
+      "name": "High Point Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "gardner",
+      "stateCode": "MA",
+      "address": "106 Racette Ave, Gardner, MA, 01440",
+      "phone": "(978) 855-8795",
+      "email": "cdill9140@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.49,
+      "openingHours": null,
+      "lat": 42.58493,
+      "lon": -72.00303,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1323954750793821",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-ec1da32a-212f-4827-bd0c-89dbbb882e02",
+      "name": "Nu Drain Solutions, Inc.",
+      "niche": "plumbing",
+      "citySlug": "gardner",
+      "stateCode": "MA",
+      "address": "69 Pleasant St, Gardner, MA, 01440-2616",
+      "phone": "(508) 789-5426",
+      "email": null,
+      "website": "http://www.nudrainsolutionsinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.21,
+      "openingHours": null,
+      "lat": 42.57452,
+      "lon": -71.99579,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1553532184924449",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

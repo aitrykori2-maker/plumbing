@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2570,
+    "rank": 2570,
+    "city": "Springfield",
+    "slug": "springfield",
+    "state": "Tennessee",
+    "stateSlug": "tennessee",
+    "stateCode": "TN",
+    "county": "Robertson",
+    "population": 18241,
+    "lat": 36.4943,
+    "lon": -86.8709,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-23fdc939-b207-40bc-a9a2-46d6234edc94",
+      "name": "Iceberg Heating Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "springfield",
+      "stateCode": "TN",
+      "address": "100 Mooreland Dr, Springfield, TN, 37172-3945",
+      "phone": "(615) 210-0092",
+      "email": "iceberghcp@gmail.com",
+      "website": "http://www.iceberghcp.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.51,
+      "openingHours": null,
+      "lat": 36.49283,
+      "lon": -86.88001,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-cd47ca8d-5c97-4a09-bd78-646bf28546e4",
+      "name": "Fivestar Plumbing",
+      "niche": "plumbing",
+      "citySlug": "springfield",
+      "stateCode": "TN",
+      "address": "2910 Memorial Blvd, Springfield, TN, 37172-4243",
+      "phone": "(615) 382-8131",
+      "email": null,
+      "website": "https://fivestarplumbingandac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.57,
+      "openingHours": null,
+      "lat": 36.48276,
+      "lon": -86.8594,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-28e54ee7-6944-4df6-81f3-3072b586843c",
+      "name": "Springfield Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "springfield",
+      "stateCode": "TN",
+      "address": "128 Blackpatch Dr, Springfield, TN, 37172",
+      "phone": "(615) 384-3954",
+      "email": null,
+      "website": "http://springfieldplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.45,
+      "openingHours": null,
+      "lat": 36.48245,
+      "lon": -86.86456,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

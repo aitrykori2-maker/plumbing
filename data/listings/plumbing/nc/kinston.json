@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1782,
+    "rank": 1782,
+    "city": "Kinston",
+    "slug": "kinston",
+    "state": "North Carolina",
+    "stateSlug": "north-carolina",
+    "stateCode": "NC",
+    "county": "Lenoir",
+    "population": 26889,
+    "lat": 35.2748,
+    "lon": -77.5936,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-203f9eee-08e8-4252-a9d7-e6098435ca76",
+      "name": "Stallings Plumbing, Heating & A/c, Inc.",
+      "niche": "plumbing",
+      "citySlug": "kinston",
+      "stateCode": "NC",
+      "address": "1507 Dr Martin Luther King Jr Blvd, Kinston, NC, 28501-3138",
+      "phone": "(252) 523-5772",
+      "email": null,
+      "website": "http://www.stallingsphac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.31,
+      "openingHours": null,
+      "lat": 35.2776,
+      "lon": -77.56192,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d9a76363-1f75-42ff-afd5-14ead44fcd45",
+      "name": "D & W Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "kinston",
+      "stateCode": "NC",
+      "address": "2580 NC-11 55 S, Kinston, NC, 28504",
+      "phone": "(252) 939-3988",
+      "email": "dwinfo@pipesplus.org",
+      "website": "http://dwplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.12,
+      "openingHours": null,
+      "lat": 35.22653,
+      "lon": -77.64111,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/574166726089562",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-051a2c95-f0fa-43d8-9cdb-e5c32b17d4bf",
+      "name": "Cannonware Products",
+      "niche": "plumbing",
+      "citySlug": "kinston",
+      "stateCode": "NC",
+      "address": "4684 Hwy 70 W, Kinston, NC, 28504",
+      "phone": "(252) 939-1770",
+      "email": null,
+      "website": "http://servware.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.5,
+      "openingHours": null,
+      "lat": 35.26281,
+      "lon": -77.65808,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

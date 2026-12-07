@@ -1,0 +1,118 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2714,
+    "rank": 2714,
+    "city": "Pampa",
+    "slug": "pampa",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Gray",
+    "population": 17230,
+    "lat": 35.5479,
+    "lon": -100.9651,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-fc21dfe3-68d4-4254-8f23-aac5767369bd",
+      "name": "Jack's Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "pampa",
+      "stateCode": "TX",
+      "address": "715 W Foster Ave, Pampa, TX, 79065",
+      "phone": "(806) 665-7115",
+      "email": "jacksplumbingpampa@gmail.com",
+      "website": "https://jacks-plumbing-co.hub.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.42,
+      "openingHours": null,
+      "lat": 35.53246,
+      "lon": -100.96822,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1803112136619808",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-cbd7a38b-0415-45af-81f3-c166c6228b87",
+      "name": "Little Bill's Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "pampa",
+      "stateCode": "TX",
+      "address": "240 Western St, Pampa, TX, 79065",
+      "phone": "(806) 665-6091",
+      "email": null,
+      "website": "https://littlebillsplumbingtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.21,
+      "openingHours": null,
+      "lat": 35.52908,
+      "lon": -101.0004,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-way-1463745933",
+      "name": "Larry Baker Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pampa",
+      "stateCode": "TX",
+      "address": "11780 State Highway 152, Pampa, TX 79065",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.19,
+      "openingHours": null,
+      "lat": 35.53255,
+      "lon": -100.99325,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/1463745933",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "osm-way-871541576",
+      "name": "Chief Plastic Pipe & Supply",
+      "niche": "plumbing",
+      "citySlug": "pampa",
+      "stateCode": "TX",
+      "address": "1237 South Barnes Street, Pampa, TX 79065",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.17,
+      "openingHours": null,
+      "lat": 35.5195,
+      "lon": -100.95368,
+      "categories": [
+        "trade"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/871541576",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

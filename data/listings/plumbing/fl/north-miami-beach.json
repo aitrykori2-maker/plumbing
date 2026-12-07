@@ -1,0 +1,118 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1134,
+    "rank": 1134,
+    "city": "North Miami Beach",
+    "slug": "north-miami-beach",
+    "state": "Florida",
+    "stateSlug": "florida",
+    "stateCode": "FL",
+    "county": "Miami-Dade",
+    "population": 43041,
+    "lat": 25.9302,
+    "lon": -80.166,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-13bff54e-7736-4eac-beb9-9cef508238f1",
+      "name": "Tri-County Air Conditioning And Plumbing Service",
+      "niche": "plumbing",
+      "citySlug": "north-miami-beach",
+      "stateCode": "FL",
+      "address": "1835 NE Miami Gardens Dr, North Miami Beach, FL, 33179",
+      "phone": "(305) 749-5849",
+      "email": "gkarni@myacc.net",
+      "website": "http://www.tri-countyac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.92,
+      "openingHours": null,
+      "lat": 25.94636,
+      "lon": -80.16437,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-36788d34-7a68-4823-a3ba-26f45400e1c6",
+      "name": "American Septic and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "north-miami-beach",
+      "stateCode": "FL",
+      "address": "14901 W Dixie Highway, North Miami Beach, FL, 33181",
+      "phone": "(305) 866-5600",
+      "email": null,
+      "website": "https://theamericanseptic.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.37,
+      "openingHours": null,
+      "lat": 25.932,
+      "lon": -80.15295,
+      "categories": [
+        "septic_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-9846205771",
+      "name": "Unclog Plumbing Services 24/7 North Miami",
+      "niche": "plumbing",
+      "citySlug": "north-miami-beach",
+      "stateCode": "FL",
+      "address": "16385 Biscayne Blvd,, North Miami Beach, FL 33160",
+      "phone": "(855) 799-1335",
+      "email": null,
+      "website": "https://unclogplumbingservices247.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.36,
+      "openingHours": "Mo-Su 09:00-21:00",
+      "lat": 25.92826,
+      "lon": -80.15223,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9846205771",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-ca142ab2-2d39-48a0-b79b-c8cac887cc35",
+      "name": "Plumbing Experts Inc",
+      "niche": "plumbing",
+      "citySlug": "north-miami-beach",
+      "stateCode": "FL",
+      "address": "2101 NE 164th St, North Miami Beach, FL, 33162-4125",
+      "phone": "(305) 947-9968",
+      "email": "e-schedule@www.plumbingexperts.com",
+      "website": "http://plumbingexperts.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.77,
+      "openingHours": null,
+      "lat": 25.92686,
+      "lon": -80.15749,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/584711328270587",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

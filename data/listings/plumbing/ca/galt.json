@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1702,
+    "rank": 1702,
+    "city": "Galt",
+    "slug": "galt",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Sacramento",
+    "population": 27954,
+    "lat": 38.2693,
+    "lon": -121.3,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-a1692136-c13d-48ef-a051-fcfff154a4d5",
+      "name": "Giddens Brothers Plumbing Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "galt",
+      "stateCode": "CA",
+      "address": "604 N Lincoln Way, Galt, CA, 95632-8601",
+      "phone": "(209) 745-4328",
+      "email": "giddensbrothers@yahoo.com",
+      "website": "http://www.giddens-brothers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.99,
+      "openingHours": null,
+      "lat": 38.26664,
+      "lon": -121.30241,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/808209389577533",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-90d54586-edba-4e54-b885-95aaaaef5fe8",
+      "name": "Bob Liebig & Sons Pump Service",
+      "niche": "plumbing",
+      "citySlug": "galt",
+      "stateCode": "CA",
+      "address": "10062 New Hope Rd, Galt, CA, 95632",
+      "phone": "(209) 745-2787",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.29,
+      "openingHours": null,
+      "lat": 38.24738,
+      "lon": -121.32067,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-9e96ce00-c518-4da2-a65d-f39b6c7ce9c4",
+      "name": "Mr Drain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "galt",
+      "stateCode": "CA",
+      "address": "10430 Twin Cities Rd PMB 17, Galt, CA, 95632-9032",
+      "phone": "(209) 224-2912",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.27,
+      "openingHours": null,
+      "lat": 38.28954,
+      "lon": -121.30736,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2121,
+    "rank": 2121,
+    "city": "Meadville",
+    "slug": "meadville",
+    "state": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "stateCode": "PA",
+    "county": "Crawford",
+    "population": 22580,
+    "lat": 41.6476,
+    "lon": -80.1468,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-e840cffd-a323-4f13-ac0c-cd2575db4339",
+      "name": "Smock Plumbing",
+      "niche": "plumbing",
+      "citySlug": "meadville",
+      "stateCode": "PA",
+      "address": "245 Allegheny St, Meadville, PA, 16335",
+      "phone": "(814) 724-1223",
+      "email": null,
+      "website": "http://www.smockplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.55,
+      "openingHours": null,
+      "lat": 41.65154,
+      "lon": -80.15014,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-f66e90b6-ef1b-4826-b8cf-1c8905e3d3c2",
+      "name": "Just Fix It Handyman and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "meadville",
+      "stateCode": "PA",
+      "address": "16790 Harmonsburg Rd, Meadville, PA, 16335",
+      "phone": "(814) 573-6112",
+      "email": null,
+      "website": "http://www.justfixitpa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.05,
+      "openingHours": null,
+      "lat": 41.64849,
+      "lon": -80.2012,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a39085d9-e50f-42eb-bbe7-b1299b20a92b",
+      "name": "Jones Plumbing And Heating Inc",
+      "niche": "plumbing",
+      "citySlug": "meadville",
+      "stateCode": "PA",
+      "address": "778 Water St, Meadville, PA, 16335",
+      "phone": "(814) 333-8156",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.52,
+      "openingHours": null,
+      "lat": 41.64259,
+      "lon": -80.15293,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

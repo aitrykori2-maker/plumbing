@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2785,
+    "rank": 2785,
+    "city": "El Segundo",
+    "slug": "el-segundo",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Los Angeles",
+    "population": 16610,
+    "lat": 33.9169,
+    "lon": -118.4021,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-c2ffe5d0-287c-4d99-9f50-4b86957d9e1a",
+      "name": "Sal's Plumbing El Segundo",
+      "niche": "plumbing",
+      "citySlug": "el-segundo",
+      "stateCode": "CA",
+      "address": "222 N Pacific Coast Hwy Ste 2000, El Segundo, CA, 90245",
+      "phone": "(310) 217-7773",
+      "email": null,
+      "website": "http://elsegundoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.04,
+      "openingHours": null,
+      "lat": 33.92173,
+      "lon": -118.40443,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-0d2201ee-16a3-4a4f-9576-991a31ceca3a",
+      "name": "TKO Plumbing",
+      "niche": "plumbing",
+      "citySlug": "el-segundo",
+      "stateCode": "CA",
+      "address": "160 S Sepulveda Blvd Ste 200, El Segundo, CA, 90245",
+      "phone": "(310) 626-1276",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.53,
+      "openingHours": null,
+      "lat": 33.91448,
+      "lon": -118.39545,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-517cf6fd-f39c-4a5f-88c4-7007457e928f",
+      "name": "Mr Drain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "el-segundo",
+      "stateCode": "CA",
+      "address": "720 S Allied Way Ste F, El Segundo, CA, 90245-5508",
+      "phone": "(310) 496-8229",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.34,
+      "openingHours": null,
+      "lat": 33.90676,
+      "lon": -118.38998,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

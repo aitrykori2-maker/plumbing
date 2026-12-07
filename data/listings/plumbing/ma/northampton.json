@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1679,
+    "rank": 1679,
+    "city": "Northampton",
+    "slug": "northampton",
+    "state": "Massachusetts",
+    "stateSlug": "massachusetts",
+    "stateCode": "MA",
+    "county": "Hampshire",
+    "population": 28451,
+    "lat": 42.3266,
+    "lon": -72.6745,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-36de583d-c0c8-4b41-8acc-af54ed2d3546",
+      "name": "John T. Geryk Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "northampton",
+      "stateCode": "MA",
+      "address": "20 Jackson St, Northampton, MA, 01060",
+      "phone": "(413) 727-3057",
+      "email": null,
+      "website": "http://www.johntgerykplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.36,
+      "openingHours": null,
+      "lat": 42.33045,
+      "lon": -72.64563,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-a03e8ddc-ab46-4385-abcf-433662e35631",
+      "name": "Richard's Plumbing and Heating, INC",
+      "niche": "plumbing",
+      "citySlug": "northampton",
+      "stateCode": "MA",
+      "address": "8 Easthampton Rd, Northampton, MA, 01060",
+      "phone": "(413) 527-0291",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.28,
+      "openingHours": null,
+      "lat": 42.30623,
+      "lon": -72.64734,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-6009c25b-54c0-4306-899a-5923c200466f",
+      "name": "Richard Watling Plumbing-Heating",
+      "niche": "plumbing",
+      "citySlug": "northampton",
+      "stateCode": "MA",
+      "address": "68 Bradford St Ste J, Northampton, MA, 01060",
+      "phone": "(413) 320-7442",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.25,
+      "openingHours": null,
+      "lat": 42.33048,
+      "lon": -72.63224,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

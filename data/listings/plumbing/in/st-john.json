@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2510,
+    "rank": 2510,
+    "city": "St. John",
+    "slug": "st-john",
+    "state": "Indiana",
+    "stateSlug": "indiana",
+    "stateCode": "IN",
+    "county": "Lake",
+    "population": 18796,
+    "lat": 41.4431,
+    "lon": -87.47,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-ef2ef756-2ccd-497e-86a4-191ce79f3b8e",
+      "name": "St. John Plumbing",
+      "niche": "plumbing",
+      "citySlug": "st-john",
+      "stateCode": "IN",
+      "address": "11051 W 97th Ln, Saint John, IN, 46373-9695",
+      "phone": "(219) 365-2095",
+      "email": null,
+      "website": "https://stjohnplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.92,
+      "openingHours": null,
+      "lat": 41.44145,
+      "lon": -87.46767,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-f19acea0-0f5a-416f-bd1c-c36f42ddce22",
+      "name": "V & L Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "st-john",
+      "stateCode": "IN",
+      "address": "9621 N Industrial Dr, Saint John, IN, 46373-8502",
+      "phone": "(219) 558-0555",
+      "email": null,
+      "website": "https://www.vandlplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.85,
+      "openingHours": null,
+      "lat": 41.4442,
+      "lon": -87.46337,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-21af90b3-26ee-43e8-9230-efc5a71910bc",
+      "name": "Novel Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "st-john",
+      "stateCode": "IN",
+      "address": "9621 N Industrial Dr, Saint John, IN, 46373-8502",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.44,
+      "openingHours": null,
+      "lat": 41.4442,
+      "lon": -87.46337,
+      "categories": [
+        "real_estate_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

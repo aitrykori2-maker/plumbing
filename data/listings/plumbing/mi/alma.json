@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2875,
+    "rank": 2875,
+    "city": "Alma",
+    "slug": "alma",
+    "state": "Michigan",
+    "stateSlug": "michigan",
+    "stateCode": "MI",
+    "county": "Gratiot",
+    "population": 16035,
+    "lat": 43.38,
+    "lon": -84.6556,
+    "timezone": "America/Detroit"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-23a9459a-c59f-460a-9100-584229f6c43b",
+      "name": "Adams Plumbing & Heating Inc",
+      "niche": "plumbing",
+      "citySlug": "alma",
+      "stateCode": "MI",
+      "address": "614 E Superior St, Alma, MI, 48801-1936",
+      "phone": "(989) 463-5294",
+      "email": null,
+      "website": "https://www.adamsplghtg.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.57,
+      "openingHours": null,
+      "lat": 43.37872,
+      "lon": -84.65287,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-362edac4-34f8-4fb3-b647-1f877930e1ae",
+      "name": "Weatherby's Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "alma",
+      "stateCode": "MI",
+      "address": "1120 E Superior St, Alma, MI, 48801-2073",
+      "phone": "(989) 463-5746",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.51,
+      "openingHours": null,
+      "lat": 43.37849,
+      "lon": -84.64455,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-aaad25e3-ca6e-4e30-b17c-796415700e70",
+      "name": "Superior Heating A/c Plumbing",
+      "niche": "plumbing",
+      "citySlug": "alma",
+      "stateCode": "MI",
+      "address": "817 Wright Ave, Alma, MI, 48801-1161",
+      "phone": "(989) 463-5005",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.49,
+      "openingHours": null,
+      "lat": 43.38547,
+      "lon": -84.66703,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2244,
+    "rank": 2244,
+    "city": "Amsterdam",
+    "slug": "amsterdam",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Montgomery",
+    "population": 21241,
+    "lat": 42.942,
+    "lon": -74.1907,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-04dfb5b9-04b8-443b-90f3-6ca2693a0c77",
+      "name": "Mormile Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "amsterdam",
+      "stateCode": "NY",
+      "address": "4750 State Highway 30, Amsterdam, NY, 12010-7432",
+      "phone": "(518) 843-2905",
+      "email": "mormileplumbing@yahoo.com",
+      "website": "http://www.mormileplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.77,
+      "openingHours": null,
+      "lat": 42.97811,
+      "lon": -74.18921,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/244010606956",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d8406a2e-bc75-4db8-81e6-49769cb53b0e",
+      "name": "Assurance Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "amsterdam",
+      "stateCode": "NY",
+      "address": "358 Guy Park Ave, Amsterdam, NY, 12010",
+      "phone": "(518) 857-9088",
+      "email": null,
+      "website": "http://assuranceplumbingheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.3,
+      "openingHours": null,
+      "lat": 42.95152,
+      "lon": -74.21188,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-300ec06f-8956-48e4-9668-b34bd8785009",
+      "name": "Matt's Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "amsterdam",
+      "stateCode": "NY",
+      "address": "288 Locust Ave, Amsterdam, NY, 12010",
+      "phone": "(518) 842-0083",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.36,
+      "openingHours": null,
+      "lat": 42.95173,
+      "lon": -74.17889,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

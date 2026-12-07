@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2839,
+    "rank": 2839,
+    "city": "Morton",
+    "slug": "morton",
+    "state": "Illinois",
+    "stateSlug": "illinois",
+    "stateCode": "IL",
+    "county": "Tazewell",
+    "population": 16277,
+    "lat": 40.6136,
+    "lon": -89.4669,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-cc2a05e7-9af0-4e8d-8f28-41509f85ad47",
+      "name": "Bailey Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "morton",
+      "stateCode": "IL",
+      "address": "712 S Main St, Morton, IL, 61550",
+      "phone": "(309) 265-6788",
+      "email": null,
+      "website": "https://davebaileyplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.48,
+      "openingHours": null,
+      "lat": 40.60341,
+      "lon": -89.46695,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-1033da5f-fde7-4cca-a6f8-e3028e7c8be8",
+      "name": "Meyer And Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "morton",
+      "stateCode": "IL",
+      "address": "750 W Jefferson St, Morton, IL, 61550-1583",
+      "phone": "(309) 696-1283",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.55,
+      "openingHours": null,
+      "lat": 40.61738,
+      "lon": -89.46946,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-e4774c07-51ab-4fce-beba-9cbc3170751f",
+      "name": "Jim Paluska Plumbing",
+      "niche": "plumbing",
+      "citySlug": "morton",
+      "stateCode": "IL",
+      "address": "206 W Adams St Ste B, Morton, IL, 61550-4537",
+      "phone": "(309) 266-7243",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.46,
+      "openingHours": null,
+      "lat": 40.61048,
+      "lon": -89.46446,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1680,
+    "rank": 1680,
+    "city": "Englewood",
+    "slug": "englewood",
+    "state": "New Jersey",
+    "stateSlug": "new-jersey",
+    "stateCode": "NJ",
+    "county": "Bergen",
+    "population": 28402,
+    "lat": 40.8917,
+    "lon": -73.9736,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-9eddec28-bd1a-414c-8dd6-c93fb571b0f0",
+      "name": "Lee R. Kobb, Inc. Plumbing, Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "englewood",
+      "stateCode": "NJ",
+      "address": "151 Coolidge Ave, Englewood, NJ, 07631-4523",
+      "phone": "(201) 568-6269",
+      "email": null,
+      "website": "http://leerkobbplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.83,
+      "openingHours": null,
+      "lat": 40.88716,
+      "lon": -73.98751,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-bd27079c-3f6d-4f37-b9f2-5d8940fae2c5",
+      "name": "City Plumbers Heating Air Conditioning and Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "englewood",
+      "stateCode": "NJ",
+      "address": "1 W Forest Ave, Englewood, NJ, 07631",
+      "phone": "(201) 884-2914",
+      "email": null,
+      "website": "https://cityplumbersnj.com/service-area/englewood-nj-plumber-heating-air-conditioning-service-repair-installation/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.51,
+      "openingHours": null,
+      "lat": 40.88632,
+      "lon": -73.98082,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/105407335710313",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-bcbbb975-ef6c-4155-9f87-31c7a5f5ce17",
+      "name": "Plumb Club Association",
+      "niche": "plumbing",
+      "citySlug": "englewood",
+      "stateCode": "NJ",
+      "address": "157 Engle St, Englewood, NJ, 07631",
+      "phone": "(201) 816-8881",
+      "email": "info@plumbclub.com",
+      "website": "http://www.plumbclub.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.63,
+      "openingHours": null,
+      "lat": 40.89793,
+      "lon": -73.97005,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/120883117924810",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

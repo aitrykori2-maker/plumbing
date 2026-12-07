@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1846,
+    "rank": 1846,
+    "city": "Barberton",
+    "slug": "barberton",
+    "state": "Ohio",
+    "stateSlug": "ohio",
+    "stateCode": "OH",
+    "county": "Summit",
+    "population": 25953,
+    "lat": 41.0094,
+    "lon": -81.6038,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-42122435-f19d-408b-a13b-3203b5a5f232",
+      "name": "Arch's Well & Pump Service",
+      "niche": "plumbing",
+      "citySlug": "barberton",
+      "stateCode": "OH",
+      "address": "1250 Culbertson Dr, Barberton, OH, 44203",
+      "phone": "(330) 644-2900",
+      "email": "awpsinc@gmail.com",
+      "website": "http://www.archswellandpump.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.3,
+      "openingHours": null,
+      "lat": 41.0077,
+      "lon": -81.5688,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/122120337845555",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-30a93f4b-8d79-4092-a229-0ac8c8656387",
+      "name": "Plumbing 911",
+      "niche": "plumbing",
+      "citySlug": "barberton",
+      "stateCode": "OH",
+      "address": "1103 Wooster Rd N, Barberton, OH, 44203-1351",
+      "phone": "(330) 952-0538",
+      "email": null,
+      "website": "https://theplumbing911.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.28,
+      "openingHours": null,
+      "lat": 41.03289,
+      "lon": -81.58234,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-181a3572-bbb4-4a47-842f-6b087fe60444",
+      "name": "Basler Plumbing Co Llc",
+      "niche": "plumbing",
+      "citySlug": "barberton",
+      "stateCode": "OH",
+      "address": "1328 Wooster Rd W, Barberton, OH, 44203-7261",
+      "phone": null,
+      "email": null,
+      "website": "https://shawnrandall.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.22,
+      "openingHours": null,
+      "lat": 41.00594,
+      "lon": -81.63628,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

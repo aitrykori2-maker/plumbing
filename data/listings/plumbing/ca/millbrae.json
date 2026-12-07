@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2138,
+    "rank": 2138,
+    "city": "Millbrae",
+    "slug": "millbrae",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "San Mateo",
+    "population": 22394,
+    "lat": 37.5994,
+    "lon": -122.4023,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-2938bc27-919b-46da-8ab1-1bd0acd1f9b1",
+      "name": "Mr. Drain Plumbing of Millbrae",
+      "niche": "plumbing",
+      "citySlug": "millbrae",
+      "stateCode": "CA",
+      "address": "979 Broadway, Millbrae, CA, 94030",
+      "phone": "(650) 240-1271",
+      "email": null,
+      "website": "https://mrdrain.com/ca/millbrae/gmb.html",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.52,
+      "openingHours": null,
+      "lat": 37.6047,
+      "lon": -122.39727,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-bab45560-7dda-46cf-8ca0-bd5307426cb9",
+      "name": "Dr. Drain Plumbing and Rooter",
+      "niche": "plumbing",
+      "citySlug": "millbrae",
+      "stateCode": "CA",
+      "address": "1043 pinehurst Ct, Millbrae, CA, 94030",
+      "phone": "(650) 686-0757",
+      "email": null,
+      "website": "https://drdrainplumbingandrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.45,
+      "openingHours": null,
+      "lat": 37.60084,
+      "lon": -122.41924,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-bd73724f-a133-4533-8de1-93bded7ab9d0",
+      "name": "Jerry Moreland & Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "millbrae",
+      "stateCode": "CA",
+      "address": "339 El Camino Real, Millbrae, CA, 94030-2609",
+      "phone": "(650) 589-2500",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.4,
+      "openingHours": null,
+      "lat": 37.60157,
+      "lon": -122.39165,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

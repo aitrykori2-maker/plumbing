@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2676,
+    "rank": 2676,
+    "city": "Dumont",
+    "slug": "dumont",
+    "state": "New Jersey",
+    "stateSlug": "new-jersey",
+    "stateCode": "NJ",
+    "county": "Bergen",
+    "population": 17516,
+    "lat": 40.9452,
+    "lon": -73.9923,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-714ad887-f119-4084-afe4-a1a601c24ae7",
+      "name": "Black Dog Plumbing, Heating & Ac",
+      "niche": "plumbing",
+      "citySlug": "dumont",
+      "stateCode": "NJ",
+      "address": "39 W Madison Ave, Dumont, NJ, 07628-2328",
+      "phone": "(201) 384-3809",
+      "email": null,
+      "website": "https://www.blackdogplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.44,
+      "openingHours": null,
+      "lat": 40.94016,
+      "lon": -73.99569,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-93c6f5e3-644d-4d37-bc45-5b4e37517b4f",
+      "name": "All Wet Plumbing & Heating Co.",
+      "niche": "plumbing",
+      "citySlug": "dumont",
+      "stateCode": "NJ",
+      "address": "131 Virginia Ave, Dumont, NJ, 07628",
+      "phone": "(201) 385-5600",
+      "email": null,
+      "website": "http://www.plumbersnearyou.com/p/superpages/all-wet-plumbing-heating-dumont-new-jersey.html",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.55,
+      "openingHours": null,
+      "lat": 40.94442,
+      "lon": -73.98693,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/147246568653376",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-7e1de35e-5412-4420-ae58-2c48159176c3",
+      "name": "J. R. Trent Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "dumont",
+      "stateCode": "NJ",
+      "address": "190 Knickerbocker Rd, Dumont, NJ, 07628",
+      "phone": "(551) 497-1557",
+      "email": null,
+      "website": "https://m.facebook.com/trentplumbing",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.46,
+      "openingHours": null,
+      "lat": 40.94656,
+      "lon": -73.97642,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/834597770039901",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1885,
+    "rank": 1885,
+    "city": "Homewood",
+    "slug": "homewood",
+    "state": "Alabama",
+    "stateSlug": "alabama",
+    "stateCode": "AL",
+    "county": "Jefferson",
+    "population": 25377,
+    "lat": 33.4617,
+    "lon": -86.8092,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-8a7dcda2-5cb3-4e26-a102-7ee37f13ab09",
+      "name": "Superior Plumbing & Drain Llc",
+      "niche": "plumbing",
+      "citySlug": "homewood",
+      "stateCode": "AL",
+      "address": "135 W Oxmoor Rd, Homewood, AL, 35209-6367",
+      "phone": "(205) 942-5055",
+      "email": null,
+      "website": "http://superiorplumbingbhm.com/service-areas/birmingham",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.26,
+      "openingHours": null,
+      "lat": 33.44629,
+      "lon": -86.8399,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-8862a367-a1d5-4a63-affc-a1cdcc05d783",
+      "name": "Alabama Plumbers & Gas Fitters Examining Board",
+      "niche": "plumbing",
+      "citySlug": "homewood",
+      "stateCode": "AL",
+      "address": "216 Aquarius Dr, Homewood, AL, 35209-0805",
+      "phone": "(205) 945-4857",
+      "email": null,
+      "website": "https://pgfb.alabama.gov/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.24,
+      "openingHours": null,
+      "lat": 33.46129,
+      "lon": -86.83683,
+      "categories": [
+        "government_office"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-315d55e9-ef14-40db-a037-828a68647a58",
+      "name": "Draingo Plumbing and Septic Services of Alabama",
+      "niche": "plumbing",
+      "citySlug": "homewood",
+      "stateCode": "AL",
+      "address": "209 Oxmoor Rd Ste 706, Homewood, AL, 35209",
+      "phone": "(205) 250-9939",
+      "email": "draingoalabama@gmail.com",
+      "website": "https://draingoal.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.44,
+      "openingHours": null,
+      "lat": 33.45412,
+      "lon": -86.83759,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/335433703883495",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

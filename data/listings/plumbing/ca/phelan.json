@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2883,
+    "rank": 2883,
+    "city": "Phelan",
+    "slug": "phelan",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "San Bernardino",
+    "population": 15987,
+    "lat": 34.4398,
+    "lon": -117.5248,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-6457c087-01c1-4d54-8d5f-8c5fe3a2fbf4",
+      "name": "Daniel Meredith Plumbing And Septic",
+      "niche": "plumbing",
+      "citySlug": "phelan",
+      "stateCode": "CA",
+      "address": "4278 Phelan Rd, Phelan, CA, 92371",
+      "phone": "(760) 987-6746",
+      "email": "dmeredithplumbing@icloud.com",
+      "website": "http://danielmeredithplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.17,
+      "openingHours": null,
+      "lat": 34.42698,
+      "lon": -117.5686,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/111193047217239",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d64acc68-1c56-4b8c-9632-250c3a45ca30",
+      "name": "Plumbers On Time",
+      "niche": "plumbing",
+      "citySlug": "phelan",
+      "stateCode": "CA",
+      "address": "6426 Avenal St, Phelan, CA, 92371",
+      "phone": "(323) 476-5475",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.57,
+      "openingHours": null,
+      "lat": 34.43786,
+      "lon": -117.52283,
+      "categories": [
+        "hydraulic_equipment_supplier"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-b026a822-6f55-45c7-a599-becb4692929e",
+      "name": "Rescue Plumbers Inc.",
+      "niche": "plumbing",
+      "citySlug": "phelan",
+      "stateCode": "CA",
+      "address": "6083 Lindero Rd, Phelan, CA, 92371",
+      "phone": "(760) 241-3100",
+      "email": "fixit@rescueplumbersinc.com",
+      "website": "http://rescueplumbersinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.48,
+      "openingHours": null,
+      "lat": 34.47299,
+      "lon": -117.53067,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/177024352155287",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

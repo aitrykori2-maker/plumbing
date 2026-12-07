@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1630,
+    "rank": 1630,
+    "city": "Sanford",
+    "slug": "sanford",
+    "state": "Maine",
+    "stateSlug": "maine",
+    "stateCode": "ME",
+    "county": "York",
+    "population": 29535,
+    "lat": 43.4244,
+    "lon": -70.7573,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "osm-way-725071675",
+      "name": "P & E Plumbing & Heating Supply",
+      "niche": "plumbing",
+      "citySlug": "sanford",
+      "stateCode": "ME",
+      "address": "1540 Main Street, Sanford, ME 04073",
+      "phone": "(207) 324-6239",
+      "email": "pandesupply@pandesupply.com",
+      "website": "https://pesupplysanford.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.23,
+      "openingHours": "Mo-Fr 07:00-17:00; Sa 08:00-11:00",
+      "lat": 43.40686,
+      "lon": -70.73377,
+      "categories": [
+        "trade"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/725071675",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-3de30db7-410b-48b1-98c9-3e6d029e3dd4",
+      "name": "Southern Maine Sewer & Drain",
+      "niche": "plumbing",
+      "citySlug": "sanford",
+      "stateCode": "ME",
+      "address": "21 Devotion Ave, Sanford, ME, 04073",
+      "phone": "(207) 351-7279",
+      "email": "southernmainesewer@gmail.com",
+      "website": "http://www.southernmainesewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.47,
+      "openingHours": null,
+      "lat": 43.3998,
+      "lon": -70.68731,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/343355239080946",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-2135f5eb-2e51-4f54-8d47-db8aa0e5fb64",
+      "name": "Fowler Plumbing & Heating Llc",
+      "niche": "plumbing",
+      "citySlug": "sanford",
+      "stateCode": "ME",
+      "address": "1625 Main St, Sanford, ME, 04073-2569",
+      "phone": "(207) 671-8180",
+      "email": null,
+      "website": "https://www.fowlerplumbingheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.16,
+      "openingHours": null,
+      "lat": 43.40199,
+      "lon": -70.72898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

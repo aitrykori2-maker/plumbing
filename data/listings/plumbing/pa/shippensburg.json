@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2713,
+    "rank": 2713,
+    "city": "Shippensburg",
+    "slug": "shippensburg",
+    "state": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "stateCode": "PA",
+    "county": "Cumberland",
+    "population": 17234,
+    "lat": 40.0484,
+    "lon": -77.5227,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-683b4c31-5559-4322-8b2e-8bada5eb915d",
+      "name": "Chamberlin and Wingert Sanitary Services",
+      "niche": "plumbing",
+      "citySlug": "shippensburg",
+      "stateCode": "PA",
+      "address": "535 Lurgan Ave, Shippensburg, PA, 17257",
+      "phone": "(888) 725-4180",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.81,
+      "openingHours": null,
+      "lat": 40.05296,
+      "lon": -77.5341,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-64cb9bc6-bc70-403c-babd-1f9c5ef184d3",
+      "name": "Gruver Plumbing Heating and Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "shippensburg",
+      "stateCode": "PA",
+      "address": "118 W Orange St, Shippensburg, PA, 17257",
+      "phone": "(717) 532-2727",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.57,
+      "openingHours": null,
+      "lat": 40.04685,
+      "lon": -77.52443,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-c2998edc-7324-40be-bcf6-4b491c5389a3",
+      "name": "Premiere Property Services",
+      "niche": "plumbing",
+      "citySlug": "shippensburg",
+      "stateCode": "PA",
+      "address": "279 Hostetter Ave, Shippensburg, PA, 17257",
+      "phone": "(717) 977-3639",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.46,
+      "openingHours": null,
+      "lat": 40.04003,
+      "lon": -77.5346,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1189,
+    "rank": 1189,
+    "city": "Los Banos",
+    "slug": "los-banos",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Merced",
+    "population": 41036,
+    "lat": 37.063,
+    "lon": -120.8406,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-9a673aac-6a3a-4dbe-9d76-f5856d38af93",
+      "name": "Central California Plumbing",
+      "niche": "plumbing",
+      "citySlug": "los-banos",
+      "stateCode": "CA",
+      "address": "696 Chinaberry Ct, Los Banos, CA, 93635",
+      "phone": "(831) 207-3435",
+      "email": "cencalplumbing@att.net",
+      "website": "http://www.cencalplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.39,
+      "openingHours": null,
+      "lat": 37.0549,
+      "lon": -120.86135,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-544bb538-cd4e-4cb8-81fb-b495e6cd1204",
+      "name": "All American Plumbing Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "los-banos",
+      "stateCode": "CA",
+      "address": "940 G St, Los Banos, CA, 93635",
+      "phone": "(209) 509-4448",
+      "email": null,
+      "website": "http://allamericanpha.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.57,
+      "openingHours": null,
+      "lat": 37.06066,
+      "lon": -120.84137,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-6722606702",
+      "name": "Bay and Valley Backflow Services",
+      "niche": "plumbing",
+      "citySlug": "los-banos",
+      "stateCode": "CA",
+      "address": "353 Stonewood Drive, Los Banos, CA 93635",
+      "phone": "(800) 671-4129",
+      "email": null,
+      "website": "https://www.bayandvalleybackflow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.38,
+      "openingHours": "Mo-Fr 07:00-17:00",
+      "lat": 37.07343,
+      "lon": -120.84196,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/6722606702",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-b0875130-4a88-4242-86bb-f8390aaced28",
+      "name": "Attaboy Sewer Service",
+      "niche": "plumbing",
+      "citySlug": "los-banos",
+      "stateCode": "CA",
+      "address": "730 Heron Dr, Los Banos, CA, 93635",
+      "phone": "(209) 829-4730",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.29,
+      "openingHours": null,
+      "lat": 37.0594,
+      "lon": -120.80617,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-cc180cfa-f805-4e78-a1e6-e4c72f10673c",
+      "name": "Garcia Plumbing",
+      "niche": "plumbing",
+      "citySlug": "los-banos",
+      "stateCode": "CA",
+      "address": "421 Ranchwood Dr, Los Banos, CA, 93635-2902",
+      "phone": "(209) 737-4092",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 27.13,
+      "openingHours": null,
+      "lat": 37.07486,
+      "lon": -120.84003,
+      "categories": [
+        "home_improvement_store"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1295667893623142",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

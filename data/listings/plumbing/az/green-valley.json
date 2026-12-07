@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2284,
+    "rank": 2284,
+    "city": "Green Valley",
+    "slug": "green-valley",
+    "state": "Arizona",
+    "stateSlug": "arizona",
+    "stateCode": "AZ",
+    "county": "Pima",
+    "population": 20902,
+    "lat": 31.8436,
+    "lon": -111.0174,
+    "timezone": "America/Phoenix"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-4737fd69-53c2-4d40-8653-8175e24b0b06",
+      "name": "Green Valley Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "green-valley",
+      "stateCode": "AZ",
+      "address": "750 W Camino Casa Verde, Green Valley, AZ, 85614-3562",
+      "phone": "(520) 625-8976",
+      "email": null,
+      "website": "https://greenvalleyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 59.12,
+      "openingHours": "Mo-Fr 08:00-16:00; Sa-Su off",
+      "lat": 31.88544,
+      "lon": -111.00417,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-8eb87334-7d2d-4303-9dc7-60a51cf94b1c",
+      "name": "Bessett Plumbing",
+      "niche": "plumbing",
+      "citySlug": "green-valley",
+      "stateCode": "AZ",
+      "address": "1075 N Bessett Ave, Green Valley, AZ, 85614",
+      "phone": "(520) 625-1835",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.1,
+      "openingHours": null,
+      "lat": 31.88629,
+      "lon": -111.00166,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a02f4bbc-4ff4-4ff5-9b0c-eb45d1307537",
+      "name": "Precision Flow Plumbing",
+      "niche": "plumbing",
+      "citySlug": "green-valley",
+      "stateCode": "AZ",
+      "address": "115 W Esperanza Blvd Ste. 115F, Green Valley, AZ, 85614",
+      "phone": "(520) 954-4896",
+      "email": "info@precisionflowaz.com",
+      "website": "http://www.precisionflowaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.04,
+      "openingHours": null,
+      "lat": 31.86879,
+      "lon": -110.99229,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/649075211628558",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 998,
+    "rank": 998,
+    "city": "Lakewood",
+    "slug": "lakewood",
+    "state": "Ohio",
+    "stateSlug": "ohio",
+    "stateCode": "OH",
+    "county": "Cuyahoga",
+    "population": 49678,
+    "lat": 41.4824,
+    "lon": -81.8008,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-c28dfc75-2e91-4c28-88b2-3fc99b3ba017",
+      "name": "Lakewood Plumbing, Drain & Sewer",
+      "niche": "plumbing",
+      "citySlug": "lakewood",
+      "stateCode": "OH",
+      "address": "14701 Detroit Ave Ste 740, Lakewood, OH, 44107",
+      "phone": "(216) 273-9387",
+      "email": null,
+      "website": "http://www.lakewoodohplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.57,
+      "openingHours": null,
+      "lat": 41.48459,
+      "lon": -81.79871,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-3c0ead8d-96c7-4bde-af53-d1477b87405d",
+      "name": "NorthEast Plumbing & Mechanical",
+      "niche": "plumbing",
+      "citySlug": "lakewood",
+      "stateCode": "OH",
+      "address": "13613 Detroit Ave, Lakewood, OH, 44107",
+      "phone": "(216) 402-0737",
+      "email": null,
+      "website": "http://www.neplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.48,
+      "openingHours": null,
+      "lat": 41.48522,
+      "lon": -81.7868,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-57f05824-08db-4a53-a6a7-72b0a9a76123",
+      "name": "Madison Plumbing & Heating, Inc.",
+      "niche": "plumbing",
+      "citySlug": "lakewood",
+      "stateCode": "OH",
+      "address": "1590 Coutant Ave, Lakewood, OH, 44107",
+      "phone": "(216) 226-5009",
+      "email": null,
+      "website": "http://www.madisonplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.34,
+      "openingHours": null,
+      "lat": 41.47843,
+      "lon": -81.77033,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

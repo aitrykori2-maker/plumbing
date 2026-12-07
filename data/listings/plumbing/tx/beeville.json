@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2591,
+    "rank": 2591,
+    "city": "Beeville",
+    "slug": "beeville",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Bee",
+    "population": 18068,
+    "lat": 28.4059,
+    "lon": -97.7494,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-d77eeff2-fd1a-4616-b48b-c728be44f353",
+      "name": "Rice Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "beeville",
+      "stateCode": "TX",
+      "address": "808 S Washington St, Beeville, TX, 78102-6425",
+      "phone": "(361) 362-2170",
+      "email": null,
+      "website": "https://riceplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.65,
+      "openingHours": null,
+      "lat": 28.39506,
+      "lon": -97.74576,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "osm-node-11868542731",
+      "name": "Hatcher Water Well Service",
+      "niche": "plumbing",
+      "citySlug": "beeville",
+      "stateCode": "TX",
+      "address": "2250 US Highway 59 West, Beeville, TX 78102",
+      "phone": "(361) 358-8550",
+      "email": null,
+      "website": "https://www.hatcherwaterwellservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.2,
+      "openingHours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00; Su closed",
+      "lat": 28.38838,
+      "lon": -97.77219,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/11868542731",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-d3567edc-6686-4d03-a507-738b30642ef1",
+      "name": "Can-Do Plumbing, LLC",
+      "niche": "plumbing",
+      "citySlug": "beeville",
+      "stateCode": "TX",
+      "address": "100 E Hutchinson St PMB 227, Beeville, TX, 78102",
+      "phone": "(361) 563-7347",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.45,
+      "openingHours": null,
+      "lat": 28.40118,
+      "lon": -97.74928,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

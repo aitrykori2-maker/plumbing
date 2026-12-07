@@ -1,0 +1,33 @@
+{
+  "name": "us-service-directory",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "tsx scripts/generate-search-index.ts",
+    "build": "next build",
+    "start": "next start",
+    "scrape:cities": "tsx scripts/fetch-cities.ts",
+    "scrape:plumbing": "tsx scripts/scrape-plumbing.ts",
+    "scrape:plumbing:bulk": "tsx scripts/fetch-us-plumbers-bulk.ts",
+    "scrape:overture": "tsx scripts/fetch-overture-plumbers.ts",
+    "build:plumbing": "tsx scripts/build-plumbing-db.ts",
+    "ping:indexnow": "tsx scripts/ping-indexnow.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@duckdb/node-api": "^2.0.1-r.1",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.0"
+  }
+}

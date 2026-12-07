@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2222,
+    "rank": 2222,
+    "city": "Atoka",
+    "slug": "atoka",
+    "state": "Tennessee",
+    "stateSlug": "tennessee",
+    "stateCode": "TN",
+    "county": "Tipton",
+    "population": 21428,
+    "lat": 35.4239,
+    "lon": -89.7861,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-05468892-ac6e-411b-926b-a0ec33724e3e",
+      "name": "Locke Plumbing",
+      "niche": "plumbing",
+      "citySlug": "atoka",
+      "stateCode": "TN",
+      "address": "214 Commercial Dr, Atoka, TN, 38004",
+      "phone": "(901) 837-1100",
+      "email": null,
+      "website": "http://www.lockeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.19,
+      "openingHours": null,
+      "lat": 35.41088,
+      "lon": -89.82759,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-50943bab-10c7-42e0-b056-bef5606687d3",
+      "name": "Admiral Plumbing",
+      "niche": "plumbing",
+      "citySlug": "atoka",
+      "stateCode": "TN",
+      "address": "13274 Hwy 51 Ste. 3, Atoka, TN, 38004",
+      "phone": "(901) 461-0740",
+      "email": null,
+      "website": "https://admiralplumbingtn.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.87,
+      "openingHours": null,
+      "lat": 35.42637,
+      "lon": -89.81102,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-58bfb160-5e42-44f9-bbf6-448a80c1c87a",
+      "name": "Mr. Rooter Plumbing of Tipton County",
+      "niche": "plumbing",
+      "citySlug": "atoka",
+      "stateCode": "TN",
+      "address": "1289 Atoka Idaville Rd Suite D, Atoka, TN, 38004",
+      "phone": "(901) 243-2247",
+      "email": null,
+      "website": "https://www.mrrooter.com/tipton-county/?cid=LSTL_MRR000179",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.96,
+      "openingHours": null,
+      "lat": 35.4348,
+      "lon": -89.77296,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/856560580882417",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

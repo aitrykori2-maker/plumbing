@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2611,
+    "rank": 2611,
+    "city": "Zachary",
+    "slug": "zachary",
+    "state": "Louisiana",
+    "stateSlug": "louisiana",
+    "stateCode": "LA",
+    "county": "East Baton Rouge",
+    "population": 17949,
+    "lat": 30.6642,
+    "lon": -91.1634,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-ad734c6e-1943-41c5-b41e-a84d6cc9f345",
+      "name": "Dave-co Plumbing",
+      "niche": "plumbing",
+      "citySlug": "zachary",
+      "stateCode": "LA",
+      "address": "5037 Main St, Zachary, LA, 70791-3947",
+      "phone": "(225) 654-9080",
+      "email": null,
+      "website": "https://www.dave-coplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.29,
+      "openingHours": null,
+      "lat": 30.64822,
+      "lon": -91.15108,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-4c6b4f10-b41c-4e01-80d5-5661888baba0",
+      "name": "Southern Pipe & Supply Co.",
+      "niche": "plumbing",
+      "citySlug": "zachary",
+      "stateCode": "LA",
+      "address": "3690 Highway 19, Zachary, LA, 70791",
+      "phone": "(225) 658-1989",
+      "email": null,
+      "website": "http://southernpipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.32,
+      "openingHours": null,
+      "lat": 30.64071,
+      "lon": -91.15328,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-5d7dbdb2-c7f6-4397-a45f-464bd995a084",
+      "name": "Boudreaux's Plumbing Services LLC",
+      "niche": "plumbing",
+      "citySlug": "zachary",
+      "stateCode": "LA",
+      "address": "23453 Pleasant Ct, Zachary, LA, 70791",
+      "phone": "(225) 954-6528",
+      "email": null,
+      "website": "http://boudreauxsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.13,
+      "openingHours": null,
+      "lat": 30.69537,
+      "lon": -91.17562,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

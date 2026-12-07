@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1658,
+    "rank": 1658,
+    "city": "Milton",
+    "slug": "milton",
+    "state": "Pennsylvania",
+    "stateSlug": "pennsylvania",
+    "stateCode": "PA",
+    "county": "Northumberland",
+    "population": 28851,
+    "lat": 41.009,
+    "lon": -76.8507,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-36be1cf0-0e76-4185-abc9-b2af19ca9eb2",
+      "name": "A & S Mechanical Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "milton",
+      "stateCode": "PA",
+      "address": "8220 State Route 405, Milton, PA, 17847-7924",
+      "phone": "(570) 742-7881",
+      "email": "service@asmechanical.com",
+      "website": "http://www.asmechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.22,
+      "openingHours": null,
+      "lat": 41.04263,
+      "lon": -76.85186,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/300418214243634",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-43517ef4-931b-4c2f-b9aa-96f810025f96",
+      "name": "Phoenix Filtration and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "milton",
+      "stateCode": "PA",
+      "address": "664 Mahoning St, Milton, PA, 17847",
+      "phone": "(570) 755-8034",
+      "email": null,
+      "website": "http://phoenixfiltration.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.52,
+      "openingHours": null,
+      "lat": 41.01095,
+      "lon": -76.84222,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-2e915e2c-de2b-4e47-a752-bfc1625a5a6a",
+      "name": "Norman E Buck Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "milton",
+      "stateCode": "PA",
+      "address": "202 Mahoning St, Milton, PA, 17847",
+      "phone": "(570) 742-8242",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.53,
+      "openingHours": null,
+      "lat": 41.01464,
+      "lon": -76.85401,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

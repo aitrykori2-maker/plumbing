@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2021,
+    "rank": 2021,
+    "city": "Seal Beach",
+    "slug": "seal-beach",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Orange",
+    "population": 23896,
+    "lat": 33.7542,
+    "lon": -118.0714,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-3468edb4-2725-4ba6-9be6-07a37fdd0ca1",
+      "name": "Applegate Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "seal-beach",
+      "stateCode": "CA",
+      "address": "311 Main St Ste 14a, Seal Beach, CA, 90740-6361",
+      "phone": "(562) 431-6721",
+      "email": null,
+      "website": "https://applegateplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.27,
+      "openingHours": null,
+      "lat": 33.74335,
+      "lon": -118.10372,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-aabc81d3-2735-4249-8741-91db207d8559",
+      "name": "V-max Plumbing",
+      "niche": "plumbing",
+      "citySlug": "seal-beach",
+      "stateCode": "CA",
+      "address": "350 Main St Ste E, Seal Beach, CA, 90740-6669",
+      "phone": "(562) 850-3337",
+      "email": null,
+      "website": "https://vmaxplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.19,
+      "openingHours": null,
+      "lat": 33.74397,
+      "lon": -118.10257,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-914d34fd-6a33-431c-88ee-5432e5db497e",
+      "name": "Mr Drain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "seal-beach",
+      "stateCode": "CA",
+      "address": "600 Pacific Coast Hwy Ste 217, Seal Beach, CA, 90740-6600",
+      "phone": "(562) 261-2223",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.17,
+      "openingHours": null,
+      "lat": 33.74607,
+      "lon": -118.10571,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

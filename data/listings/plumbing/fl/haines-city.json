@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1840,
+    "rank": 1840,
+    "city": "Haines City",
+    "slug": "haines-city",
+    "state": "Florida",
+    "stateSlug": "florida",
+    "stateCode": "FL",
+    "county": "Polk",
+    "population": 26009,
+    "lat": 28.11,
+    "lon": -81.6157,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-86fb4766-28b6-4d46-a25e-031e7558bdc2",
+      "name": "Watts Air Conditioning, Plumbing, And Electrical",
+      "niche": "plumbing",
+      "citySlug": "haines-city",
+      "stateCode": "FL",
+      "address": "803 Nilsen St, Haines City, FL, 33844-3716",
+      "phone": "(863) 591-5689",
+      "email": null,
+      "website": "https://www.wattsac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.72,
+      "openingHours": null,
+      "lat": 28.11645,
+      "lon": -81.64204,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-1e95362d-0ee7-46eb-8193-7589fc2b5aa7",
+      "name": "Centflo Plumbing",
+      "niche": "plumbing",
+      "citySlug": "haines-city",
+      "stateCode": "FL",
+      "address": "1236 US-17 92 N, Haines City, FL, 33844",
+      "phone": "(863) 419-8000",
+      "email": "admin@centflo.com",
+      "website": "https://www.centflo.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.1,
+      "openingHours": null,
+      "lat": 28.11968,
+      "lon": -81.61765,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/613544758512993",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-c8de9e8a-4720-41a1-ae82-abebf048050c",
+      "name": "Crosby Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "haines-city",
+      "stateCode": "FL",
+      "address": "116 Terrace Dr #B, Haines City, FL, 33844",
+      "phone": "(863) 419-0993",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.33,
+      "openingHours": null,
+      "lat": 28.10488,
+      "lon": -81.63168,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

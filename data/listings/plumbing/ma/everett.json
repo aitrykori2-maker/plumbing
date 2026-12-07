@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1071,
+    "rank": 1071,
+    "city": "Everett",
+    "slug": "everett",
+    "state": "Massachusetts",
+    "stateSlug": "massachusetts",
+    "stateCode": "MA",
+    "county": "Middlesex",
+    "population": 46451,
+    "lat": 42.4064,
+    "lon": -71.0545,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-43ac6d9c-8192-4cb8-8d65-15e8d7a12263",
+      "name": "Russo Robert Plumbing",
+      "niche": "plumbing",
+      "citySlug": "everett",
+      "stateCode": "MA",
+      "address": "51 Birch St, Everett, MA, 02149",
+      "phone": "(617) 389-1653",
+      "email": null,
+      "website": "http://www.russoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.47,
+      "openingHours": null,
+      "lat": 42.41168,
+      "lon": -71.04119,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-94536e30-fdb2-4ecd-91e8-85b240ee088e",
+      "name": "Berardino Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "everett",
+      "stateCode": "MA",
+      "address": "60 Clarence St, Everett, MA, 02149-5134",
+      "phone": "(617) 699-9383",
+      "email": "berardinoplumbing@gmail.com",
+      "website": "http://www.plumbingserviceseverett.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.05,
+      "openingHours": null,
+      "lat": 42.41173,
+      "lon": -71.04196,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/1813898155307368",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-9859116527",
+      "name": "P & M Plumbing",
+      "niche": "plumbing",
+      "citySlug": "everett",
+      "stateCode": "MA",
+      "address": "45 Union Street, Everett, MA 02149",
+      "phone": "(617) 389-2964",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.42,
+      "openingHours": null,
+      "lat": 42.40557,
+      "lon": -71.04515,
+      "categories": [
+        "plumber"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9859116527",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

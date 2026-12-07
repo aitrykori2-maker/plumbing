@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2383,
+    "rank": 2383,
+    "city": "Hauppauge",
+    "slug": "hauppauge",
+    "state": "New York",
+    "stateSlug": "new-york",
+    "stateCode": "NY",
+    "county": "Suffolk",
+    "population": 20005,
+    "lat": 40.8217,
+    "lon": -73.2119,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-8f41e318-6c76-48f3-9ecf-3514d835672a",
+      "name": "FIX-A-LEAK Plumbing & Heating Inc.",
+      "niche": "plumbing",
+      "citySlug": "hauppauge",
+      "stateCode": "NY",
+      "address": "43 Hauppauge Rd, Hauppauge, NY, 11788",
+      "phone": "(631) 333-7226",
+      "email": null,
+      "website": "https://fixaleak.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.15,
+      "openingHours": null,
+      "lat": 40.82093,
+      "lon": -73.15379,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/fixaleak01",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-65796ec3-6d3b-46a4-866a-e72fb9f9a9a5",
+      "name": "Jet Air Co- Best Ventilation, Plumbing, Heating & Air Conditioning Hvac Contractor, Boiler Installation Long Island, New York",
+      "niche": "plumbing",
+      "citySlug": "hauppauge",
+      "stateCode": "NY",
+      "address": "335 Kennedy Dr, Hauppauge, NY, 11788-4010",
+      "phone": "(631) 887-5444",
+      "email": null,
+      "website": "https://www.jetairco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.19,
+      "openingHours": null,
+      "lat": 40.81137,
+      "lon": -73.24585,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a443f9f4-805c-4d2c-b5d4-9112780c3b24",
+      "name": "Plumb Works Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "hauppauge",
+      "stateCode": "NY",
+      "address": "104 Cain Dr, Hauppauge, NY, 11788",
+      "phone": "(631) 551-5399",
+      "email": null,
+      "website": "https://www.instagram.com/plumbworks_/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.26,
+      "openingHours": null,
+      "lat": 40.8064,
+      "lon": -73.24638,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

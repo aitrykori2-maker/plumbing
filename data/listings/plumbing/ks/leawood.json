@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1404,
+    "rank": 1404,
+    "city": "Leawood",
+    "slug": "leawood",
+    "state": "Kansas",
+    "stateSlug": "kansas",
+    "stateCode": "KS",
+    "county": "Johnson",
+    "population": 34727,
+    "lat": 38.9076,
+    "lon": -94.6258,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-45a963d9-a5c9-47cc-b483-9b91bc81ed3d",
+      "name": "Full Nelson Plumbing Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "leawood",
+      "stateCode": "KS",
+      "address": "4901 W 136th St, Leawood, KS, 66224",
+      "phone": "(913) 782-7473",
+      "email": null,
+      "website": "https://www.fullnelsoninc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.65,
+      "openingHours": null,
+      "lat": 38.88215,
+      "lon": -94.6433,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-0f17ed7c-c8c0-4bf4-8ac8-751edf239d93",
+      "name": "Superior Plumbing & Gas, Llc",
+      "niche": "plumbing",
+      "citySlug": "leawood",
+      "stateCode": "KS",
+      "address": "12120 State Line Rd PMB STE134, Leawood, KS, 66209-1254",
+      "phone": "(913) 221-0143",
+      "email": null,
+      "website": "http://www.leawoodplumbingandgas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.45,
+      "openingHours": null,
+      "lat": 38.90774,
+      "lon": -94.60847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-ed4c23a8-4600-4938-8abd-b80ff2278abb",
+      "name": "Bill Fry the Plumbing Guy",
+      "niche": "plumbing",
+      "citySlug": "leawood",
+      "stateCode": "KS",
+      "address": "10308 State Line Rd, Leawood, KS, 66206",
+      "phone": "(816) 685-8313",
+      "email": "service@billfrytheplumbingguy.com",
+      "website": "https://www.billfrytheplumbingguy.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.06,
+      "openingHours": null,
+      "lat": 38.94149,
+      "lon": -94.60915,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/780321801831217",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

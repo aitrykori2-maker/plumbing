@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1410,
+    "rank": 1410,
+    "city": "Pullman",
+    "slug": "pullman",
+    "state": "Washington",
+    "stateSlug": "washington",
+    "stateCode": "WA",
+    "county": "Whitman",
+    "population": 34506,
+    "lat": 46.734,
+    "lon": -117.1669,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-880e8abd-6697-49ff-8b47-f95295ae0781",
+      "name": "Ken Paulson Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pullman",
+      "stateCode": "WA",
+      "address": "1401 Country Club Rd, Pullman, WA, 99163",
+      "phone": "(509) 338-0824",
+      "email": null,
+      "website": "https://kenpaulsonplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.9,
+      "openingHours": null,
+      "lat": 46.70242,
+      "lon": -117.23114,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-4994daa3-515f-4d3e-9d15-52394351a3f8",
+      "name": "Hilliard's Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pullman",
+      "stateCode": "WA",
+      "address": "350 NW Park St, Pullman, WA, 99163",
+      "phone": "(509) 332-5713",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.48,
+      "openingHours": null,
+      "lat": 46.73343,
+      "lon": -117.18189,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-b06d9623-968c-4f6d-8a33-e2f183079065",
+      "name": "Carlson's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pullman",
+      "stateCode": "WA",
+      "address": "4491 State Route 27, Pullman, WA, 99163-8721",
+      "phone": "(509) 332-1857",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.23,
+      "openingHours": null,
+      "lat": 46.75813,
+      "lon": -117.16874,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

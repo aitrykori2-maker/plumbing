@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1193,
+    "rank": 1193,
+    "city": "Maplewood",
+    "slug": "maplewood",
+    "state": "Minnesota",
+    "stateSlug": "minnesota",
+    "stateCode": "MN",
+    "county": "Ramsey",
+    "population": 40885,
+    "lat": 44.9842,
+    "lon": -93.0247,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-32a0bc3c-e37e-4c51-bd58-ef043d60615b",
+      "name": "Metro Plumbing & Drains",
+      "niche": "plumbing",
+      "citySlug": "maplewood",
+      "stateCode": "MN",
+      "address": "1225 Cope Ave E, Maplewood, MN, 55109",
+      "phone": "(651) 766-8686",
+      "email": "paul@metroheating.com",
+      "website": "https://callmetroplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.62,
+      "openingHours": null,
+      "lat": 44.94118,
+      "lon": -93.0163,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-06cf6570-ec79-4730-b6b1-49d017165c99",
+      "name": "Apollo Heating, Air & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "maplewood",
+      "stateCode": "MN",
+      "address": "1167 Viking Dr E, Maplewood, MN, 55109-2021",
+      "phone": "(651) 770-0603",
+      "email": null,
+      "website": "https://callapollo.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.22,
+      "openingHours": null,
+      "lat": 45.01246,
+      "lon": -93.05146,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a4abcee0-f3fe-4d9a-8907-fcc5597ec35a",
+      "name": "Foremost Plumbing Heating & A/C",
+      "niche": "plumbing",
+      "citySlug": "maplewood",
+      "stateCode": "MN",
+      "address": "1636 Gervais Ave Ste 15, Maplewood, MN, 55109",
+      "phone": "(651) 641-5955",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.17,
+      "openingHours": null,
+      "lat": 45.01358,
+      "lon": -93.03172,
+      "categories": [
+        "plumber"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2584,
+    "rank": 2584,
+    "city": "Madison",
+    "slug": "madison",
+    "state": "Indiana",
+    "stateSlug": "indiana",
+    "stateCode": "IN",
+    "county": "Jefferson",
+    "population": 18109,
+    "lat": 38.7581,
+    "lon": -85.3974,
+    "timezone": "America/Indiana/Indianapolis"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-b69ae6f9-822a-4e93-8e90-22f02ed4c915",
+      "name": "EJ's Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "IN",
+      "address": "Serving, Madison, IN, 47250",
+      "phone": "(812) 265-2449",
+      "email": "ejsplumbing@frontier.com",
+      "website": "https://ejsplumbingincin.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.4,
+      "openingHours": null,
+      "lat": 38.78692,
+      "lon": -85.32606,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-45fd3c55-e5e7-4043-80bb-7a486d305b04",
+      "name": "Triple J Plumbing, LLC",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "IN",
+      "address": null,
+      "phone": "(812) 748-6760",
+      "email": null,
+      "website": "https://www.triplejplumbingsi.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.97,
+      "openingHours": null,
+      "lat": 38.76656,
+      "lon": -85.40694,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-469301b0-c74b-465c-8110-7aba4b0523f5",
+      "name": "Ohio Valley Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "madison",
+      "stateCode": "IN",
+      "address": "327 Mulberry St, Madison, IN, 47250",
+      "phone": "(812) 265-4347",
+      "email": "ohiovalleyplumbingco@yahoo.com",
+      "website": "http://ohiovalleyplumbingcompany.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.09,
+      "openingHours": null,
+      "lat": 38.736,
+      "lon": -85.37884,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/2068602893368846",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

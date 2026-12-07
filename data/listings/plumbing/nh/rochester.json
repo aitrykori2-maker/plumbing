@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1524,
+    "rank": 1524,
+    "city": "Rochester",
+    "slug": "rochester",
+    "state": "New Hampshire",
+    "stateSlug": "new-hampshire",
+    "stateCode": "NH",
+    "county": "Strafford",
+    "population": 31526,
+    "lat": 43.299,
+    "lon": -70.9787,
+    "timezone": "America/New_York"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-9d3cdb54-1466-47b4-b1e9-c1f4c46e5fbe",
+      "name": "C-Moses Plumbing & Heating Inc.",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "NH",
+      "address": "75 Railroad Ave, Rochester, NH, 03839",
+      "phone": "(603) 335-0225",
+      "email": "pipes4all@yahoo.com",
+      "website": "http://cmosesplumbingheatinginc.placeweb.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 43.2709,
+      "lon": -70.9854,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-52e9c903-6883-499c-ad1b-3a9b6c2455bc",
+      "name": "Wit-Way Supply",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "NH",
+      "address": "54 Allen St, Rochester, NH, 03867",
+      "phone": "(603) 332-5506",
+      "email": "info@witwaysupply.com",
+      "website": "http://www.witwaysupply.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.46,
+      "openingHours": null,
+      "lat": 43.31141,
+      "lon": -70.97518,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/341754490450",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-74ef4939-6efc-473c-aff0-0187d06758c7",
+      "name": "A-d Archambault Plumbing & Heating Inc",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "NH",
+      "address": "61 Allen St, Rochester, NH, 03867-1403",
+      "phone": "(603) 335-1800",
+      "email": null,
+      "website": "http://adplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.79,
+      "openingHours": null,
+      "lat": 43.31152,
+      "lon": -70.97419,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

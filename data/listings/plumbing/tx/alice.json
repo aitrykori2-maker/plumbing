@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 2320,
+    "rank": 2320,
+    "city": "Alice",
+    "slug": "alice",
+    "state": "Texas",
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "county": "Jim Wells",
+    "population": 20510,
+    "lat": 27.7556,
+    "lon": -98.0653,
+    "timezone": "America/Chicago"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-d88c957d-b060-4b1d-a4ad-ce1e2e08dac6",
+      "name": "Caw Hvac & Plumbing Co Inc",
+      "niche": "plumbing",
+      "citySlug": "alice",
+      "stateCode": "TX",
+      "address": "3301 S US Highway 281, Alice, TX, 78332-2966",
+      "phone": "(361) 668-6834",
+      "email": null,
+      "website": "http://www.cawhvacinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.61,
+      "openingHours": null,
+      "lat": 27.72449,
+      "lon": -98.07764,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-7d95474e-6f16-4fd3-96b7-df675812aecc",
+      "name": "Neff's Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "alice",
+      "stateCode": "TX",
+      "address": "714 Hughes Ave, Alice, TX, 78332",
+      "phone": "(361) 664-4942",
+      "email": null,
+      "website": "https://neffs-plumbing-tx-1.hub.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.26,
+      "openingHours": null,
+      "lat": 27.72521,
+      "lon": -98.06854,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/162559027105466",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-d335c50e-ba6d-4ab9-a3b7-e407f2b45249",
+      "name": "City Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "alice",
+      "stateCode": "TX",
+      "address": "112 E 6th St, Alice, TX, 78332-4666",
+      "phone": "(361) 664-7451",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.39,
+      "openingHours": null,
+      "lat": 27.75594,
+      "lon": -98.07607,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

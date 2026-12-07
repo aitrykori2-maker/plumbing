@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1232,
+    "rank": 1232,
+    "city": "Roy",
+    "slug": "roy",
+    "state": "Utah",
+    "stateSlug": "utah",
+    "stateCode": "UT",
+    "county": "Weber",
+    "population": 39613,
+    "lat": 41.1715,
+    "lon": -112.0485,
+    "timezone": "America/Denver"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-96b72d2a-da23-41bd-82db-cee0a62248b9",
+      "name": "Edge Plumbing",
+      "niche": "plumbing",
+      "citySlug": "roy",
+      "stateCode": "UT",
+      "address": "2755 W 5400 S, Roy, UT, 84067",
+      "phone": "(801) 821-6808",
+      "email": "edgeplumbing@q.com",
+      "website": "http://www.edgeplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.52,
+      "openingHours": null,
+      "lat": 41.16488,
+      "lon": -112.04746,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-b65a6297-afb6-4614-aff6-e0a87d062716",
+      "name": "Widdison Plumbing",
+      "niche": "plumbing",
+      "citySlug": "roy",
+      "stateCode": "UT",
+      "address": "3166 W 4675 S, Roy, UT, 84067",
+      "phone": "(801) 791-3768",
+      "email": "craig@widdisonplumbing.com",
+      "website": "http://www.widdisonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.5,
+      "openingHours": null,
+      "lat": 41.17856,
+      "lon": -112.05617,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a6f6f8a1-171e-4f75-bb18-8f0d41beafc7",
+      "name": "Royal Plumbing, Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "roy",
+      "stateCode": "UT",
+      "address": "4022 S 1900 W, Roy, UT, 84067",
+      "phone": "(385) 317-3739",
+      "email": null,
+      "website": "https://www.royalserviceut.com/?utm_medium=organic&utm_campaign=local+listingsroy",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.32,
+      "openingHours": null,
+      "lat": 41.19011,
+      "lon": -112.02586,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

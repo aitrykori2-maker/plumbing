@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 744,
+    "rank": 744,
+    "city": "Tulare",
+    "slug": "tulare",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Tulare",
+    "population": 65496,
+    "lat": 36.1996,
+    "lon": -119.34,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-0400f812-ea65-4b3d-8fcb-60571911477f",
+      "name": "Chiaramonte Construction & Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "tulare",
+      "stateCode": "CA",
+      "address": "1133 E Batavia Ct, Tulare, CA, 93274-6670",
+      "phone": "(559) 467-5800",
+      "email": null,
+      "website": "https://chiaramonteconstruction.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.37,
+      "openingHours": null,
+      "lat": 36.19114,
+      "lon": -119.32974,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-58183539-b33a-4f28-8fda-441c9b2e8c40",
+      "name": "Roto-rooter Plumbing & Drain Service",
+      "niche": "plumbing",
+      "citySlug": "tulare",
+      "stateCode": "CA",
+      "address": "1255 N Cherry St, Tulare, CA, 93274-2233",
+      "phone": "(559) 346-1432",
+      "email": null,
+      "website": "https://www.chemed.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.22,
+      "openingHours": null,
+      "lat": 36.22511,
+      "lon": -119.33724,
+      "categories": [
+        "septic_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-ca3515af-b699-4c65-9b30-c4f95993b4ac",
+      "name": "Stan The Plumber",
+      "niche": "plumbing",
+      "citySlug": "tulare",
+      "stateCode": "CA",
+      "address": "230 N California St, Tulare, CA, 93274-3627",
+      "phone": "(559) 688-1171",
+      "email": null,
+      "website": "https://www.demandforce.com/b/stantheplumber",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.64,
+      "openingHours": null,
+      "lat": 36.20831,
+      "lon": -119.36111,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/715080611919098",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}

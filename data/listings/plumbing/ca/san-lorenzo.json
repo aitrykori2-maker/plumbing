@@ -1,0 +1,94 @@
+{
+  "niche": "plumbing",
+  "city": {
+    "id": 1873,
+    "rank": 1873,
+    "city": "San Lorenzo",
+    "slug": "san-lorenzo",
+    "state": "California",
+    "stateSlug": "california",
+    "stateCode": "CA",
+    "county": "Alameda",
+    "population": 25569,
+    "lat": 37.6737,
+    "lon": -122.1349,
+    "timezone": "America/Los_Angeles"
+  },
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-07T17:54:33.275Z",
+  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "businesses": [
+    {
+      "rank": 1,
+      "id": "ov-95a3b950-d863-4f38-a427-b1569b365ee2",
+      "name": "R & L Plumbing/HVAC",
+      "niche": "plumbing",
+      "citySlug": "san-lorenzo",
+      "stateCode": "CA",
+      "address": "16848 Alisal Ct, San Lorenzo, CA, 94580",
+      "phone": "(415) 756-2371",
+      "email": null,
+      "website": "https://www.rlplumbingsanfrancisco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.36,
+      "openingHours": null,
+      "lat": 37.68733,
+      "lon": -122.11364,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-d9a172bb-69ec-4693-913d-7d4fb9cfcfc8",
+      "name": "Rooter Hero Plumbing & Air Of San Lorenzo",
+      "niche": "plumbing",
+      "citySlug": "san-lorenzo",
+      "stateCode": "CA",
+      "address": "16440 Ashland Ave, San Lorenzo, CA, 94580-1202",
+      "phone": "(510) 768-7140",
+      "email": null,
+      "website": "https://www.rooterhero.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.26,
+      "openingHours": null,
+      "lat": 37.69088,
+      "lon": -122.11855,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-8783aa21-6a7c-452e-a966-27aab8021e9b",
+      "name": "Captain Hook Race Car Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-lorenzo",
+      "stateCode": "CA",
+      "address": "17136 Via del Rey, San Lorenzo, CA, 94580-2733",
+      "phone": "(510) 278-1903",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 33.19,
+      "openingHours": null,
+      "lat": 37.67073,
+      "lon": -122.13602,
+      "categories": [
+        "auto_parts_store"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.facebook.com/163258667036441",
+      "scrapedAt": "2026-12-07T17:54:33.275Z"
+    }
+  ]
+}
