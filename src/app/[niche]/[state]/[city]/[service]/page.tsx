@@ -21,6 +21,7 @@ import {
   getTopMoneyCities,
 } from "@/lib/data";
 import { formatDate } from "@/lib/format";
+import { buildUniqueCityServiceFaqs } from "@/lib/local-faq-engine";
 import {
   CITY_MONEY_SERVICES,
   getCityMoneyService,
@@ -89,24 +90,13 @@ export default async function CityServiceMoneyPage({ params }: { params: Params 
     .map((slug) => getSymptomGuide(slug))
     .filter((g): g is NonNullable<typeof g> => Boolean(g));
 
-  const faqs = [
-    {
-      q: `How much does ${service.name.toLowerCase()} cost in ${place}?`,
-      a: `Most homeowners in ${city.city} pay roughly ${service.costRange} for ${service.serviceLabel.toLowerCase()}, depending on severity, parts needed, and whether after-hours emergency dispatch is required.`,
-    },
-    {
-      q: `Are these ${service.pluralName.toLowerCase()} actually located in ${city.city}?`,
-      a: `Yes. Every company on this page is verified to be based directly inside ${place} — we never pad city pages with out-of-area contractors.${
-        specialistCount > 0
-          ? ` ${specialistCount} local companies in ${city.city} specifically highlight ${service.name.toLowerCase()} in their business profile and are boosted to the top.`
-          : ""
-      }`,
-    },
-    {
-      q: `Can I get same-day ${service.name.toLowerCase()} in ${city.city}, ${city.stateCode}?`,
-      a: `Yes — call our 24/7 dispatch line at the top of this page to connect with an available licensed local pro in ${city.city}, or call any of the top-ranked local companies directly below.`,
-    },
-  ];
+  const faqs = buildUniqueCityServiceFaqs({
+    city,
+    service,
+    listings,
+    totalCityBusinesses: file.totalBusinesses,
+    specialistCount,
+  });
 
   const schemaType = NICHE_SCHEMA_TYPE[niche.slug] ?? "Plumber";
   const pageUrl = `${SITE.url}/${niche.slug}/${city.stateSlug}/${city.slug}/${service.slug}/`;
@@ -265,7 +255,7 @@ export default async function CityServiceMoneyPage({ params }: { params: Params 
         </aside>
       </div>
 
-      <section className="border-t border-slate-200 bg-slate-50 pb-20 md:pb-0">
+      <section className="border-t border-slate-200 bg-slate-50">
         <div className="shell max-w-3xl py-16">
           <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
             {service.name} in {place}: FAQ

@@ -74,7 +74,7 @@ export default function Footer({ topCities, states, cityCount, businessCount }: 
       </div>
 
       <div className="border-t border-slate-200">
-        <div className="shell flex flex-col gap-2 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell flex flex-col gap-2 py-5 pb-24 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between md:pb-5">
           <p>© {new Date().getFullYear()} {SITE.fullName}. All rights reserved.</p>
           <p>Business data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation</p>
         </div>

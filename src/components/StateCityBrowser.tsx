@@ -62,7 +62,7 @@ export default function StateCityBrowser({
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={`Filter ${stateName} cities…`}
-            className="h-11 w-full rounded-lg border border-slate-200 bg-white pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+            className="h-11 w-full rounded-lg border border-slate-200 bg-white pl-9 pr-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 md:text-sm"
           />
         </div>
         {!q && (

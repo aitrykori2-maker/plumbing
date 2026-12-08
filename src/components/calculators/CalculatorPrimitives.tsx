@@ -62,7 +62,7 @@ export function NumberInput({
             const parsed = parseFloat(e.target.value);
             onChange(Number.isNaN(parsed) ? 0 : parsed);
           }}
-          className={`h-11 w-full rounded-xl border border-slate-200 bg-white text-sm font-medium text-slate-900 transition focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 ${
+          className={`h-11 w-full rounded-xl border border-slate-200 bg-white text-base font-medium text-slate-900 transition focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 sm:text-sm ${
             prefix ? "pl-8" : "pl-3.5"
           } ${suffix ? "pr-14" : "pr-3.5"}`}
         />

@@ -3,7 +3,9 @@ import Link from "next/link";
 import { AlertTriangle, ArrowRight, Wrench } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CallDispatchBanner from "@/components/CallDispatchBanner";
+import FaqAccordion from "@/components/FaqAccordion";
 import SectionHeader from "@/components/SectionHeader";
+import { SERVICES_HUB_FAQS } from "@/lib/hub-faqs";
 import { PLUMBING_PILLARS, SYMPTOM_GUIDES } from "@/lib/plumbing-services";
 import { SITE } from "@/lib/site";
 
@@ -129,6 +131,17 @@ export default function PlumbingServicesHubPage() {
                 </ul>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 bg-white">
+        <div className="shell max-w-3xl py-16">
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
+            Plumbing services, warranties &amp; permits: FAQ
+          </h2>
+          <div className="mt-8">
+            <FaqAccordion items={SERVICES_HUB_FAQS} />
           </div>
         </div>
       </section>

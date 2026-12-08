@@ -66,16 +66,15 @@ export default function CallDispatchBanner({
         </div>
       </div>
 
-      {/* Sticky mobile bottom tap-to-call bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-8px_24px_-12px_rgba(15,23,42,0.2)] backdrop-blur md:hidden">
+      {/* Sticky mobile bottom tap-to-call bar: icon + phone number only */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-2.5 shadow-[0_-8px_24px_-12px_rgba(15,23,42,0.2)] backdrop-blur md:hidden">
         <a
           href={href}
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-3.5 text-sm font-semibold text-white shadow-sm active:bg-blue-700"
+          aria-label={stickyMobileLabel ? `${stickyMobileLabel}: ${phone}` : `Call ${phone}`}
+          className="flex w-full items-center justify-center gap-2.5 whitespace-nowrap rounded-xl bg-blue-600 px-4 py-3 text-base font-semibold tracking-tight text-white shadow-sm active:bg-blue-700"
         >
-          <PhoneCall className="h-4 w-4" aria-hidden />
-          <span>
-            {stickyMobileLabel ?? "Tap to Call 24/7 Dispatch"} · {phone}
-          </span>
+          <PhoneCall className="h-4.5 w-4.5 shrink-0" aria-hidden />
+          <span>{phone}</span>
         </a>
       </div>
     </>

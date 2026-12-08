@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CitySearch from "@/components/CitySearch";
+import FaqAccordion from "@/components/FaqAccordion";
 import SectionHeader from "@/components/SectionHeader";
 import {
   getActiveNiches,
@@ -14,6 +15,7 @@ import {
   getTopCities,
 } from "@/lib/data";
 import { fmt } from "@/lib/format";
+import { getDirectoryHubFaqs } from "@/lib/hub-faqs";
 import { CURRENT_YEAR, SITE } from "@/lib/site";
 
 type Params = Promise<{ niche: string }>;
@@ -47,6 +49,7 @@ export default async function NichePage({ params }: { params: Params }) {
   const topCities = getTopCities(24, niche.slug);
   const states = getStates();
   const stats = getNicheStats(niche.slug);
+  const dirFaqs = getDirectoryHubFaqs(stats.cities, stats.uniqueBusinesses);
 
   const byLetter = Object.entries(
     states.reduce<Record<string, typeof states>>((acc, s) => {
@@ -134,6 +137,17 @@ export default async function NichePage({ params }: { params: Params }) {
                 </ul>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 bg-white">
+        <div className="shell max-w-3xl py-16">
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
+            Using our US plumbing directory: FAQ
+          </h2>
+          <div className="mt-8">
+            <FaqAccordion items={dirFaqs} />
           </div>
         </div>
       </section>

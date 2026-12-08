@@ -13,12 +13,14 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CallDispatchBanner from "@/components/CallDispatchBanner";
 import CitySearch from "@/components/CitySearch";
 import FaqAccordion from "@/components/FaqAccordion";
-import { getNiches, getTopMoneyCities } from "@/lib/data";
+import { getNicheStats, getNiches, getTopMoneyCities } from "@/lib/data";
+import { fmt } from "@/lib/format";
 import {
   getCityMoneyService,
   getSymptomGuide,
   SYMPTOM_GUIDES,
 } from "@/lib/plumbing-services";
+import { getSymptomGuideFaqs } from "@/lib/service-guide-faqs";
 import { SITE } from "@/lib/site";
 
 type Params = Promise<{ slug: string }>;
@@ -52,31 +54,14 @@ export default async function SymptomGuidePage({ params }: { params: Params }) {
   if (!guide) notFound();
 
   const niches = getNiches();
+  const stats = getNicheStats("plumbing");
   const topCities = getTopMoneyCities(12, "plumbing");
   const moneyService = getCityMoneyService(guide.moneyServiceSlug);
   const related = SYMPTOM_GUIDES.filter(
     (g) => g.slug !== guide.slug && g.moneyServiceSlug === guide.moneyServiceSlug
   ).slice(0, 4);
 
-  const faqs = [
-    {
-      q: `How much does ${guide.h1.toLowerCase()} typically cost?`,
-      a: `Most homeowners pay between ${guide.costRange}, depending on accessibility, parts needed, local labor rates, and whether emergency after-hours dispatch is required. Always request an upfront written estimate before work begins.`,
-    },
-    {
-      q: `Is ${guide.group.toLowerCase()} considered a plumbing emergency?`,
-      a:
-        guide.urgency === "Emergency"
-          ? `Yes — this is a high-urgency issue that can quickly cause water damage, safety hazards, or sewage exposure. Shut off the nearest water valve (or evacuate if you smell gas) and call a 24/7 licensed plumber immediately.`
-          : guide.urgency === "Urgent"
-            ? `It should be inspected promptly (same-day or next-day) to prevent worsening pipe damage, mold growth, or higher utility bills.`
-            : `While usually not a midnight emergency, scheduling a licensed plumber soon prevents minor wear from turning into an expensive failure.`,
-    },
-    {
-      q: `How do I find a qualified specialist for ${guide.queries[0]}?`,
-      a: `Look for a state-licensed plumber with specific experience in ${guide.group.toLowerCase()}, upfront flat-rate pricing, and verifiable local reviews. You can call our 24/7 dispatch line above or browse verified local plumbers in your city below.`,
-    },
-  ];
+  const faqs = getSymptomGuideFaqs(guide.slug);
 
   const serviceJsonLd = [
     {
@@ -242,7 +227,7 @@ export default async function SymptomGuidePage({ params }: { params: Params }) {
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
             <h2 className="font-semibold text-slate-900">Find local pros in your city</h2>
             <p className="mt-1.5 text-sm text-slate-600">
-              Search 2,200+ US cities with verified local plumbing companies.
+              Search {fmt(stats.cities)} US cities with verified local plumbing companies.
             </p>
             <div className="mt-4">
               <CitySearch niches={niches} variant="compact" placeholder="Enter your city…" />

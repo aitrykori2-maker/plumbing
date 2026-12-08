@@ -68,12 +68,12 @@ export default function CityMapView({
           </div>
           {/* Quick interactive pin radar bar */}
           <div className="border-t border-slate-200 bg-slate-50 p-3">
-            <div className="flex items-center justify-between text-xs text-slate-500">
+            <div className="flex flex-wrap items-center justify-between gap-1 text-xs text-slate-500">
               <span>
                 Showing {geoListings.length} mapped plumbing companies in {cityName}
               </span>
               {selected && (
-                <span className="font-semibold text-blue-700">
+                <span className="max-w-full truncate font-semibold text-blue-700">
                   Pin #{selected.rank}: {selected.name}
                 </span>
               )}

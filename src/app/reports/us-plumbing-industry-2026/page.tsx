@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, Building2, Globe, Mail, Phone } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FaqAccordion from "@/components/FaqAccordion";
 import {
   getIndexableCities,
   getListingCount,
@@ -11,6 +12,7 @@ import {
   getStateStats,
 } from "@/lib/data";
 import { fmt, formatDate } from "@/lib/format";
+import { getReportFaqs } from "@/lib/hub-faqs";
 import { CURRENT_YEAR, SITE } from "@/lib/site";
 import { getStatePlumbingGuide } from "@/lib/state-plumbing-guides";
 
@@ -265,6 +267,15 @@ export default function UsPlumbingReportPage() {
           researchers, and plumbing trade publications are welcome to cite or republish figures from
           this report with attribution and a link to{" "}
           <span className="font-semibold text-slate-900">{SITE.url}/reports/us-plumbing-industry-2026/</span>.
+        </section>
+
+        <section className="mt-14 max-w-3xl">
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
+            Report methodology &amp; data FAQ
+          </h2>
+          <div className="mt-6">
+            <FaqAccordion items={getReportFaqs(stats.cities, stats.uniqueBusinesses)} />
+          </div>
         </section>
       </article>
 

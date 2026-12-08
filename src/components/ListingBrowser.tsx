@@ -118,8 +118,8 @@ export default function ListingBrowser({
 
   return (
     <div>
-      {/* Sticky Filter, Sort & List/Map Bar */}
-      <div className="sticky top-16 z-20 -mx-4 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-4">
+      {/* Filter, Sort & List/Map Bar (sticky on desktop so mobile keeps full scroll viewport) */}
+      <div className="-mx-4 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-4 md:sticky md:top-16 md:z-20">
         <div className="flex flex-col gap-3 md:flex-row md:items-center">
           <div className="relative flex-1">
             <Search
@@ -137,17 +137,17 @@ export default function ListingBrowser({
                 setVisibleCount(PAGE_SIZE);
               }}
               placeholder="Search company name or ZIP…"
-              className="h-10 w-full rounded-lg border border-slate-200 bg-slate-50 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+              className="h-10 w-full rounded-lg border border-slate-200 bg-slate-50 pl-9 pr-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600/20 md:text-sm"
             />
           </div>
 
           <div className="flex items-center justify-between gap-2 sm:justify-end">
-            <label className="flex items-center gap-2 text-sm text-slate-500">
+            <label className="flex min-w-0 flex-1 items-center gap-2 text-sm text-slate-500 sm:flex-initial">
               <span className="hidden sm:inline">Sort</span>
               <select
                 value={sort}
                 onChange={(e) => setSort(e.target.value as SortKey)}
-                className="h-10 rounded-lg border border-slate-200 bg-white px-2.5 text-sm font-medium text-slate-700 focus:border-blue-600 focus:outline-none"
+                className="h-10 w-full min-w-0 rounded-lg border border-slate-200 bg-white px-2.5 text-base font-medium text-slate-700 focus:border-blue-600 focus:outline-none sm:w-auto md:text-sm"
               >
                 <option value="rank">Best Ranked (#1–#{listings.length})</option>
                 {hasAnyReviews && <option value="reviews">Most Reviews</option>}

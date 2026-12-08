@@ -34,10 +34,10 @@ export function Logo() {
   return (
     <Link
       href="/"
-      className="flex shrink-0 items-center gap-2"
+      className="flex min-w-0 shrink-0 items-center gap-2"
       aria-label={`${SITE.fullName} home`}
     >
-      {/* Crisp custom PlumbingCompanies.online emblem */}
+      {/* Crisp custom Plumbing Companies emblem */}
       <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-blue-600 text-white shadow-xs">
         <svg viewBox="0 0 24 24" className="h-4.5 w-4.5" fill="none" aria-hidden>
           <path
@@ -50,9 +50,8 @@ export function Logo() {
           <circle cx="18.5" cy="17.5" r="2.5" fill="#93C5FD" />
         </svg>
       </span>
-      <span className="text-[15px] font-bold tracking-tight text-slate-900 sm:text-[16px]">
-        {SITE.name}
-        <span className="font-semibold text-blue-600">{SITE.tld}</span>
+      <span className="truncate text-[15px] font-bold tracking-tight text-slate-900 sm:text-[16px]">
+        Plumbing <span className="text-blue-600">Companies</span>
       </span>
     </Link>
   );

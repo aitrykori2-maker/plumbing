@@ -45,7 +45,7 @@ export default function ContactFormClient() {
             value={company}
             onChange={(e) => setCompany(e.target.value)}
             placeholder="e.g. Lone Star Plumbing"
-            className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 px-3.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+            className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 px-3.5 text-base text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 sm:text-sm"
           />
         </div>
         <div>
@@ -57,7 +57,7 @@ export default function ContactFormClient() {
             value={city}
             onChange={(e) => setCity(e.target.value)}
             placeholder="e.g. Houston, TX"
-            className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 px-3.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+            className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 px-3.5 text-base text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 sm:text-sm"
           />
         </div>
       </div>
@@ -70,7 +70,7 @@ export default function ContactFormClient() {
           id="c-type"
           value={issueType}
           onChange={(e) => setIssueType(e.target.value)}
-          className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none"
+          className="mt-1.5 h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-base text-slate-900 focus:border-blue-600 focus:outline-none sm:text-sm"
         >
           <option>Incorrect phone or website</option>
           <option>Business is closed or not a plumbing company</option>
@@ -90,7 +90,7 @@ export default function ContactFormClient() {
           value={details}
           onChange={(e) => setDetails(e.target.value)}
           placeholder="Include updated phone number, website, state license number, or what needs correction…"
-          className="mt-1.5 w-full rounded-xl border border-slate-200 p-3.5 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+          className="mt-1.5 w-full rounded-xl border border-slate-200 p-3.5 text-base text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 sm:text-sm"
         />
       </div>
 

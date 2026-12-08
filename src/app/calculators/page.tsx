@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Briefcase, Calculator, Home } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FaqAccordion from "@/components/FaqAccordion";
 import SectionHeader from "@/components/SectionHeader";
 import { BUSINESS_CALCULATORS, HOMEOWNER_CALCULATORS } from "@/lib/calculators";
+import { CALCULATORS_HUB_FAQS } from "@/lib/hub-faqs";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -113,6 +115,17 @@ export default function CalculatorsHubPage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-slate-200 bg-white">
+        <div className="shell max-w-3xl py-16">
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
+            Plumbing calculators &amp; embedding FAQ
+          </h2>
+          <div className="mt-8">
+            <FaqAccordion items={CALCULATORS_HUB_FAQS} />
           </div>
         </div>
       </section>

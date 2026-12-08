@@ -26,6 +26,7 @@ import {
   isTopMoneyCity,
 } from "@/lib/data";
 import { formatDate, kmToMiles } from "@/lib/format";
+import { buildUniqueCityFaqs } from "@/lib/local-faq-engine";
 import {
   CITY_MONEY_SERVICES,
   PLUMBING_PILLARS,
@@ -105,11 +106,6 @@ export default async function CityPage({ params }: { params: Params }) {
   const withPhone = listings.filter((b) => b.phone).length;
   const withEmail = listings.filter((b) => b.email).length;
   const withWebsite = listings.filter((b) => b.website).length;
-  const emergencyCount = listings.filter(
-    (b) =>
-      (b.openingHours && /24\/7|24\s*hours/i.test(b.openingHours)) ||
-      /\b(24|emergency|all[- ]?hours)\b/i.test(b.name)
-  ).length;
   const { zips: zipCodes, topZip } = analyzeZipCodes(listings.map((b) => b.address));
 
   const place = `${city.city}, ${city.stateCode}`;
@@ -119,38 +115,7 @@ export default async function CityPage({ params }: { params: Params }) {
   const phonePct = listings.length ? Math.round((withPhone / listings.length) * 100) : 0;
   const webPct = listings.length ? Math.round((withWebsite / listings.length) * 100) : 0;
 
-  const faqs = [
-    {
-      q: `How many plumbing companies are located in ${place}?`,
-      a: `${SITE.fullName} currently lists ${listings.length} strictly local plumbing companies with verified addresses inside ${place}${
-        topZip ? ` (highest concentration in ZIP ${topZip})` : ""
-      }. ${phonePct}% include direct phone numbers and ${webPct}% publish an official company website.`,
-    },
-    ...(stateGuide
-      ? [
-          {
-            q: `Do plumbers need a license and permit in ${place}?`,
-            a: `${stateGuide.licenseRule} ${stateGuide.permitNote} You can verify any contractor's status directly via the ${stateGuide.boardName}.`,
-          },
-          {
-            q: `How much do plumbing companies charge per hour in ${city.city}, ${city.stateCode}?`,
-            a: `Typical licensed plumber rates in ${city.state} range from ${stateGuide.hourlyRange}, with standard emergency call-outs running $150–$550+ depending on the repair and time of day.`,
-          },
-        ]
-      : []),
-    {
-      q: `How are ${city.city} plumbing companies ordered on this page?`,
-      a: `Only verified plumbing businesses located inside ${place} are included (we exclude non-plumbing trades and merge duplicate phones/addresses). Listings are ordered by public data confidence, direct contact completeness (phone, email, website, street address, hours), published reviews when available, and proximity.`,
-    },
-    {
-      q: `Are 24/7 emergency plumbers available in ${city.city}?`,
-      a: `${
-        emergencyCount > 0
-          ? `${emergencyCount} listed ${city.city} companies specifically highlight 24/7 or emergency service, and you`
-          : "You"
-      } can also use the 24/7 dispatch line at the top of this page to connect directly with an available licensed local plumber.`,
-    },
-  ];
+  const faqs = buildUniqueCityFaqs({ city, listings, nearby });
 
   const schemaType = NICHE_SCHEMA_TYPE[niche.slug] ?? "Plumber";
   const pageUrl = `${SITE.url}/${niche.slug}/${city.stateSlug}/${city.slug}/`;
@@ -404,7 +369,7 @@ export default async function CityPage({ params }: { params: Params }) {
         </div>
       </section>
 
-      <section className="border-t border-slate-200 bg-slate-50 pb-20 md:pb-0">
+      <section className="border-t border-slate-200 bg-slate-50">
         <div className="shell max-w-3xl py-16">
           <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
             Hiring a plumbing company in {place}: FAQ

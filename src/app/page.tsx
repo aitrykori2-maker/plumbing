@@ -16,10 +16,12 @@ import {
 } from "lucide-react";
 import CallDispatchBanner from "@/components/CallDispatchBanner";
 import CitySearch from "@/components/CitySearch";
+import FaqAccordion from "@/components/FaqAccordion";
 import SectionHeader from "@/components/SectionHeader";
 import { CALCULATORS } from "@/lib/calculators";
 import { getListingCount, getNicheStats, getStates, getTopCities } from "@/lib/data";
 import { fmt, formatMonthYear } from "@/lib/format";
+import { getHomepageFaqs } from "@/lib/hub-faqs";
 import { CURRENT_YEAR, SITE } from "@/lib/site";
 
 export function generateMetadata(): Metadata {
@@ -101,6 +103,7 @@ export default function HomePage() {
     CALCULATORS[4],
     CALCULATORS[7],
   ];
+  const homeFaqs = getHomepageFaqs(stats.cities, stats.uniqueBusinesses);
 
   const orgAndSiteJsonLd = [
     {
@@ -126,10 +129,13 @@ export default function HomePage() {
         <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
         <div className="shell relative py-14 sm:py-22">
           <div className="text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> Updated{" "}
-              {formatMonthYear(stats.updatedAt)} · {fmt(stats.uniqueBusinesses)} Plumbing Companies
-              Across {fmt(stats.cities)} US Cities
+            <span className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-medium text-slate-600 sm:rounded-full sm:py-1">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
+              <span>
+                Updated {formatMonthYear(stats.updatedAt)} · {fmt(stats.uniqueBusinesses)} Plumbing
+                Companies
+                <span className="hidden sm:inline"> Across {fmt(stats.cities)} US Cities</span>
+              </span>
             </span>
             <h1 className="mx-auto mt-6 max-w-4xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-6xl">
               Compare Top-Rated Plumbing Companies Near You
@@ -350,17 +356,17 @@ export default function HomePage() {
             title="Browse plumbing companies by state (all 50 states + DC)"
             subtitle="Every state page includes official state plumbing license lookup links and local permit guidance."
           />
-          <ul className="mt-10 columns-2 gap-x-8 sm:columns-3 lg:columns-4">
+          <ul className="mt-10 columns-1 gap-x-8 sm:columns-2 md:columns-3 lg:columns-4">
             {states.map((s) => (
               <li key={s.stateSlug} className="break-inside-avoid">
                 <Link
                   href={`/plumbing/${s.stateSlug}/`}
-                  className="group -mx-2 flex items-baseline justify-between rounded-md px-2 py-1.5 hover:bg-white"
+                  className="group -mx-2 flex items-baseline justify-between gap-2 rounded-md px-2 py-1.5 hover:bg-white"
                 >
-                  <span className="text-sm font-medium text-slate-700 group-hover:text-blue-600">
+                  <span className="min-w-0 truncate text-sm font-medium text-slate-700 group-hover:text-blue-600">
                     {s.state} Plumbing Companies
                   </span>
-                  <span className="text-xs tabular-nums text-slate-400">
+                  <span className="shrink-0 text-xs tabular-nums text-slate-400">
                     {s.cityCount} {s.cityCount === 1 ? "city" : "cities"}
                   </span>
                 </Link>
@@ -371,7 +377,7 @@ export default function HomePage() {
       </section>
 
       {/* How we organize & verify */}
-      <section className="border-t border-slate-200 bg-white pb-20 md:pb-0">
+      <section className="border-t border-slate-200 bg-white">
         <div className="shell py-16 sm:py-20">
           <SectionHeader
             eyebrow="Data Transparency"
@@ -413,6 +419,20 @@ export default function HomePage() {
             <Link href="/about/" className="text-slate-600 hover:text-slate-900">
               About {SITE.fullName} →
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Homepage Unique National FAQ */}
+      <section className="border-t border-slate-200 bg-slate-50">
+        <div className="shell max-w-3xl py-16">
+          <SectionHeader
+            eyebrow="Homeowner FAQ"
+            title="Questions about hiring US plumbing companies"
+            subtitle="Straight answers on pricing, state license checks, emergency dispatch, and how we verify local companies."
+          />
+          <div className="mt-8">
+            <FaqAccordion items={homeFaqs} />
           </div>
         </div>
       </section>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink, FileCheck2, ShieldCheck, ThermometerSnowflake } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FaqAccordion from "@/components/FaqAccordion";
 import StateCityBrowser from "@/components/StateCityBrowser";
 import {
   getActiveNiches,
@@ -16,6 +17,7 @@ import {
 } from "@/lib/data";
 import { fmt } from "@/lib/format";
 import { CURRENT_YEAR, MIN_INDEXABLE_LISTINGS, SITE } from "@/lib/site";
+import { getStatePageFaqs } from "@/lib/state-faqs";
 import { getStatePlumbingGuide } from "@/lib/state-plumbing-guides";
 
 type Params = Promise<{ niche: string; state: string }>;
@@ -71,6 +73,13 @@ export default async function StatePage({ params }: { params: Params }) {
     .slice(0, 8);
 
   const neighboringStates = getNeighboringStates(state.stateCode);
+  const stateFaqs = getStatePageFaqs({
+    stateName: state.state,
+    stateCode: state.stateCode,
+    cityCount: stats.cityCount,
+    totalListings: stats.totalListings,
+    topCityNames: top.slice(0, 4).map((c) => c.city),
+  });
 
   return (
     <>
@@ -201,6 +210,19 @@ export default async function StatePage({ params }: { params: Params }) {
           nichePlural="companies"
         />
       </section>
+
+      {stateFaqs.length > 0 && (
+        <section className="border-t border-slate-200 bg-white">
+          <div className="shell max-w-3xl py-14">
+            <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
+              {state.state} Plumbing Licensing, Code &amp; Hiring FAQ
+            </h2>
+            <div className="mt-7">
+              <FaqAccordion items={stateFaqs} />
+            </div>
+          </div>
+        </section>
+      )}
 
       {neighboringStates.length > 0 && (
         <section className="border-t border-slate-200 bg-slate-50">
