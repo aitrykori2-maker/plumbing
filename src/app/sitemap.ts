@@ -1,43 +1,49 @@
 import type { MetadataRoute } from "next";
+import { CALCULATORS } from "@/lib/calculators";
 import {
   getActiveNiches,
+  getCityScrapedAt,
   getIndexableCities,
+  getNicheStats,
   getStates,
   getTopMoneyCities,
 } from "@/lib/data";
-import { CALCULATORS } from "@/lib/calculators";
 import { CITY_MONEY_SERVICES, SYMPTOM_GUIDES } from "@/lib/plumbing-services";
 import { SITE } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const stats = getNicheStats("plumbing");
+  const dataDate = new Date(stats.updatedAt);
+  const editorialDate = new Date("2026-12-08T00:00:00Z");
+
   const niches = getActiveNiches();
   const states = getStates();
 
   const entries: MetadataRoute.Sitemap = [
-    { url: `${SITE.url}/`, lastModified: now, changeFrequency: "weekly", priority: 1.0 },
-    { url: `${SITE.url}/plumbing/services/`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE.url}/calculators/`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE.url}/methodology/`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE.url}/`, lastModified: dataDate, changeFrequency: "weekly", priority: 1.0 },
+    { url: `${SITE.url}/plumbing/services/`, lastModified: editorialDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE.url}/calculators/`, lastModified: editorialDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE.url}/reports/us-plumbing-industry-2026/`, lastModified: dataDate, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${SITE.url}/about/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.6 },
+    { url: `${SITE.url}/contact/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.5 },
+    { url: `${SITE.url}/methodology/`, lastModified: editorialDate, changeFrequency: "monthly", priority: 0.6 },
   ];
 
-  // 8 Interactive Plumbing Calculators
   for (const calc of CALCULATORS) {
     entries.push({
       url: `${SITE.url}/calculators/${calc.slug}/`,
-      lastModified: now,
+      lastModified: editorialDate,
       changeFrequency: "monthly",
       priority: 0.85,
     });
   }
 
-  // 25 National Symptom & Problem Pillar Pages
   for (const guide of SYMPTOM_GUIDES) {
     entries.push({
       url: `${SITE.url}/plumbing/services/${guide.slug}/`,
-      lastModified: now,
+      lastModified: editorialDate,
       changeFrequency: "monthly",
       priority: 0.85,
     });
@@ -46,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const niche of niches) {
     entries.push({
       url: `${SITE.url}/${niche.slug}/`,
-      lastModified: now,
+      lastModified: dataDate,
       changeFrequency: "weekly",
       priority: 0.9,
     });
@@ -54,31 +60,33 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const state of states) {
       entries.push({
         url: `${SITE.url}/${niche.slug}/${state.stateSlug}/`,
-        lastModified: now,
+        lastModified: dataDate,
         changeFrequency: "weekly",
         priority: 0.8,
       });
     }
 
-    // All 2,216 verified indexable city pages (>= 3 strictly local plumbers)
+    // All strictly verified city pages with real per-city scrapedAt lastmod
     const indexableCities = getIndexableCities(niche.slug);
     for (const city of indexableCities) {
+      const cityMod = getCityScrapedAt(niche.slug, city.stateCode, city.slug);
       entries.push({
         url: `${SITE.url}/${niche.slug}/${city.stateSlug}/${city.slug}/`,
-        lastModified: now,
+        lastModified: cityMod ? new Date(cityMod) : dataDate,
         changeFrequency: "monthly",
         priority: 0.75,
       });
     }
 
-    // Layer 3: Top 300 US Cities x 6 High-Value Plumbing Services (1,800 money pages)
+    // Layer 3: Top 300 US Cities x 6 High-Value Plumbing Services
     if (niche.slug === "plumbing") {
       const moneyCities = getTopMoneyCities(300, "plumbing");
       for (const city of moneyCities) {
+        const cityMod = getCityScrapedAt(niche.slug, city.stateCode, city.slug);
         for (const service of CITY_MONEY_SERVICES) {
           entries.push({
             url: `${SITE.url}/plumbing/${city.stateSlug}/${city.slug}/${service.slug}/`,
-            lastModified: now,
+            lastModified: cityMod ? new Date(cityMod) : dataDate,
             changeFrequency: "monthly",
             priority: 0.8,
           });

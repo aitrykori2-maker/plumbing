@@ -14,9 +14,9 @@
     "lon": -82.5431,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 88,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/225333966759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://www.armstrongbrosplumbing.com/sarasota-fl/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.48,
+      "score": 66.86,
       "openingHours": null,
       "lat": 27.33599,
       "lon": -82.53151,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/411024022103249",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-90c08d16-f54e-4b60-979a-df6d8cc8f5cc",
-      "name": "Roto-rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "2047 Cornell St, Sarasota, FL, 34237-3413",
-      "phone": "(941) 799-6802",
-      "email": "rotorooter.plumbers@rrsc.com",
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.44,
-      "openingHours": null,
-      "lat": 27.3459,
-      "lon": -82.52929,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-405334c1-0ac7-48ed-b924-837db471af0c",
       "name": "Local Flo Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/593173520554084",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-29ff22f0-8340-4046-8cf5-e2017c872091",
       "name": "Randy Ragan Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-4743c863-d3d5-457b-9f99-b02f135d1842",
+      "name": "Unclog plumbing Sarasota FL",
+      "niche": "plumbing",
+      "citySlug": "sarasota",
+      "stateCode": "FL",
+      "address": "2443 Leon Ave, Sarasota, FL, 34234",
+      "phone": "(941) 499-8156",
+      "email": "unclogplumbingsarasotafl@gmail.com",
+      "website": "https://unclogplumbingsarasotafl.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.17,
+      "openingHours": "Mo-Su 00:00-24:00; Sa off",
+      "lat": 27.35874,
+      "lon": -82.54072,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141680439211451",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,11 +207,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1085341704934629",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
+      "id": "ov-757231e2-73c4-47aa-a1ce-d39ac9011f80",
+      "name": "Roto-Rooter Plumbing & Drain Services",
+      "niche": "plumbing",
+      "citySlug": "sarasota",
+      "stateCode": "FL",
+      "address": "6618 26th Ct E, Sarasota, FL, 34243",
+      "phone": "(941) 366-8090",
+      "email": "rotorooter.plumbers@rrsc.com",
+      "website": "https://www.rotorooter.com/sarasota/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.65,
+      "openingHours": null,
+      "lat": 27.42272,
+      "lon": -82.53128,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-a103eb7a-bccc-4425-8f09-ffaea3ec7a2c",
       "name": "Ace Plumbing",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-f54a2a6f-02dc-4209-b2f0-0404253e713b",
       "name": "Prestige Plumbing and Restoration",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/379900018534998",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-cf799ff1-37cb-4799-8a5f-fcc52ea94394",
       "name": "Aqua Plumbing and Air",
       "niche": "plumbing",
@@ -279,32 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107358707621582",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-4743c863-d3d5-457b-9f99-b02f135d1842",
-      "name": "Unclog plumbing Sarasota FL",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "2443 Leon Ave, Sarasota, FL, 34234",
-      "phone": "(941) 499-8156",
-      "email": "unclogplumbingsarasotafl@gmail.com",
-      "website": "https://unclogplumbingsarasotafl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.27,
-      "openingHours": "Mo-Su 00:00-24:00; Sa off",
-      "lat": 27.35874,
-      "lon": -82.54072,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105431798424411",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,10 +328,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
+      "id": "ov-5ed6baa3-105d-43ed-a1cc-52b021fd9aa5",
+      "name": "Spartan Plumbing",
+      "niche": "plumbing",
+      "citySlug": "sarasota",
+      "stateCode": "FL",
+      "address": "8290 Consumer Ct Unit 2, Sarasota, FL, 34240",
+      "phone": "(941) 667-2592",
+      "email": null,
+      "website": "https://www.spartanplumbing.us/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 59.18,
+      "openingHours": "24/7",
+      "lat": 27.35358,
+      "lon": -82.40086,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
       "id": "ov-e3610191-7f46-4b62-86a8-1a9b721d6ae7",
       "name": "Phillips Plumbing",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-b8649f9c-e348-420a-bde9-1f86b5618134",
       "name": "Cool Today - Cooling, Plumbing, Electrical",
       "niche": "plumbing",
@@ -376,31 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-a5ea34db-4ac6-45f8-8b8c-b114c47039c6",
-      "name": "Next Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "1058 N Tamiami Tr., Suites 108-192, Sarasota, FL, 34236",
-      "phone": "(941) 295-8008",
-      "email": null,
-      "website": "https://www.asknextplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.87,
-      "openingHours": null,
-      "lat": 27.34635,
-      "lon": -82.5469,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,19 +472,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
-      "id": "ov-545bf0d8-5351-4d9e-8202-0ebd8f8c48e0",
-      "name": "Crisp Plumbing Of Sarasota",
+      "id": "ov-dc42acf0-76ff-4bea-a721-5f7346760bd1",
+      "name": "Cy Blue Plumbing",
       "niche": "plumbing",
       "citySlug": "sarasota",
       "stateCode": "FL",
       "address": "5670 Pinkney Ave, Sarasota, FL, 34233-2437",
-      "phone": "(941) 927-9700",
+      "phone": "(941) 924-1153",
       "email": null,
-      "website": "http://www.crispplumbingandair.com/",
+      "website": "https://www.cyblue.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.61,
@@ -496,65 +496,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
-      "id": "ov-ecd7c9c0-7e3a-4947-9e38-af9919fb1842",
-      "name": "Terry's Plumbing Air & Energy",
+      "id": "ov-870826ef-cc1d-489d-a5e2-86e71e429416",
+      "name": "Plumbers Success International",
       "niche": "plumbing",
       "citySlug": "sarasota",
       "stateCode": "FL",
-      "address": "2401 15th St, Sarasota, FL, 34237-2902",
-      "phone": "(941) 842-1024",
-      "email": null,
-      "website": "https://www.terrysplumbingairandenergyfl.hibuwebsites.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.13,
-      "openingHours": null,
-      "lat": 27.35094,
-      "lon": -82.52172,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-a4eb3a36-301b-41df-922f-d2cfd5d4ad19",
-      "name": "EVERYDAYPLUMBER.com",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "1990 Main St Ste 750, Sarasota, FL, 34236",
-      "phone": "(941) 246-0200",
-      "email": null,
-      "website": "https://everydayplumber.com/sarasota/sarasota-plumbers/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.86,
-      "openingHours": null,
-      "lat": 27.3359,
-      "lon": -82.53142,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-2e125668-39ac-4641-a2cd-74f9e2a8a047",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "50 Central Ave Ste 920, Sarasota, FL, 34236",
-      "phone": "(201) 945-6800",
+      "address": "50 Central Ave Ste 920b, Sarasota, FL, 34236-5739",
+      "phone": "(866) 412-8093",
       "email": null,
       "website": "http://www.benjaminfranklinplumbing.com/",
       "rating": null,
@@ -562,16 +514,16 @@
       "score": 56.58,
       "openingHours": null,
       "lat": 27.33689,
-      "lon": -82.54265,
+      "lon": -82.54223,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-fc598604-e4a2-4968-b979-376707f9a33d",
       "name": "American Plumbing Of Sarasota",
       "niche": "plumbing",
@@ -592,58 +544,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-728b3bea-9b16-4e25-9331-467922b93902",
-      "name": "Aqua Plumbing & Air",
+      "rank": 23,
+      "id": "ov-e669967f-0320-41e5-b679-095f5b638795",
+      "name": "Roto-Rooter Sarasota, FL",
       "niche": "plumbing",
       "citySlug": "sarasota",
       "stateCode": "FL",
-      "address": "1226 N Tamiami Trl Ste 201 Unit 6, Sarasota, FL, 34236",
-      "phone": "(941) 366-7676",
+      "address": "2047 Cornell St, Sarasota, FL, 34237",
+      "phone": "(941) 799-6802",
       "email": null,
-      "website": "https://www.aquaplumbingsarasota.com/",
+      "website": "https://www.rotorooter.com/sarasota/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.48,
       "openingHours": null,
-      "lat": 27.34889,
-      "lon": -82.54646,
+      "lat": 27.33646,
+      "lon": -82.53101,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-f4f05b6b-c569-4ed7-aef0-57e5eb4bf139",
-      "name": "Aqua Plumbing & Air - Downtown Sarasota",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "1990 Main St Ste 750, Sarasota, FL, 34236",
-      "phone": "(941) 366-7676",
-      "email": null,
-      "website": "https://aquaplumbingsarasota.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 27.33648,
-      "lon": -82.53139,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-4710c02d-f301-4430-88f8-b9773e3f24c4",
       "name": "Hershman Plumbing, Inc.",
       "niche": "plumbing",
@@ -664,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-330362e0-66af-40ae-ae6a-5cf7ef7dc786",
-      "name": "Total Pipeline Cleaning Services",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "2401 15th St, Sarasota, FL, 34237-2902",
-      "phone": "(941) 953-5504",
-      "email": null,
-      "website": "https://totalpipelinecleaning.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 27.35094,
-      "lon": -82.52172,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-5a9bf1d4-a583-4178-9757-3e325857df79",
       "name": "Reliable Plumbing Services Corp",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-e3f7e3f2-3d7c-4111-9437-1fbc3282e182",
       "name": "New Life Plumbing",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-c217db0d-31d8-46d7-a74f-13e1985910b5",
       "name": "Professional Plumbing & Design, Inc",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-686edb08-0df8-4f6f-ab76-ee544be248a7",
       "name": "Florida Pipe-lining Solutions",
       "niche": "plumbing",
@@ -784,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-343ef16f-1962-468b-8236-b619e7167592",
       "name": "Gator Drain and Plumbing",
       "niche": "plumbing",
@@ -808,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-6e072e86-1bd3-4330-82f5-c8a6f3ce712e",
       "name": "Plumbing Express, Inc.",
       "niche": "plumbing",
@@ -832,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-917495b8-391a-44a8-889a-2d1c3ce82907",
       "name": "Strode Plumbing",
       "niche": "plumbing",
@@ -856,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-ce6ad840-8d41-41b1-a8e3-289a561ac670",
       "name": "Next Level Plumbing, Water Heaters, and Sewer",
       "niche": "plumbing",
@@ -876,14 +780,14 @@
       "lat": 27.31203,
       "lon": -82.44698,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-5a5f1f8a-a2d6-40b1-8384-c6927e7e4bc2",
       "name": "Johnson & Sons Plumbing",
       "niche": "plumbing",
@@ -904,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-2bd55695-9821-4fc8-8e00-00f637325779",
       "name": "Trueflow Plumber Sarasota",
       "niche": "plumbing",
@@ -927,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161225033730897",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-c874f527-bbab-4dd4-b448-3ad524240433",
       "name": "Merit Plumbing",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-2f6d789b-5f5e-43ea-a793-73814941bfee",
       "name": "THS Plumbing",
       "niche": "plumbing",
@@ -975,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103640866101871",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-a0b21a09-f604-48b1-b6dd-ca3da6035371",
       "name": "Mr. Rooter Plumbing Of Sarasota",
       "niche": "plumbing",
@@ -1000,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-dc42acf0-76ff-4bea-a721-5f7346760bd1",
-      "name": "Cy Blue Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "5670 Pinkney Ave, Sarasota, FL, 34233-2437",
-      "phone": "(941) 924-1153",
-      "email": null,
-      "website": "https://www.cyblue.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.65,
-      "openingHours": null,
-      "lat": 27.27172,
-      "lon": -82.48347,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
+      "rank": 38,
       "id": "ov-cb8a11ef-a522-4f68-946a-b25b462e98dd",
       "name": "Lagasse Plumbing, Inc.",
       "niche": "plumbing",
@@ -1048,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 39,
       "id": "ov-b11cf0a7-fda6-4aa2-8215-e7dcf92acff9",
       "name": "Plumbco Plumbing Solutions",
       "niche": "plumbing",
@@ -1072,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 40,
       "id": "ov-79c1b060-6946-4916-9916-c89b61596d5c",
       "name": "Gallo Plumbing Services, Inc",
       "niche": "plumbing",
@@ -1096,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 41,
       "id": "ov-607556bc-93de-4df1-a621-ea815df7d1d4",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -1120,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 42,
       "id": "ov-f81bfb27-d4c7-49c0-ac95-51d8d2ec6b77",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -1144,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-6fbaaa45-7f7b-4882-b6a4-6cea4ea6f59b",
       "name": "Daniel's Plumbing Services",
       "niche": "plumbing",
@@ -1168,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-195dd857-23b2-4d7e-a7af-8a127a866987",
       "name": "General Plumbing Service Inc",
       "niche": "plumbing",
@@ -1192,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-d1359844-e11d-422d-94a1-396034ed05ac",
       "name": "Randy Mask Plumbing Inc",
       "niche": "plumbing",
@@ -1216,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-a97a287a-eb8c-4c09-a666-02ac13333c3a",
       "name": "Damm Good Plumbing & Air",
       "niche": "plumbing",
@@ -1240,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-574c285a-c15e-43c8-bc75-57c8a828ddfe",
       "name": "Plumbing Today",
       "niche": "plumbing",
@@ -1264,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-bae981ab-f758-4ee4-87de-8aef006f1281",
       "name": "SwiftPlumbers.com of Sarasota, FL",
       "niche": "plumbing",
@@ -1288,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "ov-3451944f-1770-4eab-bfa9-05063b4326c1",
       "name": "Clawson Plumbing",
       "niche": "plumbing",
@@ -1312,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "ov-8ad6506e-0094-4cc4-b4dc-fb6d91436644",
       "name": "Wimpy's Plumbing & Air",
       "niche": "plumbing",
@@ -1336,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-ac717561-f5ce-41cb-98db-e9c6f6897be0",
       "name": "Pipe Restoration Solutions",
       "niche": "plumbing",
@@ -1360,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-9bfbb10d-da77-42ba-81d8-e389cced4304",
       "name": "Bootz Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 53,
       "id": "ov-018893f8-1f94-418a-91b9-41c889bcef82",
       "name": "Randy Marchbank Plumbing And Gas, Llc",
       "niche": "plumbing",
@@ -1408,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
-      "id": "ov-5ed6baa3-105d-43ed-a1cc-52b021fd9aa5",
-      "name": "Spartan Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "8290 Consumer Ct Unit 2, Sarasota, FL, 34240",
-      "phone": "(941) 667-2592",
-      "email": null,
-      "website": "https://www.spartanplumbing.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.18,
-      "openingHours": null,
-      "lat": 27.35358,
-      "lon": -82.40086,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 54,
       "id": "ov-499a8022-aa39-4fa6-b33f-5f91f168d336",
       "name": "Wolf Plumbing & Construction",
       "niche": "plumbing",
@@ -1456,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 55,
       "id": "ov-41d41731-a1a4-4825-9c06-d8ab8900ca9f",
       "name": "Howz It Flowin Agin",
       "niche": "plumbing",
@@ -1479,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1841299769433590",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 56,
       "id": "ov-bd3e4b92-1dd9-4e01-8711-a92e3d6ea666",
       "name": "Acree Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -1504,34 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-6c1a84fa-0a9f-4625-809a-3013532502e3",
-      "name": "Fox Plumbing Services, Inc.",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "4411 Bee Ridge Rd, Sarasota, FL, 34233-2514",
-      "phone": "(941) 377-4477",
-      "email": null,
-      "website": "https://foxplumbingservicesinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.57,
-      "openingHours": null,
-      "lat": 27.29915,
-      "lon": -82.48063,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 57,
       "id": "ov-ff520dfd-4a26-488e-99f1-07376e7749ba",
       "name": "American Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -1552,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 58,
       "id": "ov-a9cf6a49-1aa4-4d4a-b33c-7a4324769ee7",
       "name": "Aegis Plumbing Services",
       "niche": "plumbing",
@@ -1576,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
-      "id": "osm-node-13978351061",
-      "name": "Spartan Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "8290 Consumer Court, Sarasota, FL 34240",
-      "phone": "(941) 202-5562",
-      "email": null,
-      "website": "https://spartanplumbing.us/service-areas/sarasota-fl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.09,
-      "openingHours": "24/7",
-      "lat": 27.35309,
-      "lon": -82.40124,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13978351061",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 67,
+      "rank": 59,
       "id": "ov-9ad4b0ba-4cf4-491b-910d-60fba4c0b519",
       "name": "County Plumbing Services",
       "niche": "plumbing",
@@ -1624,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 60,
       "id": "ov-026238d7-065b-46dd-a0de-88f253116f95",
       "name": "Drain Titan Llc",
       "niche": "plumbing",
@@ -1648,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 61,
       "id": "ov-9dbf5313-a51d-4aa7-a809-978a224c77f2",
       "name": "Paradise Plumbing",
       "niche": "plumbing",
@@ -1672,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 62,
       "id": "ov-90d31458-f7a0-477d-9ad2-643969193abf",
       "name": "Ryan's Plumbing Llc",
       "niche": "plumbing",
@@ -1696,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 63,
       "id": "ov-8e5e28b6-a257-44ab-bc0d-d23103c5bb17",
       "name": "Mcdonough Wm F Plumbing",
       "niche": "plumbing",
@@ -1720,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 64,
       "id": "ov-312b8b29-ab58-477b-a686-fc11d41a6812",
       "name": "Mast Plumbing Service",
       "niche": "plumbing",
@@ -1744,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 65,
       "id": "ov-ca321fad-26c6-4b06-a01e-40c371f54f13",
       "name": "Arrow Plumbing",
       "niche": "plumbing",
@@ -1768,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 66,
       "id": "ov-75293955-d20f-40c4-ba14-706331c53e0f",
       "name": "West Coast Flow Home Services",
       "niche": "plumbing",
@@ -1791,35 +1599,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/692609303926091",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
-      "id": "ov-7ac1ac46-ac40-413c-b2e3-4ff0639b020a",
-      "name": "Ryans Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "4041 Cochise Ter, SARASOTA, FL, 34233",
-      "phone": "(941) 256-5580",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.66,
-      "openingHours": null,
-      "lat": 27.29592,
-      "lon": -82.46164,
-      "categories": [
-        "backflow_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 67,
       "id": "ov-b8059886-f399-4bec-aa68-8b72afb0a2af",
       "name": "Kennell Plumbing",
       "niche": "plumbing",
@@ -1840,34 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
-      "id": "ov-475441e5-2893-47c4-aa9f-de27c263a3d2",
-      "name": "Bill The Plumber Inc",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "6020 Deacon Rd Unit F, Sarasota, FL, 34238",
-      "phone": "(941) 845-6711",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.57,
-      "openingHours": null,
-      "lat": 27.2665,
-      "lon": -82.47824,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
+      "rank": 68,
       "id": "ov-1f883543-3eda-4106-8a14-47bdc83f6d06",
       "name": "TK Plumbing",
       "niche": "plumbing",
@@ -1887,11 +1647,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1300256879842611",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 69,
       "id": "ov-c9713740-bbcf-465f-a65b-d28da919bd8e",
       "name": "True Plumbing Service",
       "niche": "plumbing",
@@ -1911,11 +1671,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1106996129318658",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 70,
       "id": "ov-796a76e6-bb27-4c49-bb39-027a5351279e",
       "name": "Superior Plumbing Maintenance LLC",
       "niche": "plumbing",
@@ -1935,11 +1695,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109719935495280",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 71,
       "id": "ov-3dbe61ec-d799-434c-9758-8cf47ce2b9cb",
       "name": "Ron Horn Plumbing",
       "niche": "plumbing",
@@ -1960,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 72,
       "id": "ov-a7383487-388f-48e3-bd82-58a8370cd568",
       "name": "Bb Plumbing, Llc",
       "niche": "plumbing",
@@ -1984,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 73,
       "id": "ov-4e4b3420-5cb4-4edd-b121-ffab3d82e3d4",
       "name": "Dirk's Plumbing Solutions",
       "niche": "plumbing",
@@ -2008,34 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
-      "id": "ov-66e0dccd-9bec-447c-b43f-092b298e1fff",
-      "name": "Blanton Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "1891 Porter Lake Dr Ste 102, Sarasota, FL, 34240-7842",
-      "phone": null,
-      "email": null,
-      "website": "https://templebeltonhomefinder.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.51,
-      "openingHours": null,
-      "lat": 27.31606,
-      "lon": -82.44631,
-      "categories": [
-        "real_estate_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 85,
+      "rank": 74,
       "id": "ov-5153a72b-4d36-44fb-b8d7-8562a7f97693",
       "name": "Coastal Plumbing Of Swfl",
       "niche": "plumbing",
@@ -2056,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 75,
       "id": "ov-74147eaa-0e77-407b-9289-7c97f94ff173",
       "name": "Blue Ribbon Plumbing Service",
       "niche": "plumbing",
@@ -2080,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 76,
       "id": "ov-08f9d3ba-ffa1-4500-ae4a-a8a0bf1ff3ca",
       "name": "Precision Flow Plumbing, LLC",
       "niche": "plumbing",
@@ -2103,11 +1839,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/830766513453534",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 77,
       "id": "ov-9efef9f5-1e77-4ae4-a324-3a7facffb076",
       "name": "Collett South Plumbing",
       "niche": "plumbing",
@@ -2128,34 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
-      "id": "ov-e669967f-0320-41e5-b679-095f5b638795",
-      "name": "Roto-Rooter Sarasota, FL",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "2047 Cornell St, Sarasota, FL, 34237",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/sarasota/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.88,
-      "openingHours": null,
-      "lat": 27.33646,
-      "lon": -82.53101,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSarasotaFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 90,
+      "rank": 78,
       "id": "ov-8d9d2d61-d596-49d2-8788-b11f70235742",
       "name": "Greater Bay Plumbing Llc",
       "niche": "plumbing",
@@ -2176,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 79,
       "id": "ov-49493b6e-ac52-45db-91ea-0c0375d1e117",
       "name": "Siesta Key Plumbing Service",
       "niche": "plumbing",
@@ -2199,11 +1911,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105544641080957",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 80,
       "id": "ov-c6775ee2-8fd0-4b84-a62c-69267b4199c7",
       "name": "Stormwater Maintenance Inc",
       "niche": "plumbing",
@@ -2224,34 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
-      "id": "ov-870826ef-cc1d-489d-a5e2-86e71e429416",
-      "name": "Plumbers Success International",
-      "niche": "plumbing",
-      "citySlug": "sarasota",
-      "stateCode": "FL",
-      "address": "50 Central Ave Ste 920b, Sarasota, FL, 34236-5739",
-      "phone": "(866) 412-8093",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.48,
-      "openingHours": null,
-      "lat": 27.33689,
-      "lon": -82.54223,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 94,
+      "rank": 81,
       "id": "ov-9ffae872-79ea-4a19-b643-138f314e16fc",
       "name": "Standard Plumbing",
       "niche": "plumbing",
@@ -2272,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 82,
       "id": "ov-27691cb8-5272-442b-9863-97a92d5c98e1",
       "name": "Clay's Plumbing Service",
       "niche": "plumbing",
@@ -2296,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 83,
       "id": "ov-139c8e9d-46f7-40d1-aac5-cc572db3b4b5",
       "name": "Emperial Plumbing",
       "niche": "plumbing",
@@ -2320,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 84,
       "id": "ov-6ab5c96a-ac44-4115-b07f-c9af280e993c",
       "name": "Indulge-a-bath",
       "niche": "plumbing",
@@ -2344,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 85,
       "id": "ov-c4bbd533-0672-47ec-bb4d-56501249817f",
       "name": "Florida Cracker Plumbing",
       "niche": "plumbing",
@@ -2368,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
+      "rank": 86,
       "id": "ov-436633c8-1c85-4fcd-af06-d433b8859194",
       "name": "Bob Rizi Plumbing",
       "niche": "plumbing",
@@ -2392,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 87,
       "id": "ov-cdc43489-b3d9-4cff-a3b7-04c1e90622ce",
       "name": "Terry's Plumbing & Air Inc.",
       "niche": "plumbing",
@@ -2416,7 +2104,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 88,
+      "id": "ov-aa8db2ee-7eb2-45b8-967a-56fde4b2fa2d",
+      "name": "Quality Plumbing Of Sarasota",
+      "niche": "plumbing",
+      "citySlug": "sarasota",
+      "stateCode": "FL",
+      "address": "5410B McIntosh Rd, Sarasota, FL, 34233-3434",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 24.56,
+      "openingHours": null,
+      "lat": 27.27481,
+      "lon": -82.48138,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

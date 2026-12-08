@@ -14,9 +14,9 @@
     "lon": -71.7717,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/507145482647210",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-c854cd7c-b0a4-4874-a949-414637ba7b24",
-      "name": "Plumbers Supply Co Inc. Leominster",
-      "niche": "plumbing",
-      "citySlug": "leominster",
-      "stateCode": "MA",
-      "address": "720 Mechanic St, Leominster, MA, 01453",
-      "phone": "(978) 534-8894",
-      "email": null,
-      "website": "http://www.plumberssupplyco.com/leominster-ma/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 42.51967,
-      "lon": -71.72849,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-66ca0067-805d-4a12-b37b-395aa973e5b8",
       "name": "Mcnulty & Bedard Plumbing & Heating",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-f74896f2-491b-4fb6-bd2f-25f1f2c83f25",
       "name": "Domination Plumbing and Heating",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-e1497f60-e6d7-45ef-afb8-65a67c885ec9",
       "name": "J.R. Welch Plumbing & Heating",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-7e803046-bc54-458b-ba04-dc16aa31a513",
       "name": "New England Pipe Restoration, Inc.",
       "niche": "plumbing",
@@ -208,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-866da22a-5def-4fd5-bd20-ce818610295f",
-      "name": "Pierce Plumbing and HVAC LLC",
-      "niche": "plumbing",
-      "citySlug": "leominster",
-      "stateCode": "MA",
-      "address": "823 Lancaster St, Leominster, MA, 01453",
-      "phone": "(978) 660-0107",
-      "email": null,
-      "website": "https://www.pierceplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.41,
-      "openingHours": null,
-      "lat": 42.50388,
-      "lon": -71.73214,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-e4aa17dd-1684-4e35-bf6e-6fb5ac14a6d7",
       "name": "County Pump & Supply Inc.",
       "niche": "plumbing",
@@ -255,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/367743036591160",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-b862c433-4fa3-44e8-9947-69d5dd276508",
-      "name": "Schuster Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "leominster",
-      "stateCode": "MA",
-      "address": "3 Chagnon Pl, Leominster, MA, 01453",
-      "phone": "(978) 534-7068",
-      "email": null,
-      "website": "http://schusterplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.56,
-      "openingHours": null,
-      "lat": 42.56057,
-      "lon": -71.73296,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-ab80a9b5-1a26-44be-8b19-2566b69b30fb",
       "name": "J & M Plumbing Heating & Supply",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-b89fe678-36e1-4068-b27f-a14486c06fba",
       "name": "Leominster Plumbing & Heating Co",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-032670aa-9914-4642-a338-cf79638f0394",
       "name": "TMP Plumbing & Heating",
       "niche": "plumbing",
@@ -351,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103301821393631",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-534232c6-4031-4429-b89e-e481c5725af6",
       "name": "HHC Professional Services",
       "niche": "plumbing",
@@ -375,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109863812200049",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

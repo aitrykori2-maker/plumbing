@@ -15,8 +15,8 @@
     "timezone": "America/Chicago"
   },
   "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-9772ae27-08a8-420a-b475-b931b6a46475",
-      "name": "Koehlinger Plumbing",
-      "niche": "plumbing",
-      "citySlug": "villa-park",
-      "stateCode": "IL",
-      "address": "420 W Stone Rd, Villa Park, IL, 60181-1467",
-      "phone": "(630) 834-0795",
-      "email": "koehlingerplumbing1@yahoo.com",
-      "website": "https://www.koehlingerplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.28,
-      "openingHours": null,
-      "lat": 41.90452,
-      "lon": -87.98923,
-      "categories": [
-        "accountant"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-d7cbfd28-7bd5-4dfd-a593-ab9f21a5b1fd",
       "name": "Engstrom Plumbing & Mechanical LLC",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/729615743836619",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-31772c7d-e297-4109-9435-56fa6d4b2bab",
       "name": "Associated Technical Services",
       "niche": "plumbing",
@@ -111,8 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/128416180649200",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-5e9fca08-a50a-4fc9-a154-84fd481d6714",
+      "name": "Koehlinger Plumbing",
+      "niche": "plumbing",
+      "citySlug": "villa-park",
+      "stateCode": "IL",
+      "address": "346 N 3rd Ave, Villa Park, IL, 60181-1959",
+      "phone": "(630) 834-0795",
+      "email": "koehlingerplumbing1@yahoo.com",
+      "website": "http://www.koehlingerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.42,
+      "openingHours": null,
+      "lat": 41.89899,
+      "lon": -87.99142,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100993399412192",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

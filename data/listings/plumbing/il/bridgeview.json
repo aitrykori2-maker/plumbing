@@ -14,9 +14,9 @@
     "lon": -87.8067,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-986373d3-cd09-429b-9aaf-ce02ad5ee106",
-      "name": "Four Seasons Heating, Air Conditioning, Plumbing, & Electric",
-      "niche": "plumbing",
-      "citySlug": "bridgeview",
-      "stateCode": "IL",
-      "address": "9934 S 76th Ave, Bridgeview, IL, 60455",
-      "phone": "(708) 240-3783",
-      "email": null,
-      "website": "https://www.fourseasonsheatingcooling.com/bridgeview-hvac-company-near-you/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 41.7102,
-      "lon": -87.80915,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-0644fb1f-4328-4cbd-8ba8-68acbce7a834",
       "name": "Four Seasons",
       "niche": "plumbing",
@@ -103,7 +79,7 @@
       "website": "https://www.fourseasonshomeservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.56,
+      "score": 56.26,
       "openingHours": null,
       "lat": 41.71021,
       "lon": -87.80914,
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-06f97e59-bf8d-465c-96fb-e575a11d84a2",
       "name": "A Solution Sewer & Plumbing Inc.",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-da3a97a6-517a-46ed-b8f8-948ceb94d0ce",
       "name": "Jiffy Rooter Plumbing & Sewer",
       "niche": "plumbing",
@@ -156,35 +132,11 @@
       "lat": 41.75195,
       "lon": -87.81602,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-b2eb8d4e-5f49-4159-9cd1-bfbc04537657",
-      "name": "Zalud Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bridgeview",
-      "stateCode": "IL",
-      "address": "8928 S Octavia Ave, Bridgeview, IL, 60455-1912",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.36,
-      "openingHours": null,
-      "lat": 41.72829,
-      "lon": -87.80164,
-      "categories": [
-        "software_development"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

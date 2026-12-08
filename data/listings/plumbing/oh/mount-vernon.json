@@ -14,36 +14,12 @@
     "lon": -82.4734,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c4bce33f-44a7-4b61-8af2-2a219847d7cd",
-      "name": "A Aables Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mount-vernon",
-      "stateCode": "OH",
-      "address": "13079 Upper Fredericktown Rd, Mount Vernon, OH, 43050",
-      "phone": "(740) 392-9677",
-      "email": "jeffcass@earthlink.net",
-      "website": "http://www.muohio.edu/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.07,
-      "openingHours": null,
-      "lat": 40.42718,
-      "lon": -82.50264,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-1da94502-5522-4a80-a50e-bc47cfa1f2fc",
       "name": "Bank Sanitation",
       "niche": "plumbing",
@@ -63,20 +39,20 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154117711290254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-050fad3c-811a-4165-9ce9-e18981592709",
-      "name": "Peterman Brothers Heating Cooling Plumbing",
+      "rank": 2,
+      "id": "ov-0c572c4d-1ef3-4b90-ade9-ff5bbaf59f98",
+      "name": "Jon’s Plumbing & Heating",
       "niche": "plumbing",
       "citySlug": "mount-vernon",
       "stateCode": "OH",
       "address": "14580 Wooster Rd, Mount Vernon, OH, 43050-9774",
-      "phone": "(740) 309-1646",
+      "phone": "(740) 392-5667",
       "email": null,
-      "website": "https://www.petermanhvac.com/",
+      "website": "http://www.johnsplumbingrc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.21,
@@ -88,7 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-11302045505",
+      "name": "GreenX LLC",
+      "niche": "plumbing",
+      "citySlug": "mount-vernon",
+      "stateCode": "OH",
+      "address": "1345 New Gambier Road, Mt Vernon, OH 43050",
+      "phone": "(740) 507-4525",
+      "email": null,
+      "website": "https://greenxllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.2,
+      "openingHours": "Mo-Fr 08:00-16:00",
+      "lat": 40.39198,
+      "lon": -82.45132,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/11302045505",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,59 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110936434998365",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-0c572c4d-1ef3-4b90-ade9-ff5bbaf59f98",
-      "name": "Jon’s Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "mount-vernon",
-      "stateCode": "OH",
-      "address": "14580 Wooster Rd, Mount Vernon, OH, 43050-9774",
-      "phone": "(740) 392-5667",
-      "email": null,
-      "website": "http://www.johnsplumbingrc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.85,
-      "openingHours": null,
-      "lat": 40.44681,
-      "lon": -82.43885,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "osm-node-11302045505",
-      "name": "GreenX LLC",
-      "niche": "plumbing",
-      "citySlug": "mount-vernon",
-      "stateCode": "OH",
-      "address": "1345 New Gambier Road, Mt Vernon, OH 43050",
-      "phone": "(740) 507-4525",
-      "email": null,
-      "website": "https://greenxllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.3,
-      "openingHours": "Mo-Fr 08:00-16:00",
-      "lat": 40.39198,
-      "lon": -82.45132,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11302045505",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-3babb24a-cf06-4a6c-8327-92d4de21e6a9",
       "name": "Eastside Plumbing",
       "niche": "plumbing",
@@ -207,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105620802889117",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

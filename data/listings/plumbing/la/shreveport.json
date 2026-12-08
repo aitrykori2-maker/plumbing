@@ -14,9 +14,9 @@
     "lon": -93.7956,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 37,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,32 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1393979977550800",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-79ca6b1d-36cf-4f38-8842-8d0c5153977a",
-      "name": "Plumbers and Steamfitters Health",
+      "id": "ov-b6d76fda-8a1f-49e1-8ee5-44d64a5f213a",
+      "name": "Platinum Home Services",
       "niche": "plumbing",
       "citySlug": "shreveport",
       "stateCode": "LA",
-      "address": "7111 W Bert Kouns Industrial Loop, Shreveport, LA, 71129",
-      "phone": "(318) 671-1175",
-      "email": "secretary@local141.com",
-      "website": "http://ua.org/",
+      "address": "325 Montgomery St, Shreveport, LA, 71107",
+      "phone": "(318) 579-6629",
+      "email": "office@platinumhomeservicessbc.com",
+      "website": "https://www.platinumhomeservicessbc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.57,
+      "score": 65.83,
       "openingHours": null,
-      "lat": 32.43792,
-      "lon": -93.90014,
+      "lat": 32.52731,
+      "lon": -93.75973,
       "categories": [
-        "labor_union"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/972369106239353",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/317876228375839",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterShreveportLA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-841891aa-c743-4402-927a-3014f1f8dc4b",
-      "name": "Southern Air Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "9700 Saint Vincent Avenue, Shreveport, LA, 71106",
-      "phone": "(318) 310-1246",
-      "email": null,
-      "website": "https://southernairshreveport.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.18,
-      "openingHours": null,
-      "lat": 32.40724,
-      "lon": -93.74752,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/SouthernAirShreveport",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-3bb0c5d8-3c53-4396-b993-701045489565",
       "name": "Mike Tilton Quality Plumbing & Heating",
       "niche": "plumbing",
@@ -207,8 +183,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/miketiltonqualityplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-babb8cdd-fe0d-4e69-83db-a593ba43fc5c",
+      "name": "Southern Air Heating, Cooling, Plumbing & Electrical - Perot",
+      "niche": "plumbing",
+      "citySlug": "shreveport",
+      "stateCode": "LA",
+      "address": "9253 Wallace Lake Rd Ste A, Shreveport, LA, 71106",
+      "phone": "(318) 310-1246",
+      "email": null,
+      "website": "https://www.southernairnow.com/locations/shreveport/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.04,
+      "openingHours": null,
+      "lat": 32.39739,
+      "lon": -93.73855,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,82 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-62644216-a496-4216-86e1-4b7c4e3ce546",
-      "name": "Platinum Plumbing",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "325 Montgomery St, Shreveport, LA, 71107",
-      "phone": "(318) 373-5751",
-      "email": null,
-      "website": "https://www.platinumplumbingsbc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.83,
-      "openingHours": null,
-      "lat": 32.52728,
-      "lon": -93.75972,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-b9463be5-4ce6-4bfa-bfdf-79cf5aab6d58",
-      "name": "Perot Plumbing",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "9253 Wallace Lake Rd Ste A, Shreveport, LA, 71106",
-      "phone": "(318) 797-8711",
-      "email": null,
-      "website": "http://perotplumbingsb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.68,
-      "openingHours": null,
-      "lat": 32.39844,
-      "lon": -93.73838,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-babb8cdd-fe0d-4e69-83db-a593ba43fc5c",
-      "name": "Southern Air Heating, Cooling, Plumbing & Electrical - Perot",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "9253 Wallace Lake Rd Ste A, Shreveport, LA, 71106",
-      "phone": "(318) 310-1246",
-      "email": null,
-      "website": "https://www.southernairnow.com/locations/shreveport/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.67,
-      "openingHours": null,
-      "lat": 32.39739,
-      "lon": -93.73855,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
       "id": "ov-52e4248f-e4fe-408c-a997-680032ce1e05",
       "name": "Payne Mechanical Services Plumbing Heating and Air Conditioning",
       "niche": "plumbing",
@@ -496,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-27acfc93-4794-47a7-b427-e5ff1b4a8d2d",
-      "name": "Sunrise Plumbing",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "9275 Youree Dr Ste 2, Shreveport, LA, 71115",
-      "phone": "(318) 414-5354",
-      "email": null,
-      "website": "https://sunriseplumbing.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.41,
-      "openingHours": null,
-      "lat": 32.40199,
-      "lon": -93.69345,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-cf1af770-80d8-434d-9d9c-8ec27d15e4cf",
       "name": "A&M Plumbing",
       "niche": "plumbing",
@@ -543,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/245125948860168",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-f37073f3-1fba-410f-9b59-ce94513e0336",
       "name": "Payne Plumbing Heating Cooling",
       "niche": "plumbing",
@@ -567,11 +471,11 @@
         "building_or_construction_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1218716468223463",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-482dad30-1043-414f-905c-6aa3fe5115e9",
       "name": "Area Wide Pump Out Service",
       "niche": "plumbing",
@@ -592,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-b6d76fda-8a1f-49e1-8ee5-44d64a5f213a",
-      "name": "Platinum Home Services",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "325 Montgomery St, Shreveport, LA, 71107",
-      "phone": "(318) 579-6629",
-      "email": "office@platinumhomeservicessbc.com",
-      "website": "https://www.platinumhomeservicessbc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.63,
-      "openingHours": null,
-      "lat": 32.52731,
-      "lon": -93.75973,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109347951605099",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-b6ec9c20-5e61-4330-8ac3-1be537c0aed5",
       "name": "Coburn Supply Company",
       "niche": "plumbing",
@@ -640,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
       "id": "ov-36e90890-a275-4eea-b73b-7b147ab38178",
       "name": "Myco Plumbing Inc",
       "niche": "plumbing",
@@ -664,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-17b134d8-7b67-4fe5-9b65-b21173819803",
       "name": "Lindenmayer Plumbing",
       "niche": "plumbing",
@@ -688,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-67fc4c10-3d6d-44a1-8f98-e365b9991472",
       "name": "Z Plumberz of Shreveport",
       "niche": "plumbing",
@@ -711,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/644555898736983",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "osm-way-1327510705",
-      "name": "Westlake Pipe & Fittings",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "5058 Jefferson Paige Road, Shreveport, LA 71109",
-      "phone": "(318) 632-0080",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.17,
-      "openingHours": "Mo-Fr 07:00-16:00",
-      "lat": 32.47163,
-      "lon": -93.8299,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1327510705",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 25,
       "id": "ov-94495793-abe2-4dda-8326-f4e31cbebb78",
       "name": "American Leak Detection of Shreveport",
       "niche": "plumbing",
@@ -759,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/421681807702672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 26,
       "id": "ov-7b9e153e-aaf5-4fcd-aec8-a6ace398624e",
       "name": "The Parish Plumber",
       "niche": "plumbing",
@@ -783,35 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/509002592290804",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-bfb8d7c6-5e7d-4d64-9230-a50129212862",
-      "name": "Roto-Rooter Shreveport, LA",
-      "niche": "plumbing",
-      "citySlug": "shreveport",
-      "stateCode": "LA",
-      "address": "2800 Youree Dr, #222, Shreveport, LA, 71104",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/shreveport/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.33,
-      "openingHours": null,
-      "lat": 32.51302,
-      "lon": -93.75148,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterShreveportLA",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 27,
       "id": "ov-3e68c3c1-e8e9-44ea-a2d1-3fdfe7189d96",
       "name": "Bennett's Plumbing",
       "niche": "plumbing",
@@ -832,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 28,
       "id": "ov-b1be356f-5d88-41eb-949c-a10a669aefa9",
       "name": "Sure Shot Drain",
       "niche": "plumbing",
@@ -856,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 29,
       "id": "osm-way-851878556",
       "name": "Fitzgerald Contractors",
       "niche": "plumbing",
@@ -871,19 +703,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.06,
+      "score": 31.96,
       "openingHours": null,
       "lat": 32.44072,
       "lon": -93.75858,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/851878556",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 30,
       "id": "osm-way-1562107781",
       "name": "Magnolia Plumbing",
       "niche": "plumbing",
@@ -895,16 +727,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 29.92,
+      "score": 30.82,
       "openingHours": null,
       "lat": 32.58087,
       "lon": -93.89382,
       "categories": [
-        "trade"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1562107781",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

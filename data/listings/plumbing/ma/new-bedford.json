@@ -14,9 +14,9 @@
     "lon": -70.9428,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,83 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-de92e408-d306-41be-b412-eac10a9c0bf0",
-      "name": "Plumbhunneez (Luxury Loc & Natural Hair Studio)",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "98 Front St, New Bedford, MA, 02740",
-      "phone": "(508) 580-5683",
-      "email": "plumbhunneezconnect@gmail.com",
-      "website": "http://plumbhunneez.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.2,
-      "openingHours": null,
-      "lat": 41.63521,
-      "lon": -70.92192,
-      "categories": [
-        "hair_salon"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/270854546260271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-53941d9e-4c0f-459f-8032-f52c957c12b5",
-      "name": "Plumbers supply co",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "Church st, New Bedford, MA, 02745",
-      "phone": "(508) 985-4966",
-      "email": "bcshowroom@plumberssupplyco.com",
-      "website": "https://www.plumberssupplyco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.51,
-      "openingHours": null,
-      "lat": 41.67665,
-      "lon": -70.93917,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-44dae53b-9ca8-4c11-97c1-a7635c8c3967",
-      "name": "New Bedford Plumbing & Heating Supply",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "381 Mill St, New Bedford, MA, 02740",
-      "phone": "(508) 994-6777",
-      "email": "nbps@aol.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.23,
-      "openingHours": null,
-      "lat": 41.63676,
-      "lon": -70.94359,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/165374426822602",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-ee7aca58-99e5-44bc-8778-86ee92052d30",
       "name": "Proline Plumbing & Heating",
       "niche": "plumbing",
@@ -136,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 3,
       "id": "ov-bed1dfa7-9595-472a-b645-6bfa9bf328ad",
       "name": "Bass Reddy Rooter",
       "niche": "plumbing",
@@ -160,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "id": "ov-3be38263-c3dd-49c9-9841-b20eb84770bf",
       "name": "Coelho's Plumbing & Heating",
       "niche": "plumbing",
@@ -184,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-f52b1218-2f34-4f7b-b214-b3b01ea38909",
       "name": "Rapid Rooter Inc",
       "niche": "plumbing",
@@ -199,43 +127,43 @@
       "website": "https://rapidrooterservice.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.25,
+      "score": 56.35,
       "openingHours": null,
       "lat": 41.69134,
       "lon": -70.93554,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-eb043e92-9d0f-4205-a77f-c2c6e61e8f69",
-      "name": "Plumber's Supply Co. New Bedford",
+      "rank": 6,
+      "id": "ov-f957776a-6d55-45a6-b5c7-bf662c0ddf25",
+      "name": "Plumbers' Supply Co",
       "niche": "plumbing",
       "citySlug": "new-bedford",
       "stateCode": "MA",
-      "address": "700 Acushnet Ave 1, New Bedford, MA, 02740",
-      "phone": "(508) 997-9451",
+      "address": "922 Flaherty Dr, New Bedford, MA, 02745",
+      "phone": "(508) 985-4966",
       "email": null,
-      "website": "http://www.plumberssupplyco.com/",
+      "website": "https://www.plumberssupplyco.com/contact-us",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.21,
+      "score": 56.07,
       "openingHours": null,
-      "lat": 41.64633,
-      "lon": -70.92619,
+      "lat": 41.71317,
+      "lon": -70.96724,
       "categories": [
-        "shopping"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-dabf3d81-90bb-434f-93e6-16074bc09166",
       "name": "JSP Plumbing & Heating",
       "niche": "plumbing",
@@ -256,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-7d791ecc-7cb0-46fa-ae6f-39b842fd56bb",
-      "name": "Gearhead Plumbing, Heating, and A/c",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "306 Brooklawn St, New Bedford, MA, 02745-5423",
-      "phone": "(774) 929-5989",
-      "email": "matthewgeary40@yahoo.com",
-      "website": "http://gearheadpha.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.92,
-      "openingHours": null,
-      "lat": 41.67723,
-      "lon": -70.93471,
-      "categories": [
-        "day_care_preschool"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/284845308664146",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "id": "ov-e0b269c4-d87a-4d8a-8fd3-b8c2bd9721cd",
       "name": "Galipeau Plumbing",
       "niche": "plumbing",
@@ -304,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-2a570e3d-4f60-49d3-9f87-510aca40aa41",
-      "name": "Rapid Rooter Sewer & Drain Service Inc",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "3258 Acushnet Ave, New Bedford, MA, 02745",
-      "phone": "(508) 995-8408",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.17,
-      "openingHours": null,
-      "lat": 41.70749,
-      "lon": -70.93225,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 9,
       "id": "ov-ce39b24d-51d2-44eb-89a2-b008f9f4db3e",
       "name": "A Pineau & Sons Inc",
       "niche": "plumbing",
@@ -352,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-8b66e801-76d2-457f-a517-4cf5422c5b5c",
-      "name": "New Bedford Plumbing & Gas",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "133 William St #308, New Bedford, MA, 02740",
-      "phone": "(508) 979-1518",
-      "email": "elizabeth.marques@newbedford-ma.gov",
-      "website": "http://newbedford-ma.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.08,
-      "openingHours": null,
-      "lat": 41.63535,
-      "lon": -70.92748,
-      "categories": [
-        "government_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/925042534252406",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 10,
       "id": "ov-43f21739-2488-4e5a-96e4-e15fc0bca1af",
       "name": "Excel Plumbing & Heating",
       "niche": "plumbing",
@@ -399,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103454515598645",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 11,
       "id": "ov-bc3dc95a-ec7c-4a22-9b08-bf7e88d837a6",
       "name": "Rooter-man",
       "niche": "plumbing",
@@ -424,31 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-f457a85a-fe8a-419e-a309-83a131ffe6b8",
-      "name": "Roto-Rooter New Bedford, MA",
-      "niche": "plumbing",
-      "citySlug": "new-bedford",
-      "stateCode": "MA",
-      "address": "404 Nash Rd, bldg f, New Bedford, MA, 02746",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/newbedfordma/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.58,
-      "openingHours": null,
-      "lat": 41.63406,
-      "lon": -70.92766,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterNewBedfordMA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

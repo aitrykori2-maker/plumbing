@@ -14,9 +14,9 @@
     "lon": -105.0623,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 37,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 33,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/150598158134854",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-efe699ea-11d6-4ded-9e7b-efb04ef33320",
+      "name": "Paul's Anytime Plumbing, Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "loveland",
+      "stateCode": "CO",
+      "address": "335 8th St SE, Loveland, CO, 80537",
+      "phone": "(970) 669-6555",
+      "email": "info@paulsplumbinginc.com",
+      "website": "https://www.paulsanytime.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.25,
+      "openingHours": null,
+      "lat": 40.38589,
+      "lon": -105.07236,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-074c6a7d-6d8e-49d2-b6ba-9a7323ce11db",
       "name": "Loveland Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-0b382993-8f3b-4616-b8de-9edd58e72992",
       "name": "AquaMech Plumbing and Hydronics",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/555469047649252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-dfd8026b-1d06-4e8c-8295-7869bbb29320",
       "name": "Workman Plumbing Services",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-d2222c9e-df51-47d1-bc85-dfe7882c86e0",
       "name": "Plumbing Services Inc",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-0ef6c937-da1c-41e4-87f6-325d168969b9",
       "name": "Action Plumbing & Heating",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-e349313b-f32f-40da-9c21-7dc8d5419fe9",
       "name": "Front Range Water Heater And Excavation",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-c1d7ba74-b004-4b06-8135-861dce69622b",
       "name": "Expert Loveland Plumbing",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115649694870303",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-72d082ef-e082-4702-a721-da039d1f1c7b",
       "name": "Shepard Plumbing and Heating",
       "niche": "plumbing",
@@ -228,14 +252,14 @@
       "lat": 40.42849,
       "lon": -105.07362,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-fcc3f8e6-bbb3-4efe-8674-bd7172695b10",
       "name": "Alder Plumbing, Heating And Air",
       "niche": "plumbing",
@@ -256,10 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "id": "ov-bb22216b-5be5-4c48-a558-71007faff61d",
+      "name": "JT Plumbing Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "loveland",
+      "stateCode": "CO",
+      "address": "193 E 71st St, Loveland, CO, 80538",
+      "phone": "(970) 818-1613",
+      "email": null,
+      "website": "https://jtplumbingservicesllc.com/?utm_source=Google&utm_medium=GMB",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.37,
+      "openingHours": null,
+      "lat": 40.4632,
+      "lon": -105.07565,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-1c081f85-383c-455b-bb62-682757dbcfab",
       "name": "Aztec Plumbing & Heating",
       "niche": "plumbing",
@@ -280,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": "ov-4e7556c5-520f-4627-808a-30264162c1f9",
       "name": "Chambers Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -304,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "id": "ov-ad381495-8523-41ea-894b-38bf1fd16e71",
       "name": "Bears Family Plumbing, Heating, and Cooling",
       "niche": "plumbing",
@@ -328,55 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-f5c109ca-6258-45de-bc68-1bd958c727b2",
-      "name": "Emerson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "1320 Taft Ave, Loveland, CO, 80537",
-      "phone": "(970) 213-9849",
-      "email": null,
-      "website": "https://emersonplumbing.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 40.40622,
-      "lon": -105.09645,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-efe699ea-11d6-4ded-9e7b-efb04ef33320",
-      "name": "Paul's Anytime Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "335 8th St SE, Loveland, CO, 80537",
-      "phone": "(970) 669-6555",
-      "email": null,
-      "website": "https://www.paulsanytime.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 40.38589,
-      "lon": -105.07236,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -540,11 +540,11 @@
       "lat": 40.36746,
       "lon": -105.07779,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "ov-cf8f7978-14df-401d-8047-268aeca198c1",
-      "name": "Loveland Plumbing & Drain Pros",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "3543 S Lincoln Ave #210, Loveland, CO, 80537",
-      "phone": "(970) 292-6125",
-      "email": null,
-      "website": "https://lovelandplumbingpro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.93,
-      "openingHours": null,
-      "lat": 40.35716,
-      "lon": -105.07391,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-76d473df-4599-4ee6-8232-169b38f6f760",
       "name": "Balance Point Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-9b781aac-44d3-4a9f-be2d-b54b72a68f37",
       "name": "Jenny's Plumbing & Heating",
       "niche": "plumbing",
@@ -636,38 +612,14 @@
       "lat": 40.37166,
       "lon": -105.08913,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-d38f824f-5374-4980-afb9-8190f59cbd50",
-      "name": "JT Plumbing, Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "193 E 71st St, Loveland, CO, 80538",
-      "phone": "(970) 818-1613",
-      "email": null,
-      "website": "https://jtplumbingservicesllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.33,
-      "openingHours": null,
-      "lat": 40.55685,
-      "lon": -105.07879,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1516647248402411",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-b92c085d-987b-43ec-a023-e60aaac18fce",
       "name": "Plumbing Connection-Loveland Inc",
       "niche": "plumbing",
@@ -688,34 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "osm-node-8089966756",
-      "name": "Chamber's Plumbing & Healing",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "119 East 5th Street, Loveland, CO 80537",
-      "phone": "(970) 667-3050",
-      "email": null,
-      "website": "https://www.chambersplumbingloveland.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.25,
-      "openingHours": null,
-      "lat": 40.39667,
-      "lon": -105.07554,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8089966756",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-103be2ab-295d-4144-af28-641176f6d8b7",
       "name": "Advanced Plumbing Services",
       "niche": "plumbing",
@@ -735,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163758180153046",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-f5b313b4-e13a-48c6-8cbd-77979d611b4f",
       "name": "Rock Solid Plumbing Heating and Air",
       "niche": "plumbing",
@@ -759,35 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109431104157935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-811fbe15-468a-4df9-96a3-a8d5ece64b06",
-      "name": "Anytime Paul Plumb HeatCool",
-      "niche": "plumbing",
-      "citySlug": "loveland",
-      "stateCode": "CO",
-      "address": "335 8th St SE, Loveland, CO, 80537-6444",
-      "phone": "(970) 669-6555",
-      "email": "info@paulsplumbinginc.com",
-      "website": "http://paulsplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.78,
-      "openingHours": null,
-      "lat": 40.38595,
-      "lon": -105.07248,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/259175597800463",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-228914b0-63a8-4202-822a-9a64f9f52231",
       "name": "Benjamin Franklin",
       "niche": "plumbing",
@@ -808,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-e6cd3eee-bb02-4ac1-8ce7-a860637a6a8c",
       "name": "Pryor Plumbing & Heating",
       "niche": "plumbing",
@@ -832,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-5f8548a5-dc8a-4e77-9256-a1994ced308c",
       "name": "AM Plumbing & Heating",
       "niche": "plumbing",
@@ -855,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102985929275724",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-ae857188-ae4d-45ed-9280-8a5dfa4b5bca",
       "name": "Home Service Solutions LLC",
       "niche": "plumbing",
@@ -879,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106921761865337",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-55ad8c50-b050-4c33-8257-bde8f9c12550",
       "name": "Bender Plumbing",
       "niche": "plumbing",
@@ -903,8 +807,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/387517927932464",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

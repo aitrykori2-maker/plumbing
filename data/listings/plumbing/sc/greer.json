@@ -14,9 +14,9 @@
     "lon": -82.2315,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/336435270108488",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/waldrophvac",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1882887925372461",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,11 +108,11 @@
       "lat": 35.0302,
       "lon": -82.29557,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -127,7 +127,7 @@
       "website": "https://callchisholm.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.82,
+      "score": 61.82,
       "openingHours": "Mo-Su 07:00-22:00",
       "lat": 34.9199,
       "lon": -82.22441,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-5554c55a-43ba-4041-aaa7-005b8963a1a4",
-      "name": "Five Star Plumbing, Heating, Cooling & Electrical",
-      "niche": "plumbing",
-      "citySlug": "greer",
-      "stateCode": "SC",
-      "address": "3385 Brushy Creek Rd, Greer, SC, 29650",
-      "phone": "(864) 306-4898",
-      "email": null,
-      "website": "https://www.fivestartoday.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.39,
-      "openingHours": null,
-      "lat": 34.92661,
-      "lon": -82.24892,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-74bd82d8-d6df-4935-91db-52b99a521a5a",
-      "name": "Brothers Plumbing Air and Electric",
-      "niche": "plumbing",
-      "citySlug": "greer",
-      "stateCode": "SC",
-      "address": "1035 S Batesville Rd, Greer, SC, 29650",
-      "phone": "(864) 277-2111",
-      "email": null,
-      "website": "https://hirebrothers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.26,
-      "openingHours": null,
-      "lat": 34.8697,
-      "lon": -82.24859,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-f416ea74-523b-43af-8334-c23e61458fda",
       "name": "Brothers Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -223,19 +175,19 @@
       "website": "https://www.hirebrothers.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.85,
+      "score": 57.25,
       "openingHours": null,
       "lat": 34.86743,
       "lon": -82.23352,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-83f8567e-cec0-46ee-9aab-16bd3b518b04",
       "name": "Tuck & Howell Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -255,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/575098725978380",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-fa21dadc-a4a2-415b-968b-ed9f8b2d56b9",
       "name": "Chisholm Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-ece33400-8310-4f7f-9068-ea1612caf78a",
       "name": "Mr. Rooter Plumbing",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123032502305",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-af08ff16-29f3-4f7d-b2c6-c55efa4d456d",
       "name": "Plumbing Experts",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-dcff0acd-bb18-4fa2-958a-2ce0d432b5ec",
       "name": "Pipedex Plumbing and Drains",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1446541812107526",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-a060d34c-e9ad-4429-be0c-e92f7d313d16",
       "name": "Babb's Plumbing",
       "niche": "plumbing",
@@ -375,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/485351734819970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-9058ef18-23b6-4f21-af9b-7a46b32f13fa",
       "name": "Jason's Plumbing and Repair",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-a9ab53a0-2c53-4b60-bcaa-128cdab96fae",
       "name": "Staggs Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-847bab08-996c-4b39-aa8d-6e148f0c6844",
       "name": "JrrPlumbing",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123088800868294",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-7ba0c501-8b47-4e7e-8b0e-66b62d04e9db",
       "name": "Pumping Service",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-7886cfdf-a263-444f-8251-47c1f0bd05f5",
       "name": "Dh Contracting Llc",
       "niche": "plumbing",
@@ -496,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-4c6a69ce-42cd-4804-aff8-83f70e4bbced",
-      "name": "Sloan Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "greer",
-      "stateCode": "SC",
-      "address": "2267 Racing Rd, Greer, SC, 29651-6168",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.11,
-      "openingHours": null,
-      "lat": 34.96154,
-      "lon": -82.21008,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-87c34ed3-85e6-4a8f-a638-a7fdb81e94ed",
       "name": "KT Plumbing, INC",
       "niche": "plumbing",
@@ -543,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159788487412396",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

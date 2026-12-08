@@ -14,33 +14,33 @@
     "lon": -84.4535,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-cf184e51-d551-4a4a-aaed-44724a9cf8c2",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-ee86a509-4b91-4a84-b646-9deb7adf18a9",
+      "name": "Roto-Rooter Norwood, OH",
       "niche": "plumbing",
       "citySlug": "norwood",
       "stateCode": "OH",
-      "address": "3000 Harris Avenue, Norwood, OH, 45212",
+      "address": "3000 Harris Ave, Norwood, OH, 45212",
       "phone": "(513) 830-5039",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/norwoodoh/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/norwoodoh/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.83,
+      "score": 68.93,
       "openingHours": null,
-      "lat": 39.16139,
-      "lon": -84.43739,
+      "lat": 39.16448,
+      "lon": -84.45428,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/792344203965093",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1771338999842931",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-ee86a509-4b91-4a84-b646-9deb7adf18a9",
-      "name": "Roto-Rooter Norwood, OH",
-      "niche": "plumbing",
-      "citySlug": "norwood",
-      "stateCode": "OH",
-      "address": "3000 Harris Ave, Norwood, OH, 45212",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/norwoodoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.96,
-      "openingHours": null,
-      "lat": 39.16448,
-      "lon": -84.45428,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterNorwoodOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -88.2253,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1425942490884027",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101554925628236",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-0e82157b-ed7f-486f-be11-36f8cea53f4c",
-      "name": "Northern Illinois Backflow Inc",
-      "niche": "plumbing",
-      "citySlug": "west-chicago",
-      "stateCode": "IL",
-      "address": "1601 Atlantic Dr Ste 101, West Chicago, IL, 60185-5177",
-      "phone": "(630) 231-1595",
-      "email": null,
-      "website": "http://www.nibackflow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 41.91286,
-      "lon": -88.21743,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-8f279040-bab7-49c2-ad61-4c258770e096",
       "name": "Clasp Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-fc44e96c-3412-4619-8aa6-776e2eba18d0",
       "name": "maple plumbing",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/268565193849709",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-f2d89795-246e-45ee-b45f-1d6c8ed9fac7",
       "name": "Priority Response Plumbing & Rooter",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 41.91953,
       "lon": -88.2021,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-d0ee1366-4006-42f4-a3bb-6ad861963adc",
       "name": "Neighborhood Rooter Express",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

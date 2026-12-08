@@ -14,9 +14,9 @@
     "lon": -83.9931,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 36,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106779682207151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-826c1a5c-3fe3-4957-97b8-50b19940e77f",
+      "name": "Roto-Rooter Lawrenceville, GA",
+      "niche": "plumbing",
+      "citySlug": "lawrenceville",
+      "stateCode": "GA",
+      "address": "1980 Riverside Pkwy, Ste 202, Lawrenceville, GA, 30043",
+      "phone": "(770) 831-5505",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/lawrencevillega/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.54,
+      "openingHours": null,
+      "lat": 33.95075,
+      "lon": -83.98756,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-60123c8e-a75d-4eeb-99f3-1b42e52beec2",
       "name": "Plumbing Distributors",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/175532279136590",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-955b5a32-497b-4cad-a976-2f7f2350b354",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "1980 Riverside Parkway, Lawrenceville, GA, 30043",
-      "phone": "(770) 831-5505",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/lawrencevillega/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.16,
-      "openingHours": null,
-      "lat": 33.97052,
-      "lon": -84.03457,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/164796250252630",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161824553845409",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106093885558933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-6705ba82-7d97-4eb4-9362-d0c42d7e9543",
-      "name": "Rapid Response Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "100 Paper Mill Rd Suite 4-D, Lawrenceville, GA, 30046",
-      "phone": "(770) 589-0977",
-      "email": null,
-      "website": "https://rapidresponse.pro/?utm_source=RocketlistingLawrenceville&utm_medium=referral",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 33.9576,
-      "lon": -83.97342,
-      "categories": [
-        "security_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-b956e45f-872a-401d-bc2b-23512a93f431",
       "name": "Greenlee Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-dd276bef-02a9-43ab-a839-90668e37e9b0",
       "name": "Jamaica Works, Llc",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-8b0dd1ac-190f-4078-99a8-5721c77b105a",
       "name": "Bynum & Sons Plumbing, Inc.",
       "niche": "plumbing",
@@ -348,14 +324,14 @@
       "lat": 33.93622,
       "lon": -83.96844,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-b9ae1593-f58a-416f-9e33-e23486b9565e",
       "name": "Greater Dekalb Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-61e3c761-843a-4c34-94af-2c2edd1a0413",
       "name": "Thomas Martin Plumbing Inc",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/289170751173628",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-b77faf7e-f5ca-4432-8808-4cb472d85072",
       "name": "Simply Septic Service",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-d1cc2441-6811-4514-a1bf-a28f2810d71a",
       "name": "Edvin Plumbing LLC",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-ac70ddf0-5af3-4168-a808-694e7cdbba63",
       "name": "Smart Plumbing LLC",
       "niche": "plumbing",
@@ -472,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-64715776-c028-452b-80c3-d45bb790d530",
-      "name": "Super Pro Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "1880 Wildcat Trace Cir, Lawrenceville, GA, 30043",
-      "phone": "(678) 787-8338",
-      "email": null,
-      "website": "https://superproplumbingga.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.91,
-      "openingHours": null,
-      "lat": 34.01177,
-      "lon": -84.01306,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-2d25bb03-f8d5-484f-83cf-d80ead42feb2",
       "name": "Prestige Plumbing llc",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-d6a6ad50-6ec7-4e36-a727-199b7236ce3e",
       "name": "Xpress Drain & Plumbing",
       "niche": "plumbing",
@@ -544,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-11047037-5be5-41af-876f-1f5be70b43fc",
-      "name": "Restoration Rooter",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "1133 Gather Dr, Lawrenceville, GA, 30043",
-      "phone": "(770) 558-3059",
-      "email": null,
-      "website": "http://restorationrooterga.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.77,
-      "openingHours": null,
-      "lat": 34.01419,
-      "lon": -83.94345,
-      "categories": [
-        "fire_and_water_damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-6d12f90a-6fc0-4e4c-8b57-79f8278e9953",
       "name": "Allgood Plumbing, Electric, Heating, Cooling",
       "niche": "plumbing",
@@ -592,10 +520,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
+      "id": "osm-node-13357437983",
+      "name": "Drain Genie Plumbing & Drains",
+      "niche": "plumbing",
+      "citySlug": "lawrenceville",
+      "stateCode": "GA",
+      "address": "2490 Waterford Park Drive, Lawrenceville, GA 30044",
+      "phone": "(404) 484-3003",
+      "email": null,
+      "website": "https://draingenie.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.66,
+      "openingHours": "Mo-Fr 08:00-18:00; Sa 09:00-15:00",
+      "lat": 33.94796,
+      "lon": -84.0734,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13357437983",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 23,
       "id": "ov-21cc0401-a093-4659-8eae-4cb481acea10",
       "name": "DaCosta Plumbing & Drain",
       "niche": "plumbing",
@@ -612,86 +564,14 @@
       "lat": 33.95614,
       "lon": -83.99094,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-5d7bd14c-465a-4c48-a202-7a3897b18b26",
-      "name": "Casteel Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "305 Petty Rd, Lawrenceville, GA, 30043",
-      "phone": "(678) 999-7332",
-      "email": null,
-      "website": "https://www.casteelair.com/?utm_source=binglisting&utm_medium=local&utm_campaign=bing-cse",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.03,
-      "openingHours": null,
-      "lat": 33.98731,
-      "lon": -83.9648,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-a0d067ef-9720-4deb-9ccf-28e77975ceef",
-      "name": "M & J Plumbing Contractors Inc",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "1625 Lakes Pkwy Ste S, Lawrenceville, GA, 30043",
-      "phone": "(770) 840-9963",
-      "email": null,
-      "website": "http://mjplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.94,
-      "openingHours": null,
-      "lat": 33.96491,
-      "lon": -84.05151,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "osm-node-13357437983",
-      "name": "Drain Genie Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "2490 Waterford Park Drive, Lawrenceville, GA 30044",
-      "phone": "(404) 484-3003",
-      "email": null,
-      "website": "https://draingenie.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.76,
-      "openingHours": "Mo-Fr 08:00-18:00; Sa 09:00-15:00",
-      "lat": 33.94796,
-      "lon": -84.0734,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13357437983",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-e35de17c-14e8-4434-ac90-61973ef16535",
       "name": "Atlanta Plumber Service",
       "niche": "plumbing",
@@ -712,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-c9d9fc62-8443-45e1-9a8c-56de5ddf5c82",
       "name": "Findlay Plumbing",
       "niche": "plumbing",
@@ -735,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1604502633125282",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-49691db3-d454-4691-99e1-163eb7991e24",
       "name": "Septicrooter",
       "niche": "plumbing",
@@ -760,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-79b1d234-e821-4db1-9af8-57cc0f13ea46",
       "name": "Commercial Plumbing Inc",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-e12453d8-fa13-4a15-90c9-9b5ab4d84aed",
       "name": "Smith Cooper International",
       "niche": "plumbing",
@@ -807,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/153643848011289",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-e865a52f-5623-4663-8f8c-d7a822e031b3",
       "name": "Georgia Rooter Services",
       "niche": "plumbing",
@@ -832,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-3ba17d4d-47b3-48ff-a25c-e4b6fca03998",
       "name": "Mr Leak Detection",
       "niche": "plumbing",
@@ -856,31 +736,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-826c1a5c-3fe3-4957-97b8-50b19940e77f",
-      "name": "Roto-Rooter Lawrenceville, GA",
-      "niche": "plumbing",
-      "citySlug": "lawrenceville",
-      "stateCode": "GA",
-      "address": "1980 Riverside Pkwy, Ste 202, Lawrenceville, GA, 30043",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/lawrencevillega/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.95,
-      "openingHours": null,
-      "lat": 33.95075,
-      "lon": -83.98756,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLawrencevilleGA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

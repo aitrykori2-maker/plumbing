@@ -14,12 +14,36 @@
     "lon": -78.7585,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-4cde840c-524a-4b95-85f6-3d71ab991284",
+      "name": "Schadt Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "cumberland",
+      "stateCode": "MD",
+      "address": "422 Furnace St, Cumberland, MD, 21502-1529",
+      "phone": "(301) 777-1103",
+      "email": "maryeshadt@hotmail.com",
+      "website": "https://www.schadtplumbingandheatingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.47,
+      "openingHours": null,
+      "lat": 39.66105,
+      "lon": -78.76754,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-de8e7264-1fe7-4b2b-8022-9a2d76c75cef",
       "name": "Triple R Sewer & Drain Cleaning LLC",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103701335672524",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-2e4b5496-e141-4a2a-8954-9f294506afa0",
-      "name": "Schadt Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "cumberland",
-      "stateCode": "MD",
-      "address": "214 N Lee St, Cumberland, MD, 21502-2015",
-      "phone": "(301) 777-1103",
-      "email": "schadt.plumbingandheating@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.5,
-      "openingHours": null,
-      "lat": 39.65421,
-      "lon": -78.76988,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100790128938295",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-686cee19-1927-4ac0-b462-00ca0e28eaad",
-      "name": "Twigg Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "cumberland",
-      "stateCode": "MD",
-      "address": "105 Knox St, Cumberland, MD, 21502-2209",
-      "phone": "(301) 724-7452",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.51,
-      "openingHours": null,
-      "lat": 39.65652,
-      "lon": -78.76572,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-f1021f97-bc74-468b-a295-c98a7f1c6c06",
       "name": "Cutter's Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -232,55 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-4cde840c-524a-4b95-85f6-3d71ab991284",
-      "name": "Schadt Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "cumberland",
-      "stateCode": "MD",
-      "address": "422 Furnace St, Cumberland, MD, 21502-1529",
-      "phone": "(301) 777-1103",
-      "email": "maryeshadt@hotmail.com",
-      "website": "https://www.schadtplumbingandheatingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.57,
-      "openingHours": null,
-      "lat": 39.66105,
-      "lon": -78.76754,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/231839527379179",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-efcc9bb9-fde5-4687-9a57-fdc14addc40d",
-      "name": "Local 489 Plumbers and Steamfitters",
-      "niche": "plumbing",
-      "citySlug": "cumberland",
-      "stateCode": "MD",
-      "address": "2 Park St, Cumberland, MD, 21502-3114",
-      "phone": "(301) 722-8515",
-      "email": null,
-      "website": "http://www.ua.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.38,
-      "openingHours": null,
-      "lat": 39.65226,
-      "lon": -78.75769,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2581064161965105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

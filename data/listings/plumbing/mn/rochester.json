@@ -14,36 +14,12 @@
     "lon": -92.4778,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-22994475-c327-49e9-b6db-430353624d27",
-      "name": "Local 6 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "3111 19th St NW, Rochester, MN, 55901",
-      "phone": "(507) 288-4172",
-      "email": "office@ualocal6.org",
-      "website": "http://www.ualocal6.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.19,
-      "openingHours": null,
-      "lat": 44.04391,
-      "lon": -92.50951,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/879883695485289",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-b49718f9-2990-4f99-9345-241cce712e52",
       "name": "Service Pros Plumbing & Heating",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/129209499486",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-61c8f79b-746e-4ed9-9929-eab35c5995f4",
       "name": "Pinwheel Plumbing of Rochester",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-4eb8be2e-a9cb-4bac-8b0e-7848cf2d3fcc",
-      "name": "Solo Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "5898 12th Ave NW, Rochester, MN, 55901",
-      "phone": "(507) 288-7656",
-      "email": "jalker1783@aol.com",
-      "website": "http://www.dli.mn.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.83,
-      "openingHours": null,
-      "lat": 44.08427,
-      "lon": -92.47931,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-d2739fd9-f3e1-41b6-a0a9-0c4be6008eae",
       "name": "Rochester Drain Rite",
       "niche": "plumbing",
@@ -127,7 +79,7 @@
       "website": "http://www.rochesterdrainritemn.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.43,
+      "score": 60.43,
       "openingHours": "24/7",
       "lat": 44.02967,
       "lon": -92.47681,
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-acbfb142-a9e9-49d6-8dc5-6715352c0672",
       "name": "Tonna Mechanical: Heating, A/c, Water Treatment, Plumbing & Duct Cleaning",
       "niche": "plumbing",
@@ -160,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-baa87d10-1d9f-4756-b83f-02aecce75223",
-      "name": "K & S Heating, Air Conditioning, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "4205 US-14 W, Rochester, MN, 55901",
-      "phone": "(507) 282-4328",
-      "email": null,
-      "website": "https://www.ksheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.27,
-      "openingHours": null,
-      "lat": 44.03896,
-      "lon": -92.52695,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-d0b0da74-c778-4d4f-b9e3-20ae9480749f",
       "name": "1st Class Plumbing & Heating",
       "niche": "plumbing",
@@ -208,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-b9ac8b95-40a0-4bf0-9273-29be338468be",
       "name": "Jetter Clean Inc",
       "niche": "plumbing",
@@ -232,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-c24ff779-9ca8-4390-9591-cd1bb048ce99",
       "name": "Hero: Plumbing, Heating, Cooling, Drains, Ducts & Electrical",
       "niche": "plumbing",
@@ -256,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-546ed67b-a470-46d9-9621-e36df209141c",
       "name": "Action Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -280,58 +208,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-491ad632-59a4-4ee0-a657-928540d241b5",
-      "name": "Rochester Plumbing & Heating",
+      "rank": 9,
+      "id": "ov-20a9591e-1790-4ba6-824a-6d8ae2a49c22",
+      "name": "Roto-Rooter Rochester, MN",
       "niche": "plumbing",
       "citySlug": "rochester",
       "stateCode": "MN",
-      "address": "2840 Wilder Rd NW, Rochester, MN, 55901",
-      "phone": "(507) 289-1613",
-      "email": null,
-      "website": "http://www.rochph.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 44.03525,
-      "lon": -92.50397,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-604978a0-e694-4469-a083-519c307a04d9",
-      "name": "Roto-Rooter Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "2840 Wilder Rd NW, Rochester, MN, 55901",
+      "address": "2840 Wilder Road NW, Rochester, MN, 55901",
       "phone": "(507) 288-4275",
       "email": null,
       "website": "https://www.rotorooter.com/rochestermn/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.29,
+      "score": 56.44,
       "openingHours": null,
-      "lat": 44.03498,
-      "lon": -92.50436,
+      "lat": 44.01933,
+      "lon": -92.45884,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 10,
       "id": "ov-84fd6267-2d5d-475e-a809-c06eba21c818",
       "name": "Elsmore Plumbing Llc",
       "niche": "plumbing",
@@ -352,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-dbade073-cbe3-4c58-97b2-66b62053b280",
       "name": "US Plumbers Home Service Rochester",
       "niche": "plumbing",
@@ -376,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-f2270f7a-0923-446f-9726-95eedb784f64",
-      "name": "Action Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "4006 Highway 14 E, Rochester, MN, 55904",
-      "phone": "(507) 282-8333",
-      "email": null,
-      "website": "http://www.callactionplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.96,
-      "openingHours": null,
-      "lat": 44.01204,
-      "lon": -92.3983,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 12,
       "id": "ov-fa1b1e25-982e-443b-8506-8d94053b7a2d",
       "name": "Hybrid Mechanical",
       "niche": "plumbing",
@@ -424,10 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 13,
+      "id": "osm-node-9457023219",
+      "name": "ABC Water Conditioning Services",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "MN",
+      "address": "5510 Broadway Avenue North, Rochester, MN 55906",
+      "phone": "(507) 282-0315",
+      "email": null,
+      "website": "https://abcwatermn.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.64,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 44.07982,
+      "lon": -92.449,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9457023219",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
       "id": "ov-ba66af4c-11ff-43f9-a56b-f42e3957b189",
       "name": "Mr. Rooter Plumbing of Rochester-MN",
       "niche": "plumbing",
@@ -448,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "osm-node-9457023219",
-      "name": "ABC Water Conditioning Services",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "5510 Broadway Avenue North, Rochester, MN 55906",
-      "phone": "(507) 282-0315",
-      "email": null,
-      "website": "https://abcwatermn.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.74,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 44.07982,
-      "lon": -92.449,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9457023219",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 15,
       "id": "ov-dac0c55f-89e7-4e95-984d-7b2a84f5f1fd",
       "name": "Gary Einck Plumbing & Heating",
       "niche": "plumbing",
@@ -496,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 16,
       "id": "ov-7facad39-6574-468b-bc80-fcf65256da4e",
       "name": "Gander Plumbing & Heating",
       "niche": "plumbing",
@@ -520,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 17,
       "id": "ov-72909b8e-e231-471c-a1a4-28af5f01c9c6",
       "name": "Dimension Plumbing & Heating",
       "niche": "plumbing",
@@ -544,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 18,
       "id": "ov-3e011cac-debc-41cf-b18f-73b14f2a738f",
       "name": "Owners Plumbing",
       "niche": "plumbing",
@@ -568,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 19,
       "id": "ov-9a61f685-cdfc-4f77-bcd3-ea2ed008e0eb",
       "name": "Roger Einck Plumbing & Heating LLC.",
       "niche": "plumbing",
@@ -591,32 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138216196319449",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-20a9591e-1790-4ba6-824a-6d8ae2a49c22",
-      "name": "Roto-Rooter Rochester, MN",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "MN",
-      "address": "2840 Wilder Road NW, Rochester, MN, 55901",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/rochestermn/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 44.01933,
-      "lon": -92.45884,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

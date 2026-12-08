@@ -14,84 +14,12 @@
     "lon": -83.0305,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-2fc1abf6-7afb-40ed-a88c-fa3f2e1db31d",
-      "name": "Pine Ridge of Plumbrook",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "8350 Plumbrook Rd, Sterling Heights, MI, 48313",
-      "phone": "(586) 274-2500",
-      "email": "shelby-utica@patch.com",
-      "website": "http://www.pineridgeplumbrook.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.67,
-      "openingHours": null,
-      "lat": 42.58253,
-      "lon": -83.02636,
-      "categories": [
-        "retirement_home"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141034082610021",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-4a1dea15-43e8-4c08-9956-c37c3183f4cb",
-      "name": "Plumbrook Elementary School",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "39660 Spalding Dr, Sterling Heights, MI, 48313",
-      "phone": "(586) 797-6000",
-      "email": "plumbrookpep@outlook.com",
-      "website": "http://plumbrook.uticak12.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.51,
-      "openingHours": null,
-      "lat": 42.58403,
-      "lon": -83.02047,
-      "categories": [
-        "elementary_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/557923950957230",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-9cbea3f0-b0a3-4d50-889f-4d8c61d2259b",
-      "name": "Plumbrook Salon",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "38365 Dodge Park Rd, Sterling Heights, MI, 48312",
-      "phone": "(586) 883-9215",
-      "email": "sami.yalda@ymail.com",
-      "website": "http://plumbrook-salon.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.43,
-      "openingHours": null,
-      "lat": 42.57654,
-      "lon": -83.01107,
-      "categories": [
-        "beauty_salon"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1991527094412185",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-35f1ee12-4f59-47b4-892c-696a8f063550",
       "name": "Ak Image Plumbing",
       "niche": "plumbing",
@@ -112,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-76386258-36c8-4a73-b153-66cffe9860ed",
-      "name": "Plumbrook Green Townhouses",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "38227 Schoenherr Rd, Sterling Heights, MI, 48312",
-      "phone": "(586) 264-3425",
-      "email": "mariah@silversidemgmt.com",
-      "website": "http://www.silversidemanagement.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.26,
-      "openingHours": null,
-      "lat": 42.57552,
-      "lon": -82.99005,
-      "categories": [
-        "lodging"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204535629594481",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 2,
       "id": "osm-way-1331428382",
       "name": "A-Fordable Plumbing & Mechanical",
       "niche": "plumbing",
@@ -151,19 +55,19 @@
       "website": "https://a-fordableplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.33,
+      "score": 62.23,
       "openingHours": null,
       "lat": 42.58324,
       "lon": -83.05078,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1331428382",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 3,
       "id": "osm-node-5547199703",
       "name": "Certified Plumbing",
       "niche": "plumbing",
@@ -175,43 +79,19 @@
       "website": "https://certifiedplumbingmi.com/sterling-heights",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.32,
+      "score": 62.22,
       "openingHours": null,
       "lat": 42.56831,
       "lon": -83.04386,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/5547199703",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-9c99f45a-cddf-4131-af56-4e8c7881a62f",
-      "name": "Plumbrook Prescription Center",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "39880 Van Dyke Ave Ste 101, Sterling Heights, MI, 48313",
-      "phone": "(586) 939-9580",
-      "email": null,
-      "website": "http://www.healthmart.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.83,
-      "openingHours": null,
-      "lat": 42.58629,
-      "lon": -83.02971,
-      "categories": [
-        "pharmacy"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204251016780282",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 4,
       "id": "ov-1b6d7c75-390c-4912-8bb5-9dd758f8a753",
       "name": "Gibbs Plumbing & Drain",
       "niche": "plumbing",
@@ -231,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112208383870615",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 5,
       "id": "ov-4d39a429-2bf7-4788-a8e0-3de664653987",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -256,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 6,
       "id": "ov-8c1ca720-4098-41a8-bfbf-a2220d1a403c",
       "name": "Empire Plumbing",
       "niche": "plumbing",
@@ -280,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 7,
       "id": "ov-059c92c5-395e-427a-b246-2edaeb8941b3",
       "name": "PM Plumbing & Mechanical",
       "niche": "plumbing",
@@ -304,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "osm-node-13546808676",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "42301 Mound Road, Sterling Heights, MI 48314",
-      "phone": "(248) 344-4186",
-      "email": null,
-      "website": "https://www.rotorooter.com/sterlingheightsmi/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.19,
-      "openingHours": null,
-      "lat": 42.6038,
-      "lon": -83.05167,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13546808676",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-a8134875-79dd-4fd0-9edb-ea5fc41d14f9",
-      "name": "Plumbrook Village Clubhouse",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "37200 Clubhouse Dr, Sterling Heights, MI, 48312",
-      "phone": "(586) 939-5530",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.3,
-      "openingHours": null,
-      "lat": 42.56788,
-      "lon": -82.99849,
-      "categories": [
-        "community_center"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1531187747191511",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 8,
       "id": "ov-8d2a40cd-5ece-42dd-8715-d9a52ae6d56c",
       "name": "Capital Plumbing",
       "niche": "plumbing",
@@ -375,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1189430331086739",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-340e490d-29f2-44e1-b426-2b1d380bfc23",
-      "name": "Roto-Rooter Sterling Heights, MI",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "42301 Mound Rd, Ste D, Sterling Heights, MI, 48314",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/sterlingheightsmi/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.99,
-      "openingHours": null,
-      "lat": 42.58031,
-      "lon": -83.0302,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSterlingHeightsMI/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 9,
       "id": "ov-d96cec6a-c1a7-489d-9d4b-f819f634816d",
       "name": "A K Image Plumbing",
       "niche": "plumbing",
@@ -424,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 10,
       "id": "ov-39f4559e-85e8-498a-8723-37d1e5f5a95c",
       "name": "Power Rooter",
       "niche": "plumbing",
@@ -448,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 11,
       "id": "ov-8f5e9afc-7c12-4cd8-8da5-31afd69d9892",
       "name": "DNA Honest Plumbing LLC",
       "niche": "plumbing",
@@ -471,32 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108435965041119",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-e9fb0422-d3a4-419e-a0b9-b2663c80227d",
-      "name": "Sterling Heights Plumbrook",
-      "niche": "plumbing",
-      "citySlug": "sterling-heights",
-      "stateCode": "MI",
-      "address": "38121 Utica Rd, Sterling Heights, MI, 48312",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 32.62,
-      "openingHours": null,
-      "lat": 42.57504,
-      "lon": -82.98512,
-      "categories": [
-        "travel_agent"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -111.9381,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-0cce7b2b-18c3-4a8f-8082-029f7fab6d43",
-      "name": "Blue Line Plumbing Mechanica",
-      "niche": "plumbing",
-      "citySlug": "bluffdale",
-      "stateCode": "UT",
-      "address": "1698 W Gun Stock Dr, Bluffdale, UT, 84065",
-      "phone": "(801) 856-1468",
-      "email": null,
-      "website": "http://www.bluelineplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 40.4656,
-      "lon": -111.93762,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-fc0df6ba-f8ec-4082-af34-5e25c1921f7a",
       "name": "B and M Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-1199a88b-8c0b-4901-b5f0-9504cbb8d19b",
       "name": "Anytime Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-853555a9-3b84-40f0-855d-d5557fd39074",
       "name": "Happy Pipes Plumbing, LLC",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/228052093958621",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-b7aae904-4805-443a-89a3-d606e9b81a12",
       "name": "​SWS Mechanical",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1452492765053738",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-55e8d23c-29c2-4882-bf24-0f166b0b10fa",
       "name": "NB Plumbing Inc",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "building_or_construction_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/415260988626051",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

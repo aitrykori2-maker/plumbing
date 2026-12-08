@@ -14,9 +14,9 @@
     "lon": -78.4955,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1112170792165870",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1406455889655322",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-86e19520-3af9-49e3-a0c1-72c85587a173",
-      "name": "A A Plumber",
-      "niche": "plumbing",
-      "citySlug": "knightdale",
-      "stateCode": "NC",
-      "address": "209 Neuse River Pkwy, Knightdale, NC, 27545",
-      "phone": "(919) 762-6885",
-      "email": null,
-      "website": "https://www.aaplumberinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.89,
-      "openingHours": null,
-      "lat": 35.7328,
-      "lon": -78.52404,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-b0ec7481-9a7a-49ee-8d69-d04ee11563f2",
       "name": "ER Plumbing LLC",
       "niche": "plumbing",
@@ -111,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/594059673786215",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-8c9e8980-382d-43b5-aeaa-1fba2fc915ed",
-      "name": "Weather Master & Mr. Plumber",
-      "niche": "plumbing",
-      "citySlug": "knightdale",
-      "stateCode": "NC",
-      "address": "305 Village Dr, Knightdale, NC, 27545-9673",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.31,
-      "openingHours": null,
-      "lat": 35.80068,
-      "lon": -78.47703,
-      "categories": [
-        "engineering_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-1bca6eee-0450-43c8-84f1-8c8b97d58cbd",
       "name": "Walston Plumbing",
       "niche": "plumbing",
@@ -159,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100855108499582",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -98.2471,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154278274607919",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-11f9b4b6-614d-4242-8f80-e8252852d9d4",
-      "name": "San Juan Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mcallen",
-      "stateCode": "TX",
-      "address": "601 S Bentsen Rd, McAllen, TX, 78501",
-      "phone": "(956) 631-3180",
-      "email": "olga3180@aol.com",
-      "website": "https://www.sanjuanplumbingrgv.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.1,
-      "openingHours": null,
-      "lat": 26.19799,
-      "lon": -98.27014,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-fca58bc1-cfb2-44e0-9c84-c995de18743b",
       "name": "All Valley Plumbing & AC Co",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-2c453b2b-4dac-42ae-8ddc-8674a4557f51",
       "name": "Victoria Plumbing Project Llc",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-ef7bc389-aef2-4c55-8c2b-62eec9c96d4f",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mcallen",
-      "stateCode": "TX",
-      "address": "1101 N 23rd St, McAllen, TX, 78501",
-      "phone": "(956) 994-9131",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.47,
-      "openingHours": null,
-      "lat": 26.21643,
-      "lon": -98.24368,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-0b3f0841-5ca6-434c-b3bb-f64e10cf000b",
       "name": "Castro's Plumbing",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-c2eda360-40f2-42d8-bfd0-56e59f92dfa8",
       "name": "J Villarreal Plumbing",
       "niche": "plumbing",
@@ -184,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "id": "ov-070d8f25-d76f-41fa-9836-a5e1b4c82597",
+      "name": "San Juan Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mcallen",
+      "stateCode": "TX",
+      "address": "601 S Bentsen Rd, McAllen, TX, 78501",
+      "phone": "(956) 631-3180",
+      "email": null,
+      "website": "https://www.sanjuanplumbingrgv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.14,
+      "openingHours": null,
+      "lat": 26.20283,
+      "lon": -98.27001,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-53762420-8b46-41b3-93cb-5fb830bb471c",
       "name": "FJ Vargas plumbing",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1414140365520763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-e6765c31-179d-45ce-a28b-70e3a200126b",
       "name": "Reliable Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-3ba7860f-d98b-4ead-ab56-fc94ad417486",
       "name": "Mr. Rooter Plumbing Of Mcallen",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-660fb2d4-47a5-4055-8886-e7069ad0ab83",
       "name": "Toby's Plumbing Inc",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-0c91ef3d-2c1b-4fac-9f66-8eb37d052e6d",
       "name": "End Plumbing",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/404985896269833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-4014c80d-e937-469a-91f7-7b6900159c48",
       "name": "B Garza Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-2f58cde6-addb-46b1-a0fc-4e9a8a18fd91",
       "name": "Chris Plumbing",
       "niche": "plumbing",
@@ -348,14 +324,14 @@
       "lat": 26.18704,
       "lon": -98.21629,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/286671234525002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-151f3fc4-e0e7-4c53-818d-33615629c974",
       "name": "Toney's Plumbing",
       "niche": "plumbing",
@@ -375,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162105530480617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

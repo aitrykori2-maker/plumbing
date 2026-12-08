@@ -14,84 +14,36 @@
     "lon": -122.2358,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-5950bc93-d86f-449a-b0fe-a97cfeacf4bf",
-      "name": "Aguilar Handyman & Plumbing Services",
+      "id": "ov-199568be-1037-4fc3-b14e-6aa46896068b",
+      "name": "Anthony The Plumber",
       "niche": "plumbing",
       "citySlug": "vallejo",
       "stateCode": "CA",
-      "address": "635 Maine Street, Vallejo, CA, 94590",
-      "phone": "(707) 373-7783",
-      "email": "m18741722@gmail.com",
-      "website": "https://www.aguilarhandyman.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.29,
-      "openingHours": null,
-      "lat": 38.09888,
-      "lon": -122.25056,
-      "categories": [
-        "handyman"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-2d6883a0-42c6-4ffe-ba71-a33dab082357",
-      "name": "Top Rated Plumbing & Remodeling",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "150 Heron Ct, Vallejo, CA, 94589",
+      "address": "150 Heron Ct, Vallejo, CA, 94589-3313",
       "phone": "(707) 413-7246",
-      "email": "helpuplumb@gmail.com",
+      "email": "helpuplumbinc@gmail.com",
       "website": "http://www.helpuplumb.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.04,
       "openingHours": null,
-      "lat": 38.15504,
-      "lon": -122.27166,
+      "lat": 38.15499,
+      "lon": -122.27145,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/927807357555871",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-aa37aae0-f98f-49bb-bf9d-50d63f55a04c",
-      "name": "Sergio's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "115 Bidwell Way, Vallejo, CA, 94589",
-      "phone": "(707) 642-4769",
-      "email": "sergiosplumbing@yahoo.com",
-      "website": "http://www.sergiosplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.72,
-      "openingHours": null,
-      "lat": 38.14264,
-      "lon": -122.25841,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "id": "ov-4dc40d8a-43c4-4ce8-beed-ffb9ba8bbe8e",
       "name": "Royal Vallejo Plumbers",
       "niche": "plumbing",
@@ -111,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106836042303128",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-20e8d67d-16e1-40d3-b57a-ef0ec699787c",
       "name": "All Plumbing",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-fc2afd42-67f9-4624-bbe5-8ff59b017a01",
       "name": "Mr. Rooter Plumbing of Solano County",
       "niche": "plumbing",
@@ -160,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "id": "osm-node-7217973733",
+      "name": "Beastbay Plumbing",
+      "niche": "plumbing",
+      "citySlug": "vallejo",
+      "stateCode": "CA",
+      "address": "215 Tennessee Street, Vallejo, CA 94589",
+      "phone": "(833) 232-7829",
+      "email": null,
+      "website": "https://www.beastbayplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.19,
+      "openingHours": "Mo-Su 08:00-17:00",
+      "lat": 38.10987,
+      "lon": -122.2592,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/7217973733",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-acaa8972-557c-43eb-a102-98bb7404cf61",
       "name": "All American Plumbing",
       "niche": "plumbing",
@@ -184,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-3d337fae-7733-4368-a7c3-833d92f5ec41",
-      "name": "Perfect Tankless Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "206 Arkansas St Unit C, Vallejo, CA, 94590",
-      "phone": "(510) 378-6214",
-      "email": null,
-      "website": "http://www.perfecttanklessplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.81,
-      "openingHours": null,
-      "lat": 38.11296,
-      "lon": -122.25601,
-      "categories": [
-        "flooring_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "osm-node-7217973733",
-      "name": "Beastbay Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "215 Tennessee Street, Vallejo, CA 94589",
-      "phone": "(833) 232-7829",
-      "email": null,
-      "website": "https://www.beastbayplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.29,
-      "openingHours": "Mo-Su 08:00-17:00",
-      "lat": 38.10987,
-      "lon": -122.2592,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/7217973733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-53ffca63-47bc-4526-ab44-734541c34f06",
       "name": "Up-2-date Plumbing Company",
       "niche": "plumbing",
@@ -256,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-199568be-1037-4fc3-b14e-6aa46896068b",
-      "name": "Anthony The Plumber",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "150 Heron Ct, Vallejo, CA, 94589-3313",
-      "phone": "(707) 413-7246",
-      "email": "helpuplumbinc@gmail.com",
-      "website": "http://www.helpuplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.2,
-      "openingHours": null,
-      "lat": 38.15499,
-      "lon": -122.27145,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1053748857820493",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "id": "ov-16560bf1-eef1-45c1-845d-a81ca0c20c68",
       "name": "A Apex Plumbing & Drain Company",
       "niche": "plumbing",
@@ -303,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1583188465288550",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 9,
       "id": "ov-106fb837-aad9-4493-b7dc-534417b8b190",
       "name": "Taylormade Services",
       "niche": "plumbing",
@@ -328,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-02f3f53a-4660-4e10-95af-d7c314661437",
-      "name": "Plumbers & Steamfitters Union Local 343",
-      "niche": "plumbing",
-      "citySlug": "vallejo",
-      "stateCode": "CA",
-      "address": "401 Nebraska St, Vallejo, CA, 94590-3830",
-      "phone": "(707) 644-4071",
-      "email": null,
-      "website": "http://www.local343.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.31,
-      "openingHours": null,
-      "lat": 38.11374,
-      "lon": -122.25251,
-      "categories": [
-        "non_governmental_association"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125604504168317",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 10,
       "id": "ov-7af804c4-d74c-430c-b354-e35010dda4f5",
       "name": "Rickys Plumbing",
       "niche": "plumbing",
@@ -375,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1318041138063426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 11,
       "id": "ov-2fec4574-96f5-4fe7-afe9-9b416a9bdd53",
       "name": "ABC Sewer & Drain",
       "niche": "plumbing",
@@ -399,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/574271079392302",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 12,
       "id": "ov-f0abbdec-c658-4fda-9bc2-2f901fd7c5a6",
       "name": "Christian Plumbing & Drain",
       "niche": "plumbing",
@@ -424,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 13,
       "id": "ov-fc76c026-1d6c-41d7-bf56-19bba64a9edf",
       "name": "Vallejo Plumbers",
       "niche": "plumbing",
@@ -447,8 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1280470245304270",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -97.1419,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 39,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 34,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115001036559915",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-a81f35c8-c2fe-438f-985f-f058c5113bbe",
+      "name": "Strittmatter Air Conditioning, Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "denton",
+      "stateCode": "TX",
+      "address": "1301 Bridges St, Denton, TX, 76208-6203",
+      "phone": "(940) 354-2473",
+      "email": "info@callritenow.com",
+      "website": "https://www.callritenow.com/?utm_source=FB&utm_medium=organic&utm_campaign=FB&utm_id=FB",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.09,
+      "openingHours": null,
+      "lat": 33.1972,
+      "lon": -97.08605,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-3f6189c2-8fa4-4f14-aa7e-8dcfa80ac48a",
       "name": "Strittmatter Plumbing, Heating and AC",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/strittmatterinc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-b108f061-99bf-4894-b909-a48e4aa45712",
-      "name": "Mr. Rooter Plumbing of Denton",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "215 W Hickory St, Denton, TX, 76201",
-      "phone": "(940) 294-2400",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.mrrooter.com/denton/?cid=LSTL_MRR000179",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.52,
-      "openingHours": null,
-      "lat": 33.21421,
-      "lon": -97.13454,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/332990740557976",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/376615122477031",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/231958320736389",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-ce0b5371-9085-441b-9956-88c7754afc71",
-      "name": "GP Plumbing",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "2207 Wellington Dr, Denton, TX, 76209",
-      "phone": "(940) 390-4384",
-      "email": "davidshultz44@yahoo.com",
-      "website": "http://gpplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.15,
-      "openingHours": null,
-      "lat": 33.2506,
-      "lon": -97.11396,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-b1a9486e-d418-40e7-bfb5-0ae46226ba46",
       "name": "Knee Deep Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-631df0ff-76e8-4e76-8274-6be8d4035438",
       "name": "BCI Plumbing, Heating and Air",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-5098dab5-770d-4d9f-92f4-9df105ce35e6",
       "name": "JLH Plumbing Solutions",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104021778186890",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f3d65c17-de3e-4c12-b0be-12f5cd0f8d28",
       "name": "Advanced Plumbing Services",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/331266344246691",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-3ccc3df9-404d-40cd-9df8-e3a3f6e23f9d",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-4a8ece09-ab7d-44fa-bc00-2bddaf6fd981",
       "name": "Water Heater Denton TX",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/waterheaterdent",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-0ed6f607-e660-4df3-b1c8-01096d9e7309",
       "name": "Brown and Sons Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-333d15e9-1919-4f6a-be16-f3964de2ed8f",
       "name": "Force Home Services Plumbing, Ac, & Heating",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-5d08bfb3-97cd-4f8e-a0f9-5e1b11a268f0",
       "name": "Denton Plumbing TX",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-151749b2-5b96-40f1-8ae2-895ee9e64808",
       "name": "Jensen Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-f06bd880-3fa4-44ee-9d3e-459039387ae5",
       "name": "Plumber Denton TX",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-ee675638-c4c2-4e98-8837-e08f9396f5b8",
       "name": "Haltex Plumbing",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-5762ff09-94af-4508-a929-3f128770f33f",
       "name": "Plumber Denton Texas",
       "niche": "plumbing",
@@ -496,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-b929c212-747f-433c-b389-12adf235f522",
-      "name": "Denton Emergency Plumbers",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "3909 San Lorenzo Dr, Denton, TX, 76210",
-      "phone": "(940) 209-8686",
-      "email": null,
-      "website": "https://www.emergencyplumberdenton.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.75,
-      "openingHours": null,
-      "lat": 33.15376,
-      "lon": -97.09281,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-a898404e-a57b-418f-b638-ea80d48b8bf8",
       "name": "James Brown",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-7a945d74-306d-4724-906e-8434ab6ff6a4",
       "name": "Vaughn's A/C Heating & Plumbing Service",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-c64b3ef7-3a4a-499e-a10f-f09dd753338e",
       "name": "Bluefrog Plumbing + Drain of Argyle",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106940929128832",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-1fb2b4a6-222f-46b6-bcaa-f1ce31b6c778",
       "name": "Imperial Plumbing",
       "niche": "plumbing",
@@ -615,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1426050647247290",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-2cd387fd-b5eb-4cd6-a03a-a7cbc751ffd2",
       "name": "DRIP Plumbing",
       "niche": "plumbing",
@@ -636,14 +588,14 @@
       "lat": 33.20372,
       "lon": -97.12988,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-e349c157-486c-44e0-be62-324e9cd167e5",
       "name": "Plumbing Solution Denton Texas",
       "niche": "plumbing",
@@ -664,10 +616,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbingdenton",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
+      "id": "osm-way-656306015",
+      "name": "A & M Plumbing",
+      "niche": "plumbing",
+      "citySlug": "denton",
+      "stateCode": "TX",
+      "address": "710 South Elm Street, Denton, TX 76201",
+      "phone": "(940) 382-1780",
+      "email": null,
+      "website": "https://betterplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.27,
+      "openingHours": null,
+      "lat": 33.20783,
+      "lon": -97.13433,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/656306015",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 27,
       "id": "ov-1646e8cb-056c-4735-b0c7-e7ba0eec824b",
       "name": "Denton TX Plumbing",
       "niche": "plumbing",
@@ -688,82 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/dentontxplumbin",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "osm-way-656306015",
-      "name": "A & M Plumbing",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "710 South Elm Street, Denton, TX 76201",
-      "phone": "(940) 382-1780",
-      "email": null,
-      "website": "https://betterplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.37,
-      "openingHours": null,
-      "lat": 33.20783,
-      "lon": -97.13433,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/656306015",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-862a082b-92a8-4ca8-a636-070a383149cb",
-      "name": "Rite Now AC, Heating & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "1301 Bridges St, Denton, TX, 76208",
-      "phone": "(940) 291-2580",
-      "email": "info@callritenow.com",
-      "website": "https://www.callritenow.com/?utm_source=FB&utm_medium=organic&utm_campaign=FB&utm_id=FB",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.93,
-      "openingHours": null,
-      "lat": 33.1972,
-      "lon": -97.08604,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/855079311017397",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
-      "id": "ov-a81f35c8-c2fe-438f-985f-f058c5113bbe",
-      "name": "Strittmatter Air Conditioning, Heating & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "1301 Bridges St, Denton, TX, 76208-6203",
-      "phone": "(940) 354-2473",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.09,
-      "openingHours": null,
-      "lat": 33.1972,
-      "lon": -97.08605,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-d83dda37-a750-44df-8004-b927351c3235",
       "name": "AM Plumbing",
       "niche": "plumbing",
@@ -784,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-376aae5f-fcad-4188-be5c-65373f4512ef",
       "name": "Techniques Plumbing and Remodeling",
       "niche": "plumbing",
@@ -807,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/642448722469663",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-f9d1142a-e1a9-435b-809d-a8eebea4b450",
       "name": "Kalan Backflow",
       "niche": "plumbing",
@@ -831,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101260399967465",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-cccaec93-212f-4cad-8c8c-148a44219845",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -856,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-b3b35f03-5b52-40d8-9672-29bd5bf4dce1",
       "name": "Sawyer Plumbing Service",
       "niche": "plumbing",
@@ -880,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-7b29c933-35d3-4f04-a91e-5e83256fd32c",
-      "name": "Djv Plumbing",
-      "niche": "plumbing",
-      "citySlug": "denton",
-      "stateCode": "TX",
-      "address": "525 Fort Worth Dr Ste 213, Denton, TX, 76201-7179",
-      "phone": "(940) 484-5900",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.3,
-      "openingHours": null,
-      "lat": 33.20038,
-      "lon": -97.13608,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-3ce08dfd-98b9-4bdb-b94c-60b279e22845",
       "name": "Renegade Plumbing",
       "niche": "plumbing",
@@ -927,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/234772466380347",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-b5173266-ad47-4e16-81c1-ae2c03d64ad9",
       "name": "On a Roll Plumbing",
       "niche": "plumbing",
@@ -951,8 +831,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/777190275479856",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

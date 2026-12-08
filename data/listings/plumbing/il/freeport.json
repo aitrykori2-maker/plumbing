@@ -14,36 +14,12 @@
     "lon": -89.6347,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c17b5e96-0fef-4bba-92e2-3bbfc3e67335",
-      "name": "Premier Plumbing",
-      "niche": "plumbing",
-      "citySlug": "freeport",
-      "stateCode": "IL",
-      "address": "1203 S Seeley Ave, Freeport, IL, 61032",
-      "phone": "(815) 238-1763",
-      "email": "jim@premierplumbingservice.com.au",
-      "website": "http://www.premierplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.58,
-      "openingHours": null,
-      "lat": 42.28859,
-      "lon": -89.63272,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-4738cd1e-3c3f-464a-b0fe-bef7f7e775c7",
       "name": "Rooter-Man",
       "niche": "plumbing",
@@ -63,8 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104062926294640",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-4dd6caba-e8a1-485f-b315-ce24fcdd3866",
+      "name": "Schofield Plumbing & Well Service",
+      "niche": "plumbing",
+      "citySlug": "freeport",
+      "stateCode": "IL",
+      "address": "30 E Jackson St, Freeport, IL, 61032-5134",
+      "phone": "(815) 232-5735",
+      "email": "wayne@schofieldplumbing.net",
+      "website": "https://schofieldplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.43,
+      "openingHours": null,
+      "lat": 42.29672,
+      "lon": -89.61749,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186630688366981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-4dd6caba-e8a1-485f-b315-ce24fcdd3866",
-      "name": "Schofield Plumbing & Well Service",
-      "niche": "plumbing",
-      "citySlug": "freeport",
-      "stateCode": "IL",
-      "address": "30 E Jackson St, Freeport, IL, 61032-5134",
-      "phone": "(815) 232-5735",
-      "email": null,
-      "website": "https://schofieldplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.43,
-      "openingHours": null,
-      "lat": 42.29672,
-      "lon": -89.61749,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-b2a0ddaa-474c-49a5-977e-01ebff73fdc1",
       "name": "Pearson Plumbing, Cooling and Pest Control",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-18ce38a2-adca-447b-bd5a-dfb156ab8052",
-      "name": "Schofield Plumbing",
-      "niche": "plumbing",
-      "citySlug": "freeport",
-      "stateCode": "IL",
-      "address": "1003 Longhorn Ct, Freeport, IL, 61032-8627",
-      "phone": "(815) 232-5735",
-      "email": "wayne@schofieldplumbing.net",
-      "website": "http://www.schofieldplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.05,
-      "openingHours": null,
-      "lat": 42.31043,
-      "lon": -89.66685,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/173200286129690",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-d852593e-16cd-426a-97f5-9c4461235441",
       "name": "Edelman Heating, Cooling, Plumbing, Electric & Solar - Freeport",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/630574286965439",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-aea6eb77-cce9-480c-9862-97376454776e",
       "name": "Bill George Plumbing & Heating",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-751ec12c-7ef6-4ed7-af37-ca26db14d21c",
       "name": "Bamberg Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-91937694-7182-4aa8-b47f-bd313337e254",
       "name": "Steve Gray Plumbing & Heating",
       "niche": "plumbing",
@@ -280,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

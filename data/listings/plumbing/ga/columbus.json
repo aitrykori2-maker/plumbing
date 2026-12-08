@@ -14,12 +14,36 @@
     "lon": -84.8771,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 30,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 24,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-eae2627d-cbc6-4866-ac9e-9fc74172edd2",
+      "name": "The Plumbing Rooter Company",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "GA",
+      "address": "3155 Williams Rd, Columbus, GA, 31909-5613",
+      "phone": "(706) 569-6737",
+      "email": "customercare.plumbingrooterco@gmail.com",
+      "website": "http://www.plumbingrooterco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.82,
+      "openingHours": null,
+      "lat": 32.56538,
+      "lon": -84.93758,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-d78bcedb-f072-47fd-8c4f-7feba2f78743",
       "name": "Cowan Supply of Columbus",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/493810527150558",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-22692f1e-ba1e-4c62-8747-19066a4c0cd4",
       "name": "Roto-rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-fa131d45-2243-4e54-be1f-e963799e0c66",
       "name": "Tidd Plumbing Co",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/477197772298344",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-9c9df34a-e01a-4607-950b-c6bb00120fe0",
-      "name": "Benjamin Franklin Plumbing® Of Southeast Columbus",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "3155 Williams Rd Ste C1, Columbus, GA, 31909-5613",
-      "phone": "(706) 507-5304",
-      "email": null,
-      "website": "https://www.benjaminfranklinplumbing.com/franchise",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.81,
-      "openingHours": null,
-      "lat": 32.56547,
-      "lon": -84.93867,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1423383427975535",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 32.52534,
       "lon": -84.90529,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,11 +180,11 @@
       "lat": 32.52769,
       "lon": -84.94976,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-48f3e3bb-8290-4711-88f1-bcc445215a0a",
-      "name": "Dixie Electric, Plumbing & Air",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "3155 Williams Rd Ste C1, Columbus, GA, 31909",
-      "phone": "(762) 354-0045",
-      "email": null,
-      "website": "https://calldixie.com/locations/columbus/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.76,
-      "openingHours": null,
-      "lat": 32.56538,
-      "lon": -84.93795,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-1e4d778b-9b52-4ad1-a521-0d4d8a6a077d",
-      "name": "Drain King Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "3175 Williams Rd, Columbus, GA, 31909-5628",
-      "phone": "(706) 617-4167",
-      "email": null,
-      "website": "https://www.drainguysusa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.76,
-      "openingHours": null,
-      "lat": 32.56444,
-      "lon": -84.93953,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-80dc3b5f-5e1a-44c7-9e0a-218fcb0621a9",
       "name": "Leak Pro",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-b9f72dd9-6435-42b6-aae3-ce577e073008",
       "name": "Summerland Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-917e107a-5747-49aa-a7bd-cf1bad5c4661",
       "name": "Smith-raymond Company",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-265d1134-86de-4c3c-97f8-b8ad5f696fe3",
       "name": "Alexander Plumbing Company, Llc",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-d0233388-0fed-44ea-8307-192205dcb795",
       "name": "US Plumbers Home Service Columbus",
       "niche": "plumbing",
@@ -376,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-4cfeee04-8f0a-452a-944c-9e3c4759cae8",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "4465 Warm Springs Rd, Columbus, GA, 31909",
-      "phone": "(706) 322-1559",
-      "email": null,
-      "website": "https://www.rotorooter.com/columbusga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.08,
-      "openingHours": null,
-      "lat": 32.5176,
-      "lon": -84.92059,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-5e42615a-7163-42dc-8778-9dcaca8f8e26",
       "name": "SmartTech Plumbing",
       "niche": "plumbing",
@@ -423,11 +351,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106805888169661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-f843f8cd-436d-4bb0-9e17-7fc0d5c6200d",
       "name": "Mr. Rooter Plumbing Of Columbus Georgia",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-4b263678-6266-4bbc-9bec-9fec43c072c1",
       "name": "Lovelace Plumbing Company, Inc",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-5c59c716-15fe-4911-a422-ac1f2854095d",
       "name": "Bruce Bunch Plumbing and Piping",
       "niche": "plumbing",
@@ -496,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-9d3573f7-a99d-4403-b8ed-5c162c12fd80",
-      "name": "Plumb Carpentry",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "3213 Howard Ave, Columbus, GA, 31904",
-      "phone": "(706) 322-6421",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.69,
-      "openingHours": null,
-      "lat": 32.49411,
-      "lon": -84.97178,
-      "categories": [
-        "carpenter"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/462156313956991",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-609050ad-3f66-4e6e-9d08-162cfb65f91c",
       "name": "Ace Plumbing Company",
       "niche": "plumbing",
@@ -544,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-b99f0985-2e7a-4bc2-8e3c-9b07e4fd5b8b",
       "name": "Turner Plumbing Heating and Air",
       "niche": "plumbing",
@@ -567,35 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158759277490486",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-eae2627d-cbc6-4866-ac9e-9fc74172edd2",
-      "name": "The Plumbing Rooter Company",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "3155 Williams Rd, Columbus, GA, 31909-5613",
-      "phone": "(706) 569-6737",
-      "email": "customercare.plumbingrooterco@gmail.com",
-      "website": "http://www.plumbingrooterco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.52,
-      "openingHours": null,
-      "lat": 32.56538,
-      "lon": -84.93758,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236270873066872",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 20,
       "id": "ov-965fa37d-fcb0-4bf6-a922-7232fc8d6f92",
       "name": "Booth Plumbing",
       "niche": "plumbing",
@@ -616,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-1310b86b-bd26-4dbe-96b5-47fd277d2896",
-      "name": "Roto-Rooter Columbus, GA",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "GA",
-      "address": "4465 Warm Springs Rd, Columbus, GA, 31909",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/columbusga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.82,
-      "openingHours": null,
-      "lat": 32.46671,
-      "lon": -84.99189,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterColumbusGA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 21,
       "id": "ov-7fde679b-ae4e-4ed3-9213-bb74f69abc51",
       "name": "bluefrog Plumbing and Drain of Columbus",
       "niche": "plumbing",
@@ -663,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100303505820541",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 22,
       "id": "ov-a410f5a6-237d-4e03-b730-78fa3290fd31",
       "name": "Master Plumbing Inc",
       "niche": "plumbing",
@@ -688,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 23,
       "id": "ov-deb12600-ebca-4508-b0f3-cd4223afc78d",
       "name": "H & W Plumbing",
       "niche": "plumbing",
@@ -712,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 24,
       "id": "ov-e7a40897-2608-44b0-bfad-9edfeddebc23",
       "name": "Amazon Plumbing",
       "niche": "plumbing",
@@ -736,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

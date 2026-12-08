@@ -14,9 +14,9 @@
     "lon": -77.8866,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 43,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 38,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,16 +31,16 @@
       "website": "https://eastatlanticplumbing.net/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.81,
+      "score": 69.81,
       "openingHours": "24/7",
       "lat": 34.13947,
       "lon": -77.89227,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1643133372456857",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-01b3892b-ce28-46d4-8cff-509e54c62ecf",
+      "name": "Blaze Plumbing and Electrical",
+      "niche": "plumbing",
+      "citySlug": "wilmington",
+      "stateCode": "NC",
+      "address": "621 Greenfield Street, Wilmington, NC, 28401",
+      "phone": "(910) 782-4961",
+      "email": null,
+      "website": "https://blazeair.com/cape-fear/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.01,
+      "openingHours": "24/7",
+      "lat": 34.2172,
+      "lon": -77.93865,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-9a0b5813-8a59-41e2-b7dc-8ea9ad42d695",
       "name": "Blaze Heating, Cooling, Electrical & Plumbing - Cape Fear",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-a14d65c6-6ac8-4c0e-b896-d90ce1ca304e",
       "name": "ARS / Rescue Rooter",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-2e26bb8f-c52f-4758-863e-d5350b4d21f2",
       "name": "A smith plumbing company 48yrs",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109741904012691",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-3984e1ee-60b5-4f57-b5c0-6317277b5cb7",
       "name": "Ease Plumbing - Wilmington",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-01b3892b-ce28-46d4-8cff-509e54c62ecf",
-      "name": "Blaze Plumbing and Electrical",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "621 Greenfield Street, Wilmington, NC, 28401",
-      "phone": "(910) 782-4961",
-      "email": null,
-      "website": "https://blazeair.com/cape-fear/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.01,
-      "openingHours": null,
-      "lat": 34.2172,
-      "lon": -77.93865,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103338039326968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111816181142844",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-438046fc-bfa5-4a04-aabe-d0b561f1eea2",
-      "name": "Pipe Techs Plumbing Repair",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "105 Silva Terra Dr, Wilmington, NC, 28412",
-      "phone": "(910) 443-5196",
-      "email": null,
-      "website": "https://llr.sc.gov/pol/contractors",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.94,
-      "openingHours": null,
-      "lat": 34.15515,
-      "lon": -77.91173,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112463445484494",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-a4ceb6ed-08b8-46af-8564-317ce6a54b0f",
       "name": "Parlier Plumbing and Service",
       "niche": "plumbing",
@@ -352,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-9f9d9dff-947c-459b-b72e-1462e7ad4f8f",
-      "name": "Benjamin Franklin Plumbing of Wilmington NC",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "6721 Netherlands Dr, Wilmington, NC, 28405",
-      "phone": "(910) 802-9127",
-      "email": null,
-      "website": "http://www.benjaminfranklinplumbing.com/wilmington-nc",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.86,
-      "openingHours": null,
-      "lat": 34.26265,
-      "lon": -77.83712,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-d8fbd246-794d-4d0f-afc5-5f55d023ea6f",
       "name": "Eastern Plumbing Company of Wilmington, Inc",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-34645f1d-bb4f-4fcb-b5ce-68698e3df5b3",
       "name": "Roto-rooter Plumbing & Drain Service",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-c2285c13-5a81-472a-b70e-6764e61be6b8",
       "name": "Hydro Physics",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112332915178759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-de0eb81a-f15d-4f8c-bac9-4768a87d4f28",
       "name": "Signature Plumbing Inc",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-47ede9ff-5975-44f5-ae78-22ab8cd675f4",
       "name": "Canady Brothers Plumbing Inc",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-c13c46c3-7ed7-40aa-99d8-e0efb06ea8d3",
       "name": "DiMone Plumbing & Irrigation",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-5dd69e4f-fa17-44c6-9f9a-b5a3075a4d38",
       "name": "Banks Channel Plumbing & Mechanical",
       "niche": "plumbing",
@@ -544,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-3c002380-4dc4-4cc1-9555-c21ab76af2fe",
-      "name": "Clear Water Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "112 Carmalia Ct, Wilmington, NC, 28411",
-      "phone": "(910) 686-1020",
-      "email": null,
-      "website": "https://llr.sc.gov/pol/contractors",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.84,
-      "openingHours": null,
-      "lat": 34.31026,
-      "lon": -77.73838,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-f7d63308-8384-42a7-80ab-334e0a87beb2",
       "name": "Chris Allen Plumbing INC.",
       "niche": "plumbing",
@@ -588,38 +516,14 @@
       "lat": 34.21133,
       "lon": -77.83853,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "osm-node-14366392680",
-      "name": "Blaze Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "621 Greenfield Street, Wilmington, NC 28401",
-      "phone": "(336) 914-5204",
-      "email": null,
-      "website": "https://blazeair.com/cape-fear/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.01,
-      "openingHours": "24/7",
-      "lat": 34.2173,
-      "lon": -77.93862,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14366392680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-b161cb39-1c36-4b72-82d8-bd7b7987869a",
       "name": "LJZ Plumbing",
       "niche": "plumbing",
@@ -636,14 +540,14 @@
       "lat": 34.27868,
       "lon": -77.85482,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-86c78e10-23d9-48df-b1e4-45e904da385d",
       "name": "Speedy Plumbing",
       "niche": "plumbing",
@@ -663,11 +567,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/303998796396105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-d4884b67-5ff1-4519-a8dd-f0e5eff234d2",
       "name": "American Pipe Cleaning Co",
       "niche": "plumbing",
@@ -688,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-61386bbe-9a4d-4c7c-bc6d-868b90fa0121",
       "name": "D&g Plumbing, Llc",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-27b78a23-ea0a-4612-92c7-0abba079998c",
       "name": "MT Plumbing Contractors",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-a74362db-b77b-4349-bcb5-60e5f0b9fe87",
       "name": "Seaside Plumbing",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-2f6b0fc1-0649-409b-b51b-b86ea24e2687",
       "name": "Rjp Plumbing Co",
       "niche": "plumbing",
@@ -784,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-cf0902d5-fa64-47fb-a8c0-041ec85dcbba",
       "name": "Ashore Plumbing LLC",
       "niche": "plumbing",
@@ -807,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/787982427736105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-27d5e325-3112-453b-9808-a08990e748ca",
       "name": "Pamlico Plumbing and Gas",
       "niche": "plumbing",
@@ -831,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1101467989706963",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-403ba572-d88a-4f7c-b1c1-73e817d1466e",
       "name": "Michael & Son Services",
       "niche": "plumbing",
@@ -856,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-ecc4c78d-3da5-41fc-91c4-440cc9f213f8",
       "name": "Mr. Rooter Plumbing Of Wilmington And Brunswick County",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-692f86a4-16e5-4a3f-ad54-e86c4d5e229b",
       "name": "Bluewater Plumbing Service",
       "niche": "plumbing",
@@ -904,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-fe03758c-7155-44ff-b2eb-3e30372a764e",
       "name": "Bluewater Plumbing Heating & Air",
       "niche": "plumbing",
@@ -927,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111697705530996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-49409b7d-242d-42a7-82f2-ae7e5830f57a",
       "name": "M & M Plumbing Co Inc",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-a49cb41a-0d92-4ebd-8397-d842274bdc2f",
       "name": "Low Tide Plumbing",
       "niche": "plumbing",
@@ -975,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/912342918636873",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-b5a6a365-7a61-4a29-b418-c551729ee10d",
       "name": "Page's Plumbing Company",
       "niche": "plumbing",
@@ -1000,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-6f9a72ae-3616-4ec3-8498-87157312f9de",
       "name": "Kelly Plumbing Contractors, Inc.",
       "niche": "plumbing",
@@ -1024,31 +928,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
-      "id": "ov-f868e7de-4057-4a18-95b0-acdbeefa18fb",
-      "name": "American Leak Detection of Greenville-Wilmington",
-      "niche": "plumbing",
-      "citySlug": "wilmington",
-      "stateCode": "NC",
-      "address": "5421 Wrightsville Ave, Wilmington, NC, 28403",
-      "phone": "(910) 629-1828",
-      "email": null,
-      "website": "http://www.americanleakdetection.com/wilmington/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.79,
-      "openingHours": null,
-      "lat": 34.21168,
-      "lon": -77.85841,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103340023566796",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

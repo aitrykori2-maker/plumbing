@@ -14,9 +14,9 @@
     "lon": -91.6684,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,18 +39,18 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1590451984597687",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-ffa8244a-9b13-4080-ae9a-82a1c87f785c",
-      "name": "Kimo's Pumping Services",
+      "id": "ov-fe7a702a-c1d6-41b3-9c49-671402ddd0a7",
+      "name": "O'laughlin Plumbing",
       "niche": "plumbing",
       "citySlug": "winona",
       "stateCode": "MN",
       "address": "525 Cottonwood Dr, Winona, MN, 55987-1916",
-      "phone": "(507) 452-4488",
+      "phone": "(507) 205-5167",
       "email": null,
       "website": "https://kimospumping.com/",
       "rating": null,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-fe7a702a-c1d6-41b3-9c49-671402ddd0a7",
-      "name": "O'laughlin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "winona",
-      "stateCode": "MN",
-      "address": "525 Cottonwood Dr, Winona, MN, 55987-1916",
-      "phone": "(507) 205-5167",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.3,
-      "openingHours": null,
-      "lat": 44.05283,
-      "lon": -91.69308,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-59e82fb9-e6b6-49d0-8dc5-220a1b8ed101",
       "name": "Sherman Jack Custom Plumbing & Heating",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -92.3256,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 36,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b152f95d-be48-484a-a3e5-7808d0a5d165",
-      "name": "Plumb Supply Company",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "2412 E Business Loop 70, Columbia, MO, 65201",
-      "phone": "(573) 875-3131",
-      "email": "sdweaver@columbiatribune.com",
-      "website": "http://www.plumbsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.6,
-      "openingHours": null,
-      "lat": 38.96352,
-      "lon": -92.30172,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/446910772782516",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-d20fc79b-55d0-4b57-95f0-0e953bd492b3",
       "name": "CoMo Waterproofing Solutions",
       "niche": "plumbing",
@@ -63,35 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109074372016985",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-ac0d551c-0ba0-4667-a0ad-c6d68cac457e",
-      "name": "Mr. Rooter Plumbing",
+      "rank": 2,
+      "id": "ov-6636c0ac-5284-4e4d-aab4-a3bd0fbea7be",
+      "name": "Johnson Plumbing LLC",
       "niche": "plumbing",
       "citySlug": "columbia",
       "stateCode": "MO",
       "address": "3630 Mojave Ct Ste 106, Columbia, MO, 65202",
-      "phone": "(573) 474-0225",
+      "phone": "(573) 474-1019",
       "email": "johnsonplumber@yahoo.com",
       "website": "http://www.mrrooter.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.85,
       "openingHours": null,
-      "lat": 39.00588,
-      "lon": -92.28197,
+      "lat": 39.00623,
+      "lon": -92.2818,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/mrrootercolumbi",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-2aca5c59-00e8-4c29-92c6-16895aa4f28f",
       "name": "Titus Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-b737625b-8fc7-4f5f-bad2-8d135a81d9b4",
       "name": "Solomon Boiler Works",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199561706562981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-8e31604a-3364-45ac-9816-24bfa1ed995c",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/599979736541039",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-eba733f5-50a5-4a8d-9e8d-136d97f0f0e9",
       "name": "Brian Wear Plumbing & Restoration",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-13269c69-fe49-4a89-bb4a-006aeb50f0f9",
       "name": "Mastertech Plumbing, Heating And Cooling",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-1d58237c-48c8-48c3-87ca-50fd93e1e380",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -231,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterColumbiaMO/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-5aebc969-4d12-4d0b-8abc-cbb57dfdf0f5",
-      "name": "Brian Wear Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "1409 Illinois Ave, Columbia, MO, 65203",
-      "phone": "(573) 864-4463",
-      "email": null,
-      "website": "https://www.brianwearplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.74,
-      "openingHours": null,
-      "lat": 38.96693,
-      "lon": -92.33474,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-d88337a8-9642-4051-a2a0-0183891b440c",
       "name": "Reliable Plumbing",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-cb8bc843-620e-4a83-a3a3-bd935027bcf7",
       "name": "M.A. Sims Plumbing",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104763491753455",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-728c1188-a0de-4ef1-9922-fa66105c0357",
       "name": "Affordable Plumbing, Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-138dd311-0db2-457b-9089-ed42b5a77add",
       "name": "US Plumbers Home Service Columbia",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-19203bac-11de-46a7-86a9-5692ef73762e",
       "name": "A1 Columbia Plumbing Heating & AC Services",
       "niche": "plumbing",
@@ -372,14 +324,14 @@
       "lat": 38.96246,
       "lon": -92.321,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-b1c8a60e-7185-45cb-8e08-740166faa115",
       "name": "Affordable Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-50f3bd5a-2a77-4b3e-86e9-85096fdb4108",
       "name": "Wallace Plumbing, Inc",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-57233eab-0adc-473f-8cfd-362e2d1f6245",
       "name": "Rooter Company",
       "niche": "plumbing",
@@ -448,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-a43a41f6-cee1-4130-b0e6-688abdfe4aa0",
-      "name": "A-1 Columbia Plumbing Heating",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "1609 Radcliffe Dr, Columbia, MO, 65203",
-      "phone": "(573) 449-7050",
-      "email": null,
-      "website": "http://plumbingcolumbiamo.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 38.94102,
-      "lon": -92.36346,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-b327f52d-1f6b-4ba7-bf38-e6fe50f7350b",
       "name": "Crull & Sons Plumbing",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-b535db1c-f5a5-4fdd-8a2d-b5cd7d93cf13",
       "name": "Chapman Heating, Cooling, And Plumbing",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-f6d2bbc8-bad5-49e5-a3bb-a84524a42207",
       "name": "Tallmage Plumbing, Llc",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-f3422d42-9eb6-4b06-b48c-009401377acf",
       "name": "All Star Plumbing",
       "niche": "plumbing",
@@ -568,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-b5f08036-6093-4909-82b2-2adfe57f2b81",
-      "name": "Gm Fire Protection And Commercial Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "6601 Stephens Station Rd Ste 105, Columbia, MO, 65202",
-      "phone": "(573) 442-6278",
-      "email": null,
-      "website": "http://www.gmfireprotection.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.63,
-      "openingHours": null,
-      "lat": 39.02147,
-      "lon": -92.26525,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-24bccc19-4190-4b11-b259-9d6ca4275d06",
       "name": "Mr. Rooter Plumbing of Columbia Missouri",
       "niche": "plumbing",
@@ -616,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-a94b2137-063f-4475-a7b5-9c7e68f2db60",
       "name": "Plumb Magic",
       "niche": "plumbing",
@@ -640,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "osm-way-1474234731",
-      "name": "Columbia Winnelson",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "3208 Paris Road, Columbia, MO 65202",
-      "phone": "(573) 874-7141",
-      "email": null,
-      "website": "https://www.winsupplyinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.99,
-      "openingHours": "Mo-Fr 07:00-16:30",
-      "lat": 38.98341,
-      "lon": -92.28783,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1474234731",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-eee57c50-e423-4b5f-8135-26f531ca2798",
       "name": "Lawrence Plumbing Services",
       "niche": "plumbing",
@@ -688,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-07b481a2-6c56-43ba-b3f2-8141d3bb410b",
       "name": "AAA Service Co Heating & Cooling",
       "niche": "plumbing",
@@ -711,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/832266266819002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-8653b898-e02d-4908-b4f6-681bee203c52",
       "name": "American Plumbing",
       "niche": "plumbing",
@@ -736,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-6636c0ac-5284-4e4d-aab4-a3bd0fbea7be",
-      "name": "Johnson Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "columbia",
-      "stateCode": "MO",
-      "address": "3630 Mojave Ct Ste 106, Columbia, MO, 65202",
-      "phone": "(573) 474-1019",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.85,
-      "openingHours": null,
-      "lat": 39.00623,
-      "lon": -92.2818,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 26,
       "id": "osm-way-1095773219",
       "name": "Water & Sewer Supply",
       "niche": "plumbing",
@@ -775,19 +631,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.1,
+      "score": 44,
       "openingHours": null,
       "lat": 38.97706,
       "lon": -92.29784,
       "categories": [
-        "trade"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1095773219",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-d6c77c78-fc23-40c3-95a3-8824b6132b76",
       "name": "Roto-Rooter Columbia, MO",
       "niche": "plumbing",
@@ -807,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterColumbiaMO/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-73a4d11b-c46e-4202-824d-2cfad73aad9a",
       "name": "Melvin's Plumbing",
       "niche": "plumbing",
@@ -832,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-7655784d-cdf5-41be-aa97-cc7906516038",
       "name": "T G Plumbing Llc",
       "niche": "plumbing",
@@ -856,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-85761562-e78f-4e46-b7fa-ad08e8cc27ab",
       "name": "Mr Hot Water, Llc",
       "niche": "plumbing",
@@ -880,7 +736,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

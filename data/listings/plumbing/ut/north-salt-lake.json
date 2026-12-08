@@ -14,9 +14,9 @@
     "lon": -111.9187,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,31 +40,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-8dca8b47-ea78-4187-8c2b-32f974f8d528",
-      "name": "Golden Rule PHC - Utah",
+      "id": "ov-b29626b2-ba2d-48da-ace3-b49f1b043a5f",
+      "name": "Golden Rule Plumbing, Heating & Cooling",
       "niche": "plumbing",
       "citySlug": "north-salt-lake",
       "stateCode": "UT",
       "address": "250 N Redwood Rd Ste 101, North Salt Lake, UT, 84054",
       "phone": "(801) 406-6869",
       "email": "csrgroup@goldenrulephc.com",
-      "website": "https://goldenruleutah.com/",
+      "website": "https://goldenrulephc.com/location/utah/north-salt-lake/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.19,
+      "score": 66.5,
       "openingHours": null,
-      "lat": 40.84687,
-      "lon": -111.92931,
+      "lat": 40.84677,
+      "lon": -111.92916,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/299536623254233",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-b29626b2-ba2d-48da-ace3-b49f1b043a5f",
-      "name": "Golden Rule Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "north-salt-lake",
-      "stateCode": "UT",
-      "address": "250 N Redwood Rd Ste 101, North Salt Lake, UT, 84054",
-      "phone": "(801) 406-6869",
-      "email": null,
-      "website": "https://goldenrulephc.com/location/utah/north-salt-lake/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 40.84677,
-      "lon": -111.92916,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-c8cfd59f-1348-4dd7-a30b-f53b8f7d57bb",
       "name": "Ridgeline Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-3eabc9fe-2512-4915-969d-56572bd51d35",
       "name": "Glacier Plumbing and Hydronics",
       "niche": "plumbing",
@@ -159,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/646838648518718",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

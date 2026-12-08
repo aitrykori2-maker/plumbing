@@ -14,9 +14,9 @@
     "lon": -71.0576,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105177894462792",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-cd8c60a8-97ea-4212-bd1e-a2c23ba99465",
-      "name": "John Cacciatore Plumbing & Heating Inc",
-      "niche": "plumbing",
-      "citySlug": "malden",
-      "stateCode": "MA",
-      "address": "505 Lynn St, Malden, MA, 02148",
-      "phone": "(781) 480-3267",
-      "email": null,
-      "website": "http://jcplg.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 42.43256,
-      "lon": -71.02447,
-      "categories": [
-        "kitchen_and_bath_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-72aff01d-9703-40d1-97da-97873667e0a2",
       "name": "Nguyen's Plumbing & Heating",
       "niche": "plumbing",
@@ -228,14 +204,14 @@
       "lat": 42.4389,
       "lon": -71.03306,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "osm-way-1391385904",
       "name": "Bussco, Inc.",
       "niche": "plumbing",
@@ -247,16 +223,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.47,
+      "score": 44.37,
       "openingHours": null,
       "lat": 42.42854,
       "lon": -71.06063,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1391385904",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

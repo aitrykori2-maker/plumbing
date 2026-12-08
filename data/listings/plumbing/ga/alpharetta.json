@@ -14,36 +14,12 @@
     "lon": -84.2739,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 29,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-820199cb-66d9-45ce-9fe2-76c360d52d27",
-      "name": "JustFixToday - Handyman Services in Alpharetta GA | Painter | Plumber | Drywall | AC Repair | Electrical Repair | Carpenter",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "2425 Traywick Chase, Alpharetta, GA, 30004",
-      "phone": "(678) 549-8083",
-      "email": "info@justfixtoday.com",
-      "website": "https://justfixtoday.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.27,
-      "openingHours": null,
-      "lat": 34.09667,
-      "lon": -84.28934,
-      "categories": [
-        "handyman"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/956605734196970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-52f43f36-98d3-4a99-9366-3123bf734887",
       "name": "Standridge Plumbing Company",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/945582165499070",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-c14e5a88-8803-4267-8c18-654a832f9274",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -88,7 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-7016779775",
+      "name": "Georgia Plumbers 24/7",
+      "niche": "plumbing",
+      "citySlug": "alpharetta",
+      "stateCode": "GA",
+      "address": "12850 Highway 9 North, Alpharetta, GA 30004",
+      "phone": "(678) 628-0474",
+      "email": "tom.dufore@fmsfranchise.com",
+      "website": "http://georgiaplumbers247.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.11,
+      "openingHours": "24/7",
+      "lat": 34.09635,
+      "lon": -84.2782,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/7016779775",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,32 +111,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/304959016287426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-6d90275a-3c3d-4c0c-b4ed-2bfae9460ea2",
-      "name": "Ecowater of Atlanta",
+      "id": "ov-fdae6acb-57c7-455d-887c-f27cbcebdba3",
+      "name": "1-Tom-Plumber",
       "niche": "plumbing",
       "citySlug": "alpharetta",
       "stateCode": "GA",
-      "address": "5490 McGinnis Village Pl, Alpharetta, GA, 30005-1733",
-      "phone": "(678) 456-8346",
-      "email": "info@ecowaterofatlanta.com",
-      "website": "https://s.mtrbio.com/ecowater-of-atlanta",
+      "address": "5490 McGinnis Village Pl, Alpharetta, GA, 30005",
+      "phone": "(678) 210-6750",
+      "email": "neatl@1tomplumber.com",
+      "website": "https://www.1tomplumber.com/northeast-atlanta-ga/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.87,
+      "score": 65.86,
       "openingHours": null,
-      "lat": 34.09145,
-      "lon": -84.19885,
+      "lat": 34.09167,
+      "lon": -84.19863,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/515525991838630",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/274003269380357",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "osm-node-7016779775",
-      "name": "Georgia Plumbers 24/7",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "12850 Highway 9 North, Alpharetta, GA 30004",
-      "phone": "(678) 628-0474",
-      "email": "tom.dufore@fmsfranchise.com",
-      "website": "http://georgiaplumbers247.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.21,
-      "openingHours": "24/7",
-      "lat": 34.09635,
-      "lon": -84.2782,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/7016779775",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-187b680b-6504-4b2f-97f2-894db0f23373",
       "name": "White Glove Plumbing",
       "niche": "plumbing",
@@ -207,8 +183,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119939691111645",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-940c8ff2-60b2-4668-9bcb-682dafc4be1d",
+      "name": "Hallway Plumbing",
+      "niche": "plumbing",
+      "citySlug": "alpharetta",
+      "stateCode": "GA",
+      "address": "5750 Commerce Blvd Ste 300, Alpharetta, GA, 30004-4713",
+      "phone": "(678) 341-4455",
+      "email": "notification@hallwayusa.com",
+      "website": "http://www.hallwayusa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.59,
+      "openingHours": null,
+      "lat": 34.14837,
+      "lon": -84.24441,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -396,11 +396,11 @@
       "lat": 34.03959,
       "lon": -84.28773,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
-      "id": "ov-93397586-71a9-4217-8701-856508bf9dca",
-      "name": "Hallway USA/ Hallway Plumbing",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "5750 Commerce Blvd, Alpharetta, GA, 30004-4710",
-      "phone": "(404) 480-4255",
-      "email": "notification@hallwayusa.com",
-      "website": "http://www.hallwayplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.98,
-      "openingHours": null,
-      "lat": 34.14877,
-      "lon": -84.24443,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104729102985634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
       "id": "ov-a5945245-9a38-40b9-8675-c9191fb2bb67",
       "name": "Aqua Flow Services Associates",
       "niche": "plumbing",
@@ -520,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-940c8ff2-60b2-4668-9bcb-682dafc4be1d",
-      "name": "Hallway Plumbing",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "5750 Commerce Blvd Ste 300, Alpharetta, GA, 30004-4713",
-      "phone": "(678) 341-4455",
-      "email": null,
-      "website": "http://www.hallwayusa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.59,
-      "openingHours": null,
-      "lat": 34.14837,
-      "lon": -84.24441,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-fc48010e-e334-4d7b-99a6-e30ce233985e",
       "name": "A Emergency Rooter",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-5cd2a967-8803-4890-9b13-5f1132199291",
       "name": "Alpharetta Plumbing Pros",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1180811785114838",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-a19b86c2-d04c-425f-adcd-534535d8325c",
       "name": "Anastasia Plumbing Services",
       "niche": "plumbing",
@@ -615,35 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102125415533174",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-fdae6acb-57c7-455d-887c-f27cbcebdba3",
-      "name": "1-Tom-Plumber",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "5490 McGinnis Village Pl, Alpharetta, GA, 30005",
-      "phone": "(678) 210-6750",
-      "email": "neatl@1tomplumber.com",
-      "website": "https://www.1tomplumber.com/northeast-atlanta-ga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.92,
-      "openingHours": null,
-      "lat": 34.09167,
-      "lon": -84.19863,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/769514046239006",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-3f8ba2e4-6239-4ba9-a9e1-4fc6dab73d61",
       "name": "Eric Evans Plumbing",
       "niche": "plumbing",
@@ -664,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-9b390320-259e-4a25-b5a8-2ea4b65091b1",
-      "name": "Roto-Rooter Alpharetta, GA",
-      "niche": "plumbing",
-      "citySlug": "alpharetta",
-      "stateCode": "GA",
-      "address": "1060 Cambridge Square, Ste D, Alpharetta, GA, 30009",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/alpharettaga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.82,
-      "openingHours": null,
-      "lat": 34.07462,
-      "lon": -84.29228,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAlpharetta/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-7c9edfcd-d8cc-4cdd-8d9a-653f567ff7d6",
       "name": "Z3 Renovations",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-2a6c7a48-35e2-4370-a47f-138fe941e103",
       "name": "U.s. South Plumbing",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-e4192526-b882-4b4b-90b8-c7c372dc75da",
       "name": "Bill-john Plumbing",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-f13be5cd-89de-4649-b613-dc9f2b5f78cb",
       "name": "Zippy Plumber",
       "niche": "plumbing",
@@ -783,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197972916957581",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-1f6d58f1-7d42-4296-8fb1-614fce0b5189",
       "name": "Lanier Plumbing Services Llc",
       "niche": "plumbing",
@@ -808,7 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

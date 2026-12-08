@@ -14,9 +14,9 @@
     "lon": -81.9335,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/305089999614927",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162021670478917",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,31 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-c43ed4d5-0e8c-4488-98f5-9a1421effcd9",
-      "name": "Roto-rooter Plumbing, Drain, Septic & Water Restoration Service",
+      "id": "ov-4f0080b1-909c-4bc0-9e61-0ebfe9686b4e",
+      "name": "Roto-Rooter Wooster, OH",
       "niche": "plumbing",
       "citySlug": "wooster",
       "stateCode": "OH",
-      "address": "2522 Cleveland Rd, Wooster, OH, 44691-1702",
+      "address": "2522 Cleveland Road, Suite B, Wooster, OH, 44691",
       "phone": "(330) 984-4446",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/woosteroh/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.82,
+      "score": 58.73,
       "openingHours": null,
-      "lat": 40.83054,
-      "lon": -81.93142,
+      "lat": 40.79746,
+      "lon": -81.94601,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,17 +184,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-e8ddbf3d-0817-4545-bbeb-7c97b6701ca5",
-      "name": "Benjamin Franklin The Punctual",
+      "id": "ov-29388ead-170c-47ec-9dc0-5eee796584b6",
+      "name": "Schmid's Service Now",
       "niche": "plumbing",
       "citySlug": "wooster",
       "stateCode": "OH",
       "address": "258 S Columbus Ave, Wooster, OH, 44691-4826",
-      "phone": "(330) 264-6913",
+      "phone": "(330) 264-2040",
       "email": null,
       "website": null,
       "rating": null,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-29388ead-170c-47ec-9dc0-5eee796584b6",
-      "name": "Schmid's Service Now",
-      "niche": "plumbing",
-      "citySlug": "wooster",
-      "stateCode": "OH",
-      "address": "258 S Columbus Ave, Wooster, OH, 44691-4826",
-      "phone": "(330) 264-2040",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.33,
-      "openingHours": null,
-      "lat": 40.79526,
-      "lon": -81.94786,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-402f5847-df76-4405-947d-0863245b8d7c",
       "name": "Albright Plumbing Inc",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-4f0080b1-909c-4bc0-9e61-0ebfe9686b4e",
-      "name": "Roto-Rooter Wooster, OH",
-      "niche": "plumbing",
-      "citySlug": "wooster",
-      "stateCode": "OH",
-      "address": "2522 Cleveland Road, Suite B, Wooster, OH, 44691",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/woosteroh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.76,
-      "openingHours": null,
-      "lat": 40.79746,
-      "lon": -81.94601,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-0e3aeb9c-74b8-4c0a-a5a3-155b047234bb",
       "name": "Dave's Plumbing & Home Maintenance",
       "niche": "plumbing",
@@ -304,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

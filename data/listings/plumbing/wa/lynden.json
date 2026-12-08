@@ -14,9 +14,9 @@
     "lon": -122.4545,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1483527578558611",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102762449809066",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155101877883382",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169347793111794",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-73c2393c-fbfc-43b4-8ef3-142faf389be9",
-      "name": "Al's Electric & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lynden",
-      "stateCode": "WA",
-      "address": "302 Hawley St, Lynden, WA, 98264-1528",
-      "phone": "(360) 354-2187",
-      "email": null,
-      "website": "https://alselectricandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.42,
-      "openingHours": null,
-      "lat": 48.94807,
-      "lon": -122.44463,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

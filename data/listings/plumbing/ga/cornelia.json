@@ -14,36 +14,12 @@
     "lon": -83.531,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-fcf1e096-38ed-4fa5-af1d-c951251c951f",
-      "name": "Dockery's Electrical Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "cornelia",
-      "stateCode": "GA",
-      "address": "263 Camp Creek Rd #A, Cornelia, GA, 30531",
-      "phone": "(706) 778-5304",
-      "email": null,
-      "website": "http://www.dockerysheatingandair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 34.52592,
-      "lon": -83.52549,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-1bce67e1-1fd1-42ab-9356-28f8ee371612",
       "name": "Sellers Environmental",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/129988183735506",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-1f36eb8e-7aa4-4147-8c25-1ec7259d36b2",
       "name": "Meeks Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-e4008fe2-e2b3-4988-acd5-35c115c9ed3e",
       "name": "Handyman Elite/Property Management",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/571132806090039",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

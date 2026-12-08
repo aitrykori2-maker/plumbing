@@ -14,9 +14,9 @@
     "lon": -87.9742,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/278675156361890",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,17 +87,17 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/153814424642056",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-ac11545b-489b-4b45-8d90-a8fcafce8462",
-      "name": "LaCassa Plumbing INC",
+      "id": "ov-d67b81a4-ceb1-461e-afbe-7b5d153574ea",
+      "name": "Lacassa Plumbing | Emergency Plumber, Drain Cleaning, Sewer Repair And Tankless Water Heater Installation Westmont, Il",
       "niche": "plumbing",
       "citySlug": "westmont",
       "stateCode": "IL",
-      "address": "16 W Ogden Ave Unit B, Westmont, IL, 60559",
+      "address": "16 W Ogden Ave Ste B, Westmont, IL, 60559-1361",
       "phone": "(630) 349-7067",
       "email": null,
       "website": "https://lacassaplumbing.com/",
@@ -105,14 +105,14 @@
       "reviewCount": 0,
       "score": 56.42,
       "openingHours": null,
-      "lat": 41.81036,
-      "lon": -87.97772,
+      "lat": 41.81038,
+      "lon": -87.97755,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,55 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-d67b81a4-ceb1-461e-afbe-7b5d153574ea",
-      "name": "Lacassa Plumbing | Emergency Plumber, Drain Cleaning, Sewer Repair And Tankless Water Heater Installation Westmont, Il",
-      "niche": "plumbing",
-      "citySlug": "westmont",
-      "stateCode": "IL",
-      "address": "16 W Ogden Ave Ste B, Westmont, IL, 60559-1361",
-      "phone": "(630) 349-7067",
-      "email": null,
-      "website": "https://lacassaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.32,
-      "openingHours": null,
-      "lat": 41.81038,
-      "lon": -87.97755,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-a05c6be9-38ba-4433-a791-d58c93ef7618",
-      "name": "Darl Grooters Ltd",
-      "niche": "plumbing",
-      "citySlug": "westmont",
-      "stateCode": "IL",
-      "address": "143 S Cass Ave, Westmont, IL, 60559-1927",
-      "phone": "(630) 796-2792",
-      "email": null,
-      "website": "https://darlgrootersltd.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.47,
-      "openingHours": null,
-      "lat": 41.79185,
-      "lon": -87.97487,
-      "categories": [
-        "interior_design"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

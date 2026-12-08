@@ -14,9 +14,9 @@
     "lon": -120.5981,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/410927912367252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-2b3cc69f-f9d4-4fa4-92eb-93b4d3018709",
-      "name": "Dutchman Drains & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "atwater",
-      "stateCode": "CA",
-      "address": "4467 N Gurr Rd, Atwater, CA, 95301",
-      "phone": "(209) 683-3881",
-      "email": null,
-      "website": "https://www.dutchmandrains.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.86,
-      "openingHours": null,
-      "lat": 37.33957,
-      "lon": -120.55878,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-c0eb8217-2f6b-48cb-97f5-03a8ea8c15b8",
       "name": "B&b Plumbing Construction Inc.",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-4f9264c9-25ee-4bb9-81d7-31a3275c334d",
       "name": "Effective Plumbing and Drain Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-c469cdcd-f09b-43e8-9ab0-88f6767e9fc9",
       "name": "Jim's Plumbing Inc.",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-cbd920f7-5d94-43b9-8ffa-53d1c93bb33e",
       "name": "B & B Plumbing",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

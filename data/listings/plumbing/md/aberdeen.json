@@ -14,12 +14,36 @@
     "lon": -76.173,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c4f3ce66-dc49-42e9-ad93-b0895e02b8c5",
+      "name": "th Plumber guys llc",
+      "niche": "plumbing",
+      "citySlug": "aberdeen",
+      "stateCode": "MD",
+      "address": "460 N PHILADELPHIA Blvd, ABERDEEN, MD, 21001",
+      "phone": "(410) 698-7863",
+      "email": "info@theplumberguys.net",
+      "website": "http://theplumberguys.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.34,
+      "openingHours": null,
+      "lat": 39.51715,
+      "lon": -76.15512,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-462b0dc3-5031-4cd6-8ca0-0028063929e0",
       "name": "Watson's Plumbing & Heating",
       "niche": "plumbing",
@@ -40,58 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-c4f3ce66-dc49-42e9-ad93-b0895e02b8c5",
-      "name": "th Plumber guys llc",
-      "niche": "plumbing",
-      "citySlug": "aberdeen",
-      "stateCode": "MD",
-      "address": "460 N PHILADELPHIA Blvd, ABERDEEN, MD, 21001",
-      "phone": "(410) 698-7863",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.34,
-      "openingHours": null,
-      "lat": 39.51715,
-      "lon": -76.15512,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-512ae909-2ab0-45de-aa35-25e69a01d550",
-      "name": "The Plumber Guys",
-      "niche": "plumbing",
-      "citySlug": "aberdeen",
-      "stateCode": "MD",
-      "address": "1205 Loflin Rd, Aberdeen, MD, 21001",
-      "phone": "(410) 698-7863",
-      "email": "info@theplumberguys.net",
-      "website": "http://theplumberguys.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.72,
-      "openingHours": null,
-      "lat": 39.48931,
-      "lon": -76.20215,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/463745923656760",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-50707a03-6abb-4c58-8b41-11e4858a41fa",
       "name": "Pine N' Dandy Plumbing LLC.",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111942350715080",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

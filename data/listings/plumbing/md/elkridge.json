@@ -14,33 +14,33 @@
     "lon": -76.7427,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b961929c-df92-47a1-b355-23c05812865f",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-83c4e3de-9080-4051-9d53-f40d4230afaf",
+      "name": "Roto-Rooter Elkridge, MD",
       "niche": "plumbing",
       "citySlug": "elkridge",
       "stateCode": "MD",
-      "address": "6500 Kane Way Ste B, Elkridge, MD, 21075-6000",
+      "address": "6500 Kane Way, Ste B, Elkridge, MD, 21075",
       "phone": "(410) 616-7989",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/elkridgemd/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.37,
+      "score": 56.42,
       "openingHours": null,
-      "lat": 39.19298,
-      "lon": -76.76952,
+      "lat": 39.19788,
+      "lon": -76.76251,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-83c4e3de-9080-4051-9d53-f40d4230afaf",
-      "name": "Roto-Rooter Elkridge, MD",
-      "niche": "plumbing",
-      "citySlug": "elkridge",
-      "stateCode": "MD",
-      "address": "6500 Kane Way, Ste B, Elkridge, MD, 21075",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/elkridgemd/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.82,
-      "openingHours": null,
-      "lat": 39.19788,
-      "lon": -76.76251,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterElkridgeMD/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-a98f0fd5-d771-46ba-9eee-87643428c97d",
       "name": "Bauman Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-4d6eea95-dff4-474f-9f50-d0816cd4ecd2",
       "name": "LRT Plumbing Services, LLC",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/165536086654093",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

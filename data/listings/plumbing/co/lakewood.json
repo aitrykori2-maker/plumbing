@@ -14,9 +14,9 @@
     "lon": -105.1168,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 27,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 22,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147944069401729",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,58 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-ce1b89a9-9722-4793-a866-c70874487fff",
-      "name": "Pipez Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lakewood",
-      "stateCode": "CO",
-      "address": "470 S Teller St, Lakewood, CO, 80226",
-      "phone": "(720) 456-1549",
-      "email": null,
-      "website": "https://www.networx.com/c.pipez-plumbing-heating",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 39.70797,
-      "lon": -105.07686,
-      "categories": [
-        "altering_and_remodeling_contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-4acdc370-323e-4e7d-880c-2b565e4fc52d",
-      "name": "Plumbers Near Me LLC",
-      "niche": "plumbing",
-      "citySlug": "lakewood",
-      "stateCode": "CO",
-      "address": "355 S Teller St, Suite 200, Lakewood, CO, 80226",
-      "phone": "(303) 993-1339",
-      "email": null,
-      "website": "http://www.plumbersnearmellc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 39.7099,
-      "lon": -105.07719,
-      "categories": [
-        "excavation_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-a4ceb39b-1b89-4a5a-82af-9ef7df76f309",
       "name": "Sewer Scope Llc",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-d6df2f02-1fd0-4b7d-9c82-54c290cbc134",
       "name": "Hot Water Now!",
       "niche": "plumbing",
@@ -328,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-3d02593f-7446-487d-a1ff-85ada9ecd197",
-      "name": "A-Value Plumbing & Heating Co",
-      "niche": "plumbing",
-      "citySlug": "lakewood",
-      "stateCode": "CO",
-      "address": "2395 Wadsworth Blvd, Lakewood, CO, 80214",
-      "phone": "(303) 232-5361",
-      "email": null,
-      "website": "http://www.dexknows.com/business_profiles/a_value_plumbing_and_heating_co-b536220/gallery",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.91,
-      "openingHours": null,
-      "lat": 39.75288,
-      "lon": -105.08163,
-      "categories": [
-        "masonry_contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-13b2b297-5cdf-4917-9a1e-be1796d797b3",
       "name": "My Denver Plumber",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-5996108f-b990-4267-91bd-adce545ac4d2",
       "name": "Master Rooter",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-ffb681cf-955d-44a2-8239-e1adb3f69908",
       "name": "Best plumbers Denver",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-d864ba88-6e50-402b-89c8-412fd23310ef",
       "name": "Same Day Water Heater Pros",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/400572737033232",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-03f56ae8-c2f2-43b2-929f-6ae9edd0af69",
       "name": "Mr. Green Plumbing",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/963885730339750",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-cf57da73-f181-436c-bac0-bd51225e2268",
       "name": "Bulldog Plumbing LLC",
       "niche": "plumbing",
@@ -495,35 +423,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/687790587935813",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-c485e271-47e2-4968-bc4b-7aafe4840f48",
-      "name": "C and J Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "lakewood",
-      "stateCode": "CO",
-      "address": "10732 W Florida Ave Apt D, Lakewood, CO, 80232",
-      "phone": "(720) 612-8668",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.5,
-      "openingHours": null,
-      "lat": 39.68941,
-      "lon": -105.11709,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-76490581-a577-4019-b1da-dd52c1dfb173",
       "name": "Cci Plumbing Inc",
       "niche": "plumbing",
@@ -544,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-6a4cd42a-4d46-4ef4-8040-47cc654f69fb",
       "name": "Colorado Sewer Service",
       "niche": "plumbing",
@@ -568,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-eb84fa71-1226-407f-9cab-c9c30413f838",
       "name": "Belmar Lake Plumbing",
       "niche": "plumbing",
@@ -591,35 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/786524867866915",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-3a826561-e074-4d9f-932f-b91ae6b4dabf",
-      "name": "Roto-Rooter Lakewood, CO",
-      "niche": "plumbing",
-      "citySlug": "lakewood",
-      "stateCode": "CO",
-      "address": "7800 W Jewell Ave, Unit G, Lakewood, CO, 80232",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/lakewoodco/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.69,
-      "openingHours": null,
-      "lat": 39.70471,
-      "lon": -105.08137,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLakewoodCO/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-c456fe6d-49d7-42ea-ab07-6e46af17fdd7",
       "name": "Alliance Plumbing & Excavating",
       "niche": "plumbing",
@@ -640,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
       "id": "ov-408d1cab-1c59-47bc-99df-4217be8dbad5",
       "name": "Always Available Plumbing",
       "niche": "plumbing",
@@ -664,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,33 +14,33 @@
     "lon": -80.0364,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-22eb48e7-78e0-40e2-8a82-29527c2473ce",
-      "name": "Gillece Plumbing Heating & Cooling",
+      "id": "ov-75dcd9be-1942-40af-8f3c-8bae5c51b4c4",
+      "name": "Patrick David Plumbing",
       "niche": "plumbing",
       "citySlug": "bethel-park",
       "stateCode": "PA",
-      "address": "3347 Industrial Blvd, Bethel Park, PA, 15102",
-      "phone": "(412) 831-6199",
-      "email": "csr@gillece.com",
-      "website": "http://www.gillece.com/",
+      "address": "4905 Library Rd, Bethel Park, PA, 15102",
+      "phone": "(412) 580-9739",
+      "email": "patrickdavidplumbing@gmail.com",
+      "website": "http://pghplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.51,
+      "score": 62.15,
       "openingHours": null,
-      "lat": 40.32163,
-      "lon": -80.0461,
+      "lat": 40.34554,
+      "lon": -80.02703,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-7936373e-3e7a-4be5-824a-f8c5624763b7",
-      "name": "All Pro Plumbing Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "bethel-park",
-      "stateCode": "PA",
-      "address": "5800 Library Rd, Bethel Park, PA, 15102",
-      "phone": "(412) 595-8204",
-      "email": null,
-      "website": "https://www.allproplumbingpa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.45,
-      "openingHours": null,
-      "lat": 40.31095,
-      "lon": -80.03334,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-110adb5b-8694-4ca5-8e0e-c7e8ee3c443a",
       "name": "Drain Bros",
       "niche": "plumbing",
@@ -136,7 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-00e9028c-d30d-4002-ae29-137f0b171502",
+      "name": "All Pro Plumbing",
+      "niche": "plumbing",
+      "citySlug": "bethel-park",
+      "stateCode": "PA",
+      "address": "5800 Library Rd, Bethel Park, PA, 15102",
+      "phone": "(412) 595-8204",
+      "email": null,
+      "website": "http://allproplumbingpa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.31,
+      "openingHours": null,
+      "lat": 40.30154,
+      "lon": -80.05231,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,103 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-08b7aca6-c344-4bbb-bc96-fd1aa6349598",
-      "name": "Plumb & True Legal Consulting And Representation",
-      "niche": "plumbing",
-      "citySlug": "bethel-park",
-      "stateCode": "PA",
-      "address": "3044 Industrial Blvd Ste 2, Bethel Park, PA, 15102-2538",
-      "phone": "(412) 212-6933",
-      "email": null,
-      "website": "https://plumbandtruelegal.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.43,
-      "openingHours": null,
-      "lat": 40.32584,
-      "lon": -80.04364,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "osm-way-532345834",
-      "name": "Mark Allen Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "bethel-park",
-      "stateCode": "PA",
-      "address": "4905 Library Road, Bethel Park, PA 15102",
-      "phone": "(412) 833-6304",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.25,
-      "openingHours": null,
-      "lat": 40.34559,
-      "lon": -80.02704,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/532345834",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-75dcd9be-1942-40af-8f3c-8bae5c51b4c4",
-      "name": "Patrick David Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bethel-park",
-      "stateCode": "PA",
-      "address": "4905 Library Rd, Bethel Park, PA, 15102",
-      "phone": "(412) 580-9739",
-      "email": "patrickdavidplumbing@gmail.com",
-      "website": "http://pghplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.76,
-      "openingHours": null,
-      "lat": 40.34554,
-      "lon": -80.02703,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108059691882811",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-00e9028c-d30d-4002-ae29-137f0b171502",
-      "name": "All Pro Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bethel-park",
-      "stateCode": "PA",
-      "address": null,
-      "phone": "(412) 595-8204",
-      "email": null,
-      "website": "http://allproplumbingpa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 29.74,
-      "openingHours": null,
-      "lat": 40.30154,
-      "lon": -80.05231,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1095788713807342",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

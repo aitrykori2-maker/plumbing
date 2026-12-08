@@ -14,36 +14,12 @@
     "lon": -71.4447,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 31,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 29,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-27a8bacd-5f47-49eb-be57-31a508f9e254",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "manchester",
-      "stateCode": "NH",
-      "address": "862 S Porter St Ext, Manchester, NH, 03103",
-      "phone": "(603) 669-9040",
-      "email": "rotorooter.plumbers@rrsc.com",
-      "website": "https://www.rotorooter.com/manchester/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.56,
-      "openingHours": null,
-      "lat": 42.94606,
-      "lon": -71.43452,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-62df9a96-d17c-4340-8738-2b8cc38502de",
       "name": "Denron Hall Plumbing & HVAC",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/416291575089801",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-aa505c0d-d21a-499b-9824-92001de49aba",
       "name": "Rooter-Man of Southern New Hampshire",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/349962994868324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-d279c3fd-3e3c-498a-ab26-a9de80e6ab4d",
       "name": "Northern Peabody",
       "niche": "plumbing",
@@ -111,8 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103780606417355",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-e92b0ac9-0203-48bd-8f37-f26bb3ac9383",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "manchester",
+      "stateCode": "NH",
+      "address": "862 South Porter Street, Manchester, NH, 03103",
+      "phone": "(603) 782-4211",
+      "email": null,
+      "website": "https://www.rotorooter.com/manchester/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.7,
+      "openingHours": null,
+      "lat": 42.95893,
+      "lon": -71.434,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/564798417240878",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118546035151078",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -423,8 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119123508119209",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "osm-node-9471820749",
-      "name": "Jim Trombly Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "manchester",
-      "stateCode": "NH",
-      "address": "257 Bridge Street, Manchester, NH 03104",
-      "phone": "(603) 668-5468",
-      "email": null,
-      "website": "https://www.tromblyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.37,
-      "openingHours": null,
-      "lat": 42.99546,
-      "lon": -71.45169,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9471820749",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
       "id": "ov-f372a2b4-d19c-4c13-92e2-21756ede3e27",
       "name": "On-line Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -496,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "osm-node-8021591161",
-      "name": "Denron Plumbing & HVAC",
-      "niche": "plumbing",
-      "citySlug": "manchester",
-      "stateCode": "NH",
-      "address": "605 Front Street, Manchester, NH 03102",
-      "phone": "(603) 627-4186",
-      "email": null,
-      "website": "https://denronph.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.1,
-      "openingHours": null,
-      "lat": 43.01139,
-      "lon": -71.47833,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8021591161",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-71d4d030-6daf-4526-a64c-7c15c5dabfd3",
       "name": "D.E. Roy Plumbing & Mechanical LLC",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-36f42e32-7fab-4718-9a89-dd242202ae6a",
       "name": "Savoie Plumbing & Heating",
       "niche": "plumbing",
@@ -564,14 +516,14 @@
       "lat": 43.01402,
       "lon": -71.45144,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-9dd1b047-3459-4fb7-8b59-10d26dd3c3fa",
       "name": "Colonial Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-b7b86f5c-ec6e-4080-9adb-72b4bf03cb0f",
       "name": "Christenson Plumbing & Heating",
       "niche": "plumbing",
@@ -615,11 +567,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/244095568985673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-1f84c9af-94b4-4c7a-a84b-5e9675f8b2bf",
       "name": "Eckhardt & Johnson Inc Plumbing",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-fb48d49a-7d52-42d4-b511-8327f727584b",
       "name": "Ryder Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -663,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101663492637817",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-648c9fe8-cacf-4266-9148-30f6b3046ad0",
       "name": "Paul The Plumber - Manchester",
       "niche": "plumbing",
@@ -687,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103319172684254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-b8b9db21-66ee-4219-8612-c1ae8aa184fe",
       "name": "Roto-Rooter Manchester, NH",
       "niche": "plumbing",
@@ -711,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterManchesterNH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-5b165763-7722-4a12-9401-780380eeaae9",
       "name": "Ideal Plumbing",
       "niche": "plumbing",
@@ -735,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108702028758586",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-41210a9b-d92f-4e6c-a615-01561a163a29",
       "name": "Overflow Plumbing Co.",
       "niche": "plumbing",
@@ -759,8 +711,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/935460746313640",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

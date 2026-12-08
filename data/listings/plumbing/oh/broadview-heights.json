@@ -14,9 +14,9 @@
     "lon": -81.6782,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-cc4afc6a-d87e-405c-a2b2-0a50ecfc1a93",
-      "name": "Action Plumbing®/training Our 5th Generation",
-      "niche": "plumbing",
-      "citySlug": "broadview-heights",
-      "stateCode": "OH",
-      "address": "150 E Sprague Rd, Broadview Heights, OH, 44147-1260",
-      "phone": "(216) 524-1413",
-      "email": null,
-      "website": "https://actionplumbingboys.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.42,
-      "openingHours": null,
-      "lat": 41.35074,
-      "lon": -81.68343,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-ecc5fcde-eefb-41c2-8319-df70f3031959",
       "name": "Broadview Heights Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/409478302529102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-dc03382c-f802-4a58-aeb6-99aa4231b8a5",
       "name": "INDEPENDENT PLUMBING",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105970007523794",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

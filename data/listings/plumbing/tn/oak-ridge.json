@@ -14,9 +14,9 @@
     "lon": -84.2938,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.tnstandard.com/locations/plumbing-in-oak-ridge-tn",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.04,
+      "score": 60.04,
       "openingHours": "Mo-Fr 07:30-17:00",
       "lat": 36.00817,
       "lon": -84.26545,
@@ -40,17 +40,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-3c3a4230-ee1c-4e23-a0ea-af6a66e384e2",
-      "name": "My Professional Plumber",
+      "id": "ov-0cfa0e2d-892b-4911-919e-a20a763d7999",
+      "name": "Plumbpro Inc",
       "niche": "plumbing",
       "citySlug": "oak-ridge",
       "stateCode": "TN",
-      "address": "100 Tulsa Rd Ste 6, Oak Ridge, TN, 37830-3206",
-      "phone": "(865) 800-8531",
+      "address": "100 Tulsa Rd Ste 30, Oak Ridge, TN, 37830-6647",
+      "phone": "(865) 294-5041",
       "email": null,
       "website": "https://www.myplumbertn.com/",
       "rating": null,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-4a85f3fd-98d8-4a4e-8514-72a5a89067a0",
-      "name": "Pipe Wrench Plumbing, Heating & Cooling, Inc.",
-      "niche": "plumbing",
-      "citySlug": "oak-ridge",
-      "stateCode": "TN",
-      "address": "136 S Illinois Ave Unit 210A, Oak Ridge, TN, 37830",
-      "phone": "(865) 855-9283",
-      "email": null,
-      "website": "https://www.pipewrenchplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 36.00817,
-      "lon": -84.26545,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-f95e10ab-1d6c-4d34-a14e-c11c046d9e09",
       "name": "Frontier Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-6054fe85-d064-46ac-bd05-160d958a1a37",
       "name": "Eidemiller Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-9f1bd0cb-b0f2-4f28-805a-f8b197f2fec7",
       "name": "Danny's Plumbing",
       "niche": "plumbing",
@@ -160,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-0cfa0e2d-892b-4911-919e-a20a763d7999",
-      "name": "Plumbpro Inc",
-      "niche": "plumbing",
-      "citySlug": "oak-ridge",
-      "stateCode": "TN",
-      "address": "100 Tulsa Rd Ste 30, Oak Ridge, TN, 37830-6647",
-      "phone": "(865) 294-5041",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.95,
-      "openingHours": null,
-      "lat": 36.00745,
-      "lon": -84.26374,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

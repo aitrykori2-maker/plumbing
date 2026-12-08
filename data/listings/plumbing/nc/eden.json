@@ -14,9 +14,9 @@
     "lon": -79.7412,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-ba1c91c8-891b-4728-9cf5-6ce5d73840ae",
-      "name": "Integrity Plumbing & Septic",
-      "niche": "plumbing",
-      "citySlug": "eden",
-      "stateCode": "NC",
-      "address": "200 Long Rd, Eden, NC, 27288",
-      "phone": "(336) 623-9242",
-      "email": null,
-      "website": "https://integrityplumbingandseptic.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 36.5102,
-      "lon": -79.79084,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-6069f383-6e7d-4937-9f17-3214b893b453",
       "name": "Sowers Plumbing",
       "niche": "plumbing",
@@ -79,7 +55,7 @@
       "website": "http://www.sowersplumbingreviews.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.05,
+      "score": 56.3,
       "openingHours": null,
       "lat": 36.51027,
       "lon": -79.79102,
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-a299d6ad-b842-4b84-903c-de8e66aa6e7a",
       "name": "Crawford's Plumbing Service",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/427228527476529",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -89.3721,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-1dc3580b-dc56-4c5c-8bac-40103f8f43f7",
+      "name": "Leith Dean Plumbing & Heating Inc",
+      "niche": "plumbing",
+      "citySlug": "lincoln",
+      "stateCode": "IL",
+      "address": "410 Broadway St, Lincoln, IL, 62656",
+      "phone": "(217) 732-8598",
+      "email": null,
+      "website": "https://deanleithplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.53,
+      "openingHours": null,
+      "lat": 40.14832,
+      "lon": -89.36482,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-08e2c5b6-3786-4b9b-b6c5-9df2d1451836",
       "name": "Benedict's Mr Economy",
       "niche": "plumbing",
@@ -64,55 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-57493744-1870-4de1-8aa3-b12deb5829d8",
-      "name": "Dean Leith Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "IL",
-      "address": "1112 Keokuk St, Lincoln, IL, 62656",
-      "phone": "(217) 732-8598",
-      "email": null,
-      "website": "https://deanleithplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 40.14899,
-      "lon": -89.35326,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-1dc3580b-dc56-4c5c-8bac-40103f8f43f7",
-      "name": "Leith Dean Plumbing & Heating Inc",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "IL",
-      "address": "410 Broadway St, Lincoln, IL, 62656",
-      "phone": "(217) 732-8598",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.53,
-      "openingHours": null,
-      "lat": 40.14832,
-      "lon": -89.36482,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -122.3533,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "http://www.mikesplumbinganddrain.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.42,
+      "score": 68.53,
       "openingHours": null,
       "lat": 47.79721,
       "lon": -122.36297,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/635092336830278",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-ce918b61-f454-425c-a182-452159f37a07",
-      "name": "Mike's Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "edmonds",
-      "stateCode": "WA",
-      "address": "21010 70th Ave We, Edmonds, WA, 98026",
-      "phone": "(425) 775-0201",
-      "email": null,
-      "website": "http://www.mikesplumbinganddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.51,
-      "openingHours": null,
-      "lat": 47.80815,
-      "lon": -122.32738,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-5dc7e99f-9e36-41bf-a4e2-2fd39aa61883",
       "name": "Action Jackson Drain Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-fe95037d-61cb-44cc-bccf-93e83cd08f9f",
       "name": "Diamond Plumbing and Heating",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-6336348c-cfdb-44ef-b032-66f50b64533b",
       "name": "The Plumbing Physician",
       "niche": "plumbing",
@@ -156,14 +132,14 @@
       "lat": 47.81095,
       "lon": -122.38103,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-fe16d7ec-e147-40b7-8e77-e3a5e190f2aa",
       "name": "Sewer Friendly",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-fc62f8c7-3089-45b9-9263-614499f4fe34",
       "name": "Emergency Plumber Edmonds WA",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1174363912432973",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

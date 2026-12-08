@@ -14,36 +14,12 @@
     "lon": -119.8483,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 52,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 39,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c97292bf-9fee-4f0d-bd48-19330f2404e4",
-      "name": "The Dispensary Plumb",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "100 W Plumb Ln, Reno, NV, 89509",
-      "phone": "(775) 453-6992",
-      "email": "infoplumb@ayrwellness.com",
-      "website": "https://thedispensarynv.com/shop-plumb/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.38,
-      "openingHours": null,
-      "lat": 39.5054,
-      "lon": -119.8051,
-      "categories": [
-        "cannabis_clinic"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/143399143193346",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-c1652d28-858b-42e2-9f50-048c777b96b5",
       "name": "Aquious Plumbing",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109451530418903",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-513e7818-bfb9-4fb6-af1c-91abcd1f1b85",
       "name": "Ira Hansen and Sons Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-b8f305d9-0b5b-4793-a339-5b9c032aa2c5",
       "name": "NDI Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162743663841338",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-1825e779-f188-4abd-9bad-ec1641c6307d",
       "name": "Rooter Man Plumbing of Reno",
       "niche": "plumbing",
@@ -135,8 +111,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156334054226866",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-5355c269-8ace-44f0-ad63-e54a21e5ce9a",
+      "name": "Tanks Water Heaters and plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "reno",
+      "stateCode": "NV",
+      "address": "1000 bible Way Ste 7, Reno, NV, 89502",
+      "phone": "(775) 997-8071",
+      "email": "tankswaterheatersplumbing@gmail.com",
+      "website": "https://renosparkswaterheaters.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.6,
+      "openingHours": null,
+      "lat": 39.63954,
+      "lon": -119.85347,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-6c72f689-f9a5-4397-9c14-8904e1017749",
-      "name": "Style Brow Designs & Collections, 485 E Plumb Lane, Reno, Nv",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "485 E Plumb Ln, Reno, NV, 89502-3501",
-      "phone": "(775) 870-9203",
-      "email": null,
-      "website": "https://www.sbdcollections.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.05,
-      "openingHours": null,
-      "lat": 39.50653,
-      "lon": -119.79689,
-      "categories": [
-        "hair_removal"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-5a616ca2-22bb-4402-b28b-fe15086c1d54",
       "name": "Sierra Air Cooling Heating & Plumbing Reno",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-3c0b4aa5-b803-4d39-8778-4875add7b21a",
       "name": "Legacy Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.youtube.com/@LegacyAC-NV",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-213682b4-7313-4b69-86f3-2812cd96ee1b",
       "name": "Buck's Plumbing & Heating",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-7121e3d8-b75e-4211-8f8f-a5e942976ce0",
       "name": "Dirty Plumber Reno",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-2e19bae7-6365-4493-9c90-40eab3bf01f9",
-      "name": "Goettl Air Conditioning and Plumbing - Reno NV",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "4450 N Virginia St, Reno, NV, 89506",
-      "phone": "(775) 984-6170",
-      "email": null,
-      "website": "https://www.goettl.com/location/reno-nevada/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 39.56915,
-      "lon": -119.82401,
-      "categories": [
-        "b2b_business_management_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-42e3fe0f-da7e-4628-8dec-e9fbd5b6ac13",
       "name": "Johnson Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
+      "id": "ov-085add96-4b30-4aab-936a-377e68e24a53",
+      "name": "Roto-Rooter Reno, NV",
+      "niche": "plumbing",
+      "citySlug": "reno",
+      "stateCode": "NV",
+      "address": "520 Sunshine Ln, Reno, NV, 89502",
+      "phone": "(775) 831-1110",
+      "email": null,
+      "website": "https://www.rotorooter.com/renonv/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.23,
+      "openingHours": null,
+      "lat": 39.52992,
+      "lon": -119.81426,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-3d2c39b7-13c8-40f1-9379-17055d04ebd5",
       "name": "H TA Plumbing & Mechanical Inc",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-4ce7007d-aea7-47ab-b5b0-f12cd7e02306",
       "name": "Cjs Plumbing Inc",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-b4a86855-2fbb-41b9-98ba-93ecfd2a69ac",
       "name": "Hoffman Plumbing",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/61573115786963",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-b5411b77-deea-4615-b92b-d635fee2bfeb",
       "name": "Big Bear Plumbing Company, Serving Reno Nevada",
       "niche": "plumbing",
@@ -424,58 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-bb51e60b-acc6-4c0d-9ecb-6e2d07f2e84b",
-      "name": "Capital Title Company Of Nevada-plumb",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "540 W Plumb Ln Ste 100, Reno, NV, 89509-3691",
-      "phone": "(775) 507-3800",
-      "email": null,
-      "website": "https://www.stewart.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.03,
-      "openingHours": null,
-      "lat": 39.50471,
-      "lon": -119.81611,
-      "categories": [
-        "escrow_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-0f2a4cf1-d559-4631-991d-8f1a5cf665db",
-      "name": "Plumb + Pine",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "538 W Plumb Ln Ste B, Reno, NV, 89509-3694",
-      "phone": "(775) 300-1096",
-      "email": null,
-      "website": "https://www.plumbandpine.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.03,
-      "openingHours": null,
-      "lat": 39.50492,
-      "lon": -119.81578,
-      "categories": [
-        "spa"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-3839becf-cee0-44c3-a2a6-d23b61744202",
       "name": "Master Service Plumbing, Inc",
       "niche": "plumbing",
@@ -496,82 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-2a2918df-93fd-4536-9104-fd3bbc7b0fe9",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "520 Sunshine Lane, Reno, NV, 89502",
-      "phone": "(775) 831-1110",
-      "email": null,
-      "website": "https://www.rotorooter.com/renonv/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56,
-      "openingHours": null,
-      "lat": 39.52356,
-      "lon": -119.78764,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-4d6e01dd-e37e-409e-bb71-cb74a311f0ff",
-      "name": "Motel 6 Reno, Nv - Virginia Plumb",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "1901 S Virginia St, Reno, NV, 89502-3407",
-      "phone": "(775) 827-0255",
-      "email": null,
-      "website": "https://www.motel6.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.97,
-      "openingHours": null,
-      "lat": 39.50533,
-      "lon": -119.80406,
-      "categories": [
-        "motel"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-fe8652f2-01be-4377-8be3-cb28c43a9d8e",
-      "name": "Vargas & Sons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "1000 Bible Way, Reno, NV, 89502",
-      "phone": "(775) 527-6566",
-      "email": null,
-      "website": "https://vargasrenoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.86,
-      "openingHours": null,
-      "lat": 39.51583,
-      "lon": -119.77467,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 18,
       "id": "ov-71dbac3e-f1e0-470d-aeec-709451c9e447",
       "name": "Savage And Son, Inc.",
       "niche": "plumbing",
@@ -592,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 19,
       "id": "ov-f0e3adc2-2bfd-49ab-a20a-c9cbd833169f",
       "name": "Alpine Plumbing, LLC",
       "niche": "plumbing",
@@ -616,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 20,
       "id": "ov-7b357a80-c115-460f-98d1-b7e978734cd4",
       "name": "Plumbing AC Supplies",
       "niche": "plumbing",
@@ -640,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-5355c269-8ace-44f0-ad63-e54a21e5ce9a",
-      "name": "Tanks Water Heaters and plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "1000 bible Way Ste 7, Reno, NV, 89502",
-      "phone": "(775) 997-8071",
-      "email": null,
-      "website": "https://renosparkswaterheaters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.6,
-      "openingHours": null,
-      "lat": 39.63954,
-      "lon": -119.85347,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 21,
       "id": "ov-a4fdd7d4-96b1-4ce3-8d2a-f5ec7d51f6d3",
       "name": "Hawthorne Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -688,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 22,
       "id": "ov-ddc89047-0d54-4d91-bb2b-2d44200d16b0",
       "name": "Reno Water Heater Fixteam",
       "niche": "plumbing",
@@ -712,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 23,
       "id": "ov-a8b198a7-9ddd-4fbc-abe3-eeec0446dd5d",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -736,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 24,
       "id": "ov-1f8fc643-5b0b-46c6-9a90-a4b29ef0616b",
       "name": "Freedom Plumbing, Llc",
       "niche": "plumbing",
@@ -760,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 25,
       "id": "ov-b1ef2978-cfaf-4078-bfee-b565977d87b9",
       "name": "Clearview Plumbing & Heating",
       "niche": "plumbing",
@@ -783,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1044160712324637",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 26,
       "id": "ov-6114a590-9b40-4676-81dc-ff196ccb53f7",
       "name": "Wiley's Plumbing & Heating",
       "niche": "plumbing",
@@ -808,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 27,
       "id": "ov-7ffd6cc8-61a7-4bf2-8821-8e794d3942af",
       "name": "Emergency Plumbing Restoration",
       "niche": "plumbing",
@@ -831,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110072930915723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 28,
       "id": "ov-325e9134-ea5a-48f7-ac52-f6577043d46f",
       "name": "River City Plumbing",
       "niche": "plumbing",
@@ -856,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 29,
       "id": "ov-b17cee8d-5e0b-4763-820b-4d75167b58b9",
       "name": "Williams Powersnake Co",
       "niche": "plumbing",
@@ -880,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 30,
       "id": "ov-97c17c80-be41-448f-a5d8-863fe5a43299",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -904,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-f31fec48-37f1-4c18-a7d9-60c804e7a506",
-      "name": "Hawthorne Plumbing, Heating & Cooling - Reno",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "5401 Longley Ln Ste 12, Reno, NV, 89511",
-      "phone": "(775) 316-8455",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.48,
-      "openingHours": null,
-      "lat": 39.47062,
-      "lon": -119.76785,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 31,
       "id": "ov-e393ccdd-920d-47ae-93f9-c1b34f29d44e",
       "name": "All Pro Plumbing & Heating",
       "niche": "plumbing",
@@ -952,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 32,
       "id": "ov-0f0e19f3-f662-4e37-8a50-cea88015cd27",
       "name": "JM Plumbing & Heating",
       "niche": "plumbing",
@@ -976,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-9f2f8528-3e97-47a3-b9ef-837627f922ba",
-      "name": "Tanks waterheaters and plumbing",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "1000 Bible Way, Reno, NV, 89502-2127",
-      "phone": "(775) 997-8071",
-      "email": "tankswaterheatersplumbing@gmail.com",
-      "website": "http://www.renosparkswaterheaters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.5,
-      "openingHours": null,
-      "lat": 39.51571,
-      "lon": -119.77486,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/375915695605056",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 33,
       "id": "ov-8ea979af-8ebb-485a-8b41-fd0aa2da4948",
       "name": "The Plumber Man",
       "niche": "plumbing",
@@ -1024,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 34,
       "id": "ov-eb981c5f-b225-4201-bde1-bbe05b4e81e0",
       "name": "Mr. Rooter Plumbing of Reno Sparks",
       "niche": "plumbing",
@@ -1047,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107537922920120",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 35,
       "id": "ov-aa232695-65ce-4b6a-a611-2ad78be6af05",
       "name": "Jolly Rooter",
       "niche": "plumbing",
@@ -1072,58 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "ov-085add96-4b30-4aab-936a-377e68e24a53",
-      "name": "Roto-Rooter Reno, NV",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "520 Sunshine Ln, Reno, NV, 89502",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/renonv/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.63,
-      "openingHours": null,
-      "lat": 39.52992,
-      "lon": -119.81426,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRenoNV",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-97af9103-a864-45b2-bc12-a96ffe6b7b1c",
-      "name": "Hair On Plumb",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "483 E Plumb Ln, Reno, NV, 89502-3501",
-      "phone": "(775) 322-2866",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.85,
-      "openingHours": null,
-      "lat": 39.50653,
-      "lon": -119.797,
-      "categories": [
-        "hair_salon"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 36,
       "id": "ov-6108339b-4996-4296-9220-d98157621154",
       "name": "Mg Sewer & Drain",
       "niche": "plumbing",
@@ -1144,34 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
-      "id": "ov-1192d330-986c-4fff-a075-17a7d956067f",
-      "name": "Rooter Rite",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": "10580 N Mccarran Blvd Ste 115-398, Reno, NV, 89503-2059",
-      "phone": "(775) 624-1200",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.3,
-      "openingHours": null,
-      "lat": 39.53566,
-      "lon": -119.8631,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
+      "rank": 37,
       "id": "ov-08486451-727b-4f5d-9265-4d8c2ed433b6",
       "name": "The Rooter Bee Plumbing",
       "niche": "plumbing",
@@ -1192,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 38,
       "id": "ov-7bf0865d-8068-4a68-b3ef-6c44a40772e5",
       "name": "Water Heater Plumbing Pros",
       "niche": "plumbing",
@@ -1215,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312538482521837",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 39,
       "id": "ov-7c104fc2-1ded-48f3-b204-95123efc7254",
       "name": "Plumbing For A Living",
       "niche": "plumbing",
@@ -1239,32 +951,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/998864849975846",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
-      "id": "ov-57837be8-7c38-4063-baab-5b201b959d36",
-      "name": "West Plumb Lane Estates, Reno, Nevada",
-      "niche": "plumbing",
-      "citySlug": "reno",
-      "stateCode": "NV",
-      "address": null,
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 22.43,
-      "openingHours": null,
-      "lat": 39.49796,
-      "lon": -119.85413,
-      "categories": [
-        "real_estate_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/266662990103450",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

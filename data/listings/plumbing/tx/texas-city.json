@@ -14,9 +14,9 @@
     "lon": -94.9658,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/691259631309629",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c0e9e310-232e-49c0-85c7-bbecec2a0214",
-      "name": "Plumber Texas City TX",
-      "niche": "plumbing",
-      "citySlug": "texas-city",
-      "stateCode": "TX",
-      "address": "600 Gulf Fwy, Texas City, TX, 77591",
-      "phone": "(409) 210-1691",
-      "email": "joanna.michaela176@gmail.com",
-      "website": "http://plumbertexascitytx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.03,
-      "openingHours": null,
-      "lat": 29.38866,
-      "lon": -95.01769,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-aa286e4a-9e55-498d-81f1-c798e9a55d4b",
       "name": "PM Plumbers TX",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-ff0e5093-2427-41bd-8e53-a3ff514593b2",
-      "name": "Best Plumber Texas City TX",
-      "niche": "plumbing",
-      "citySlug": "texas-city",
-      "stateCode": "TX",
-      "address": "2805 Palmer Hwy, Texas City, TX, 77590",
-      "phone": "(409) 420-4476",
-      "email": null,
-      "website": "https://texascityplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 29.39493,
-      "lon": -94.93571,
-      "categories": [
-        "garbage_collection_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-ce319b34-5e8b-4cf4-a170-2156f129f37d",
       "name": "Texas Plumbing And Backflow",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-82e4a260-db61-4b44-a3d9-a73cad3ce3e4",
       "name": "Toilet Repair Texas City TX",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/repairtx62242",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-913abd3e-1baa-4a66-9497-33c5e2e3b160",
       "name": "Mark-1 Plumbing Inc",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-49d284f4-89fc-481a-b207-c1e294cc87d6",
       "name": "Patterson Plumbing Inc",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-96fb10a1-a3b4-40e8-b57d-1289944b5574",
       "name": "Buddy's Plumbing",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

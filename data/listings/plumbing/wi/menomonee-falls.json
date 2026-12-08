@@ -14,9 +14,9 @@
     "lon": -88.1227,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/127800940618699",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c992e234-44b9-443e-987b-39bdedfafcc4",
-      "name": "Halliburton Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "menomonee-falls",
-      "stateCode": "WI",
-      "address": "W181N5820 Jackson Dr, Menomonee Falls, WI, 53051",
-      "phone": "(262) 703-0093",
-      "email": "lk905p@yp.com",
-      "website": "http://www.milwaukeeplumbingcontractors.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.29,
-      "openingHours": null,
-      "lat": 43.12318,
-      "lon": -88.136,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-59097439-d8fe-46c6-9fa8-a4cf1eeafc6d",
       "name": "Joe DeBelak Plumbing & Heating Co Inc",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106965513979418",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-e093821a-d239-45d8-b485-378dd35f175c",
       "name": "American Sewer Parts & Cleaning",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-0025d172-e6b3-43d3-8f3f-e7708adf9532",
-      "name": "Seider Heating, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "menomonee-falls",
-      "stateCode": "WI",
-      "address": "N89W16340 Main St, Menomonee Falls, WI, 53051",
-      "phone": "(262) 251-8900",
-      "email": null,
-      "website": "http://www.seider.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 43.17957,
-      "lon": -88.11287,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-5ab0eafa-7ec3-4822-b6ca-81e5b8c52545",
       "name": "Badger Underground Inc",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-1315c40d-69e8-488c-85fc-e9b2de35cf35",
       "name": "Ramlow Plumbing",
       "niche": "plumbing",
@@ -180,35 +132,11 @@
       "lat": 43.18793,
       "lon": -88.16315,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-524d9ae2-d452-4910-b590-579445cdd3f8",
-      "name": "Bradley Plumbing",
-      "niche": "plumbing",
-      "citySlug": "menomonee-falls",
-      "stateCode": "WI",
-      "address": "W142N9101 Fountain Blvd, Menomonee Falls, WI, 53051-2348",
-      "phone": null,
-      "email": null,
-      "website": "http://bradleyplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.02,
-      "openingHours": null,
-      "lat": 43.18359,
-      "lon": -88.08813,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

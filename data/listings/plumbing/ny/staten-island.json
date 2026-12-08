@@ -14,9 +14,9 @@
     "lon": -74.1496,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 86,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 74,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://siplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.18,
+      "score": 72.18,
       "openingHours": "24/7",
       "lat": 40.58643,
       "lon": -74.16938,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-2ed92408-1177-43ce-afed-fbf389f99d1b",
+      "name": "Prestige Plumbing and Heating, Inc.",
+      "niche": "plumbing",
+      "citySlug": "staten-island",
+      "stateCode": "NY",
+      "address": "234 Grand View Ave, Staten Island, NY, 10303-2020",
+      "phone": "(718) 447-8358",
+      "email": "info@prestigeplumbersinc.com",
+      "website": "http://www.prestigeplumbersinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.92,
+      "openingHours": null,
+      "lat": 40.63425,
+      "lon": -74.16527,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-fdf7463a-5480-4773-9cf2-2c4e4d34f653",
       "name": "Accurate Plumbing & Heating",
       "niche": "plumbing",
@@ -64,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-595630fc-fdc8-452b-9cf2-7ad40cacbb05",
+      "name": "Top Notch Mechanical Corp.",
+      "niche": "plumbing",
+      "citySlug": "staten-island",
+      "stateCode": "NY",
+      "address": "539 Wild Ave, Staten Island, NY, 10314-4793",
+      "phone": "(646) 202-0808",
+      "email": "jerry@topnotchmechanicalcorp.com",
+      "website": "https://www.topnotchmechanicalcorpnyc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.18,
+      "openingHours": null,
+      "lat": 40.58704,
+      "lon": -74.19791,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-19b6fee1-45dd-444f-acbb-f8160779a0a2",
       "name": "Great Kills Plumbing & Heating Supply",
       "niche": "plumbing",
@@ -87,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/379611722200681",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-2ed92408-1177-43ce-afed-fbf389f99d1b",
-      "name": "Prestige Plumbing and Heating, Inc.",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "234 Grand View Ave, Staten Island, NY, 10303-2020",
-      "phone": "(718) 447-8358",
-      "email": "info@prestigeplumbersinc.com",
-      "website": "http://www.prestigeplumbersinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.02,
-      "openingHours": null,
-      "lat": 40.63425,
-      "lon": -74.16527,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116943118346043",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-9080eee8-e8c0-48f0-80e5-61da435f1190",
       "name": "Flow-Right Plumbing & Heating",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/465369813329033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-a853215b-afcf-4c12-af28-e01eb1dbe1de",
       "name": "Victory Plumbing",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/917648304986388",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-7fbf1965-3cf1-4035-b3c2-dd88eeecefe0",
       "name": "Asap Plumbing & Heating",
       "niche": "plumbing",
@@ -183,11 +207,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/452914698485050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "id": "ov-c593cb9f-c036-4960-8eb0-061873a55dfc",
+      "name": "Prestige Industry Solutions",
+      "niche": "plumbing",
+      "citySlug": "staten-island",
+      "stateCode": "NY",
+      "address": "26 Johnson St, Staten Island, NY, 10309-1119",
+      "phone": "(347) 566-2525",
+      "email": "info@prestigeindustrysolutions.com",
+      "website": "http://rjbrunoinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.79,
+      "openingHours": null,
+      "lat": 40.54603,
+      "lon": -74.23137,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-c8626fd8-3509-4db1-a5b9-f64e6a5a9abc",
       "name": "Arden Septics",
       "niche": "plumbing",
@@ -208,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-8ecc4740-7294-4d5a-8b3b-5a8e782aff6e",
       "name": "All Pro Sewer & Drain Services",
       "niche": "plumbing",
@@ -231,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/905173209344508",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-3a83097c-3d9d-4390-bd58-2a9df550db25",
       "name": "Louis L. Buttermark & Sons Inc.",
       "niche": "plumbing",
@@ -256,34 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-b7b13496-aae4-4bca-b7a2-ec8c91cc561f",
-      "name": "Rr Plumbing Roto-rooter",
+      "rank": 13,
+      "id": "ov-774d82e6-5e35-4371-9d8c-a979a649094f",
+      "name": "Roto-Rooter Staten Island, NY",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
-      "address": "280 Meredith Ave, Staten Island, NY, 10314-3614",
+      "address": "280 Meredith Ave, Staten Island, NY, 10314",
       "phone": "(718) 485-7269",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/statenislandny/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.57,
+      "score": 58.59,
       "openingHours": null,
-      "lat": 40.60031,
-      "lon": -74.19541,
+      "lat": 40.61317,
+      "lon": -74.12141,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": "ov-fae713f7-0d2d-481e-a52c-6d19d35ba641",
       "name": "Capital Contracting Plumbing & Heating Corporation",
       "niche": "plumbing",
@@ -304,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "id": "ov-4958a7f4-ec14-41b1-a985-e08f670e0eeb",
       "name": "KCM Plumbing And Heating Corp",
       "niche": "plumbing",
@@ -328,79 +376,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-c593cb9f-c036-4960-8eb0-061873a55dfc",
-      "name": "Prestige Industry Solutions",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "26 Johnson St, Staten Island, NY, 10309-1119",
-      "phone": "(347) 566-2525",
-      "email": "info@prestigeindustrysolutions.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.79,
-      "openingHours": null,
-      "lat": 40.54603,
-      "lon": -74.23137,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102034028406565",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-740f272f-6cbd-4456-825f-1c8695ac84ee",
-      "name": "Einstein's Plumbing & Heating Inc",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "91 Winant Pl, Staten Island, NY, 10309",
-      "phone": "(718) 246-4095",
-      "email": null,
-      "website": "http://www.einsteinsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.15,
-      "openingHours": null,
-      "lat": 40.5375,
-      "lon": -74.24058,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-40ae7ab0-139c-4878-81ff-e21725c3354f",
+      "id": "ov-d28d7452-be83-422f-9f76-d96e197b8a53",
       "name": "Patriot Plumbing & Heating Inc",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
-      "address": "201 Arlington Ave, Staten Island, NY, 10303",
+      "address": "900 South Ave Ste 300, Staten Island, NY, 10314-3428",
       "phone": "(718) 556-5880",
       "email": null,
       "website": "http://www.heatingcontractornyc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.9,
+      "score": 57.08,
       "openingHours": null,
-      "lat": 40.63529,
-      "lon": -74.16713,
+      "lat": 40.61703,
+      "lon": -74.17265,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,31 +424,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-c3d39bdb-a9fa-464f-b774-9ac9451bdbfa",
-      "name": "Prestige Plumbing & Heating Inc.",
+      "id": "ov-ebeb8697-9bb9-4160-adc8-c76e0085253a",
+      "name": "Pitman Plumbing & Heating",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
-      "address": "26 Johnson St, Staten Island, NY, 10309-1119",
-      "phone": "(718) 447-8358",
+      "address": "201 Arlington Ave, Staten Island, NY, 10303-1628",
+      "phone": "(718) 816-8001",
       "email": null,
-      "website": "https://prestigeplumbersinc.com/",
+      "website": "https://pitmannyc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.69,
+      "score": 56.5,
       "openingHours": null,
-      "lat": 40.54599,
-      "lon": -74.23135,
+      "lat": 40.63531,
+      "lon": -74.16713,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
-      "id": "ov-2f063daf-a3ce-4c3d-901f-622d2b0f8200",
-      "name": "A Plus Plumbing",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "539 Wild Ave, Staten Island, NY, 10314-4793",
-      "phone": "(718) 605-3900",
-      "email": null,
-      "website": "https://www.aplusplumbingnyc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.17,
-      "openingHours": null,
-      "lat": 40.58708,
-      "lon": -74.19797,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
       "id": "ov-be6c9e13-9765-427b-98e4-2de781d93cc3",
       "name": "RK Plumbing & HVAC Services LLC",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-7c42fe64-fd7e-4d8d-8c4f-4031b052c6bb",
       "name": "AAA Sewer & Drain",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-8a6b83eb-9d80-4c13-b41e-9f71c84ce991",
       "name": "Mr. Joe Fix it",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-e123042f-786e-40c4-b853-bb91046e94c1",
       "name": "Tornquist Plumbing & Heating",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-3b8b312c-5ae0-4d3d-a8a9-b6eec16c6d16",
       "name": "R. McGlynn Plumbing Corp.",
       "niche": "plumbing",
@@ -688,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-3012bec2-8a87-447d-bc3f-9ae2955a8ff6",
       "name": "Richmond Plumbing And Heating Co",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-df1d5e61-94af-4f70-9f57-782f157f185a",
       "name": "Tristar Plumbing & Heating",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-ef8e4ca5-e9f3-4545-8a4c-76afa6b9fd2a",
       "name": "Spartakus Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-33f53452-10f8-491f-a834-3ed4142bce34",
       "name": "Platinum Plumbing & Heating",
       "niche": "plumbing",
@@ -784,19 +760,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-91488da5-b649-4835-b5f8-8e4433bdb7a2",
-      "name": "Precise Plumbing & Heating",
+      "rank": 32,
+      "id": "ov-e70b69e8-ca44-4421-bb70-cf9bf1bf2818",
+      "name": "Mr. Plumber Inc",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
       "address": "354 Front St, Staten Island, NY, 10304-3837",
-      "phone": "(718) 909-9640",
+      "phone": "(914) 610-6445",
       "email": null,
-      "website": "https://www.preciseplumbingny.com/",
+      "website": "https://mrplumber.nyc/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.79,
@@ -808,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-6ac3c35f-32b9-4ea9-8d69-8c7d135ef65e",
-      "name": "AquaTech Mechanical Plumbing and Electrical",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "506 Sharrotts Rd, Staten Island, NY, 10309",
-      "phone": "(718) 614-8064",
-      "email": null,
-      "website": "https://www.aquatechnyc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.71,
-      "openingHours": null,
-      "lat": 40.53786,
-      "lon": -74.23558,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-fccf263b-ed0d-4806-92d6-180f3bd9fa46",
       "name": "Genuine Plumbing & Heating",
       "niche": "plumbing",
@@ -856,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-552f0e3a-6d7b-4361-a5dc-22d0576ea059",
       "name": "Alison Plumbing & Heating",
       "niche": "plumbing",
@@ -880,34 +832,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-61de9cb0-d5e2-45cb-9974-e1d583eb6caf",
-      "name": "RB Mechanical Plumbing and Heating",
+      "rank": 35,
+      "id": "ov-645a663a-94fd-49fa-8eba-87a3aa6f3f62",
+      "name": "Rb Mechanical",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
-      "address": "49 Englewood Ave, Staten Island, NY, 10309",
+      "address": "150 Lynhurst Ave, Staten Island, NY, 10305-1831",
       "phone": "(646) 996-5806",
       "email": null,
-      "website": "https://www.rbplumbingnyc.com/",
+      "website": "https://silive.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 53.59,
+      "score": 53.75,
       "openingHours": null,
-      "lat": 40.53366,
-      "lon": -74.23445,
+      "lat": 40.61649,
+      "lon": -74.0727,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-bfd79f6c-bfd3-4584-bd6b-f843bf6f9127",
       "name": "Agius Plumbing",
       "niche": "plumbing",
@@ -927,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111456602204767",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-defe55da-efb6-4c27-a6c6-79ec639923e1",
       "name": "Elite Plumbing & Heating",
       "niche": "plumbing",
@@ -952,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-4a659fe3-7bb8-4219-a2d0-35e65eb540e4",
       "name": "Plumbing Staten Island & Drain Clean Co.",
       "niche": "plumbing",
@@ -976,34 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-66b1af12-a545-4e06-a2db-42c302a77ddb",
-      "name": "Broad Street Plumbing Heating and Cooling",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "229 Broad St, Staten Island, NY, 10304",
-      "phone": "(718) 269-6897",
-      "email": null,
-      "website": "http://broadstreetplumbingheatingandcooling.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.38,
-      "openingHours": null,
-      "lat": 40.62385,
-      "lon": -74.08234,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-cdc0a8d1-8139-4c2b-a7df-fb8027e4f971",
       "name": "Pro Star Plumbing",
       "niche": "plumbing",
@@ -1024,58 +952,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-e70b69e8-ca44-4421-bb70-cf9bf1bf2818",
-      "name": "Mr. Plumber Inc",
+      "rank": 40,
+      "id": "ov-7efa3592-b296-4e7c-9472-fed1c4ba1339",
+      "name": "Pipe Rite Corp",
       "niche": "plumbing",
       "citySlug": "staten-island",
       "stateCode": "NY",
-      "address": "354 Front St, Staten Island, NY, 10304-3837",
-      "phone": "(914) 610-6445",
+      "address": "178 Industrial Loop, Staten Island, NY, 10309-1145",
+      "phone": "(718) 698-0090",
       "email": null,
-      "website": "https://mrplumber.nyc/",
+      "website": "http://www.domestic-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 50.69,
+      "score": 50.72,
       "openingHours": null,
-      "lat": 40.62806,
-      "lon": -74.07449,
+      "lat": 40.55004,
+      "lon": -74.2314,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
-      "id": "ov-5563418d-7450-4f90-adae-0249427ea7bf",
-      "name": "Rj Bruno",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "26 Johnson St, Staten Island, NY, 10309-1119",
-      "phone": "(646) 670-1116",
-      "email": null,
-      "website": "http://rjbrunoinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.69,
-      "openingHours": null,
-      "lat": 40.54599,
-      "lon": -74.23135,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-08abf470-ef44-4c67-a03a-96f5f3f3ee5c",
       "name": "Tri-star Plumbing & Heating",
       "niche": "plumbing",
@@ -1096,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-1fd5ac61-9161-44fa-93b2-98ecb196f4b6",
       "name": "Federico Plumbing",
       "niche": "plumbing",
@@ -1120,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-4a82bb69-fce1-4893-ba09-e83eef7d6867",
       "name": "P.a.c. Plumbing, Heating, & A/c",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-d6f39b57-aa33-4a1b-b376-b153d1059e0f",
       "name": "Lincoln Plumbing & Heating",
       "niche": "plumbing",
@@ -1167,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102607833136767",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-1d59f2fa-965c-4cbf-8de3-1130fe0f7062",
       "name": "Plumbing Master Inc",
       "niche": "plumbing",
@@ -1192,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 46,
       "id": "ov-9534e879-9b0b-451d-83fa-886b68c20f3f",
       "name": "K F Mechanical Corp.",
       "niche": "plumbing",
@@ -1216,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 47,
       "id": "ov-24f9c364-2888-4901-826b-8787c08aba90",
       "name": "Value Piping Services",
       "niche": "plumbing",
@@ -1240,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 48,
       "id": "ov-40ba6744-7332-4f6a-8ee3-ff6d80b5769b",
       "name": "Island Sewers",
       "niche": "plumbing",
@@ -1264,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 49,
       "id": "ov-2cc7d5cc-43a3-4235-adb8-1cc6ab0f72d3",
       "name": "Citywide Plumbing and Heating Corp",
       "niche": "plumbing",
@@ -1288,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 50,
       "id": "ov-7d454cb2-e2bd-45d1-99fc-642b35570079",
       "name": "JPI PLUMBING HEATING",
       "niche": "plumbing",
@@ -1312,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 51,
       "id": "ov-f65f8951-a6c1-4a2a-b398-5f6c03f84058",
       "name": "Casino Mechanical Corporation",
       "niche": "plumbing",
@@ -1336,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 52,
       "id": "ov-45ee332c-cce1-47a2-9bfa-0d4784d67929",
       "name": "Carter's Mechanical, Inc.",
       "niche": "plumbing",
@@ -1360,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 53,
       "id": "ov-724675b0-f8b5-4be6-b568-b0e035930439",
       "name": "A Superior Service And Repair Co. Inc",
       "niche": "plumbing",
@@ -1384,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-ebeb8697-9bb9-4160-adc8-c76e0085253a",
-      "name": "Pitman Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "201 Arlington Ave, Staten Island, NY, 10303-1628",
-      "phone": "(718) 816-8001",
-      "email": null,
-      "website": "https://pitmannyc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.9,
-      "openingHours": null,
-      "lat": 40.63531,
-      "lon": -74.16713,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-97184db6-935e-4d11-b10e-2d03f30cbe90",
       "name": "Demerac Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -1432,34 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
-      "id": "ov-2c14db7e-e92c-4295-b958-dd7f45412cba",
-      "name": "Pederson Plumbing and Heating Inc.",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "422 Castleton Ave, Staten Island, NY, 10301",
-      "phone": "(917) 270-2363",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.88,
-      "openingHours": null,
-      "lat": 40.63346,
-      "lon": -74.09674,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
+      "rank": 55,
       "id": "ov-4ae4fc6e-1f28-455d-96a4-0dcf190fb6d1",
       "name": "Abr Plumbing Inc",
       "niche": "plumbing",
@@ -1480,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 56,
       "id": "ov-2459b53e-7ed5-4408-a87e-f8467bab241b",
       "name": "Richmond Construction And Plumbing Associates",
       "niche": "plumbing",
@@ -1504,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 57,
       "id": "ov-6f2d5092-1284-4fc4-a613-32cd0b235938",
       "name": "Spinelli Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -1528,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 58,
       "id": "ov-93eee1a0-42f9-4232-b7c3-c6dbd876c9f6",
       "name": "A to Z Master Plumbing Plus",
       "niche": "plumbing",
@@ -1551,35 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1456601704612075",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
-      "id": "ov-595630fc-fdc8-452b-9cf2-7ad40cacbb05",
-      "name": "Top Notch Mechanical Corp.",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "539 Wild Ave, Staten Island, NY, 10314-4793",
-      "phone": "(646) 202-0808",
-      "email": "jerry@topnotchmechanicalcorp.com",
-      "website": "https://www.topnotchmechanicalcorpnyc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.94,
-      "openingHours": null,
-      "lat": 40.58704,
-      "lon": -74.19791,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/549616144894345",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
+      "rank": 59,
       "id": "ov-4803ad3d-2edc-49fb-bec5-e9c9e17d86cd",
       "name": "JPI Plumbing and Heating",
       "niche": "plumbing",
@@ -1599,11 +1431,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/890234527498178",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 60,
       "id": "ov-0894e19f-1a76-492d-8937-b9699d9884e8",
       "name": "Home Sweet Home",
       "niche": "plumbing",
@@ -1624,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 61,
       "id": "ov-831316ee-a50a-46ab-b8ef-1848b66339ab",
       "name": "Able Plumbing Water Mains & Sewers",
       "niche": "plumbing",
@@ -1648,34 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
-      "id": "ov-645a663a-94fd-49fa-8eba-87a3aa6f3f62",
-      "name": "Rb Mechanical",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "150 Lynhurst Ave, Staten Island, NY, 10305-1831",
-      "phone": "(646) 996-5806",
-      "email": null,
-      "website": "https://silive.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.75,
-      "openingHours": null,
-      "lat": 40.61649,
-      "lon": -74.0727,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 70,
+      "rank": 62,
       "id": "ov-a231c9a8-c36b-4f06-b5bf-27b09e662672",
       "name": "Foreman's Plumbing Heating And Cooling",
       "niche": "plumbing",
@@ -1696,34 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
-      "id": "ov-7efa3592-b296-4e7c-9472-fed1c4ba1339",
-      "name": "Pipe Rite Corp",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "178 Industrial Loop, Staten Island, NY, 10309-1145",
-      "phone": "(718) 698-0090",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.72,
-      "openingHours": null,
-      "lat": 40.55004,
-      "lon": -74.2314,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 72,
+      "rank": 63,
       "id": "ov-fd8b5c9b-1009-4a78-b936-72b172b1d391",
       "name": "Liquori Frank Water Mains",
       "niche": "plumbing",
@@ -1743,35 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134502476593102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
-      "id": "ov-774d82e6-5e35-4371-9d8c-a979a649094f",
-      "name": "Roto-Rooter Staten Island, NY",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "280 Meredith Ave, Staten Island, NY, 10314",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/statenislandny/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.59,
-      "openingHours": null,
-      "lat": 40.61317,
-      "lon": -74.12141,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterStatenIsland/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 74,
+      "rank": 64,
       "id": "ov-16d36cca-5663-4521-a92f-1c9e986b9033",
       "name": "Walter J Grande Plumbing & Heating",
       "niche": "plumbing",
@@ -1792,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 65,
       "id": "ov-9d96581a-8a50-49d1-80a6-7caf22dddd44",
       "name": "A Plus Installation",
       "niche": "plumbing",
@@ -1816,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 66,
       "id": "ov-08567a95-9cff-4932-8e86-52ecd9c232d9",
       "name": "Flood Helper",
       "niche": "plumbing",
@@ -1840,34 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
-      "id": "ov-23b5878e-d1b0-49a5-a256-c062e5caa2b4",
-      "name": "Champ Plumbing &amp Heating Corp",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "850 Elbe Ave # 2, Staten Island, NY, 10304-4525",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.91,
-      "openingHours": null,
-      "lat": 40.6051,
-      "lon": -74.08564,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
+      "rank": 67,
       "id": "ov-7fccd3de-afa6-4b72-a36d-e9caca5db45f",
       "name": "Design Plumbing & Heating Svce",
       "niche": "plumbing",
@@ -1888,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 68,
       "id": "ov-8912fd8a-49ca-410a-8013-c33b13e05f96",
       "name": "American Pump & Generator",
       "niche": "plumbing",
@@ -1912,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 69,
       "id": "ov-6387826a-e74a-44c8-8c80-4f5c12386409",
       "name": "Brook Street Sewer And Drain Cleaning",
       "niche": "plumbing",
@@ -1936,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 70,
       "id": "ov-e61f7b63-3c2c-4670-a8ae-db3dffa4db59",
       "name": "Pride Retail Construction & Maintenance",
       "niche": "plumbing",
@@ -1960,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 71,
       "id": "ov-87cb4bbd-baaa-4bb5-9662-abe5c2738b4b",
       "name": "Sjv Plumbing Corp",
       "niche": "plumbing",
@@ -1984,34 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
-      "id": "ov-dc00f1fd-d6c8-4060-ba62-f118bbdb930e",
-      "name": "Domestic Plumbing",
-      "niche": "plumbing",
-      "citySlug": "staten-island",
-      "stateCode": "NY",
-      "address": "178 Industrial Loop, Staten Island, NY, 10309-1113",
-      "phone": "(718) 356-1460",
-      "email": null,
-      "website": "http://www.domestic-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.54,
-      "openingHours": null,
-      "lat": 40.55001,
-      "lon": -74.23147,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/337507559712944",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 84,
+      "rank": 72,
       "id": "ov-8cc7dbef-15fb-4c5e-b50c-68bf1ad3a87b",
       "name": "Aaron Plumbing & Mechanical Systems Inc Plmbrs",
       "niche": "plumbing",
@@ -2032,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 73,
       "id": "ov-eec83b2d-6c14-488b-8fbf-40830cae68c6",
       "name": "Gator Sewer & Mechanical",
       "niche": "plumbing",
@@ -2055,11 +1767,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161215354258053",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 74,
       "id": "ov-e6ce1d80-fd4f-40ae-8dbd-afffbd315bb4",
       "name": "Boardwalk Plumbing And Heating Inc.",
       "niche": "plumbing",
@@ -2080,7 +1792,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

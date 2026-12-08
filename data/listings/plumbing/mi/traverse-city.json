@@ -14,9 +14,9 @@
     "lon": -85.6035,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/259599614613112",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105725429450606",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111864192164192",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/205009279375",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/504299633053975",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
+      "id": "osm-node-10852955901",
+      "name": "Walters & Hemming",
+      "niche": "plumbing",
+      "citySlug": "traverse-city",
+      "stateCode": "MI",
+      "address": "233 East Twelfth Street, Traverse City, MI 49684",
+      "phone": "(231) 244-6384",
+      "email": null,
+      "website": "https://www.waltersandhemming.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.28,
+      "openingHours": null,
+      "lat": 44.75488,
+      "lon": -85.61917,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10852955901",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-afd1df0f-856f-45f2-b59e-389f50bb30fa",
       "name": "Walt Steuer Pumping Service",
       "niche": "plumbing",
@@ -256,82 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "osm-node-10852955901",
-      "name": "Walters & Hemming",
-      "niche": "plumbing",
-      "citySlug": "traverse-city",
-      "stateCode": "MI",
-      "address": "233 East Twelfth Street, Traverse City, MI 49684",
-      "phone": "(231) 244-6384",
-      "email": null,
-      "website": "https://www.waltersandhemming.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.38,
-      "openingHours": null,
-      "lat": 44.75488,
-      "lon": -85.61917,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/10852955901",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "osm-way-317942928",
-      "name": "American Copper & Brass Inc.",
-      "niche": "plumbing",
-      "citySlug": "traverse-city",
-      "stateCode": "MI",
-      "address": "1557 Premier Street, Traverse City, MI 49686",
-      "phone": "(231) 941-1213",
-      "email": null,
-      "website": "https://acandb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.33,
-      "openingHours": null,
-      "lat": 44.74016,
-      "lon": -85.60932,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/317942928",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "osm-way-319400441",
-      "name": "Etna Supply",
-      "niche": "plumbing",
-      "citySlug": "traverse-city",
-      "stateCode": "MI",
-      "address": "3171 Park Drive, Traverse City, MI 49686",
-      "phone": "(231) 947-1300",
-      "email": null,
-      "website": "https://www.etnasupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.25,
-      "openingHours": null,
-      "lat": 44.73252,
-      "lon": -85.61131,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/319400441",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-c4aea9aa-8b47-4503-90cf-2c36ad966211",
       "name": "Plumbing Works",
       "niche": "plumbing",
@@ -352,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-35228d35-48b8-4382-95e0-dc15f8de7f26",
-      "name": "Traverse City Plumbing",
-      "niche": "plumbing",
-      "citySlug": "traverse-city",
-      "stateCode": "MI",
-      "address": "4122 W South Airport Rd, Traverse City, MI, 49684",
-      "phone": "(818) 666-9199",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.94,
-      "openingHours": null,
-      "lat": 44.72309,
-      "lon": -85.65843,
-      "categories": [
-        "flooring_contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-fbfbb931-ac57-4248-a6f9-66d657c1e98c",
       "name": "All In One Plumbing & Heating",
       "niche": "plumbing",
@@ -396,14 +324,14 @@
       "lat": 44.6532,
       "lon": -85.6367,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-7f2d7eba-86e1-4f11-8f4e-b738408b4c29",
       "name": "Roto-Rooter Traverse City, MI",
       "niche": "plumbing",
@@ -423,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

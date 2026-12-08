@@ -14,9 +14,9 @@
     "lon": -71.4113,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-0cd85242-566e-4ce8-9837-2617d7b73e6e",
-      "name": "Valente Plumbing Heating & AC",
-      "niche": "plumbing",
-      "citySlug": "franklin",
-      "stateCode": "MA",
-      "address": "131 Fisher St C, Franklin, MA",
-      "phone": "(774) 573-7294",
-      "email": "nick@valenteplumbingheatingac.com",
-      "website": "https://www.valenteplumbingheatingac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.92,
-      "openingHours": null,
-      "lat": 42.07969,
-      "lon": -71.40793,
-      "categories": [
-        "hvac_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-ece5fc06-2c6d-419c-a23b-6c75b7bfd9b7",
       "name": "Accurate Baker Elman",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/720831931108660",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-d2563994-ed73-43e9-9751-53f2aeef9e3b",
       "name": "L & S Plumbing And Hvac",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-d8711318-b883-4278-b037-53e9bc42fc02",
       "name": "WJ Plumbing Co.",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-a9d07e2b-eccc-4442-9e2d-8af8cf144116",
       "name": "Austin Plumbing & Heating",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-b51b86e4-83b4-4e83-9c17-2a00aac36ca8",
       "name": "G&C Plumbing and Heating",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-4f1a3f14-91fa-4a0f-83fb-1286411920f3",
       "name": "Notturno Plumbing and Heating Inc.",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-9b67f9aa-eca8-45ba-81e1-aca92c26dfb6",
       "name": "Grillo Plumbing, Inc.",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-1100a160-4da4-46d5-9832-ebd4c7330bd8",
       "name": "Patete Plumbing & Heating",
       "niche": "plumbing",
@@ -256,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

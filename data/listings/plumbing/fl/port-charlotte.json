@@ -14,36 +14,12 @@
     "lon": -82.114,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 35,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 31,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-84a1db91-21fc-484f-ab69-1b05a64ff902",
-      "name": "Patten's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "port-charlotte",
-      "stateCode": "FL",
-      "address": "1434 Market Cir, Port Charlotte, FL, 33953",
-      "phone": "(941) 625-1263",
-      "email": "info@cooltoday.com",
-      "website": "http://www.cooltoday.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.13,
-      "openingHours": null,
-      "lat": 27.01161,
-      "lon": -82.15538,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161391423881307",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-7e20da99-a6ad-40ae-bc41-0ab7fb9ef311",
       "name": "Preferred Plumbing Services Inc",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-60650692-af48-445e-983c-9128171cef4a",
       "name": "Protek Plumbing and Drain Specialists",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/ProtekPlumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-41023115-8c1e-40a8-b86a-000e2dfaa81e",
       "name": "Veteran Air - Plumbers & Drains",
       "niche": "plumbing",
@@ -108,14 +84,14 @@
       "lat": 26.98957,
       "lon": -82.11064,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-896fb057-a87a-46a9-a4ac-e08e6019250d",
       "name": "Titanz Plumbing & Air Conditioning",
       "niche": "plumbing",
@@ -136,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-bfcbbc20-09b0-40c2-a72f-59571cc84c82",
-      "name": "William F Mc Donough Plumbing",
-      "niche": "plumbing",
-      "citySlug": "port-charlotte",
-      "stateCode": "FL",
-      "address": "4585 Tamiami Trl, Port Charlotte, FL, 33980-2943",
-      "phone": "(941) 624-4343",
-      "email": null,
-      "website": "https://mcdonoughplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.52,
-      "openingHours": null,
-      "lat": 26.96137,
-      "lon": -82.07096,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-7db8d648-765a-4d73-801d-cf21aec44458",
       "name": "Babe's Plumbing, Inc. & Fire Sprinklers",
       "niche": "plumbing",
@@ -175,7 +127,7 @@
       "website": "http://www.babesplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.42,
+      "score": 57.52,
       "openingHours": null,
       "lat": 26.96141,
       "lon": -82.07117,
@@ -184,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-fc345526-fb04-4911-8513-72bccc0dd697",
-      "name": "Aztec Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "port-charlotte",
-      "stateCode": "FL",
-      "address": "3129 Tamiami Trl Ste F, Port Charlotte, FL, 33952",
-      "phone": "(941) 291-0064",
-      "email": null,
-      "website": "https://www.aztecplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.47,
-      "openingHours": null,
-      "lat": 26.98483,
-      "lon": -82.10403,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-9517207d-501e-438e-a34c-8dc99bf9f388",
-      "name": "Titanz Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "port-charlotte",
-      "stateCode": "FL",
-      "address": "816 Seabold Ave NW, Port Charlotte, FL, 33948",
-      "phone": "(941) 875-9669",
-      "email": null,
-      "website": "http://titanzplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 26.97771,
-      "lon": -82.12471,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "id": "ov-4b251cf4-361b-46fd-bda9-1cc132312acb",
       "name": "Charlotte Plumbing",
       "niche": "plumbing",
@@ -256,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 7,
       "id": "ov-3a448a16-0457-4727-821e-1694fdaed288",
       "name": "Pro-Tec Plumbing & Air",
       "niche": "plumbing",
@@ -280,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 8,
       "id": "ov-77d01e4c-58a2-4402-95db-7f21bf07d54b",
       "name": "Pipedream Plumbing of SWFL",
       "niche": "plumbing",
@@ -304,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 9,
       "id": "ov-a44b5599-686f-4578-9811-c70664cdb016",
       "name": "Liberty Drain Co",
       "niche": "plumbing",
@@ -328,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 10,
       "id": "ov-cb5d80d2-b6a1-470c-bd8a-fafe2f5ea224",
       "name": "Gasparilla Plumbing",
       "niche": "plumbing",
@@ -352,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-aa38a884-7b89-455d-b74a-109ad6c465b9",
       "name": "Jack's Plumbing LLC",
       "niche": "plumbing",
@@ -376,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-a96f08ca-a7ce-4a34-8500-010da7406a3e",
       "name": "Five Star Plumbing Of Swfl, Inc.",
       "niche": "plumbing",
@@ -400,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-6e2a76c1-f0f7-4ba1-89b4-2d8f4d17a1a4",
       "name": "Titanz Plumbing Showroom",
       "niche": "plumbing",
@@ -420,14 +324,14 @@
       "lat": 26.99468,
       "lon": -82.11546,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-9b0ee8bc-46fc-46b3-a771-39b6ca46242c",
       "name": "Patriot Plumbing Corp",
       "niche": "plumbing",
@@ -447,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/894943520599220",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-88bfd84c-d658-4954-bb7a-ac267013ab4f",
       "name": "Plumbing King",
       "niche": "plumbing",
@@ -472,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-6818d11b-17b5-44bd-9bda-a9e3ced2ece6",
       "name": "Heatwave Air Conditioning, Plumbing & Electric",
       "niche": "plumbing",
@@ -496,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-b0c2fbfb-71c4-486a-9642-1cb3e4b85a5a",
       "name": "B & K Plumbing Inc",
       "niche": "plumbing",
@@ -520,10 +424,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
+      "id": "ov-17ab8801-3d9f-4f0f-89a4-76f277454b01",
+      "name": "Titanz Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "port-charlotte",
+      "stateCode": "FL",
+      "address": "2705 Tamiami Trl, Ste A, Port Charlotte, FL, 33952",
+      "phone": "(941) 486-9669",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.57,
+      "openingHours": null,
+      "lat": 26.9907,
+      "lon": -82.11166,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 19,
       "id": "ov-ee2bf6e3-b390-447a-ad69-bfe004544ce5",
       "name": "Gorman Company",
       "niche": "plumbing",
@@ -543,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158690030828802",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-606e2a50-f9f8-4ad5-8436-b94ae04373bd",
       "name": "Pied Piper Plumbing Inc",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-90b44c83-21ae-4af2-bcc8-653cd29556bf",
       "name": "Shoreline Sewer And Drain",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-d96091b4-60dd-4afc-b7a1-46b06f63bda5",
       "name": "West Coast Water",
       "niche": "plumbing",
@@ -615,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1765521440343822",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-8b5bafcf-ebb2-4a13-a190-49314de0b84a",
       "name": "OceanWave Plumbing LLC",
       "niche": "plumbing",
@@ -639,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/969539306236110",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-76d9720c-7236-4b18-8040-9a92a9ce57a6",
       "name": "Four Way Plumbing Inc",
       "niche": "plumbing",
@@ -660,14 +588,14 @@
       "lat": 27.01579,
       "lon": -82.14228,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-e5c55287-e9b9-4b42-9252-235c41dcb18c",
       "name": "Pipedex Plumbing and Drains",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-a0d1c2ca-6b2d-4fe0-8bac-22787668ae26",
       "name": "Trustflow Plumbing",
       "niche": "plumbing",
@@ -711,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/523388940850628",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-16974a0b-1438-40b5-9da6-efc346785009",
       "name": "Kendell Plumbing Service",
       "niche": "plumbing",
@@ -735,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112188910150289",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-622b79da-e87c-48da-98cf-734bc227b4f9",
       "name": "Carter Plumbing Llc",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-cd018a97-17e5-47d8-acbc-fa7cbfba49e1",
       "name": "Glen Purdy Contractors Inc.",
       "niche": "plumbing",
@@ -783,35 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/619108484954204",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-be7889fb-8ca0-4fdd-883a-8e1693636cea",
-      "name": "Pipedream Plumbing",
-      "niche": "plumbing",
-      "citySlug": "port-charlotte",
-      "stateCode": "FL",
-      "address": "3821B Tamiami Trl PMB 303, Port Charlotte, FL, 33952-8377",
-      "phone": "(941) 624-3150",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.16,
-      "openingHours": null,
-      "lat": 26.97288,
-      "lon": -82.0875,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-3cf3c56b-0582-4060-9d65-60a0130223b8",
       "name": "Z Plumberz Of Sarasota",
       "niche": "plumbing",
@@ -832,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-7d669e78-ae77-4227-a320-658fdf64ebc7",
       "name": "Swift Plumbers",
       "niche": "plumbing",
@@ -856,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

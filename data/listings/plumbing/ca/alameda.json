@@ -14,36 +14,60 @@
     "lon": -122.2672,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-deec6a14-bcb3-4134-9d16-c9a6ffdf5de0",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-cd4def1a-3f73-449c-bc59-ebb8b601fac8",
+      "name": "Roto-Rooter Alameda, CA",
       "niche": "plumbing",
       "citySlug": "alameda",
       "stateCode": "CA",
-      "address": "1070 Marina Village Parkway, Alameda, CA, 94501",
+      "address": "1070 Marina Village Pkwy, UNIT 202, Alameda, CA, 94501",
       "phone": "(510) 662-6584",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/alamedaca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/alamedaca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.38,
+      "score": 66.4,
       "openingHours": null,
-      "lat": 37.78596,
-      "lon": -122.2702,
+      "lat": 37.77987,
+      "lon": -122.28218,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-5336b35d-af6f-4c7a-9056-1af58f710d6c",
+      "name": "Plumbing Heroes: Alameda",
+      "niche": "plumbing",
+      "citySlug": "alameda",
+      "stateCode": "CA",
+      "address": "2515 Santa Clara Ave Ste 200, Alameda, CA, 94501",
+      "phone": "(510) 350-3898",
+      "email": "plumbing@heroes.services",
+      "website": "https://heroes.services/plumbing-heroes/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.25,
+      "openingHours": null,
+      "lat": 37.76431,
+      "lon": -122.2393,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-97608977-aac9-45a1-a5d7-4a1b626ac88a",
       "name": "Top Alameda Plumbers",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1671512206466240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-94cd1002-fe66-4d5a-91fa-d6d21daa3718",
       "name": "Big Brothers Plumbing Inc",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-da313866-e925-4944-b6e6-a4e4aa35da44",
       "name": "A T Weber Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-3a7828fd-8ec8-41c7-8895-f649c3743c09",
       "name": "Big Blue Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-9dc5b77d-2f73-4d9d-9e14-a1426a5887b1",
       "name": "Bonafide Plumbing Co.",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-67c0516e-992c-46c4-97c2-9af2b8e70354",
       "name": "Mr. Drain Plumbing of Alameda",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-7e25c995-f9b9-4d9d-a752-62d67b62fa43",
       "name": "JD Plumbing",
       "niche": "plumbing",
@@ -207,59 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102901286110992",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-c4ba924a-2563-4772-b94b-0768deafee55",
-      "name": "Cleaning Heroes",
-      "niche": "plumbing",
-      "citySlug": "alameda",
-      "stateCode": "CA",
-      "address": "2515 Santa Clara Ave #200, Alameda, CA, 94501",
-      "phone": "(510) 350-3898",
-      "email": "plumbing@heroes.services",
-      "website": "https://heroes.services/plumbing-heroes/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.12,
-      "openingHours": null,
-      "lat": 37.76421,
-      "lon": -122.2394,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105186118967337",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "osm-node-12085934316",
-      "name": "AT Weber Plumbing & Mechanical",
-      "niche": "plumbing",
-      "citySlug": "alameda",
-      "stateCode": "CA",
-      "address": "1100 Lincoln Avenue, Alameda, CA 94501",
-      "phone": "(510) 523-0628",
-      "email": null,
-      "website": "https://www.atweber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.41,
-      "openingHours": null,
-      "lat": 37.77475,
-      "lon": -122.26561,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12085934316",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-77fe45af-34d3-4b0f-a13e-8cae2c0a93f3",
       "name": "Olsson Plumbing",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-5336b35d-af6f-4c7a-9056-1af58f710d6c",
-      "name": "Plumbing Heroes: Alameda",
-      "niche": "plumbing",
-      "citySlug": "alameda",
-      "stateCode": "CA",
-      "address": "2515 Santa Clara Ave Ste 200, Alameda, CA, 94501",
-      "phone": "(510) 350-3898",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.25,
-      "openingHours": null,
-      "lat": 37.76431,
-      "lon": -122.2393,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-1595fd4c-8047-491a-b7e6-c93b094b01d7",
       "name": "Jim Bustos Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-6cdb523e-95a6-4bea-b7c1-e3f0c5f98ebb",
       "name": "Ethan's Plumbing",
       "niche": "plumbing",
@@ -352,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-cd4def1a-3f73-449c-bc59-ebb8b601fac8",
-      "name": "Roto-Rooter Alameda, CA",
-      "niche": "plumbing",
-      "citySlug": "alameda",
-      "stateCode": "CA",
-      "address": "1070 Marina Village Pkwy, UNIT 202, Alameda, CA, 94501",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/alamedaca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.81,
-      "openingHours": null,
-      "lat": 37.77987,
-      "lon": -122.28218,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAlamedaCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-6224c4f8-2689-4e69-b658-412566548d7f",
       "name": "Mr Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -400,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

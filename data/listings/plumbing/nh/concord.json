@@ -14,9 +14,9 @@
     "lon": -71.5595,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-9fcf0b05-dca5-439a-b518-56092947f34d",
-      "name": "All-Star Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "NH",
-      "address": "Concord, Concord, NH, 03301",
-      "phone": "(603) 255-7827",
-      "email": "allstarplumbingnh@gmail.com",
-      "website": "http://all-starph.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.79,
-      "openingHours": null,
-      "lat": 43.19995,
-      "lon": -71.53699,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/453968097806566",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-543bd774-5871-40e3-a3c7-f32beca72a29",
       "name": "Truly Blessed Plumbing & Heating",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-a9937ea1-ddf5-4321-982c-5e7bc6a85185",
       "name": "Octoflow Plumbing",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1111368898720702",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

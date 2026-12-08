@@ -14,9 +14,9 @@
     "lon": -88.0838,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 21,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-4582e862-349f-4200-ab4a-64edb87a91bf",
+      "name": "Roto-Rooter Schaumburg, IL",
+      "niche": "plumbing",
+      "citySlug": "schaumburg",
+      "stateCode": "IL",
+      "address": "2300 Hammond Dr, Schaumburg, IL, 60173",
+      "phone": "(847) 448-1076",
+      "email": null,
+      "website": "https://www.rotorooter.com/schaumburgil/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.47,
+      "openingHours": null,
+      "lat": 42.02624,
+      "lon": -88.0697,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-94fc8949-1b2b-4c6e-b60e-5df40b9476d5",
       "name": "Prime Plumbing Inc",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-43f2d04b-31cc-4f98-b18e-1a1cbb10ec44",
       "name": "Ray's Plumbing & Heating",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-5ae2c081-09dc-4cb7-bde7-81b264f099a3",
       "name": "AAA Design Plumbing, Inc.",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-111cfa14-b3af-4622-9a98-897f4b108f73",
       "name": "Lorenz Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-7f89d54d-6cbd-4a15-8e1f-e1884be04bf7",
       "name": "Metro Plumbing",
       "niche": "plumbing",
@@ -208,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-8db24c78-1f51-4fd3-ab30-d03a05992c8c",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "schaumburg",
-      "stateCode": "IL",
-      "address": "2300 Hammond Dr, Schaumburg, IL, 60173-3816",
-      "phone": "(847) 448-1076",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.11,
-      "openingHours": null,
-      "lat": 42.07038,
-      "lon": -88.06001,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312057459487632",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/691948114005818",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/202328083112495",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -447,35 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107097241568593",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "ov-4582e862-349f-4200-ab4a-64edb87a91bf",
-      "name": "Roto-Rooter Schaumburg, IL",
-      "niche": "plumbing",
-      "citySlug": "schaumburg",
-      "stateCode": "IL",
-      "address": "2300 Hammond Dr, Schaumburg, IL, 60173",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/schaumburgil/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.87,
-      "openingHours": null,
-      "lat": 42.02624,
-      "lon": -88.0697,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSchaumburgIL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
       "id": "ov-5fa3be0e-f5c5-4864-86e8-633c77616664",
       "name": "Mga Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-7dc55eb1-6a33-4b1c-8b5d-62ea88a75527",
       "name": "Top-shelf Plumbing And Heating",
       "niche": "plumbing",
@@ -520,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

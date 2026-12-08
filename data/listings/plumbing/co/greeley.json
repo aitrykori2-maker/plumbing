@@ -14,12 +14,36 @@
     "lon": -104.7706,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c3e7bcbb-7d59-408c-9e55-59fd0b29e4a0",
+      "name": "Top Notch Plumbing",
+      "niche": "plumbing",
+      "citySlug": "greeley",
+      "stateCode": "CO",
+      "address": "3005 W 29th St Unit D, Greeley, CO, 80631",
+      "phone": "(970) 404-7586",
+      "email": "office@topnotchplumbingllc.com",
+      "website": "https://www.topnotchplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.22,
+      "openingHours": null,
+      "lat": 40.38956,
+      "lon": -104.72807,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-fe47d82d-b6a2-47c6-aa47-2a167bf86e22",
       "name": "Wulf Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1451466228451759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-62463772-63fc-4b09-af39-ce0c064ff126",
       "name": "Royal T Rooter Service",
       "niche": "plumbing",
@@ -64,82 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-3eeee9fc-1b1d-46b7-a7f7-9bf05218fa91",
-      "name": "Roto Rooter",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "3005 W 29th St, Greeley, CO, 80631",
-      "phone": "(970) 356-7686",
-      "email": null,
-      "website": "https://www.rotorooternoco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.21,
-      "openingHours": null,
-      "lat": 40.38934,
-      "lon": -104.7274,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-c3e7bcbb-7d59-408c-9e55-59fd0b29e4a0",
-      "name": "Top Notch Plumbing",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "3005 W 29th St Unit D, Greeley, CO, 80631",
-      "phone": "(970) 404-7586",
-      "email": null,
-      "website": "https://www.topnotchplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.2,
-      "openingHours": null,
-      "lat": 40.38956,
-      "lon": -104.72807,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-3f1e5315-5430-454f-9e19-b8e833ee82b7",
-      "name": "Top-Notch Plumbing, Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "3005 W 29th St, Greeley, CO, 80631-8527",
-      "phone": "(970) 404-7586",
-      "email": "office@topnotchplumbingllc.com",
-      "website": "https://www.topnotchplumbingllc.com/?utm_source=facebook",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.77,
-      "openingHours": null,
-      "lat": 40.38936,
-      "lon": -104.72784,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1799459277006281",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-ee23e73b-9fcd-46cf-8535-6609ae44ae11",
       "name": "Manny's Quality Plumbing",
       "niche": "plumbing",
@@ -156,14 +108,14 @@
       "lat": 40.41958,
       "lon": -104.68221,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-5fd1a2de-b07d-489b-ada5-b737c57eb146",
       "name": "Troudt Plumbing and Heating",
       "niche": "plumbing",
@@ -184,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-42f6f460-235b-43ec-a219-dae97cbc7cbb",
-      "name": "White-Plumb Farm Learning Center",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "955 39th Ave, Greeley, CO, 80634",
-      "phone": "(970) 350-9275",
-      "email": null,
-      "website": "http://www.greeleygov.com/Museums/PlumbFarm.aspx",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 40.42252,
-      "lon": -104.74521,
-      "categories": [
-        "museum"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/308596789210677",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-4c9fa726-951d-4e4a-80de-2abdf549ab27",
       "name": "Lion Rooter & Sewer",
       "niche": "plumbing",
@@ -232,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-e02625cf-f971-4c19-8e01-e680a1765ea6",
       "name": "Origin Plumbing Heating Cooling Electrical",
       "niche": "plumbing",
@@ -252,14 +180,14 @@
       "lat": 40.42259,
       "lon": -104.7215,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-2c21fbef-c2c3-493f-9ed8-f19a1e65d230",
       "name": "Golden Rule Plumbing",
       "niche": "plumbing",
@@ -280,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-65c34b79-557a-4273-af83-8aebaa520864",
       "name": "Hot Tub Tech Service",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-84ff5c9d-af8e-49a0-b62f-042e1ab758af",
       "name": "AJ’s Backflow Testing & Services LLC",
       "niche": "plumbing",
@@ -327,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108990757201772",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-8ae1a826-94cb-47ae-8395-2af848695250",
       "name": "James Plumbing LLC",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-08cec27b-2265-41f0-b7f7-173dfb555248",
       "name": "All Clear Plumbing",
       "niche": "plumbing",
@@ -375,11 +303,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123037980792102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
+      "id": "osm-node-6588510996",
+      "name": "Don's Handyman Service",
+      "niche": "plumbing",
+      "citySlug": "greeley",
+      "stateCode": "CO",
+      "address": "2404 12th Avenue, Greeley, CO 80631",
+      "phone": "(970) 222-8802",
+      "email": null,
+      "website": "http://donshandymanserviceco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.76,
+      "openingHours": "Mo-Su 09:00-18:00",
+      "lat": 40.399,
+      "lon": -104.69799,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/6588510996",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
       "id": "ov-f1e5b470-020f-4b9d-8ef2-adb8642e44cb",
       "name": "Dyer Plumbing & Heating",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-eb821857-005c-44ab-87ad-1ddc70a7a6c0",
       "name": "Yetty Mountain Plumbing",
       "niche": "plumbing",
@@ -420,38 +372,14 @@
       "lat": 40.46659,
       "lon": -104.74614,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "osm-node-6588510996",
-      "name": "Don's Handyman Service",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "2404 12th Avenue, Greeley, CO 80631",
-      "phone": "(970) 222-8802",
-      "email": null,
-      "website": "http://donshandymanserviceco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.86,
-      "openingHours": "Mo-Su 09:00-18:00",
-      "lat": 40.399,
-      "lon": -104.69799,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/6588510996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-ef7913ef-d2d3-4967-8650-94e2c5c7b978",
       "name": "Greeley Plumbing, Drain and Rooter Pros",
       "niche": "plumbing",
@@ -468,14 +396,14 @@
       "lat": 40.42464,
       "lon": -104.69057,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-03f20c60-1bda-44ce-a733-e1d23c96ab8f",
       "name": "K & M Mechanical",
       "niche": "plumbing",
@@ -495,35 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/738785452843063",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-9a45c38c-6784-44b4-bf96-ad37a830716f",
-      "name": "Troudt Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "greeley",
-      "stateCode": "CO",
-      "address": "1916 9th St, Greeley, CO, 80631",
-      "phone": "(970) 356-2053",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.07,
-      "openingHours": null,
-      "lat": 40.42403,
-      "lon": -104.70998,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-a3762b74-ffce-4866-97df-ee307e29b7c4",
       "name": "Cornerstone Plumbing Inc",
       "niche": "plumbing",
@@ -544,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-c929d160-1f75-4578-8911-6049444774b1",
       "name": "Petersen Plumbing And Heating",
       "niche": "plumbing",
@@ -568,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-d0ae7946-9655-4e3e-90a4-94c719ffe04e",
       "name": "Advanced Rooter Service",
       "niche": "plumbing",
@@ -591,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/253022035254584",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-a63c9cb1-1b3a-48c0-81e3-d827f583e209",
       "name": "Anthony's Rooter Service Inc",
       "niche": "plumbing",
@@ -616,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -9,13 +9,12 @@ import {
   getActiveNiches,
   getListingCount,
   getNiche,
-  getNiches,
   getNicheStats,
   getStates,
   getTopCities,
 } from "@/lib/data";
 import { fmt } from "@/lib/format";
-import { SITE } from "@/lib/site";
+import { CURRENT_YEAR, SITE } from "@/lib/site";
 
 type Params = Promise<{ niche: string }>;
 
@@ -30,8 +29,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const niche = getNiche(slug);
   if (!niche || !niche.active) return {};
   const stats = getNicheStats(niche.slug);
-  const title = `Best ${niche.pluralName} Across ${fmt(stats.citiesWithListings)} US Cities (2026)`;
-  const description = `${niche.description} Browse ${fmt(stats.uniqueBusinesses)} strictly local ${niche.pluralName.toLowerCase()} across ${fmt(stats.citiesWithListings)} US cities and all 50 states.`;
+  const title = `US Plumbing Companies Directory — ${fmt(stats.cities)} Cities (${CURRENT_YEAR})`;
+  const description = `Compare ${fmt(stats.uniqueBusinesses)} strictly local plumbing companies across ${fmt(stats.cities)} US cities and all 50 states + DC.`;
   return {
     title,
     description,
@@ -45,8 +44,7 @@ export default async function NichePage({ params }: { params: Params }) {
   const niche = getNiche(slug);
   if (!niche || !niche.active) notFound();
 
-  const niches = getNiches();
-  const topCities = getTopCities(20, niche.slug);
+  const topCities = getTopCities(24, niche.slug);
   const states = getStates();
   const stats = getNicheStats(niche.slug);
 
@@ -60,36 +58,28 @@ export default async function NichePage({ params }: { params: Params }) {
 
   return (
     <>
-      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: niche.name }]} />
+      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Plumbing Directory" }]} />
 
       <section className="border-b border-slate-200">
         <div className="shell py-14 sm:py-20">
           <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">
-            {niche.name} Directory
+            US Plumbing Directory
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-            Best {niche.pluralName} Across {fmt(stats.citiesWithListings)} US Cities
+            Plumbing Companies Across {fmt(stats.cities)} US Cities
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-600">
-            {niche.description} Find your city to compare {fmt(stats.uniqueBusinesses)} strictly
-            local, top-ranked {niche.pluralName.toLowerCase()}.
+            Search {fmt(stats.uniqueBusinesses)} strictly local plumbing companies verified by city
+            and state — with direct phone numbers, websites, and state licensing lookups.
           </p>
           <div className="mt-8 max-w-xl">
-            <CitySearch
-              niches={niches}
-              defaultNiche={niche.slug}
-              variant="compact"
-              placeholder={`Find ${niche.pluralName.toLowerCase()} in your city…`}
-            />
+            <CitySearch variant="hero" placeholder="Enter your US city (e.g. Dallas, TX)…" />
           </div>
         </div>
       </section>
 
       <section className="shell py-16">
-        <SectionHeader
-          eyebrow="Major metros"
-          title={`Top 20 cities for ${niche.pluralName.toLowerCase()}`}
-        />
+        <SectionHeader eyebrow="Major metros" title="Top 24 US cities for plumbing companies" />
         <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {topCities.map((c) => {
             const count = getListingCount(niche.slug, c.stateCode, c.slug);
@@ -109,9 +99,7 @@ export default async function NichePage({ params }: { params: Params }) {
                 <p className="mt-2 font-semibold text-slate-900 group-hover:text-blue-600">
                   {c.city}, {c.stateCode}
                 </p>
-                <p className="mt-1 text-sm text-slate-500">
-                  {count} local {niche.pluralName.toLowerCase()}
-                </p>
+                <p className="mt-1 text-sm text-slate-500">{count} local plumbing companies</p>
               </Link>
             );
           })}
@@ -120,7 +108,7 @@ export default async function NichePage({ params }: { params: Params }) {
 
       <section className="border-t border-slate-200 bg-slate-50">
         <div className="shell py-16">
-          <SectionHeader eyebrow="A–Z" title="Browse by state" />
+          <SectionHeader eyebrow="A–Z" title="Browse plumbing companies by state" />
           <div className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
             {byLetter.map(([letter, list]) => (
               <div key={letter}>
@@ -135,9 +123,11 @@ export default async function NichePage({ params }: { params: Params }) {
                         className="group -mx-2 flex justify-between rounded-md px-2 py-1.5 hover:bg-white"
                       >
                         <span className="text-sm font-medium text-slate-700 group-hover:text-blue-600">
-                          {s.state} {niche.pluralName}
+                          {s.state} Plumbers
                         </span>
-                        <span className="text-xs tabular-nums text-slate-400">{s.cityCount}</span>
+                        <span className="text-xs tabular-nums text-slate-400">
+                          {s.cityCount} {s.cityCount === 1 ? "city" : "cities"}
+                        </span>
                       </Link>
                     </li>
                   ))}

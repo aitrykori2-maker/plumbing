@@ -14,9 +14,9 @@
     "lon": -108.5524,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 36,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 31,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/393246974207434",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/649649235465899",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/610582728810787",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-ada1bb70-6be8-4f8d-8efc-9a15001d8095",
+      "name": "Line Renewal Technologies 406-534-9295",
+      "niche": "plumbing",
+      "citySlug": "billings",
+      "stateCode": "MT",
+      "address": "942 Lynch Dr, Billings, MT, 59105-4148",
+      "phone": "(406) 203-3255",
+      "email": "rich@linerenewal.com",
+      "website": "http://www.plumbersinbillings.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.76,
+      "openingHours": null,
+      "lat": 45.82917,
+      "lon": -108.4612,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-46b2d769-07cf-49eb-8336-50619c0ec1db",
       "name": "High Caliber Plumbing & Heating",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/356454156238",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-b8041ece-4173-4675-ace3-1db98d88a854",
       "name": "Houser Plumbing LLC",
       "niche": "plumbing",
@@ -183,32 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/373662185840620",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-ada1bb70-6be8-4f8d-8efc-9a15001d8095",
-      "name": "Line Renewal Technologies 406-534-9295",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "942 Lynch Dr, Billings, MT, 59105-4148",
-      "phone": "(406) 203-3255",
-      "email": "rich@linerenewal.com",
-      "website": "http://www.plumbersinbillings.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.5,
-      "openingHours": null,
-      "lat": 45.82917,
-      "lon": -108.4612,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106264855529754",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,10 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
+      "id": "ov-b90fd598-e184-4060-adf3-2133d9f4a843",
+      "name": "Roto-Rooter Plumbing & Drain Services",
+      "niche": "plumbing",
+      "citySlug": "billings",
+      "stateCode": "MT",
+      "address": "724 Dunham Ave, Billings, MT, 59102",
+      "phone": "(406) 252-5146",
+      "email": null,
+      "website": "https://www.rotorooter.com/billingsmt/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.41,
+      "openingHours": null,
+      "lat": 45.78119,
+      "lon": -108.57374,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-83f0c730-ffcb-4877-a878-1c5b4d1b3628",
       "name": "G & T Plumbing & Mechanical",
       "niche": "plumbing",
@@ -280,31 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-c684ee1f-0643-4a55-99bd-6fcaeab722ed",
-      "name": "Billings Roto-Rooter Plumbers",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "724 Dunham Ave, Billings, MT, 59102",
-      "phone": "(406) 252-5146",
-      "email": null,
-      "website": "http://www.rotorootermt.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 45.7679,
-      "lon": -108.53461,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-33e764b2-bf73-44d9-915f-29e2400aa63e",
-      "name": "Wolseley Industrial Group",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "1734 Lampman Dr, Billings, MT, 59102",
-      "phone": "(406) 200-6218",
-      "email": null,
-      "website": "http://www.ferguson.com/branch/billings-mt-industrial",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 45.75937,
-      "lon": -108.5608,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-9d49adf1-3773-4b73-9394-2aa3c59eb925",
       "name": "Star Service",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-70b02d7f-5435-4f92-8e5d-c7c64ce7a34e",
       "name": "Curb Box Specialists",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-3574ce06-fc85-4ece-ae9e-89f539e2f4b4",
-      "name": "Plumbers & Pipefitters Union Local 30 Billings Montana",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "317 Washington St, Billings, MT, 59101-5332",
-      "phone": "(406) 252-9371",
-      "email": null,
-      "website": "http://ualocal30.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.16,
-      "openingHours": null,
-      "lat": 45.76385,
-      "lon": -108.50944,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/177231235623692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-4080d604-00ac-4850-a501-dc27250b66de",
       "name": "Rimrock Plumbing",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-33c61f69-9467-44c4-93e9-6b9238152c7f",
       "name": "Acorn Plumbing & Heating",
       "niche": "plumbing",
@@ -520,10 +472,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
+      "id": "ov-194b5678-eb11-4ea3-9da1-1569ea01b6af",
+      "name": "Benjamin Franklin Plumbing Billings",
+      "niche": "plumbing",
+      "citySlug": "billings",
+      "stateCode": "MT",
+      "address": "5528 Holiday Ave, Billings, MT, 59101-6354",
+      "phone": "(406) 203-5101",
+      "email": null,
+      "website": "https://www.benjaminfranklinplumbing.com/franchise",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.1,
+      "openingHours": null,
+      "lat": 45.74479,
+      "lon": -108.55416,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 21,
       "id": "ov-d970b9b6-a09a-48af-abe4-1eee9381a8ac",
       "name": "Brown Plumbing & Heating",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-b87bfe47-eb8f-441f-80f4-e667a146791f",
       "name": "Stacy's Plumbing Solutions",
       "niche": "plumbing",
@@ -568,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-e27756b8-d5dd-493c-93d2-af64ac48f797",
-      "name": "American Plumbing",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "942 Lynch Dr, Billings, MT, 59105",
-      "phone": "(406) 641-1881",
-      "email": null,
-      "website": "https://www.plumbersinbillings.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.76,
-      "openingHours": null,
-      "lat": 45.82911,
-      "lon": -108.46124,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-aac923ae-4ad7-4b87-813c-c15a6b98ad8d",
       "name": "Snow Crest Chemicals",
       "niche": "plumbing",
@@ -616,58 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-e1d97dc5-9762-4657-b8c5-a4f66ce02643",
-      "name": "Benjamin Franklin Plumbing of Billings",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "3125 S 67th St W, Billings, MT, 59106",
-      "phone": "(406) 203-5101",
-      "email": null,
-      "website": "http://www.benjaminfranklinplumbing.com/billings",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.25,
-      "openingHours": null,
-      "lat": 45.71279,
-      "lon": -108.68642,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-b90fd598-e184-4060-adf3-2133d9f4a843",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "724 Dunham Ave, Billings, MT, 59102",
-      "phone": "(406) 252-5146",
-      "email": null,
-      "website": "https://www.rotorooter.com/billingsmt/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.31,
-      "openingHours": null,
-      "lat": 45.78119,
-      "lon": -108.57374,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-7ec1b81c-ef13-4f9f-b81a-30ab9ad94f46",
       "name": "Archie's Plumbing",
       "niche": "plumbing",
@@ -688,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-194b5678-eb11-4ea3-9da1-1569ea01b6af",
-      "name": "Benjamin Franklin Plumbing Billings",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "5528 Holiday Ave, Billings, MT, 59101-6354",
-      "phone": "(406) 203-5101",
-      "email": null,
-      "website": "https://www.benjaminfranklinplumbing.com/franchise",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.01,
-      "openingHours": null,
-      "lat": 45.74479,
-      "lon": -108.55416,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-921b5168-fc8c-484b-9745-01515d68ea79",
       "name": "On The Level Plumbing And Heating",
       "niche": "plumbing",
@@ -736,10 +616,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
+      "id": "ov-33e764b2-bf73-44d9-915f-29e2400aa63e",
+      "name": "Wolseley Industrial Group",
+      "niche": "plumbing",
+      "citySlug": "billings",
+      "stateCode": "MT",
+      "address": "1734 Lampman Dr, Billings, MT, 59102",
+      "phone": "(406) 200-6218",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.26,
+      "openingHours": null,
+      "lat": 45.75937,
+      "lon": -108.5608,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 27,
       "id": "ov-4c048f0a-ca34-45f9-aff0-35c028f30cfe",
       "name": "LRT Plumbing Services",
       "niche": "plumbing",
@@ -759,35 +663,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/725179197344783",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-971ad320-0ca3-4ee4-a56c-e8d960612c3d",
-      "name": "Drain Master Plumbing Solutions LLC",
-      "niche": "plumbing",
-      "citySlug": "billings",
-      "stateCode": "MT",
-      "address": "2750 Old Hardin Rd, Billings, MT, 59101-6809",
-      "phone": "(406) 702-8003",
-      "email": "daisy@drainmaster.pro",
-      "website": "https://www.instagram.com/drainmaster406?igsi=ZGpvZTN5ZDBpc2Fi&utm_source=qr",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.43,
-      "openingHours": null,
-      "lat": 45.81086,
-      "lon": -108.41644,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1279096278620420",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-4831a9f3-0931-4ac2-9a31-843f45e84453",
       "name": "Hertz Plumbing and Heating",
       "niche": "plumbing",
@@ -808,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-cf1bf766-eb17-49d7-9bbf-7603e030d3e2",
       "name": "Xcel Plumbing, Mechanical & Excavation",
       "niche": "plumbing",
@@ -831,35 +711,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113866910484420",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-488f224e-6a23-428d-bfe5-598b2af2b00b",
-      "name": "Roto-Rooter Billings, MT",
+      "rank": 30,
+      "id": "ov-971ad320-0ca3-4ee4-a56c-e8d960612c3d",
+      "name": "Drain Master Plumbing Solutions LLC",
       "niche": "plumbing",
       "citySlug": "billings",
       "stateCode": "MT",
-      "address": "724 Dunham Avenue, Billings, MT, 59102",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/billingsmt/",
+      "address": "2750 Old Hardin Rd, Billings, MT, 59101-6809",
+      "phone": "(406) 702-8003",
+      "email": "daisy@drainmaster.pro",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 40.62,
+      "score": 37.43,
       "openingHours": null,
-      "lat": 45.78278,
-      "lon": -108.5046,
+      "lat": 45.81086,
+      "lon": -108.41644,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-a453485e-07c3-4ff5-b37b-afa0524e8e7f",
       "name": "Prime Plumbing",
       "niche": "plumbing",
@@ -879,8 +759,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/580963745626088",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

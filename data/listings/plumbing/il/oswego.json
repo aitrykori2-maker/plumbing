@@ -14,9 +14,9 @@
     "lon": -88.3372,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/234723313253362",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-1a3a43d4-ab54-4119-902c-205ea2fb8d94",
-      "name": "Beery Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "oswego",
-      "stateCode": "IL",
-      "address": "114 Kirkland Cir, Oswego, IL, 60543",
-      "phone": "(630) 585-6444",
-      "email": null,
-      "website": "https://www.4heatcool.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.47,
-      "openingHours": null,
-      "lat": 41.71629,
-      "lon": -88.29738,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-bd11c00a-58d6-44ec-bbe2-f5e09a41716c",
       "name": "Elephant Plumbing & Services,  Inc.",
       "niche": "plumbing",
@@ -87,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/131754190355383",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-53a38b0a-f7a9-439d-9de5-94c6b35be81a",
-      "name": "Aquaduct Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "oswego",
-      "stateCode": "IL",
-      "address": "74C Stonehill Rd, Oswego, IL, 60543",
-      "phone": "(630) 504-9594",
-      "email": null,
-      "website": "https://www.aquaductplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 41.67358,
-      "lon": -88.33662,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-807984f8-28c2-45b8-929b-2cdd886e60c3",
       "name": "Quirk Plumbing",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-74bddd79-ec1e-479e-b11c-183d5c0e85fa",
       "name": "Pierce Plumbing",
       "niche": "plumbing",
@@ -160,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-113242e2-2f0f-4324-ae7b-ea1fec520c51",
-      "name": "RMO Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oswego",
-      "stateCode": "IL",
-      "address": "625 Ebony Dr, Oswego, IL, 60543",
-      "phone": "(773) 370-8899",
-      "email": null,
-      "website": "https://rmoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 41.69527,
-      "lon": -88.3005,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-81e6bbf4-e8c9-4f99-afbb-a5d39e22f721",
       "name": "R.j. Kuhn Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -208,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-e884be33-fb51-4d06-a2ce-11f411ae63c4",
       "name": "Prime-Time Plumbing",
       "niche": "plumbing",
@@ -232,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-75c1889c-49a0-411e-b3d6-d8ce2b1c3f63",
       "name": "Sewer Sharks",
       "niche": "plumbing",
@@ -256,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

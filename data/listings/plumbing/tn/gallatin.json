@@ -14,9 +14,9 @@
     "lon": -86.4696,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105702009152181",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-1daf69fa-9afc-421d-a72d-9889405e0711",
-      "name": "Felts Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "gallatin",
-      "stateCode": "TN",
-      "address": "177 Collier Ln, Gallatin, TN, 37066-8258",
-      "phone": "(615) 804-4662",
-      "email": "gafelts0711@gmail.com",
-      "website": "https://www.angi.com/companylist/us/tn/gallatin/felts-plumbing-inc-reviews-8503931.htm",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66,
-      "openingHours": null,
-      "lat": 36.42169,
-      "lon": -86.50946,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1527485164219109",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-4ca3a92e-be64-4697-81ad-36c219e4b315",
       "name": "Sumner County Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-f4d04cd5-2e4a-4424-919f-74684ade7222",
       "name": "Top Notch Plumbing",
       "niche": "plumbing",
@@ -111,8 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1251833478242529",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-1daf69fa-9afc-421d-a72d-9889405e0711",
+      "name": "Felts Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "gallatin",
+      "stateCode": "TN",
+      "address": "177 Collier Ln, Gallatin, TN, 37066-8258",
+      "phone": "(615) 804-4662",
+      "email": "gafelts0711@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58,
+      "openingHours": null,
+      "lat": 36.42169,
+      "lon": -86.50946,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,35 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/174274439294521",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-5fa70ac2-e650-42d4-855b-9c128a8fd85f",
-      "name": "Gallatin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "gallatin",
-      "stateCode": "TN",
-      "address": "801 Steam Plant Rd Ste 52, Gallatin, TN, 37066",
-      "phone": "(615) 206-2758",
-      "email": null,
-      "website": "https://voxservices.net/plumbing/gallatin/tn/959/gallatinplumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.02,
-      "openingHours": null,
-      "lat": 36.37821,
-      "lon": -86.41628,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-27fcc441-7512-4622-b3f6-91c6df71ebe8",
       "name": "Southern Brothers Plumbing,LLC",
       "niche": "plumbing",
@@ -231,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106963201601972",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

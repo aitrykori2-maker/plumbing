@@ -14,12 +14,36 @@
     "lon": -123.1173,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 38,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 31,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-53f8ce3f-ca8b-41ea-951c-a1b91e574348",
+      "name": "Action Drain LLC-Plumbing Eugene",
+      "niche": "plumbing",
+      "citySlug": "eugene",
+      "stateCode": "OR",
+      "address": "4065 W 11th Ave #19, Eugene, OR, 97402",
+      "phone": "(541) 954-4948",
+      "email": "actiondrainlanecounty@gmail.com",
+      "website": "http://actiondrainllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.66,
+      "openingHours": null,
+      "lat": 44.04865,
+      "lon": -123.15533,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-81e637fd-5b33-40cf-8441-fc458e28ac06",
       "name": "Bathcrest of Mid-Oregon",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/291889580891596",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-97d68205-57c4-4876-a8c1-21acf564c3cf",
       "name": "Don Lewis Plumbing Service LLC",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104700884470555",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-bb9072ea-fb1e-4b47-9f8a-b5e7f22edacd",
       "name": "Twin Rivers Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/523987617467547",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-0dc7d803-13d5-47d5-99df-c7d6cd01c46c",
       "name": "Harvey & Price Co.",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102329829460994",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-bcfbb861-2def-4ef1-9cb7-b81636752d36",
       "name": "Thompson Septic & Rooter Service",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-beae8b0d-1853-4506-82ff-8ae06a096208",
       "name": "John's Precision Plumbing",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/645358028653668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-ffd65789-7fbb-4441-b797-cbc7b432a25b",
       "name": "Pacific Plumbing and Rooter",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.youtube.com/channel/UCs6GWd3e69wEgyM022I6S3Q",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-651ea18f-cd18-4b1b-84a6-154a03ad0e47",
       "name": "Petersen Plumbing",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-1ceaa9dc-636d-4d13-8234-a80fc7bdac7c",
       "name": "The Plumbing Works",
       "niche": "plumbing",
@@ -232,31 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-6de6c916-c512-4874-97e5-ea94c13b359d",
-      "name": "Action Drain LLC",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "1574 Coburg Rd, 270, Eugene, OR, 97401",
-      "phone": "(541) 954-4948",
-      "email": null,
-      "website": "http://www.actiondrainlanecounty.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 44.07951,
-      "lon": -123.06936,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -276,11 +276,11 @@
       "lat": 44.06225,
       "lon": -123.14021,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -396,62 +396,14 @@
       "lat": 44.04457,
       "lon": -123.16496,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-051d5525-258e-45f9-8ba5-e38de559c1a5",
-      "name": "Reynolds Electric, Plumbing, Heating And Air",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "2950 Chad Dr, Eugene, OR, 97408-7343",
-      "phone": "(541) 790-0029",
-      "email": null,
-      "website": "https://reynoldsep.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.02,
-      "openingHours": null,
-      "lat": 44.0883,
-      "lon": -123.05992,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-d15c9770-e864-4d6d-8d2a-2cd7e5f75858",
-      "name": "Area III Plumbers JATC",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "3071 Dalewood St, Eugene, OR, 97404",
-      "phone": "(541) 636-3592",
-      "email": null,
-      "website": "https://area3plumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.01,
-      "openingHours": null,
-      "lat": 44.10848,
-      "lon": -123.12881,
-      "categories": [
-        "business_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-c5bfb8e2-bbd2-4fa4-b2b3-08f40ee8e75c",
       "name": "Accurate Leak Detection",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-b770f415-3cf7-47e1-bff0-bee906a6dbf2",
       "name": "Baxter Plumbing & Rooter Inc",
       "niche": "plumbing",
@@ -496,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-a3695c51-d92a-4c18-9ab4-b5e6f5a0b750",
-      "name": "Ready Rooter & Chapman Plumbing",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "90557 Link Rd, Eugene, OR, 97402",
-      "phone": "(541) 744-7991",
-      "email": null,
-      "website": "http://www.eugeneplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.75,
-      "openingHours": null,
-      "lat": 44.12153,
-      "lon": -123.17215,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-85de23b9-e8ff-471d-a796-af88e096c927",
       "name": "Arrtt's Plumbing Rooter drain",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-7fc2b538-062b-430c-9e61-7fd8f804c965",
       "name": "Royal Flush Environmental Services",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-cc867350-2aa9-43bc-ba03-e43bfea84fb6",
       "name": "Tom's Plumbing Service, Inc",
       "niche": "plumbing",
@@ -588,14 +516,14 @@
       "lat": 44.04675,
       "lon": -123.13008,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-9e57979c-7b46-4d2d-b7c6-acd5c7782078",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -616,58 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-e4e9c9a0-fdac-4531-a42e-36732140bfe3",
-      "name": "Mayday Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "2950 Allane Ln, Eugene, OR, 97402",
-      "phone": "(541) 357-4580",
-      "email": "office@maydayplumbingco.com",
-      "website": "https://www.linkedin.com/company/mayday-plumbing-co",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.03,
-      "openingHours": null,
-      "lat": 44.07291,
-      "lon": -123.14163,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1199731573481600",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-beda69c5-80c6-49ee-a787-bee6be915c78",
-      "name": "Pyramid Plumbing Eugene",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "662 W 5th Aly, Eugene, OR, 97402",
-      "phone": "(541) 520-5945",
-      "email": "pyramid0913@gmail.com",
-      "website": "http://www.yelp.com/biz/pyramid-plumbing-eugene",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.06,
-      "openingHours": null,
-      "lat": 44.05367,
-      "lon": -123.10278,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148289608671531",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-8c59d1b1-c85a-4d81-88c6-9cef8890ff19",
       "name": "Doug's Plumbing Inc",
       "niche": "plumbing",
@@ -688,10 +568,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
+      "id": "ov-e4e9c9a0-fdac-4531-a42e-36732140bfe3",
+      "name": "Mayday Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "eugene",
+      "stateCode": "OR",
+      "address": "2950 Allane Ln, Eugene, OR, 97402",
+      "phone": "(541) 357-4580",
+      "email": "office@maydayplumbingco.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.03,
+      "openingHours": null,
+      "lat": 44.07291,
+      "lon": -123.14163,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 25,
       "id": "ov-5926966e-4c0e-45ab-8184-60e89cc81a67",
       "name": "R S Plumbing Contractor",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-38f0513f-98f7-4a16-970d-79bc77bebc25",
       "name": "Alpha Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -736,82 +640,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-c9218bb4-a740-440e-b9eb-da11a19cf255",
-      "name": "Cascadia Construction & Plumbing",
+      "rank": 27,
+      "id": "ov-beda69c5-80c6-49ee-a787-bee6be915c78",
+      "name": "Pyramid Plumbing Eugene",
       "niche": "plumbing",
       "citySlug": "eugene",
       "stateCode": "OR",
-      "address": "1824 Garden Ave, Eugene, OR, 97403-1926",
-      "phone": "(541) 460-5060",
-      "email": null,
-      "website": "https://cascadia.co/",
+      "address": "662 W 5th Aly, Eugene, OR, 97402",
+      "phone": "(541) 520-5945",
+      "email": "pyramid0913@gmail.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 45.07,
+      "score": 41.06,
       "openingHours": null,
-      "lat": 44.0466,
-      "lon": -123.0658,
+      "lat": 44.05367,
+      "lon": -123.10278,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-53f8ce3f-ca8b-41ea-951c-a1b91e574348",
-      "name": "Action Drain LLC-Plumbing Eugene",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "4065 W 11th Ave #19, Eugene, OR, 97402",
-      "phone": "(541) 954-4948",
-      "email": "actiondrainlanecounty@gmail.com",
-      "website": "http://actiondrainllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.97,
-      "openingHours": null,
-      "lat": 44.04865,
-      "lon": -123.15533,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1086213264580903",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-58f2eac4-129c-4e4e-818c-3edd39b2acbb",
-      "name": "Roto-Rooter Eugene, OR",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "4048 W 1st Ave, Unit B, Eugene, OR, 97402",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/eugene/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.77,
-      "openingHours": null,
-      "lat": 44.05212,
-      "lon": -123.08968,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterEugeneOR/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-9a3b5241-b3fd-4e0e-b6ba-a0af1d3cc29d",
       "name": "Mr Rooter Plumbing of Eugene",
       "niche": "plumbing",
@@ -831,35 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1025024554025904",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-da69f1d4-cbfc-4bc4-8bb5-57238b6f61bd",
-      "name": "Willamette Valley Plumbing",
-      "niche": "plumbing",
-      "citySlug": "eugene",
-      "stateCode": "OR",
-      "address": "3003 W 11th Ave PMB 193, Eugene, OR, 97402-6643",
-      "phone": "(541) 344-0411",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.31,
-      "openingHours": null,
-      "lat": 44.04837,
-      "lon": -123.13825,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 29,
       "id": "ov-4880d002-b34e-43bb-9836-e7f34ea101a6",
       "name": "By Design Construction & Plumbing",
       "niche": "plumbing",
@@ -880,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 30,
       "id": "ov-0dcf010f-86eb-4e52-a0a3-c9f20c8b08bb",
       "name": "Pacific Plumbing & Rooter Inc",
       "niche": "plumbing",
@@ -903,11 +735,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/404854159725222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 31,
       "id": "ov-0420f138-807b-4723-8c59-be61cc9eb72e",
       "name": "Level + Plumb Construction",
       "niche": "plumbing",
@@ -927,8 +759,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118846621238736",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

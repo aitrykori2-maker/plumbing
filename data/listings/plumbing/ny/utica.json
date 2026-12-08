@@ -14,9 +14,9 @@
     "lon": -75.226,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/179629289190134",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-d82489a2-612a-43ab-a9c2-1c35814845d0",
-      "name": "Bmr Contracting",
-      "niche": "plumbing",
-      "citySlug": "utica",
-      "stateCode": "NY",
-      "address": "124 Seneca St, Utica, NY, 13502-3542",
-      "phone": "(315) 738-2907",
-      "email": null,
-      "website": "https://www.bmrcontracting.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 43.10422,
-      "lon": -75.22951,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-fbd66ff9-214e-47be-8506-4b91afd16816",
       "name": "Superior Plumbing & Heating Mechanical Contractor",
       "niche": "plumbing",
@@ -112,7 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-ea7e0ae8-b027-417c-bc9d-66e7c11b166f",
+      "name": "Bmr Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "utica",
+      "stateCode": "NY",
+      "address": "703 Varick St, Utica, NY, 13502-4027",
+      "phone": "(315) 738-2907",
+      "email": null,
+      "website": "https://www.bmrcontracting.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.44,
+      "openingHours": null,
+      "lat": 43.10381,
+      "lon": -75.24235,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2382034628531151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-ea7e0ae8-b027-417c-bc9d-66e7c11b166f",
-      "name": "Bmr Plumbing And Heating",
-      "niche": "plumbing",
-      "citySlug": "utica",
-      "stateCode": "NY",
-      "address": "703 Varick St, Utica, NY, 13502-4027",
-      "phone": "(315) 738-2907",
-      "email": null,
-      "website": "https://www.bmrcontracting.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.34,
-      "openingHours": null,
-      "lat": 43.10381,
-      "lon": -75.24235,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-527bcc11-8a9d-4c5c-8df1-4cb02c0e2490",
       "name": "Scharf Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-6bbc5b3b-f991-4053-a8a0-d49f18d37622",
       "name": "Scharf Plumbing & Drain Service",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1001124296600312",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-4edcb724-09f9-4643-870f-7d54e93288ea",
       "name": "J P O'Brien Plumbing & Heating Supply",
       "niche": "plumbing",
@@ -252,14 +228,14 @@
       "lat": 43.11051,
       "lon": -75.26162,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-246db741-75dc-4415-9cc5-d35ca36506a6",
       "name": "Meier Supply",
       "niche": "plumbing",
@@ -280,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

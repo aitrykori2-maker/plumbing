@@ -14,9 +14,9 @@
     "lon": -117.8161,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,58 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-01abcd58-a33e-40f9-9378-df7223ea6d2f",
-      "name": "Rooter Hero Plumbing & Air Of San Gabriel Valley",
-      "niche": "plumbing",
-      "citySlug": "diamond-bar",
-      "stateCode": "CA",
-      "address": "1370 Valley Vista Dr Ste 200a, Diamond Bar, CA, 91765-3921",
-      "phone": "(909) 954-0995",
-      "email": null,
-      "website": "https://www.rooterhero.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.3,
-      "openingHours": null,
-      "lat": 33.9971,
-      "lon": -117.83755,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-dabe6cc6-d8bd-4d93-a6f6-e2d00f437ac1",
-      "name": "Xcel Plumbing",
-      "niche": "plumbing",
-      "citySlug": "diamond-bar",
-      "stateCode": "CA",
-      "address": "20925 Ambushers St, Diamond Bar, CA, 91765",
-      "phone": "(909) 579-2284",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.13,
-      "openingHours": null,
-      "lat": 33.96596,
-      "lon": -117.8467,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-e7f76786-32d4-4321-89d8-e62c0dd19f1a",
       "name": "Pomona Valley Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -111,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1297859056741932",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-b1182c7f-3124-4299-adce-0f4485464d58",
       "name": "Rooter Shooter Jetting",
       "niche": "plumbing",
@@ -135,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1044425942086107",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-924cee5f-9d70-47b2-8e8d-e0666d547a6d",
       "name": "Vanguard Plumbing and Rooter, Inc",
       "niche": "plumbing",
@@ -159,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1342082455657509",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

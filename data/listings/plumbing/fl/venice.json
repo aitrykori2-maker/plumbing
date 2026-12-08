@@ -14,9 +14,9 @@
     "lon": -82.4135,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -36,11 +36,11 @@
       "lat": 27.09863,
       "lon": -82.4347,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/608849802958982",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1439009789675040",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,31 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-ecbebd08-905e-44b8-b2d5-e3979506ea19",
-      "name": "Hill & Hill Plumbing Co",
+      "id": "ov-10ac9783-cb72-4308-afa6-8c377707f092",
+      "name": "Hill's Kitchen & Bath Creations",
       "niche": "plumbing",
       "citySlug": "venice",
       "stateCode": "FL",
-      "address": "249 Grove St S, Venice, FL, 34285-4612",
-      "phone": "(941) 231-3265",
+      "address": "249 Grove St S, Venice, FL, 34285",
+      "phone": "(941) 485-1549",
       "email": null,
-      "website": "https://www.hillandhillplumbing.com/",
+      "website": "https://www.kitchenandbathremodelingvenice.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.69,
       "openingHours": null,
-      "lat": 27.09758,
-      "lon": -82.43445,
+      "lat": 27.09761,
+      "lon": -82.43447,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-10ac9783-cb72-4308-afa6-8c377707f092",
-      "name": "Hill's Kitchen & Bath Creations",
-      "niche": "plumbing",
-      "citySlug": "venice",
-      "stateCode": "FL",
-      "address": "249 Grove St S, Venice, FL, 34285",
-      "phone": "(941) 485-1549",
-      "email": null,
-      "website": "https://www.kitchenandbathremodelingvenice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": null,
-      "lat": 27.09761,
-      "lon": -82.43447,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-e73a5352-259d-4658-a6e4-b360f073d419",
       "name": "Ben Franklin Plumbing",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-7de1c607-65d7-496a-a71d-bba9223bfc83",
-      "name": "Brown Heating, Cooling and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "venice",
-      "stateCode": "FL",
-      "address": "216 Seaboard Ave, Venice, FL, 34285",
-      "phone": "(941) 200-0716",
-      "email": "service@brownhcp.com",
-      "website": "https://browncoolingandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.8,
-      "openingHours": null,
-      "lat": 27.09688,
-      "lon": -82.43799,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/887667661276244",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-0b116749-9ff7-4958-aa28-de4e57d18a71",
       "name": "Master Plumbers & Septic Inc",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-c8bc4477-9f2e-4012-94a1-f5472941fdca",
       "name": "Citrus Plumbing Kitchen and Bath Gallery",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-8718b45e-b802-48ef-a18b-24241df077d1",
       "name": "Plumbing Detectives LLC",
       "niche": "plumbing",
@@ -375,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1323532717507746",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-9ce3856e-60c2-493f-b855-0c6637de87c4",
       "name": "Southwest Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-a2d5447a-321d-4822-9bc0-a97856a0051d",
       "name": "Sweeney Backflow LLC",
       "niche": "plumbing",
@@ -423,35 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/724992387358319",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-4fde1752-f17a-451a-852c-b2ee8fa1e71d",
-      "name": "Shop Mẹ Bông",
-      "niche": "plumbing",
-      "citySlug": "venice",
-      "stateCode": "FL",
-      "address": "312 E Venice Ave, Venice, FL, 34285-4621",
-      "phone": "(239) 388-3631",
-      "email": "mike@plumbingdetectivesfl.com",
-      "website": "http://www.plumbingdetectivesfl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.83,
-      "openingHours": null,
-      "lat": 27.09956,
-      "lon": -82.43937,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/980902465096101",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-7db14002-1cc1-483a-9e1b-44fff524c106",
       "name": "Assurance Plumbing And Septic",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-e4a926ba-22c8-4dea-814b-7fcef1778397",
       "name": "Performance Plumbing Solutions",
       "niche": "plumbing",
@@ -496,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

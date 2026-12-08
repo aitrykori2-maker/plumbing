@@ -14,9 +14,9 @@
     "lon": -118.0373,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/202715263084271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109891342406578",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,16 +112,16 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-6e56c8fd-d2fc-4e30-804f-ac7352fab7cb",
-      "name": "Gordon's Best Plumbing",
+      "id": "ov-583ea2b0-00d3-4c9d-8ac7-b5289b372512",
+      "name": "Western Rooter & Plumbing",
       "niche": "plumbing",
       "citySlug": "arcadia",
       "stateCode": "CA",
-      "address": "136 E Santa Clara St Ste 1, Arcadia, CA, 91006",
+      "address": "136 E Santa Clara St Ste 1, Arcadia, CA, 91006-3203",
       "phone": "(626) 448-6455",
       "email": null,
       "website": "https://www.gordonsbestplumbing.com/",
@@ -129,14 +129,14 @@
       "reviewCount": 0,
       "score": 56.47,
       "openingHours": null,
-      "lat": 34.1423,
-      "lon": -118.02706,
+      "lat": 34.14173,
+      "lon": -118.02659,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-9e2fbec0-a730-4de7-b122-b9bfc2b0ea69",
-      "name": "High Speed Plumbing of Arcadia",
-      "niche": "plumbing",
-      "citySlug": "arcadia",
-      "stateCode": "CA",
-      "address": "440 E Huntington Dr #300, Arcadia, CA, 91006",
-      "phone": "(626) 493-2671",
-      "email": null,
-      "website": "https://www.highspeedplumbing.com/plumber-arcadia-ca",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.35,
-      "openingHours": null,
-      "lat": 34.13902,
-      "lon": -118.02202,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-432fb99d-b316-4b4e-9402-45fe61b40482",
       "name": "Hydro Backflow",
       "niche": "plumbing",
@@ -208,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-8a37d795-4fe3-48f0-b240-12ffd8f3e995",
-      "name": "Frm Plumbing & Maintenance",
-      "niche": "plumbing",
-      "citySlug": "arcadia",
-      "stateCode": "CA",
-      "address": "4161 E Live Oak Ave, Arcadia, CA, 91006-5828",
-      "phone": "(888) 608-5263",
-      "email": null,
-      "website": "https://www.firstreliablemaintenance.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.15,
-      "openingHours": null,
-      "lat": 34.11031,
-      "lon": -118.01293,
-      "categories": [
-        "handyman"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-583ea2b0-00d3-4c9d-8ac7-b5289b372512",
-      "name": "Western Rooter & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "arcadia",
-      "stateCode": "CA",
-      "address": "136 E Santa Clara St Ste 1, Arcadia, CA, 91006-3203",
-      "phone": "(626) 448-6455",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.47,
-      "openingHours": null,
-      "lat": 34.14173,
-      "lon": -118.02659,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-baef62dc-7093-4fa7-b08e-50d0f6202a58",
       "name": "Express Plumbing",
       "niche": "plumbing",
@@ -280,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-5f8bfcf2-8af1-482b-ac8f-d59c895f7a98",
-      "name": "High Speed Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "arcadia",
-      "stateCode": "CA",
-      "address": "440 E Huntington Dr, Arcadia, CA, 91006",
-      "phone": "(888) 958-1394",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.35,
-      "openingHours": null,
-      "lat": 34.13876,
-      "lon": -118.0222,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 9,
       "id": "ov-dbe59e50-c57d-4500-9640-7b7d202aaed5",
       "name": "G.e.m. Precision Plumbing",
       "niche": "plumbing",
@@ -328,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 10,
       "id": "ov-9b46d392-976b-4784-acd0-3bf9ea098f9a",
       "name": "Jensen & Sons Plumbing",
       "niche": "plumbing",
@@ -351,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1101136699745169",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-2d16be54-46c3-4e07-99aa-b4eab1111f11",
       "name": "Drain Master",
       "niche": "plumbing",
@@ -376,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-0761587e-758c-4cd9-ad81-da5f97be434b",
       "name": "Expert Plumbing & Rooter",
       "niche": "plumbing",
@@ -400,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-63a2c0ef-1723-43b6-9404-8890f605b521",
       "name": "Dhk Plumbing And Piping",
       "niche": "plumbing",
@@ -424,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-a428c3e7-f0ff-401a-83d9-2f4cbf0c5a55",
       "name": "Mr Drain Plumbing Of Arcadia",
       "niche": "plumbing",
@@ -448,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

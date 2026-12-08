@@ -14,108 +14,12 @@
     "lon": -87.6862,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 232,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b7e21b0c-495a-4bbc-9515-dc25a9f87d1b",
-      "name": "Rocket Plumbing",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "5346 N Northwest Hwy, Chicago, IL, 60630-1136",
-      "phone": "(773) 299-1600",
-      "email": "contact@rocketplumbingnow.com",
-      "website": "https://rocketplumbingnow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 69.99,
-      "openingHours": "Mo-Fr 07:00-19:00",
-      "lat": 41.97746,
-      "lon": -87.77289,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-fa4b756d-66b3-4f67-8bc1-3b218e2aab08",
-      "name": "Wells Plumbing and Heating Supplies",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "916 W 21st St, Chicago, IL, 60608",
-      "phone": "(312) 850-1500",
-      "email": "karen@wellssinkware.com",
-      "website": "http://www.wellsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.61,
-      "openingHours": null,
-      "lat": 41.85407,
-      "lon": -87.64878,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/210876345608943",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-da55ec4a-e057-48bf-93cb-690a72f617e5",
-      "name": "Plumbers Joint Apprenticeship Comm",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "1400 W Washington Blvd, Chicago, IL, 60607-1821",
-      "phone": "(312) 421-1028",
-      "email": "cstavro@continentaltesting.net",
-      "website": "http://www.jac130.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.16,
-      "openingHours": null,
-      "lat": 41.88304,
-      "lon": -87.66248,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169511583059002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-7f2f2bd9-a810-43ff-85cf-84bd3e68ce8f",
-      "name": "Racine Plumbing",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "2642 N Lincoln Ave, Chicago, IL, 60614",
-      "phone": "(773) 857-2261",
-      "email": "racineplumbing@gmail.com",
-      "website": "http://www.racineplumbingchicago.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.65,
-      "openingHours": null,
-      "lat": 41.92979,
-      "lon": -87.65542,
-      "categories": [
-        "bar"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/RacinePlumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-403bcb25-dc04-4e96-aa2b-dc4cd69e21f0",
       "name": "Plumbers 911",
       "niche": "plumbing",
@@ -127,19 +31,67 @@
       "website": "http://plumbers911chicago.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 67.62,
-      "openingHours": null,
+      "score": 71.62,
+      "openingHours": "24/7",
       "lat": 41.88309,
       "lon": -87.6615,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101397242210414",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 2,
+      "id": "ov-b7e21b0c-495a-4bbc-9515-dc25a9f87d1b",
+      "name": "Rocket Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5346 N Northwest Hwy, Chicago, IL, 60630-1136",
+      "phone": "(773) 299-1600",
+      "email": "contact@rocketplumbingnow.com",
+      "website": "https://rocketplumbingnow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.99,
+      "openingHours": "Mo-Fr 07:00-19:00",
+      "lat": 41.97746,
+      "lon": -87.77289,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-518d60a8-b611-4cf1-8d56-d924991d8779",
+      "name": "Plumbing Council Of Chicagoland",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1400 W Washington Blvd, Chicago, IL, 60607-1821",
+      "phone": "(312) 263-6612",
+      "email": "cstavro@continentaltesting.net",
+      "website": "https://www.plumbingcouncil.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.16,
+      "openingHours": null,
+      "lat": 41.88316,
+      "lon": -87.66258,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-c5f297ab-5fa4-49f3-96ad-20a8680a4941",
       "name": "Diversey Plumbing And Sewer",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-05d5eccb-eadd-475e-a15c-4851b2776e55",
       "name": "Precision Plumbers LLC",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-09c99ebb-60ec-4c99-a61a-13c7f754ead8",
       "name": "Rescue Plumbing",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-160e5f29-4729-4703-a396-341ce6b0cefd",
       "name": "All Season Plumbing & Solutions",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-dbc4c77f-0057-4e65-a212-e0f340bd9631",
       "name": "Boersma Plumbing & Heating",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-84c50691-392d-41c7-8f72-8a3a3e5eea7b",
       "name": "Rooter Flush Sewer and Plumbing",
       "niche": "plumbing",
@@ -279,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100841813083291",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-d80f6379-b263-4c32-b99f-cc442a127b1d",
       "name": "Chicago Sewer And Drain Professionals",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101329021399838",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-be0b51e8-b83f-427e-b341-cfd2a517e880",
       "name": "Chicago Gas Leak Repair LLC",
       "niche": "plumbing",
@@ -327,11 +279,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103462661696985",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
+      "id": "ov-e2638bba-6ae3-42a2-b056-5eee2e25e28c",
+      "name": "All Rooter Hydro Jetting- Sewer & Drain Experts Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4900 S Tripp Ave, Chicago, IL, 60632",
+      "phone": "(708) 669-3570",
+      "email": "info@allrooter-plumbing.com",
+      "website": "https://allrooter-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.08,
+      "openingHours": null,
+      "lat": 41.80401,
+      "lon": -87.7296,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-5c31108b-533c-40ef-90f9-35d6c70c8562",
       "name": "Faucet Guy Inc",
       "niche": "plumbing",
@@ -351,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/127499297315076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-3affa230-3745-4420-88cc-45ff0beb28fd",
       "name": "Huron Mechanical Industries",
       "niche": "plumbing",
@@ -376,34 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-61939767-c245-4e7d-9d1c-56b4a07fc308",
-      "name": "Lopez Plumbing Systems, Inc.",
+      "rank": 15,
+      "id": "ov-432b86f1-ebea-4d67-b0ce-ed5e69cae731",
+      "name": "M Difoggio Plumbing",
       "niche": "plumbing",
       "citySlug": "chicago",
       "stateCode": "IL",
-      "address": "5840 S Oakley Ave, Chicago, IL, 60636",
-      "phone": "(773) 424-8225",
+      "address": "5840 S Oakley Ave, Chicago, IL, 60636-1525",
+      "phone": "(708) 448-8600",
       "email": "mlopez@lopezplumbingsystems.com",
       "website": "http://www.lopezplumbingsystems.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.04,
       "openingHours": null,
-      "lat": 41.78708,
-      "lon": -87.68132,
+      "lat": 41.78704,
+      "lon": -87.68137,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147947015253576",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-23ec3982-431f-4c15-95b6-9426883edb6d",
       "name": "Consumers Supply Company",
       "niche": "plumbing",
@@ -423,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/373574229621",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-087e2ef2-1bf5-4917-9e78-983ac70b5f1c",
       "name": "E J Plumbing",
       "niche": "plumbing",
@@ -448,7 +424,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 18,
+      "id": "ov-8f8d2ed1-fc2b-47c9-a530-545c17617cf1",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "166 West Washington Street, Chicago, IL, 60602",
+      "phone": "(312) 379-2926",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/chicago/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.92,
+      "openingHours": null,
+      "lat": 41.88351,
+      "lon": -87.63306,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -471,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122438864578179",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -495,8 +495,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106423938612317",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/captrooter911",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -567,8 +567,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123420023992973",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/gorooterchi",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -615,8 +615,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236012383102740",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -639,8 +639,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/293865330712221",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -663,8 +663,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/645765855584279",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/yourhelpfulplu",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -711,35 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1142300478960836",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
-      "id": "ov-4d9a6889-9aa1-4183-97a2-e880bb8be823",
-      "name": "All Rooter Plumbing Sewer & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "3501 N Southport Ave Ste 488, Chicago, IL, 60657",
-      "phone": "(708) 669-3570",
-      "email": "info@allrooter-plumbing.com",
-      "website": "https://allrooter-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.38,
-      "openingHours": null,
-      "lat": 41.94541,
-      "lon": -87.66369,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/135777376828719",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
       "id": "ov-067b8ddd-d70d-4c71-b3fb-d6e16e134ad0",
       "name": "Power Plumbing & Sewer Contractor, Inc.",
       "niche": "plumbing",
@@ -759,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236395989762371",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-3a4f6e94-d13b-47fc-927b-c1466b1ce6c1",
       "name": "Good Plumbing, Inc",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumberchicago",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-7daf45f3-1131-4c92-97b2-2a572e5743c9",
       "name": "Accurate Plumbing & Heating Co",
       "niche": "plumbing",
@@ -807,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/219807108072254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-4521f646-fac9-4c5b-a3b6-f30846728325",
       "name": "Andersen Plumbing & Sewer Co.",
       "niche": "plumbing",
@@ -831,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/390202604409760",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-93fec81d-eb72-4c34-b149-a535cd1bf80f",
       "name": "Loves Plumbing and Sewer",
       "niche": "plumbing",
@@ -855,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/554548814706409",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-f5421d6f-c668-4d9d-ae6b-163997304fbe",
       "name": "Vanguard Plumbing and Sewer",
       "niche": "plumbing",
@@ -879,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/128394950536804",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-b1d1cca1-1d33-4dcf-b407-d9e5bad78ed4",
       "name": "Allardyce Plumbing Co.",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-cf184ace-6c7b-4bc9-bb5e-7f834f3c1280",
       "name": "Patrick & Sons Plumbing & Sewers",
       "niche": "plumbing",
@@ -927,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/469647626379564",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "ov-e42a2fdc-234e-48f9-baf2-9c34346450bf",
       "name": "Apex Plumbing & Sewer",
       "niche": "plumbing",
@@ -952,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/apex_plumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "ov-afb78c13-434e-41f6-ab35-a3b308da8ade",
       "name": "Drain King Plumbing & Sewer Repairs",
       "niche": "plumbing",
@@ -976,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "ov-3ef3bbbe-9e0f-47bf-8aba-19c00a37f5b1",
       "name": "Hot Water 911",
       "niche": "plumbing",
@@ -999,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110114569995",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "ov-86f71bb6-bc4b-4430-9f86-ca4768ba3041",
       "name": "A Sunrise Plumbing & Heating",
       "niche": "plumbing",
@@ -1023,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/810729212332179",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "ov-cba34bdf-49e7-45cb-9ff4-eedb4c712600",
       "name": "W. Bragg Plumbing",
       "niche": "plumbing",
@@ -1048,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "ov-fd19d0db-e047-4dfe-851d-f37dfe46030c",
       "name": "Nuzzo Sewer & Plumbing",
       "niche": "plumbing",
@@ -1071,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1433274666942520",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "ov-2d6e3c4b-c611-4085-acb8-a93a0157b937",
       "name": "Water Works Plumbing",
       "niche": "plumbing",
@@ -1095,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/517507761742349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "ov-ce390d1e-7402-430b-99f6-8c712b7383c3",
       "name": "Sabres Plumbing",
       "niche": "plumbing",
@@ -1119,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160766047279607",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "ov-a3ed30a7-679f-421d-9c3e-f3dfafd7d2fb",
       "name": "The American Plumber",
       "niche": "plumbing",
@@ -1144,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-bb216cf9-8760-4f0f-86a5-ff54a185ace0",
       "name": "Chicago Plumbing Experts",
       "niche": "plumbing",
@@ -1164,38 +1140,14 @@
       "lat": 41.83059,
       "lon": -87.64826,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
-      "id": "osm-node-13841011476",
-      "name": "Plumbers 911 Chicago",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "1340 West Washington Boulevard, Chicago, IL 60607",
-      "phone": "(833) 758-6911",
-      "email": "support@plumbers911chicago.com",
-      "website": "https://plumbers911chicago.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.95,
-      "openingHours": "24/7",
-      "lat": 41.88329,
-      "lon": -87.66165,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13841011476",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 50,
+      "rank": 48,
       "id": "ov-4442e83b-e800-4ffa-93af-fb457bfde0e7",
       "name": "Sina Plumbing Group Management Services",
       "niche": "plumbing",
@@ -1212,38 +1164,14 @@
       "lat": 41.93082,
       "lon": -87.64197,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-c3af06ae-e03a-461b-9c2d-a834e57c0a40",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "166 W Washington St Ste 375, Chicago, IL, 60602",
-      "phone": "(312) 222-9091",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/chicago/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 62.6,
-      "openingHours": null,
-      "lat": 41.88373,
-      "lon": -88.2069,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "ov-578cb94f-4bc9-4665-a226-4d869797cbe9",
       "name": "Albrite Plumbing Service",
       "niche": "plumbing",
@@ -1264,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "ov-a84bd16b-9fa6-4358-b3f3-e7f968a3dfe1",
       "name": "Clearwater Plumbing Company",
       "niche": "plumbing",
@@ -1288,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-632e61b2-5970-4cea-b3af-0ba44fd5bdd2",
       "name": "Right Away Plumbing",
       "niche": "plumbing",
@@ -1311,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/723515354419668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-22ea3ff8-2aa7-49a1-b46e-06f024a8935f",
       "name": "Rush Plumbing & Sewer Solutions",
       "niche": "plumbing",
@@ -1335,35 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1619221974776245",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
-      "id": "ov-7dedaf3d-fab3-4b19-89a5-439e821ee345",
-      "name": "Windy City Rooter",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "5726 W Belmont Ave, Chicago, IL, 60634",
-      "phone": "(773) 481-9662",
-      "email": "windycityrooter@comcast.net",
-      "website": "http://windycityrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.78,
-      "openingHours": null,
-      "lat": 41.93874,
-      "lon": -87.77003,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 53,
       "id": "ov-f8721a3f-29aa-428c-93a0-d8cc2cfd8fe4",
       "name": "Kuhn Plumbing",
       "niche": "plumbing",
@@ -1375,7 +1279,7 @@
       "website": "https://kuhnplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.49,
+      "score": 59.49,
       "openingHours": "Mo-Fr 07:00-16:30",
       "lat": 41.93685,
       "lon": -87.68677,
@@ -1384,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-901f9967-77e8-4fd8-8712-51b6f041b4c0",
-      "name": "Difoggio Plumbing Partners, Inc.",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "3241 S Shields Ave, Chicago, IL, 60616-3601",
-      "phone": "(312) 842-1102",
-      "email": null,
-      "website": "http://www.difoggioplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.35,
-      "openingHours": null,
-      "lat": 41.83558,
-      "lon": -87.63511,
-      "categories": [
-        "garage_door_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-5f53c0bf-da97-4778-ac46-172d914b68e3",
       "name": "J Roque Inc",
       "niche": "plumbing",
@@ -1432,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-dba79741-be02-441d-afd4-8e134e522b87",
       "name": "The Plumbing Department Inc.",
       "niche": "plumbing",
@@ -1456,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-0bd7b1c4-e8a1-4dbd-9564-28b88b5e6eea",
       "name": "Baethke Plumbing",
       "niche": "plumbing",
@@ -1480,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-fb7763fa-e278-42ae-bd23-85b510fef7a9",
       "name": "All Star Plumbing & Sewer",
       "niche": "plumbing",
@@ -1504,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 58,
       "id": "ov-5e24709e-0b28-4596-9740-d3259af6874b",
       "name": "Fettes Love & Sieben",
       "niche": "plumbing",
@@ -1528,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 59,
       "id": "ov-5c13de7c-8bb8-4fcd-bf72-88f7d5fe3cab",
       "name": "Oasis Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -1552,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 60,
       "id": "ov-4060455f-4a15-4ede-ad31-8c1c35cfa3b6",
       "name": "Sandoval Plumbing",
       "niche": "plumbing",
@@ -1575,11 +1455,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102383251199256",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 61,
       "id": "ov-882862ca-6c4f-4810-a992-3949cce04ccd",
       "name": "Deljo Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -1600,10 +1480,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 62,
+      "id": "ov-c56d52ae-7753-42f4-836f-42a097108ec0",
+      "name": "Van Der Bosch Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1462 W Balmoral Ave, Chicago, IL, 60640",
+      "phone": "(773) 523-1967",
+      "email": null,
+      "website": "http://www.plumbingchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.94,
+      "openingHours": null,
+      "lat": 41.98012,
+      "lon": -87.66738,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 63,
       "id": "ov-7c9ebf94-afb9-4e05-b7b7-a37bf5aaa627",
       "name": "Dannick Plumbing INC",
       "niche": "plumbing",
@@ -1623,11 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/231519666705117",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 64,
       "id": "ov-4ec01df0-7e6e-4832-86d9-0dcf5ec1902e",
       "name": "Hyde Park Plumbing & Drain",
       "niche": "plumbing",
@@ -1648,34 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
-      "id": "ov-03c80f56-e79a-45dc-96a1-245893469bf6",
-      "name": "VanDerBosch Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "6928 N Greenview, Chicago, IL, 60626",
-      "phone": "(773) 523-1967",
-      "email": null,
-      "website": "http://www.vanderbosch.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.64,
-      "openingHours": null,
-      "lat": 42.00762,
-      "lon": -87.66785,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 70,
+      "rank": 65,
       "id": "ov-a6206d8c-2952-4dcb-bfae-2c0edb7eb4cc",
       "name": "Kavana's Plumbing And Heating",
       "niche": "plumbing",
@@ -1696,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 66,
       "id": "ov-0dad873a-7444-44cd-85ff-1ef135a5564e",
       "name": "All Town Plumbing",
       "niche": "plumbing",
@@ -1719,11 +1599,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1292655274148647",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 67,
       "id": "ov-8bbd3411-c570-43a3-95d4-70db18c2b28b",
       "name": "At Water Plumbing",
       "niche": "plumbing",
@@ -1744,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 68,
       "id": "ov-b9974d76-aab0-4b45-84e0-b9f54953c625",
       "name": "Weinberg Plumbing Co Inc",
       "niche": "plumbing",
@@ -1768,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 69,
       "id": "ov-48fb94db-4843-4a6b-939d-6323e9a25613",
       "name": "Frelix Sewer & Drain",
       "niche": "plumbing",
@@ -1792,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 70,
       "id": "ov-dafcd83b-f51e-4404-8495-0334a24c5f41",
       "name": "Terry Plumbing",
       "niche": "plumbing",
@@ -1816,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 71,
       "id": "ov-5d0249a0-37a4-45b6-8d81-7ba1e5ebdc06",
       "name": "C F Taffe Plumbing Co",
       "niche": "plumbing",
@@ -1840,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 72,
       "id": "ov-97027352-be8d-4ad4-846d-33accf17c373",
       "name": "Four Seasons Heating, Air Conditioning, Plumbing, & Electric",
       "niche": "plumbing",
@@ -1864,34 +1744,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
-      "id": "ov-b2dfd2c0-6fd8-4ffb-a782-d4a17b5ce504",
-      "name": "A1 Drain Experts",
+      "rank": 73,
+      "id": "ov-ddc81cfd-9c32-4e6b-8222-6c25cf548ed4",
+      "name": "Wagner and Sons Plumbing",
       "niche": "plumbing",
       "citySlug": "chicago",
       "stateCode": "IL",
       "address": "725 W 47th St, Chicago, IL, 60609",
-      "phone": "(708) 458-2426",
+      "phone": "(773) 451-6767",
       "email": null,
       "website": "http://www.wagnerandsonsplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.13,
+      "score": 56.12,
       "openingHours": null,
-      "lat": 41.80872,
-      "lon": -87.64424,
+      "lat": 41.8089,
+      "lon": -87.6437,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168292969847707",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 74,
       "id": "ov-d4c18b38-22fd-416b-8755-ecdb04bfd34b",
       "name": "North Shore Sewerage-drng Co",
       "niche": "plumbing",
@@ -1912,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 75,
       "id": "ov-997892e5-542b-4143-9955-3f8c3e9730de",
       "name": "Avantel Plumbing of Chicago IL",
       "niche": "plumbing",
@@ -1936,58 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
-      "id": "ov-e2638bba-6ae3-42a2-b056-5eee2e25e28c",
-      "name": "All Rooter Hydro Jetting- Sewer & Drain Experts Inc.",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "4900 S Tripp Ave, Chicago, IL, 60632",
-      "phone": "(708) 669-3570",
-      "email": null,
-      "website": "https://allrooter-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 41.80401,
-      "lon": -87.7296,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 82,
-      "id": "ov-518d60a8-b611-4cf1-8d56-d924991d8779",
-      "name": "Plumbing Council Of Chicagoland",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "1400 W Washington Blvd, Chicago, IL, 60607-1821",
-      "phone": "(312) 263-6612",
-      "email": null,
-      "website": "https://www.plumbingcouncil.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.05,
-      "openingHours": null,
-      "lat": 41.88316,
-      "lon": -87.66258,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 83,
+      "rank": 76,
       "id": "ov-1a6af01c-f3a8-4f1d-9efd-371680d35f64",
       "name": "Gehrett Plumbing",
       "niche": "plumbing",
@@ -2008,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 77,
       "id": "ov-c9b1f2be-0a51-4ff5-9f7c-394ede2a0656",
       "name": "Magic Men Service Inc",
       "niche": "plumbing",
@@ -2032,34 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
-      "id": "ov-bb75791b-5342-47fe-997d-62e9a8edd59b",
-      "name": "Plumbers Welfare Fund",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "1340 W Washington Blvd # 3, Chicago, IL, 60607-1980",
-      "phone": "(312) 226-4200",
-      "email": null,
-      "website": "https://plumberslu130ua.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 41.88325,
-      "lon": -87.66171,
-      "categories": [
-        "charity_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 86,
+      "rank": 78,
       "id": "ov-faa1dc53-6280-4c48-9385-c7ff175ce4a1",
       "name": "First National Plumbing Co.",
       "niche": "plumbing",
@@ -2080,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 79,
       "id": "ov-c18560dc-3672-466a-8e45-beca6c4cae63",
       "name": "The Fair Plumber",
       "niche": "plumbing",
@@ -2104,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 80,
       "id": "ov-1980d3ce-e910-4028-aa98-23a4920cf10b",
       "name": "First Rate Plumbers",
       "niche": "plumbing",
@@ -2128,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 81,
       "id": "ov-233bb05c-ae6d-484d-86e9-a91cdad3692d",
       "name": "Pledge Plumbing",
       "niche": "plumbing",
@@ -2152,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
+      "rank": 82,
       "id": "ov-7f97ff2b-1a91-48e8-8a68-22407b8e0b1c",
       "name": "Strider Plumbing",
       "niche": "plumbing",
@@ -2176,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 83,
       "id": "ov-f3c3a825-73fd-4f5d-ae17-0694bdcbe0fb",
       "name": "Quirk Plumbing",
       "niche": "plumbing",
@@ -2200,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 84,
       "id": "ov-ab924390-64ac-49ba-83e7-4883d27d2fc1",
       "name": "Clasp Plumbing",
       "niche": "plumbing",
@@ -2224,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 85,
       "id": "ov-2570c529-ce37-442c-93f2-e93a70803a53",
       "name": "Sewer Drain Cleaning Chicago",
       "niche": "plumbing",
@@ -2248,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 86,
       "id": "ov-16d82b7e-b8a6-4fe0-b3f2-ffadc2582e8c",
       "name": "Millennium Piping Inc",
       "niche": "plumbing",
@@ -2272,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 87,
       "id": "ov-0dd154a9-b725-4ac4-9864-6a4914d4c077",
       "name": "Mr. Rooter Plumbing of Chicago",
       "niche": "plumbing",
@@ -2296,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 88,
       "id": "ov-a1382f39-71d0-444c-90bd-d1f1bf21fcf1",
       "name": "Captain Rooter Emergency Plumbers",
       "niche": "plumbing",
@@ -2320,10 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 89,
       "id": "ov-f3b99804-a5c0-43b2-9119-c795ed0655f0",
       "name": "Zeals Plumbing",
       "niche": "plumbing",
@@ -2344,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 90,
       "id": "ov-eaa80950-f539-4b31-9786-1b31e6419553",
       "name": "Glint Plumbing",
       "niche": "plumbing",
@@ -2368,34 +2176,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
-      "id": "ov-21b61158-29a1-4e37-940c-b2ec322a2f99",
-      "name": "Rob West Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "chicago",
-      "stateCode": "IL",
-      "address": "1102 N California Ave, Chicago, IL, 60622",
-      "phone": "(773) 290-8232",
-      "email": null,
-      "website": "http://www.robwestplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.88,
-      "openingHours": null,
-      "lat": 41.90128,
-      "lon": -87.69684,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 100,
+      "rank": 91,
       "id": "ov-fb31859c-fa09-4382-bd67-84056f06f562",
       "name": "W.E. Conduit Home Repair",
       "niche": "plumbing",
@@ -2415,8 +2199,3392 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105455192091252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 92,
+      "id": "ov-57dcb00a-a36f-4802-9deb-c64fb7a559d6",
+      "name": "US Chicago Plumbing For Paid version Home Service Chicago",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "150 N Michigan Ave, Chicago, IL, 60601",
+      "phone": "(312) 465-1767",
+      "email": null,
+      "website": "https://ushomeservices.us/plumbing",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.87,
+      "openingHours": null,
+      "lat": 41.88504,
+      "lon": -87.62687,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-e1434409-fba9-408d-ad3e-2b98b55c6828",
+      "name": "John Yerkes & Sons Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6832 S Western Ave., Chicago, IL, 60636",
+      "phone": "(773) 776-1300",
+      "email": null,
+      "website": "http://johnyerkesandsons.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.84,
+      "openingHours": null,
+      "lat": 41.76887,
+      "lon": -87.68375,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-f3d1d9c5-2a45-4a37-8e09-05e00c5e4841",
+      "name": "Plume Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "601 N Wells St, Chicago, IL, 60654",
+      "phone": "(847) 592-4305",
+      "email": null,
+      "website": "https://plumeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.84,
+      "openingHours": null,
+      "lat": 41.89293,
+      "lon": -87.63416,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-5e524e6d-5708-4716-96b9-d3cabba9342a",
+      "name": "Brisker Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "10 E Ohio St Ste 200, Chicago, IL, 60611",
+      "phone": "(630) 324-0525",
+      "email": null,
+      "website": "https://briskerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.81,
+      "openingHours": null,
+      "lat": 41.89263,
+      "lon": -87.62648,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-ce1b2774-21d6-475f-a8fb-32255f145b53",
+      "name": "Glaze Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1512 N Fremont St, Chicago, IL, 60642",
+      "phone": "(847) 709-3861",
+      "email": null,
+      "website": "https://glazeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.74,
+      "openingHours": null,
+      "lat": 41.90991,
+      "lon": -87.65134,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-0a0b4093-2972-4d1b-af85-26fa6b904961",
+      "name": "Narwhal Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "939 W North Ave Ste 750, Chicago, IL, 60642",
+      "phone": "(773) 653-0822",
+      "email": null,
+      "website": "https://www.narwhal-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.74,
+      "openingHours": null,
+      "lat": 41.91058,
+      "lon": -87.65277,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-cf5d61d3-1c24-490b-b69b-10e68e48c047",
+      "name": "round the clock plumbing and sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5840 W 63rd St, Chicago, IL, 60638",
+      "phone": "(708) 334-2290",
+      "email": null,
+      "website": "http://roundtheclockplumbingandsewer.dev.thryv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.65,
+      "openingHours": null,
+      "lat": 41.77825,
+      "lon": -87.76817,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-bf831ce3-1040-4cdf-86b2-e02c5f37df88",
+      "name": "Father & Son Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5714 W 65th St, Chicago, IL, 60638",
+      "phone": "(773) 581-3234",
+      "email": null,
+      "website": "http://www.fatherandsonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.64,
+      "openingHours": null,
+      "lat": 41.77463,
+      "lon": -87.76477,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-c211a3d6-bbee-4710-b5a7-4a6db6cbe4ae",
+      "name": "James B Allen Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3429 W Fullerton Ave Fl 1, Chicago, IL, 60647",
+      "phone": "(773) 278-1125",
+      "email": null,
+      "website": "http://www.cityofchicago.org/Health",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.6,
+      "openingHours": null,
+      "lat": 41.92442,
+      "lon": -87.71326,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-1b007986-c73b-4658-a29b-c47718d8230a",
+      "name": "S. Valle General Contractors",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2739 N Kedzie Ave, Chicago, IL, 60647",
+      "phone": "(773) 751-9989",
+      "email": null,
+      "website": "http://www.svallegc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.54,
+      "openingHours": null,
+      "lat": 41.93143,
+      "lon": -87.70728,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-2e7a62bd-25a6-48ff-b25a-0b557979e0e8",
+      "name": "Grayson Sewer and Drain Services",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1945 N Lockwood Ave, Chicago, IL, 60639",
+      "phone": "(773) 988-2638",
+      "email": null,
+      "website": "https://graysonseweranddrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.53,
+      "openingHours": null,
+      "lat": 41.91658,
+      "lon": -87.75904,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-c9b96ac5-3272-4ad9-971b-65eaf51d42ee",
+      "name": "Mc Donagh Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2901 N Kedzie Ave Apt 1R, Chicago, IL, 60618",
+      "phone": "(773) 531-6107",
+      "email": null,
+      "website": "http://www.mcdonaghandsonsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.51,
+      "openingHours": null,
+      "lat": 41.93408,
+      "lon": -87.70727,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-3e3a8748-4231-4668-8698-2d0c2fba01c3",
+      "name": "Allen's Rite Way Rooter",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5847 S Neva Ave, Chicago, IL, 60638",
+      "phone": "(773) 298-8500",
+      "email": null,
+      "website": "http://www.allensriteway.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.49,
+      "openingHours": null,
+      "lat": 41.78517,
+      "lon": -87.8,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-a7cd33b2-2456-4850-9bb9-23cb151c38cc",
+      "name": "Boulder Plumbing and Construction, Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "8459 S Elizabeth St, Chicago, IL, 60620",
+      "phone": "(773) 573-8436",
+      "email": null,
+      "website": "http://boulderplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.48,
+      "openingHours": null,
+      "lat": 41.7397,
+      "lon": -87.65437,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-c03c8bb6-db9a-4215-9901-7b4eb97e49f8",
+      "name": "Drain King",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "8524 S Racine Ave, Chicago, IL, 60620",
+      "phone": "(773) 238-4801",
+      "email": null,
+      "website": "http://drainkingofchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.47,
+      "openingHours": null,
+      "lat": 41.73877,
+      "lon": -87.65343,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-3847747d-d977-4167-97aa-a6b9b9ae7d32",
+      "name": "Great Lakes Plumbing And Heating Company",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4521 W Diversey Ave, Chicago, IL, 60639-1925",
+      "phone": "(773) 489-0400",
+      "email": null,
+      "website": "http://www.glph.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.46,
+      "openingHours": null,
+      "lat": 41.9314,
+      "lon": -87.7401,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-275104f1-02fc-447a-b8fe-9256ffcdf123",
+      "name": "Four Seasons Sewer & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1623 W Belmont Ave Unit C5, Chicago, IL, 60657",
+      "phone": "(773) 353-3783",
+      "email": null,
+      "website": "https://www.plumbing4seasons.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.45,
+      "openingHours": null,
+      "lat": 41.9397,
+      "lon": -87.66977,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-8d924c09-779d-432c-bede-b4ec1566296d",
+      "name": "Chicagoland Quality Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5813 W Grand Ave, Chicago, IL, 60639-2812",
+      "phone": "(773) 699-7473",
+      "email": null,
+      "website": "https://chicagolandplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.44,
+      "openingHours": null,
+      "lat": 41.91951,
+      "lon": -87.77135,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-dd3317eb-a3cd-4d54-9155-0622223b3d57",
+      "name": "AC Cooling and Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4935 W Fulton St, Chicago, IL, 60644-2532",
+      "phone": "(773) 727-2391",
+      "email": "angelhvactech@gmail.com",
+      "website": "https://camposhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.43,
+      "openingHours": null,
+      "lat": 41.88542,
+      "lon": -87.74931,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-e0763212-ac64-4322-9a6c-725bd4659505",
+      "name": "Dunbar's Plumbing & Repair Services",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6719 S Oglesby Ave, Chicago, IL, 60649",
+      "phone": "(773) 493-4090",
+      "email": null,
+      "website": "https://www.qrgtech.com/4769-plumbing-services-company-near-chicago-il",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.38,
+      "openingHours": null,
+      "lat": 41.77295,
+      "lon": -87.56804,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-f2019219-65a1-42e3-b7ce-d99683f54405",
+      "name": "Full Circle Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3501 N Southport Ave Ste 263, Chicago, IL, 60657",
+      "phone": "(312) 914-1565",
+      "email": null,
+      "website": "https://www.fullcircleplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.38,
+      "openingHours": null,
+      "lat": 41.9454,
+      "lon": -87.66366,
+      "categories": [
+        "septic_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-a41ca5ec-eb87-4698-82a2-f367dfada262",
+      "name": "Aaron Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "9300 S Ashland Ave, Chicago, IL, 60620-5119",
+      "phone": "(773) 779-5696",
+      "email": null,
+      "website": "https://www.aarons-plumbing-services.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.33,
+      "openingHours": null,
+      "lat": 41.72471,
+      "lon": -87.66315,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-f5e19ba7-a2ff-4284-adc9-34e7c2346bda",
+      "name": "J Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3532 N Kildare Ave, Chicago, IL, 60641",
+      "phone": "(773) 814-0374",
+      "email": null,
+      "website": "http://www.plumbersnearyou.com/profile/j-plumbing-chicago-illinois.html",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.33,
+      "openingHours": null,
+      "lat": 41.94546,
+      "lon": -87.73512,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-ba480d67-e554-4ed8-bb0e-045a019d572e",
+      "name": "Public Plumbing & Heating Contractors",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1832 W Irving Park Rd, Chicago, IL, 60613",
+      "phone": "(773) 935-6783",
+      "email": null,
+      "website": "http://www.publicplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.29,
+      "openingHours": null,
+      "lat": 41.95444,
+      "lon": -87.67547,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-d2a0f860-22da-4723-a634-37b7513705f2",
+      "name": "First Chicago Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4823 W Patterson Ave 1, Chicago, IL, 60641",
+      "phone": "(773) 661-7969",
+      "email": null,
+      "website": "http://firstchicagoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.27,
+      "openingHours": null,
+      "lat": 41.94693,
+      "lon": -87.74828,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-187ad82b-3899-4e7e-804b-66234d3763f6",
+      "name": "Rodding Rooter",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4040 N Troy St, Chicago, IL, 60618",
+      "phone": "(773) 588-1200",
+      "email": null,
+      "website": "http://roddingrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.27,
+      "openingHours": null,
+      "lat": 41.95521,
+      "lon": -87.70683,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-4a92d337-c89d-440a-9ddd-81be10e85305",
+      "name": "Madden Sewer & Drain",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4152 N Western Ave, Chicago, IL, 60618-2833",
+      "phone": "(773) 588-7534",
+      "email": null,
+      "website": "https://maddensewer.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.26,
+      "openingHours": null,
+      "lat": 41.95738,
+      "lon": -87.68892,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "ov-53d39811-6b1d-4a3d-b90e-58f21edd01c2",
+      "name": "Thrum Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1801 W Berteau Ave # B5, Chicago, IL, 60613",
+      "phone": "(224) 209-2607",
+      "email": null,
+      "website": "https://thrumplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.25,
+      "openingHours": null,
+      "lat": 41.95849,
+      "lon": -87.67419,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-f9d040df-8396-465e-ac94-75d36ee67df9",
+      "name": "Ashland Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4160 N Elston Ave, Chicago, IL, 60618-1828",
+      "phone": "(773) 866-0123",
+      "email": null,
+      "website": "https://ashlandplumbingchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.24,
+      "openingHours": null,
+      "lat": 41.95634,
+      "lon": -87.72345,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-8f009932-c056-402c-8aca-0600c780578f",
+      "name": "Chicago Basement Waterproofing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4180 N Marine Dr, Chicago, IL, 60613",
+      "phone": "(312) 847-8525",
+      "email": null,
+      "website": "https://basementwaterproofingchicago.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.22,
+      "openingHours": null,
+      "lat": 41.958,
+      "lon": -87.64689,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-7dd06df5-f513-40c3-be2f-ddd6841fa2cc",
+      "name": "Clarendon Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4185 N Clarendon Ave, Chicago, IL, 60613",
+      "phone": "(773) 289-5090",
+      "email": null,
+      "website": "http://www.stephenspandh.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.22,
+      "openingHours": null,
+      "lat": 41.95812,
+      "lon": -87.64949,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-9adb4bde-8c86-4446-80e2-4b07c99184f8",
+      "name": "A-1 Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3406 W Montrose Ave Ste 1, Chicago, IL, 60618",
+      "phone": "(773) 478-5757",
+      "email": null,
+      "website": "http://www.a-1plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.2,
+      "openingHours": null,
+      "lat": 41.9614,
+      "lon": -87.71354,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-a2756f5c-20f1-4952-8d42-d40f7848142a",
+      "name": "Xpert Flood Control And Seepage Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3544 W Montrose Ave, Chicago, IL, 60618",
+      "phone": "(773) 267-5000",
+      "email": null,
+      "website": "http://floodexperts.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.2,
+      "openingHours": null,
+      "lat": 41.96109,
+      "lon": -87.71731,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-da895873-7745-4d07-a324-5369f5b929d9",
+      "name": "Burris & Sons Heating, Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "7850 S Colfax Ave, Chicago, IL, 60649",
+      "phone": "(773) 375-4123",
+      "email": null,
+      "website": "https://www.burrisandsons.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.19,
+      "openingHours": null,
+      "lat": 41.75218,
+      "lon": -87.5614,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-de584943-c419-41b5-a530-73ed773077e6",
+      "name": "J. Blanton Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4541 N Ravenswood Ave, Chicago, IL, 60640",
+      "phone": "(773) 724-9272",
+      "email": null,
+      "website": "http://www.jblantonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.18,
+      "openingHours": null,
+      "lat": 41.96409,
+      "lon": -87.67395,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 127,
+      "id": "ov-4f92084d-ed57-48c3-a224-48112c293f12",
+      "name": "Jeffrey's Plumbing and Heating Service",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4345 N Kedvale Ave, Chicago, IL, 60641",
+      "phone": "(773) 841-4848",
+      "email": null,
+      "website": "http://jeffreysplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.18,
+      "openingHours": null,
+      "lat": 41.96047,
+      "lon": -87.731,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 128,
+      "id": "ov-67c84ef5-401e-47f2-a5c8-5baa16c04f11",
+      "name": "Northwest Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4375 N Elston Ave, Chicago, IL, 60641-2147",
+      "phone": "(773) 283-7414",
+      "email": null,
+      "website": "https://northwestplumbingcompany.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.18,
+      "openingHours": null,
+      "lat": 41.96041,
+      "lon": -87.7286,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 129,
+      "id": "ov-2b79762c-3360-4a71-96b0-9e016dc9abb0",
+      "name": "Robert Siwek Sewerage & Drainage Service",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5343 W Dakin St, Chicago, IL, 60641",
+      "phone": "(773) 282-5322",
+      "email": null,
+      "website": "http://www.rsiwekco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.18,
+      "openingHours": null,
+      "lat": 41.95212,
+      "lon": -87.76126,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 130,
+      "id": "ov-46cd8652-b2ca-43d2-ae41-9b96d2c1f2af",
+      "name": "Netzel Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1822 W Wilson Ave, Chicago, IL, 60640-5204",
+      "phone": "(773) 561-0867",
+      "email": null,
+      "website": "https://www.netzelplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.17,
+      "openingHours": null,
+      "lat": 41.96527,
+      "lon": -87.67546,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 131,
+      "id": "ov-29076007-20b3-4c43-8d7f-4ea8a20a2205",
+      "name": "Orlic Plumbing, Heating, & Sewer Co.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4411 N Elston Ave, Chicago, IL, 60630-4418",
+      "phone": "(773) 283-5525",
+      "email": null,
+      "website": "http://www.orlicplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.17,
+      "openingHours": null,
+      "lat": 41.96127,
+      "lon": -87.72977,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 132,
+      "id": "ov-5f0d2c99-2212-4591-b445-3feb2714deb1",
+      "name": "Able Sewerage Company Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3024 E 79th St, Chicago, IL, 60649",
+      "phone": "(773) 362-4140",
+      "email": null,
+      "website": "https://www.ablesewerage.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.13,
+      "openingHours": null,
+      "lat": 41.75194,
+      "lon": -87.55091,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 133,
+      "id": "ov-536e03a2-ab7f-4f67-9d21-fd87ecb393d8",
+      "name": "Goode Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4594 N Elston Ave, Chicago, IL, 60630-4215",
+      "phone": "(773) 280-8496",
+      "email": null,
+      "website": "https://goodeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.13,
+      "openingHours": null,
+      "lat": 41.96425,
+      "lon": -87.73505,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 134,
+      "id": "ov-0b0beef7-ac56-4d5d-aac2-dbd8046500f8",
+      "name": "R.e.i Plumbing & Const' Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4358 N Milwaukee Ave, Chicago, IL, 60641-1523",
+      "phone": "(773) 368-5459",
+      "email": null,
+      "website": "http://www.reiplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.12,
+      "openingHours": null,
+      "lat": 41.96027,
+      "lon": -87.75438,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 135,
+      "id": "ov-7579b94e-8959-456e-8eda-1a99778febd4",
+      "name": "After Hours Sewers",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5059 W Sunnyside Ave #2, Chicago, IL, 60630",
+      "phone": "(773) 777-0922",
+      "email": null,
+      "website": "http://www.cityofchicago.org/Health/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.1,
+      "openingHours": null,
+      "lat": 41.96231,
+      "lon": -87.75472,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 136,
+      "id": "ov-93a0e076-56ae-4edf-b250-4041893b9922",
+      "name": "Titan Mechanical Corp.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4354 N Central Ave, Chicago, IL, 60634",
+      "phone": "(708) 853-2119",
+      "email": null,
+      "website": "http://www.titanmechanicalcorp.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.08,
+      "openingHours": null,
+      "lat": 41.96008,
+      "lon": -87.7672,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 137,
+      "id": "ov-43193e5f-ae8d-4a2b-8ece-e4afd6a416f5",
+      "name": "T & J Water Heater Service Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "7047 W Addison St, Chicago, IL, 60634-3616",
+      "phone": "(773) 794-9810",
+      "email": null,
+      "website": "https://tjhotwater.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.06,
+      "openingHours": null,
+      "lat": 41.94517,
+      "lon": -87.80269,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 138,
+      "id": "ov-03a0de24-6f90-4b66-b50c-2406b36ff1fa",
+      "name": "J. Blanton Plumbing, Sewer & Drain",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5126 N Ravenswood Ave, Chicago, IL, 60640-2896",
+      "phone": "(773) 657-4820",
+      "email": null,
+      "website": "https://www.jblantonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.05,
+      "openingHours": null,
+      "lat": 41.97578,
+      "lon": -87.67533,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 139,
+      "id": "ov-de49cd92-c3d0-432f-806a-aef36e386884",
+      "name": "4s Plumbing Companies, Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6807 W Irving Park Rd, Chicago, IL, 60634-2305",
+      "phone": "(773) 353-3050",
+      "email": null,
+      "website": "https://4splumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.02,
+      "openingHours": null,
+      "lat": 41.95257,
+      "lon": -87.79673,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 140,
+      "id": "ov-255252fb-2cba-448a-bb6a-bc76053d1245",
+      "name": "Midwest Sewer & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "120 N Green St, Chicago, IL, 60607",
+      "phone": "(773) 299-0634",
+      "email": null,
+      "website": "https://www.midwestsewers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.01,
+      "openingHours": null,
+      "lat": 41.88397,
+      "lon": -87.64861,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 141,
+      "id": "ov-582d6cd9-223f-4cf6-a215-3250e7dc6d21",
+      "name": "Andersonville Chicago Plumbers",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1715 W Rascher Ave, Chicago, IL, 60640",
+      "phone": "(773) 295-7773",
+      "email": null,
+      "website": "https://goodeplumbing.com/andersonville-plumbing-repair-installation/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55,
+      "openingHours": null,
+      "lat": 41.98069,
+      "lon": -87.67285,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 142,
+      "id": "ov-6389f7f1-296b-45d6-b04b-42d17e0f10e8",
+      "name": "Mc Poland Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4545 W Foster Ave, Chicago, IL, 60630",
+      "phone": "(773) 282-9655",
+      "email": null,
+      "website": "http://www.cityofchicago.org/Health",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.99,
+      "openingHours": null,
+      "lat": 41.97519,
+      "lon": -87.7425,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 143,
+      "id": "ov-71f9142c-6ba8-463b-b7a6-ef735c9c2456",
+      "name": "Jim's Plumbing and Sewer Service",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5513 N Glenwood Ave Apt 1, Chicago, IL, 60640",
+      "phone": "(773) 671-1010",
+      "email": null,
+      "website": "http://jimsplumbingsewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.98,
+      "openingHours": null,
+      "lat": 41.98219,
+      "lon": -87.66454,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 144,
+      "id": "ov-b865808f-2909-4546-a6c2-b3c44019cab9",
+      "name": "Almighty Rooter Sewer & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3055 W 111th St, Chicago, IL, 60655",
+      "phone": "(773) 284-6616",
+      "email": null,
+      "website": "https://almightyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.97,
+      "openingHours": null,
+      "lat": 41.69159,
+      "lon": -87.69819,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 145,
+      "id": "ov-d02da29f-7572-42ef-9dfb-c28bc5e6d4bf",
+      "name": "Lakeshore Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5332 N Elston Ave, Chicago, IL, 60630-1637",
+      "phone": "(773) 725-7455",
+      "email": null,
+      "website": "https://lakeshoreplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.93,
+      "openingHours": null,
+      "lat": 41.97805,
+      "lon": -87.75674,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 146,
+      "id": "ov-c52611b3-9c89-4188-b534-76f0ac02bc9f",
+      "name": "Ohare Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3329 N Plainfield Ave, Chicago, IL, 60634",
+      "phone": "(773) 299-8815",
+      "email": null,
+      "website": "https://ohareplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.93,
+      "openingHours": null,
+      "lat": 41.94015,
+      "lon": -87.83345,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 147,
+      "id": "ov-ca832748-e5f4-4302-abb9-3d2a612059e4",
+      "name": "Garrity Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5441 N Lynch Ave, Chicago, IL, 60630",
+      "phone": "(773) 774-1340",
+      "email": null,
+      "website": "https://www.garrityplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.89,
+      "openingHours": null,
+      "lat": 41.98032,
+      "lon": -87.76222,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 148,
+      "id": "ov-e8b2bf1a-5b24-4692-aec6-a216230fb436",
+      "name": "Discount Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2421 W Pratt Blvd, Chicago, IL, 60645",
+      "phone": "(773) 573-4034",
+      "email": null,
+      "website": "http://discountplumb.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.73,
+      "openingHours": null,
+      "lat": 42.00477,
+      "lon": -87.69087,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 149,
+      "id": "ov-923a4c36-14d6-43f7-8317-15b07890db57",
+      "name": "All Pro Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "10208 S Indianapolis Ave Ste 307, Chicago, IL, 60617",
+      "phone": "(312) 539-9184",
+      "email": null,
+      "website": "http://www.allproplumbingchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.69,
+      "openingHours": null,
+      "lat": 41.70967,
+      "lon": -87.53239,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 150,
+      "id": "ov-83ac9009-29b4-43e0-aa3c-cf10c73f710a",
+      "name": "Chicago Home Plumber Tech PSD",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5721 W Irving Park Rd Ste 1E, Chicago, IL, 60634",
+      "phone": "(773) 900-1699",
+      "email": null,
+      "website": "https://www.chicagohomeplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.66,
+      "openingHours": null,
+      "lat": 41.95292,
+      "lon": -87.77038,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 151,
+      "id": "ov-5c4299ea-7334-4ecc-bfa9-ffa482399a11",
+      "name": "Doc Mechanical Full Service Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6255 N Milwaukee Ave, Chicago, IL, 60646-3729",
+      "phone": "(773) 951-8158",
+      "email": null,
+      "website": "https://www.docmechanicalchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.66,
+      "openingHours": null,
+      "lat": 41.99516,
+      "lon": -87.78546,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 152,
+      "id": "ov-d5bbd4da-b3e1-43b7-a3b0-e6ea1209123c",
+      "name": "Abarca Sewer and Drain",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2433 S Troy St., Chicago, IL, 60623",
+      "phone": "(773) 983-5945",
+      "email": null,
+      "website": "https://abarcasewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.32,
+      "openingHours": null,
+      "lat": 41.8472,
+      "lon": -87.70388,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 153,
+      "id": "ov-cb4b5d45-f4d7-448f-be9a-75a1458cf02c",
+      "name": "O'Bannon Plumbing and Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "13000 S Avenue N, Chicago, IL, 60633",
+      "phone": "(773) 862-5112",
+      "email": null,
+      "website": "https://obannonplumbingandsewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.27,
+      "openingHours": null,
+      "lat": 41.65883,
+      "lon": -87.53898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 154,
+      "id": "ov-fddf568e-6989-4012-b5a9-efbf49dee0b1",
+      "name": "Shamrock Plumbing Sales, Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2042 W Walnut St, Chicago, IL, 60612",
+      "phone": "(224) 304-4374",
+      "email": null,
+      "website": "http://www.shamrockpl.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.95,
+      "openingHours": null,
+      "lat": 41.88611,
+      "lon": -87.67854,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 155,
+      "id": "ov-e3cc6077-f7d8-47c2-a6fd-e7519dfbff8a",
+      "name": "Splash Plumber Inc.",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "10521 S Whipple St, Chicago, IL, 60655",
+      "phone": "(312) 890-2390",
+      "email": null,
+      "website": "http://splashplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.95,
+      "openingHours": null,
+      "lat": 41.70189,
+      "lon": -87.69732,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 156,
+      "id": "ov-77acd8ca-0376-443d-bc5d-3bbdddae9d25",
+      "name": "Midwest Plumbing Pros",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "7638 S Peoria St 2nd Fl, Chicago, IL, 60620",
+      "phone": "(312) 967-4701",
+      "email": null,
+      "website": "http://www.midwestplumbingpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.53,
+      "openingHours": null,
+      "lat": 41.75489,
+      "lon": -87.6466,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 157,
+      "id": "ov-06f7e42c-7257-45df-a597-c20ffe658bf9",
+      "name": "Rocket Plumbing Chicago, Drain Cleaning & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3443 W Foster Ave, Chicago, IL, 60625",
+      "phone": "(773) 906-7474",
+      "email": null,
+      "website": "https://rocketplumbingnow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.31,
+      "openingHours": null,
+      "lat": 41.97556,
+      "lon": -87.71545,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 158,
+      "id": "ov-e759264b-fed8-44c6-9285-83997cc31eb3",
+      "name": "Budget Home Renovations LLC - Electrician, Plumber, and Roofing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4730 N Drake Ave, Chicago, IL, 60625",
+      "phone": "(773) 807-5406",
+      "email": null,
+      "website": "https://budgetconstructions.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.03,
+      "openingHours": null,
+      "lat": 41.9675,
+      "lon": -87.71732,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 159,
+      "id": "ov-f15eab67-620d-4a12-bf41-18a481738d0c",
+      "name": "Andres Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "8919 S Houston, Chicago, IL, 60617",
+      "phone": "(773) 668-8893",
+      "email": null,
+      "website": "http://andresplumbingchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.88,
+      "openingHours": null,
+      "lat": 41.73311,
+      "lon": -87.54992,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 160,
+      "id": "ov-6e87bdfe-3956-4f76-b091-249ee525d06f",
+      "name": "Plumbers In Chicago PIC",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6740 N Western Ave Ste 151, Chicago, IL, 60645",
+      "phone": "(773) 666-2915",
+      "email": null,
+      "website": "http://plumber.nearchicagoil60645localarea.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.65,
+      "openingHours": null,
+      "lat": 42.00396,
+      "lon": -87.69022,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 161,
+      "id": "ov-31e3780e-8165-42e1-bbf1-51b82c1ebd6f",
+      "name": "Green Works",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1316 W Fargo Ave, Chicago, IL, 60626-1842",
+      "phone": "(773) 898-0024",
+      "email": "info@greenworkschicagonow.com",
+      "website": "http://www.greenworkschicagonow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.15,
+      "openingHours": null,
+      "lat": 42.01752,
+      "lon": -87.66391,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 162,
+      "id": "ov-09f47099-0fa9-4096-979b-eced61d37410",
+      "name": "Larry's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4522-4598, S Christiana Ave, Chicago, IL, 60632",
+      "phone": "(773) 847-8466",
+      "email": null,
+      "website": "http://www.larrysplumbing.net/about/faqs/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.76,
+      "openingHours": null,
+      "lat": 41.81103,
+      "lon": -87.70791,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/kjfkgsjdkgks",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 163,
+      "id": "ov-6f3ab604-3e57-4d1a-806a-406234046f42",
+      "name": "Wells Sinkware",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "916 W 21st St, Chicago, IL, 60608",
+      "phone": "(312) 850-3466",
+      "email": null,
+      "website": "http://www.wellssinkware.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.74,
+      "openingHours": null,
+      "lat": 41.85431,
+      "lon": -87.64925,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 164,
+      "id": "ov-e5300fb4-95de-4e48-ba4d-0c49006247a8",
+      "name": "BNB Rooter Express",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4151 S Artesian Ave, Chicago, IL, 60632-1106",
+      "phone": "(773) 677-1590",
+      "email": "bnbrooterexpress@yahoo.com",
+      "website": "http://bnbrooterexpress.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.42,
+      "openingHours": null,
+      "lat": 41.81778,
+      "lon": -87.68559,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 165,
+      "id": "ov-249e5035-27e8-46f0-b365-d9bb03de85b6",
+      "name": "Water Wolves Llc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "480 W 26th St, Chicago, IL, 60616-2236",
+      "phone": "(312) 200-3252",
+      "email": null,
+      "website": "http://waterwolvescorp.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.1,
+      "openingHours": null,
+      "lat": 41.84569,
+      "lon": -87.6398,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 166,
+      "id": "ov-d6bc759e-ef8a-401a-8ad9-c5aeae8da446",
+      "name": "Fast Action Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2305 W Thomas St, Chicago, IL, 60622-3544",
+      "phone": "(773) 425-5076",
+      "email": "fastaction18@gmail.com",
+      "website": "http://fastactionplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.82,
+      "openingHours": null,
+      "lat": 41.90106,
+      "lon": -87.68489,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 167,
+      "id": "ov-cdc4835a-ea90-44ee-9040-db0463f463ed",
+      "name": "Plumbing 123",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5834 N Mulligan Ave, Chicago, IL, 60646-5333",
+      "phone": "(773) 354-5738",
+      "email": "plumbing123.inc@gmail.com",
+      "website": "http://plumbing123inc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.53,
+      "openingHours": null,
+      "lat": 41.95961,
+      "lon": -87.7859,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 168,
+      "id": "ov-e5dfff94-1793-4b5e-b24b-d7ffbc6f85c1",
+      "name": "Johns Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3116 N Cicero Ave, Chicago, IL, 60641-5109",
+      "phone": "(773) 286-9030",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.48,
+      "openingHours": null,
+      "lat": 41.93743,
+      "lon": -87.74714,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 169,
+      "id": "ov-7754c51e-4abb-467e-9f34-692335690796",
+      "name": "Cool Z Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2319 N Sayre Ave, Chicago, IL, 60707-2918",
+      "phone": "(773) 818-0659",
+      "email": "hvacchicago@gmail.com",
+      "website": "http://www.coolzheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.14,
+      "openingHours": null,
+      "lat": 41.92179,
+      "lon": -87.80034,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 170,
+      "id": "ov-450c3b63-dc94-425d-9441-56e263bdfa1d",
+      "name": "Mcdonagh & Sons Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4948 W Irving Park Rd, Chicago, IL, 60641-2640",
+      "phone": "(773) 817-5858",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.81,
+      "openingHours": null,
+      "lat": 41.9536,
+      "lon": -87.75151,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 171,
+      "id": "ov-7b2ae24a-8fa0-406e-95e2-1959411a3e09",
+      "name": "Primetime Plumber Chicago IL",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3973 S Archer Ave, Chicago, IL, 60632",
+      "phone": "(708) 980-0277",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.41,
+      "openingHours": null,
+      "lat": 41.8215,
+      "lon": -87.69221,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 172,
+      "id": "ov-49c5cc2d-d410-4135-b681-a699b4c1e80a",
+      "name": "Metropolitan Plumbing & Mechanical, Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6100 N Pulaski Rd, Chicago, IL, 60646",
+      "phone": "(312) 978-5008",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.21,
+      "openingHours": null,
+      "lat": 41.99226,
+      "lon": -87.72908,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 173,
+      "id": "ov-bf840df8-73dd-435f-afe1-1dbef2f2f806",
+      "name": "R & B Plumbing & Construction",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4205 N Elston Ave, Chicago, IL, 60618-1809",
+      "phone": "(773) 866-2661",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.13,
+      "openingHours": null,
+      "lat": 41.95761,
+      "lon": -87.72442,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 174,
+      "id": "ov-06ddda11-3b2f-4290-9c3d-bdfcccc3222d",
+      "name": "Bubba, Wayne & Tim Sewer Service Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3703 W Irving Park Rd, Chicago, IL, 60618-3104",
+      "phone": "(773) 267-1010",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.27,
+      "openingHours": null,
+      "lat": 41.95348,
+      "lon": -87.72045,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 175,
+      "id": "ov-ff6a2c25-6f3e-4fb2-bb03-50a13b80a366",
+      "name": "Gill Nielsen Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4848 N Clark St, Chicago, IL, 60640",
+      "phone": "(708) 488-0098",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.11,
+      "openingHours": null,
+      "lat": 41.97055,
+      "lon": -87.66775,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 176,
+      "id": "ov-37cf50dc-2cec-4863-b821-4e917b6df1d0",
+      "name": "Devon Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5720 N Western Ave, Chicago, IL, 60659-5114",
+      "phone": "(773) 878-6747",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.95,
+      "openingHours": null,
+      "lat": 41.98565,
+      "lon": -87.6899,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 177,
+      "id": "ov-eccd1ae1-ac69-415c-89c6-019bcc09b676",
+      "name": "Brian's Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5772 W Higgins Ave, Chicago, IL, 60630-2033",
+      "phone": "(773) 480-0274",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.93,
+      "openingHours": null,
+      "lat": 41.972,
+      "lon": -87.77324,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 178,
+      "id": "ov-1a74ee7a-ad02-43cb-aeee-de3d8d460e3e",
+      "name": "Affordable Mechanical Contractors, Llc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6010 N Northwest Hwy, Chicago, IL, 60631-2562",
+      "phone": "(773) 225-0712",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.67,
+      "openingHours": null,
+      "lat": 41.99018,
+      "lon": -87.7958,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 179,
+      "id": "ov-004b7a98-0e6a-42f8-90b2-0ca4c3c7a791",
+      "name": "Eric the Chicago Plumber",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "11500 S Michigan Ave, Chicago, IL, 60628-5643",
+      "phone": "(312) 758-7060",
+      "email": "mrchicagoplumber@gmail.com",
+      "website": "https://www.ericthechicagoplumber.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.71,
+      "openingHours": null,
+      "lat": 41.88362,
+      "lon": -87.62405,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 180,
+      "id": "ov-ed74f924-2f58-4caf-9f23-2a5d93606af4",
+      "name": "Great Lakes Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4620 W Augusta Blvd, Chicago, IL, 60651-3304",
+      "phone": "(773) 626-7987",
+      "email": null,
+      "website": "https://www.glph.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.57,
+      "openingHours": null,
+      "lat": 41.89998,
+      "lon": -87.74265,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 181,
+      "id": "ov-4335bd05-9bc0-4174-ae50-472c2725d82e",
+      "name": "24 Action Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2435 N Laramie Ave, Chicago, IL, 60639",
+      "phone": "(773) 476-6666",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.36,
+      "openingHours": null,
+      "lat": 41.92525,
+      "lon": -87.7562,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 182,
+      "id": "ov-b2a9d4de-dd24-49cf-aaad-26ee9710c9ad",
+      "name": "Chicago Plumbers On Call",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4815 W Wolfram St, Chicago, IL, 60641",
+      "phone": "(708) 831-5901",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.33,
+      "openingHours": null,
+      "lat": 41.93192,
+      "lon": -87.74728,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 183,
+      "id": "ov-fe1f94c7-3eb9-457b-a991-57343b890e3e",
+      "name": "HorVer Gas Piping & Repair",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5228 N Sheridan Rd, Chicago, IL, 60640",
+      "phone": "(708) 552-3852",
+      "email": "service@horverllc.com",
+      "website": "https://www.horverllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.3,
+      "openingHours": null,
+      "lat": 41.97721,
+      "lon": -87.6552,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 184,
+      "id": "ov-bcac6233-3469-4f65-8371-6bdc66a3b5ef",
+      "name": "Brighton Park Heating And Cooling",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4705 S Kedzie Ave, Chicago, IL, 60632-3001",
+      "phone": "(872) 333-2326",
+      "email": null,
+      "website": "https://www.brightonparkheatingcooling.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.14,
+      "openingHours": null,
+      "lat": 41.80774,
+      "lon": -87.70324,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 185,
+      "id": "ov-733f11d8-a59b-4f95-ba33-569d9c00dee5",
+      "name": "Pursuit Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5000 S Western Ave, Chicago, IL, 60609-4746",
+      "phone": "(773) 249-2170",
+      "email": null,
+      "website": "https://pursuitplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.12,
+      "openingHours": null,
+      "lat": 41.80285,
+      "lon": -87.68464,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 186,
+      "id": "ov-062c4703-e81f-44a2-bc1a-16eceb578484",
+      "name": "Chicago Journeymen Plumbers Organizing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1340 W Washington Blvd, Chicago, IL, 60607-1980",
+      "phone": "(312) 421-6551",
+      "email": null,
+      "website": "https://www.plumberslu130ua.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.95,
+      "openingHours": null,
+      "lat": 41.88325,
+      "lon": -87.66171,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 187,
+      "id": "ov-5869e33f-7659-48e0-8692-d8555aa0ec8a",
+      "name": "Discount Plumbing Chicago",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6200 W 51st St Bldg A, Chicago, IL, 60638-1348",
+      "phone": "(773) 960-9788",
+      "email": null,
+      "website": "http://www.discountplumbingchicago.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.63,
+      "openingHours": null,
+      "lat": 41.79984,
+      "lon": -87.77822,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 188,
+      "id": "ov-8de29dd7-f5fe-4005-85af-31dfdc70d186",
+      "name": "Vilano Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4600 N Cumberland Ave 603, Chicago, IL, 60656",
+      "phone": "(773) 589-3000",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.62,
+      "openingHours": null,
+      "lat": 41.96349,
+      "lon": -87.83709,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 189,
+      "id": "ov-d296bfa6-a741-4229-8e33-7b954893528f",
+      "name": "Chicago Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4043 W Armitage Ave, Chicago, IL, 60639-3764",
+      "phone": "(773) 937-9378",
+      "email": null,
+      "website": "http://www.chicagoplumbingandrepair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.55,
+      "openingHours": null,
+      "lat": 41.91691,
+      "lon": -87.72824,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 190,
+      "id": "ov-aa47fec1-5083-4442-891d-606ae20e4879",
+      "name": "Mannion Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5419 W Division St, Chicago, IL, 60651-1312",
+      "phone": "(773) 626-6470",
+      "email": null,
+      "website": "https://mannionhpac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.55,
+      "openingHours": null,
+      "lat": 41.90186,
+      "lon": -87.76173,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 191,
+      "id": "ov-e0a70c6d-ee8f-4f89-a7bc-59b79f3eb8a4",
+      "name": "Gilco Mechanical Contractors",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "400 W 76th St Ste 310, Chicago, IL, 60620-1685",
+      "phone": "(773) 488-5616",
+      "email": null,
+      "website": "http://www.gilcomechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.5,
+      "openingHours": null,
+      "lat": 41.75634,
+      "lon": -87.63456,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 192,
+      "id": "ov-9749b551-e72e-43a2-96e1-27d1877ac6ce",
+      "name": "Great American Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3010 N California Ave, Chicago, IL, 60618-7089",
+      "phone": "(773) 517-5760",
+      "email": null,
+      "website": "http://greatamericanplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.4,
+      "openingHours": null,
+      "lat": 41.93615,
+      "lon": -87.698,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 193,
+      "id": "ov-e7fdcf7e-eb89-4753-a074-ec9f64fded85",
+      "name": "Park West Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2730 N Clark St, Chicago, IL, 60614-1503",
+      "phone": "(773) 451-5973",
+      "email": null,
+      "website": "https://parkwest-plumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.39,
+      "openingHours": null,
+      "lat": 41.93198,
+      "lon": -87.64478,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 194,
+      "id": "ov-52e86837-2af9-4512-b3b6-58e351f2a923",
+      "name": "Aa-anthony’s",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4416 N Clark St, Chicago, IL, 60640-5404",
+      "phone": "(773) 465-4848",
+      "email": null,
+      "website": "https://aa-anthonys.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.1,
+      "openingHours": null,
+      "lat": 41.96222,
+      "lon": -87.66655,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 195,
+      "id": "ov-4aa9b4fa-f3c3-4891-a424-3fafded8d493",
+      "name": "C. Bachmann & Associates",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4725 N Damen Ave, Chicago, IL, 60625-1511",
+      "phone": "(773) 600-6213",
+      "email": null,
+      "website": "https://purewaveacupuncture.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.05,
+      "openingHours": null,
+      "lat": 41.96766,
+      "lon": -87.67901,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 196,
+      "id": "ov-4a87fc74-159a-4856-9183-6080a75a48c5",
+      "name": "Plumbing Solutions Unlimited",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "10450 S Vincennes Ave, Chicago, IL, 60643-2957",
+      "phone": null,
+      "email": null,
+      "website": "https://plumbingsolutionsunltd.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.99,
+      "openingHours": null,
+      "lat": 41.70339,
+      "lon": -87.65763,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 197,
+      "id": "ov-f4555d62-4779-440d-8dd7-55031958dcb8",
+      "name": "Hi-Flo Water And Sewer Llc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5200 Otto Ave, Chicago, IL, 60656",
+      "phone": "(224) 822-5316",
+      "email": "info@hi-flo.com",
+      "website": "http://www.hi-flo.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.5,
+      "openingHours": null,
+      "lat": 41.97347,
+      "lon": -87.86759,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 198,
+      "id": "ov-a142a6bc-db58-4c79-95a4-b0f8f7cf1e43",
+      "name": "24 Action Plumbing Sewer & Jetting LLC",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2230 S Wood St, Chicago, IL, 60608",
+      "phone": "(773) 457-8444",
+      "email": "officeolivia@gmail.com",
+      "website": "http://www.24actionplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.47,
+      "openingHours": null,
+      "lat": 41.85129,
+      "lon": -87.67126,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 199,
+      "id": "ov-e252a5d3-490b-47f6-83f4-fc396d192315",
+      "name": "T&j Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5251 W Belmont Ave, Chicago, IL, 60641-4210",
+      "phone": null,
+      "email": null,
+      "website": "https://www.tjplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.32,
+      "openingHours": null,
+      "lat": 41.93847,
+      "lon": -87.75868,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 200,
+      "id": "ov-9ed5ba74-5841-4614-ab31-8913c76130d0",
+      "name": "A-1 Patrick's Sewers & Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6035 S California Ave, Chicago, IL, 60629-1531",
+      "phone": "(773) 230-3396",
+      "email": null,
+      "website": "http://www.a1patricksplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.14,
+      "openingHours": null,
+      "lat": 41.78356,
+      "lon": -87.69315,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 201,
+      "id": "ov-a1cacbaf-6930-4ed4-9eca-88f9b5f03cb9",
+      "name": "United Sewer & Drains, Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3824 W 63rd St, Chicago, IL, 60629-4624",
+      "phone": "(773) 250-4197",
+      "email": null,
+      "website": "https://www.sewerunited.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.8,
+      "openingHours": null,
+      "lat": 41.779,
+      "lon": -87.71895,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 202,
+      "id": "ov-462ba6f8-dc9f-4217-8943-38770f1941d8",
+      "name": "Jireh Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1 E Erie St Ste 525, Chicago, IL, 60611-2980",
+      "phone": "(773) 299-8262",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.39,
+      "openingHours": null,
+      "lat": 41.89399,
+      "lon": -87.62792,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 203,
+      "id": "ov-8aa864ae-e559-412e-8bc3-2a4bf1997c3c",
+      "name": "Justin Time Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4740 N Cumberland Ave # Suit Pmb 205, Chicago, IL, 60656-4239",
+      "phone": "(847) 833-6194",
+      "email": null,
+      "website": "http://www.justintimeplumbing.co/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.59,
+      "openingHours": null,
+      "lat": 41.96619,
+      "lon": -87.8381,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 204,
+      "id": "ov-712612e4-be7f-4fe9-986c-6a2710275322",
+      "name": "Illinois Best Plumbing & Hvac",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2820 W 48th Pl Ste 2126, Chicago, IL, 60632-2013",
+      "phone": "(224) 212-1317",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.14,
+      "openingHours": null,
+      "lat": 41.80596,
+      "lon": -87.69517,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 205,
+      "id": "ov-8bd8de7d-98ea-4c13-b40e-2ec354bdb9ea",
+      "name": "Freedom Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3023 N Clark St Ste 279, Chicago, IL, 60657-5200",
+      "phone": "(773) 915-3370",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.92,
+      "openingHours": null,
+      "lat": 41.93709,
+      "lon": -87.64753,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 206,
+      "id": "ov-f9958097-fd14-4d12-ad24-20c4e00869e0",
+      "name": "Member Mechanical Inc",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6938 W Higgins Ave, Chicago, IL, 60656-1960",
+      "phone": "(224) 262-2400",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.65,
+      "openingHours": null,
+      "lat": 41.98011,
+      "lon": -87.80133,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 207,
+      "id": "ov-c472fe1b-73eb-463f-9d2f-8f40eff0dfc8",
+      "name": "R Siwek Company",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6300 N Northwest Hwy, Chicago, IL, 60631-1693",
+      "phone": "(773) 282-4600",
+      "email": null,
+      "website": "http://rsiwekco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.48,
+      "openingHours": null,
+      "lat": 41.99581,
+      "lon": -87.80527,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 208,
+      "id": "ov-9ff02e3a-9572-42eb-891c-1440fb5403f7",
+      "name": "Lower West Side Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2468 S Blue Island Ave, Chicago, IL, 60608-4938",
+      "phone": "(773) 869-5357",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.37,
+      "openingHours": null,
+      "lat": 41.84772,
+      "lon": -87.67859,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 209,
+      "id": "ov-eaf09743-2ad3-4241-a1f5-498ce4fb1b42",
+      "name": "Priority Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2542 W Division St, Chicago, IL, 60622-2806",
+      "phone": "(773) 235-1050",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.21,
+      "openingHours": null,
+      "lat": 41.90315,
+      "lon": -87.69127,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 210,
+      "id": "ov-3a2011ed-9bae-4656-86e2-cc2bcd7b6f64",
+      "name": "Plomería general",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1432 S St Louis Ave, Chicago, IL, 60623-1892",
+      "phone": "(224) 508-7937",
+      "email": "herrerafernado39@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.14,
+      "openingHours": null,
+      "lat": 41.86144,
+      "lon": -87.71317,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 211,
+      "id": "ov-0d652673-c9f7-4e08-a2c6-dedb899f2d7a",
+      "name": "MAF Plumbing INC",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3654 N Cicero Ave, Chicago, IL, 60641",
+      "phone": "(773) 505-1532",
+      "email": "mafplumbinginc1@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.99,
+      "openingHours": null,
+      "lat": 41.94774,
+      "lon": -87.74736,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 212,
+      "id": "ov-3f6dde13-a9c5-4f5d-8c43-a22889b9ac5e",
+      "name": "Terry Cox Plumbers",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "2954 W Lake St, Chicago, IL, 60612-1924",
+      "phone": "(773) 445-3763",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.96,
+      "openingHours": null,
+      "lat": 41.88428,
+      "lon": -87.70096,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 213,
+      "id": "ov-94a6b9f5-33ed-4136-b128-8825ce0ea579",
+      "name": "Tmw Group",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "1844 W Hubbard St, Chicago, IL, 60622-6235",
+      "phone": "(773) 510-2018",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.9,
+      "openingHours": null,
+      "lat": 41.89017,
+      "lon": -87.67382,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 214,
+      "id": "ov-6d194308-85ec-4961-8426-92b75d03385e",
+      "name": "Environmental Systems Design",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "175 W Jackson Blvd, Chicago, IL, 60604-2615",
+      "phone": "(312) 372-1200",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.87,
+      "openingHours": null,
+      "lat": 41.87801,
+      "lon": -87.63318,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 215,
+      "id": "ov-1986e44d-3e23-4619-ae0d-e78c6f6cb72d",
+      "name": "Lemoncello Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "858 N California Ave, Chicago, IL, 60622-4415",
+      "phone": "(773) 227-8677",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.83,
+      "openingHours": null,
+      "lat": 41.89681,
+      "lon": -87.69691,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 216,
+      "id": "ov-627c1f42-0c03-4ddf-8130-769c16ca119b",
+      "name": "1st In Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "22 W Washington St, Chicago, IL, 60602-1605",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.8,
+      "openingHours": null,
+      "lat": 41.88359,
+      "lon": -87.62885,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 217,
+      "id": "ov-8549ae20-489f-403f-8351-0f71b3b7e182",
+      "name": "Homex",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "333 N Michigan Ave, Chicago, IL, 60601-3901",
+      "phone": "(855) 466-3948",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.74,
+      "openingHours": null,
+      "lat": 41.88762,
+      "lon": -87.62419,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 218,
+      "id": "ov-b77f1f85-1d33-42f6-adf2-dde3e01a19fd",
+      "name": "Jiffy Drain Hydro Jetting & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5626 W 63rd Pl, Chicago, IL, 60638",
+      "phone": "(833) 335-4339",
+      "email": "contact@jiffydrain.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.71,
+      "openingHours": null,
+      "lat": 41.7773,
+      "lon": -87.76285,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 219,
+      "id": "ov-9e166c09-97a7-463f-b299-716242a6814c",
+      "name": "Garces Contractors Plumbing Contractors",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5423 W Division St, Chicago, IL, 60651-1312",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.55,
+      "openingHours": null,
+      "lat": 41.90194,
+      "lon": -87.76184,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 220,
+      "id": "ov-1ec87b2f-4b68-4f72-8e0b-a3196f1e58a5",
+      "name": "Bruno Francis Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "3310 W Columbus Ave, Chicago, IL, 60652-2536",
+      "phone": "(773) 436-6666",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.5,
+      "openingHours": null,
+      "lat": 41.74868,
+      "lon": -87.70531,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 221,
+      "id": "ov-f8f5f7bf-a3b2-4060-abcb-d26947f18600",
+      "name": "Public Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4444 W Montrose Ave Ste D, Chicago, IL, 60641-4876",
+      "phone": "(773) 868-4100",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.05,
+      "openingHours": null,
+      "lat": 41.96105,
+      "lon": -87.74016,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 222,
+      "id": "ov-98f6ccb4-ac1e-4f7b-a8c3-3afa5a71ed92",
+      "name": "Gordon's Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "10552 S Western Ave, Chicago, IL, 60643-2528",
+      "phone": "(773) 778-7030",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.99,
+      "openingHours": null,
+      "lat": 41.70119,
+      "lon": -87.68177,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 223,
+      "id": "ov-9adbf806-a910-4cd8-84ee-4579f9bcf148",
+      "name": "24 HR Emergency Plumber Chicago INC",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "5444 S California Ave, Chicago, IL, 60632",
+      "phone": "(708) 847-5349",
+      "email": null,
+      "website": "https://24hremergencyplumberchicago1.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.61,
+      "openingHours": null,
+      "lat": 41.7942,
+      "lon": -87.69413,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 224,
+      "id": "ov-4b8d390e-1a2f-424c-9778-05e3c26ae080",
+      "name": "Zimney Plumbing",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6055 N Milwaukee Ave, Chicago, IL, 60646-4725",
+      "phone": "(773) 774-9767",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.61,
+      "openingHours": null,
+      "lat": 41.99172,
+      "lon": -87.78196,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 225,
+      "id": "ov-e89b2ee7-e00e-410b-8748-f0dcf96a3bc0",
+      "name": "National Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "6442 W Higgins Ave, Chicago, IL, 60656-2246",
+      "phone": "(773) 219-6977",
+      "email": null,
+      "website": "http://national-plumbingheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.73,
+      "openingHours": null,
+      "lat": 41.97701,
+      "lon": -87.78944,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 226,
+      "id": "ov-1a79bea7-c799-438c-b49e-0680926325cb",
+      "name": "Rooter Chicago",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "53 W Jackson Blvd Ste 720b, Chicago, IL, 60604-3606",
+      "phone": null,
+      "email": null,
+      "website": "https://www.neighborlybrands.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.85,
+      "openingHours": null,
+      "lat": 41.87806,
+      "lon": -87.62955,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 227,
+      "id": "osm-way-211319170",
+      "name": "South Shore Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "7256-7266 South Exchange Avenue, Chicago, IL 60649",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.09,
+      "openingHours": null,
+      "lat": 41.76296,
+      "lon": -87.56404,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/211319170",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 228,
+      "id": "ov-3cd5d008-ddcf-4e24-b22c-942148453471",
+      "name": "Almighty Rooter",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "830 W 89th St, Chicago, IL, 60620-2626",
+      "phone": "(773) 846-2224",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.47,
+      "openingHours": null,
+      "lat": 41.73274,
+      "lon": -87.64445,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 229,
+      "id": "ov-404593f3-688b-4516-af50-04f4b49af152",
+      "name": "All In Sewer & Drains,LLC",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "4453 W Marquette Rd, Chicago, IL, 60629-5653",
+      "phone": "(312) 522-7385",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.17,
+      "openingHours": null,
+      "lat": 41.77097,
+      "lon": -87.73439,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 230,
+      "id": "ov-180c79f5-3a08-4735-9003-965ecb3e9b4b",
+      "name": "Pm ms plumbing and hvac",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "North ave and wolf rd, Chicago, IL, 60164",
+      "phone": "(630) 639-2442",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.11,
+      "openingHours": null,
+      "lat": 41.91003,
+      "lon": -87.7141,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 231,
+      "id": "ov-ec9f7c62-b057-4b09-abd1-d4f3e05b0637",
+      "name": "ADJ Plumbing & Electrical",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "230 E Ohio St, Chicago, IL, 60611-3201",
+      "phone": "(708) 466-7322",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 26.35,
+      "openingHours": null,
+      "lat": 41.89282,
+      "lon": -87.62167,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 232,
+      "id": "ov-9a503507-3532-4212-a049-ff9208096b30",
+      "name": "K-RomePlumber",
+      "niche": "plumbing",
+      "citySlug": "chicago",
+      "stateCode": "IL",
+      "address": "None Ya, Chicago, IL",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 15.72,
+      "openingHours": null,
+      "lat": 41.88425,
+      "lon": -87.63245,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

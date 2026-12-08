@@ -14,9 +14,9 @@
     "lon": -80.108,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 64,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 60,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162708000505598",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/413928968760162",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117338358061044",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,11 +111,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/593397550763404",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "osm-node-14423958737",
+      "name": "Vito's 1st Choice Plumbing",
+      "niche": "plumbing",
+      "citySlug": "boca-raton",
+      "stateCode": "FL",
+      "address": "6873 Calle del Paz North, Boca Raton, FL 33433",
+      "phone": "(786) 677-8121",
+      "email": "firstchoicedrain@aol.com",
+      "website": "https://vitosfirstchoiceplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.83,
+      "openingHours": "Mo-Sa 07:00-20:00; Su 08:00-17:00",
+      "lat": 26.34239,
+      "lon": -80.15165,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14423958737",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-b8220185-37f6-4130-9346-b708e623e8ca",
       "name": "Cohen Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-80c4b230-fb39-4cf8-82d3-694efe2755a6",
       "name": "First Response Plumbing Sewer & Drain Services",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/355290167889145",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-a1da5450-740e-4d8f-9fb0-91cef3ef9a58",
       "name": "Payless Sewer and Drain Cleaning",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106267747679451",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-2a91f991-cbe2-42ca-8d62-86a0dfa07100",
       "name": "First Choice Plumbing & Design, Inc.",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260817393938327",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-03fdf5b2-8ffa-4408-bfb3-1a306986f814",
       "name": "Terrano Plumbing & Remodeling",
       "niche": "plumbing",
@@ -231,32 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/171449729536686",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "osm-node-14423958737",
-      "name": "Vito's 1st Choice Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "6873 Calle del Paz North, Boca Raton, FL 33433",
-      "phone": "(786) 677-8121",
-      "email": "firstchoicedrain@aol.com",
-      "website": "https://vitosfirstchoiceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.93,
-      "openingHours": "Mo-Sa 07:00-20:00; Su 08:00-17:00",
-      "lat": 26.34239,
-      "lon": -80.15165,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14423958737",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,11 +279,35 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/338022591514",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
+      "id": "ov-d7059459-5c57-4f39-9cc4-977770a407af",
+      "name": "Hammer Plumbing",
+      "niche": "plumbing",
+      "citySlug": "boca-raton",
+      "stateCode": "FL",
+      "address": "433 Plaza Real Ste 275-619, Boca Raton, FL, 33432-3932",
+      "phone": "(844) 358-4475",
+      "email": "poobearplumbing@gmail.com",
+      "website": "http://www.hammerplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.18,
+      "openingHours": null,
+      "lat": 26.35501,
+      "lon": -80.08578,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-595e1265-0314-4f43-9be8-6ac069ecdf00",
       "name": "Mainline Plumbing, Drain Cleaning, and Electrical",
       "niche": "plumbing",
@@ -295,19 +319,19 @@
       "website": "https://mainlineplumbingservice.com/emergency-plumber/boca-raton-fl/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.9,
+      "score": 60.9,
       "openingHours": "24/7",
       "lat": 26.33247,
       "lon": -80.20316,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-71a6c29e-2ce8-4db0-a373-974cc0d2d0d5",
       "name": "Rapid-rooter Plumbing & Drain Service",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-9abcba65-2ff4-4697-a512-7ebd4feeb4dd",
       "name": "Dag Plumbing",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-a43b037a-a47e-4ae7-9d94-7e280fdb3b5e",
       "name": "Leak Pros And More, Llc",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-233ca478-c473-4992-ad50-acd29488b170",
       "name": "Raider Rooter",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-785fd6b3-6a30-4dbc-9a5b-75d1d3bb809e",
       "name": "Southern Coast Air Conditioning, Plumbing & Electric",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-3ed79a7b-f297-4583-af4a-bbe20507391b",
       "name": "Hardenburgh Plumbing",
       "niche": "plumbing",
@@ -448,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-f093a879-615f-4c67-9380-78904e1eab08",
       "name": "Solty's Plumbing",
       "niche": "plumbing",
@@ -472,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-7770b3b9-a635-4848-b365-a27abcad1e6d",
       "name": "Elite Plumbing Team",
       "niche": "plumbing",
@@ -496,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-7914c2c7-5b7e-4b73-81d3-41683a49e9ec",
       "name": "Cape Plumbing Inc",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-73081212-48ed-4f11-bed6-838f23a51630",
       "name": "Erica's Plumbing, Air Conditioning & Restoration",
       "niche": "plumbing",
@@ -544,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-acd50284-d73d-469d-a2db-10e19f99a481",
       "name": "Broward Plumbing Inc.",
       "niche": "plumbing",
@@ -568,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-183bafc8-9a06-4f28-afa4-1a3f37616794",
       "name": "Alpha Boca Raton Plumbers",
       "niche": "plumbing",
@@ -591,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100973886215466",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-9d812c97-f05c-410f-b845-62b145d74e20",
       "name": "Productive Plumbing Inc.",
       "niche": "plumbing",
@@ -616,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-c398d0ff-6d4a-40f2-b8f7-54275edfab64",
       "name": "Southern Plumbing Specialist",
       "niche": "plumbing",
@@ -640,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "ov-86a53b48-5497-4aa6-939d-9faf3425762a",
       "name": "A1 Teddy Feldman Plumbing Co.",
       "niche": "plumbing",
@@ -664,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "ov-0023c946-ff22-4c61-8f3c-912b420261d8",
       "name": "Boca Raton Plumbing",
       "niche": "plumbing",
@@ -688,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "ov-ffc87c0b-2738-45be-b9b2-add9c6f4ced9",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -712,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "ov-d69130a6-8bc0-4c8b-b848-4aa04a3c45b6",
       "name": "Mr. Rooter Plumbing of Palm Beach County",
       "niche": "plumbing",
@@ -736,10 +760,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "id": "ov-c07c8dc1-cf8d-4311-84b8-83bb557c8f1d",
+      "name": "Watermen Plumbing",
+      "niche": "plumbing",
+      "citySlug": "boca-raton",
+      "stateCode": "FL",
+      "address": "22485 Arcadia Ct, Boca Raton, FL, 33433",
+      "phone": "(954) 997-5797",
+      "email": null,
+      "website": "https://www.watermenplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.98,
+      "openingHours": null,
+      "lat": 26.34318,
+      "lon": -80.15852,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 33,
       "id": "ov-3b7254bc-5b84-4dda-b42f-4661cd92b09c",
       "name": "Hoff's Plumbing Inc",
       "niche": "plumbing",
@@ -760,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 34,
       "id": "ov-684ea28a-186d-4095-9c24-37e707f7313e",
       "name": "Bamboo Plumbing",
       "niche": "plumbing",
@@ -784,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 35,
       "id": "ov-7d289f8c-355a-4108-aae3-6f5b76fa9455",
       "name": "Reddi-Rooter Plumbing Service, Inc.",
       "niche": "plumbing",
@@ -808,34 +856,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-76e4aad0-f97c-4a15-803a-9d798daea7f2",
-      "name": "The Plumbing Professional",
+      "rank": 36,
+      "id": "ov-d23c9e0f-5a08-433b-aee9-17889ee2b85a",
+      "name": "Ace Plumbing Service",
       "niche": "plumbing",
       "citySlug": "boca-raton",
       "stateCode": "FL",
-      "address": "4181 NW 1st Ave Ste 2, Boca Raton, FL, 33431",
-      "phone": "(561) 245-7435",
+      "address": "4181 NW 1st Ave, Boca Raton, FL, 33431-4266",
+      "phone": "(561) 228-4334",
       "email": null,
-      "website": "http://www.plumberprofessionals.com/",
+      "website": "https://aceplumbingservice.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 54.22,
       "openingHours": null,
       "lat": 26.38775,
-      "lon": -80.0831,
+      "lon": -80.08309,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 37,
       "id": "ov-feb3c194-c313-42f3-adcd-2a5bc968c02b",
       "name": "Art Plumbing AC & Electric",
       "niche": "plumbing",
@@ -852,14 +900,14 @@
       "lat": 26.352,
       "lon": -80.08556,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 38,
       "id": "ov-65280f02-bc65-40a1-a744-46c76adbaee5",
       "name": "O'Carroll Plumbing, LLC",
       "niche": "plumbing",
@@ -876,38 +924,14 @@
       "lat": 26.40306,
       "lon": -80.07738,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
-      "id": "ov-3175a46d-a4ac-465e-9368-345d006ca6b7",
-      "name": "Watermen Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "22485 Arcadia Ct, Boca Raton, FL, 33433",
-      "phone": "(954) 997-5797",
-      "email": null,
-      "website": "https://www.watermenplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.6,
-      "openingHours": null,
-      "lat": 25.99346,
-      "lon": -80.1693,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "ov-0e08c6f2-afba-4400-a36c-3c99a62a3cf8",
       "name": "Rolling Rooter Plumr24",
       "niche": "plumbing",
@@ -928,31 +952,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-d7059459-5c57-4f39-9cc4-977770a407af",
-      "name": "Hammer Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "433 Plaza Real Ste 275-619, Boca Raton, FL, 33432-3932",
-      "phone": "(844) 358-4475",
-      "email": null,
-      "website": "http://www.hammerplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.18,
-      "openingHours": null,
-      "lat": 26.35501,
-      "lon": -80.08578,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 40,
@@ -975,8 +975,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/582691858265106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 41,
@@ -999,8 +999,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/420208601323562",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 42,
@@ -1024,34 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 43,
-      "id": "ov-44a649e4-258f-4d84-980c-4179cb6c5989",
-      "name": "Plumbing Expert The",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "1060 Holland Dr Ste B, Boca Raton, FL, 33487",
-      "phone": "(561) 235-3102",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.25,
-      "openingHours": null,
-      "lat": 26.40602,
-      "lon": -80.10912,
-      "categories": [
-        "plastics_company"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
       "id": "ov-561e1613-b8c1-4550-a38d-f05e2fc2748b",
       "name": "A Beyers Plumbing",
       "niche": "plumbing",
@@ -1072,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "ov-f6674681-799e-4ebf-b532-594b4240292d",
       "name": "Complete Plumbing Inc",
       "niche": "plumbing",
@@ -1096,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "ov-ed16fd73-de9d-48cf-975a-422a59ff7e43",
       "name": "911 Home Experts",
       "niche": "plumbing",
@@ -1119,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1454987351408369",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "ov-ba795dd7-3fb8-4658-8625-729f630459a8",
       "name": "Suncoast Plumbing & HVAC",
       "niche": "plumbing",
@@ -1143,11 +1119,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1110757805455666",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-edc47e69-5c3e-42f2-92ad-e2e0b644044b",
       "name": "The Plum At Boca Point",
       "niche": "plumbing",
@@ -1167,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167470509932494",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "ov-20d7012c-3f10-45e3-a845-78ead44ddbc5",
       "name": "Father and Son Plumbing Services",
       "niche": "plumbing",
@@ -1191,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1097900826734854",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "ov-a3e4b462-0157-43ad-937f-8f81003d2341",
       "name": "Mr Water Heater | Mr Pure",
       "niche": "plumbing",
@@ -1215,11 +1191,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1270245016177952",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "ov-d751b578-4122-4342-9a9b-b85739c24fb5",
       "name": "Dream Plumbing",
       "niche": "plumbing",
@@ -1240,34 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-d23c9e0f-5a08-433b-aee9-17889ee2b85a",
-      "name": "Ace Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "4181 NW 1st Ave, Boca Raton, FL, 33431-4266",
-      "phone": "(561) 228-4334",
-      "email": null,
-      "website": "https://aceplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.22,
-      "openingHours": null,
-      "lat": 26.38775,
-      "lon": -80.08309,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 51,
       "id": "ov-4525d709-33f9-4f3c-bbcd-ca9f4c6c4806",
       "name": "Whitaker Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-ed51c2a7-b7d7-4559-8ac5-0c1a24f16ddc",
       "name": "Az Air Conditioning Plumbing",
       "niche": "plumbing",
@@ -1312,34 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-3449bbd4-9a67-4fef-8a6f-064e6eee1d4a",
-      "name": "Poo Bear Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "433 Plaza Real, Boca Raton, FL, 33432",
-      "phone": "(954) 727-5454",
-      "email": "poobearplumbing@gmail.com",
-      "website": "https://poobearplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.08,
-      "openingHours": null,
-      "lat": 26.35552,
-      "lon": -80.08564,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/142611135795785",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-0ff5e014-96d7-4e6c-a01d-03a8fb1e5c15",
       "name": "APS alliance plumbing solutions",
       "niche": "plumbing",
@@ -1359,11 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/768234776383329",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "ov-b120eda2-d723-423f-aafa-251bfd2ab2e3",
       "name": "Jcm Plumbing Inc",
       "niche": "plumbing",
@@ -1384,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 55,
       "id": "ov-1cad0b60-8b38-433f-82f2-c074d3f47468",
       "name": "Reno's Plumbing And Pool, Inc.",
       "niche": "plumbing",
@@ -1408,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 56,
       "id": "ov-6ff495b0-2c0e-4054-864e-97071e842ff1",
       "name": "Renos Plumbing and Pool, Inc",
       "niche": "plumbing",
@@ -1431,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/767534216632499",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 57,
       "id": "ov-e46f4a86-f0ed-4a72-8fbb-72f6ac1d6793",
       "name": "Southern Coast Plumbing Services",
       "niche": "plumbing",
@@ -1455,11 +1383,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/553512618014447",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 58,
       "id": "ov-ba3c52be-4bdc-4ce7-abf0-c048e40b1b64",
       "name": "Boca Raton Sewer Repair Plumbers",
       "niche": "plumbing",
@@ -1480,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
-      "id": "ov-9436a49e-a1af-4225-a14a-43c498a7f8fd",
-      "name": "Craftsman Pipe Lining",
-      "niche": "plumbing",
-      "citySlug": "boca-raton",
-      "stateCode": "FL",
-      "address": "7040 W Palmetto Park Rd, Boca Raton, FL, 33433-3411",
-      "phone": "(561) 935-6356",
-      "email": null,
-      "website": "http://www.craftsmanpipelining.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.93,
-      "openingHours": null,
-      "lat": 26.34828,
-      "lon": -80.15673,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
+      "rank": 59,
       "id": "ov-9ec305a4-81aa-47e6-ac87-1c1852ea40b2",
       "name": "B And E Plumbing",
       "niche": "plumbing",
@@ -1528,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 60,
       "id": "ov-38d8fa3b-ec01-44a2-b31b-ff981718f0a0",
       "name": "Certified Development",
       "niche": "plumbing",
@@ -1552,7 +1456,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

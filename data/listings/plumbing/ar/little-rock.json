@@ -14,12 +14,36 @@
     "lon": -92.3576,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 35,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 32,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c218f32a-54b8-4b84-9656-5f23a03eee35",
+      "name": "Russell & LeMay - Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "little-rock",
+      "stateCode": "AR",
+      "address": "8600 Cunningham Lake Rd, Little Rock, AR, 72205",
+      "phone": "(501) 225-3200",
+      "email": "dispatch@russellandlemay.com",
+      "website": "http://russellandlemay.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.38,
+      "openingHours": "24/7",
+      "lat": 34.75191,
+      "lon": -92.37016,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-f81f09a1-50cd-4b52-92bb-a2cedc7dea83",
       "name": "Make A Move Drain Cleaning",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/michael.brown.876919",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-c218f32a-54b8-4b84-9656-5f23a03eee35",
-      "name": "Russell & LeMay - Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "little-rock",
-      "stateCode": "AR",
-      "address": "8600 Cunningham Lake Rd, Little Rock, AR, 72205",
-      "phone": "(501) 225-3200",
-      "email": "dispatch@russellandlemay.com",
-      "website": "http://russellandlemay.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.38,
-      "openingHours": "24/7",
-      "lat": 34.75191,
-      "lon": -92.37016,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/349854565383649",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111342142261473",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/172220143479018",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199358220098230",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-ea200204-7d87-40f2-9e43-8addc6e44ea0",
-      "name": "UA Local 155 Plumbers and Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "little-rock",
-      "stateCode": "AR",
-      "address": "1223 W Markham St, Little Rock, AR, 72201-1919",
-      "phone": "(501) 374-4943",
-      "email": "lu155@ua155.org",
-      "website": "http://ua.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.88,
-      "openingHours": null,
-      "lat": 34.74991,
-      "lon": -92.28436,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/205546816222553",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-a1d9fb4d-c2b8-48e2-bcf6-305c2b8234e0",
       "name": "Hall Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-a0ba9323-07ab-4515-ab83-a84c7bb6b5e5",
       "name": "Barnard Plumbing LLC",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107068112150639",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-e2849e28-05a0-4646-a8a3-a70c72314586",
       "name": "Collier Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-30f8932a-0b2f-458d-b054-bb46cfb2d4dd",
       "name": "Ray Lusk Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-c05f7423-f5be-4d94-9efd-d177af2e3a54",
       "name": "Bert Black - Ac Heating Plumbing Electric",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-5b572303-fe43-4930-89be-3bd56c5c64b6",
       "name": "bluefrog Plumbing + Drain of Little Rock",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-b9d0c9b0-2fed-4cc3-b511-8d3450031511",
       "name": "Mac Mechanical Company",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-44301749-88b5-497e-b6d7-cf04d935b655",
       "name": "Br Mcginty Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -352,58 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-3c856534-6696-4ccd-bf0a-d677df6a447b",
-      "name": "GC Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "little-rock",
-      "stateCode": "AR",
-      "address": "5 Sheraton Dr, Little Rock, AR, 72209",
-      "phone": "(501) 413-0140",
-      "email": null,
-      "website": "https://www.gcplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 34.69587,
-      "lon": -92.35294,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-b392b857-2d07-4cf0-ad7d-c5bc779d1947",
-      "name": "Plumbers & Pipefitters Joint",
-      "niche": "plumbing",
-      "citySlug": "little-rock",
-      "stateCode": "AR",
-      "address": "4501 Hoffman Rd, Little Rock, AR, 72209",
-      "phone": "(501) 562-4482",
-      "email": null,
-      "website": "http://www.ua.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.17,
-      "openingHours": null,
-      "lat": 34.69712,
-      "lon": -92.32584,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/139165542797272",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-66087300-a4b7-4cc3-97fe-f5076ffbea91",
       "name": "Associated Plumbers Inc",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-848d9635-a714-4583-8d1d-7be9cbe898de",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLittleRockAR/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-7124ea80-7a0a-4a3a-84bd-f90dfa62f782",
       "name": "Whitten Plumbing Solutions, LLC",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-1b7dfccf-cd6c-4df7-87cd-8fc12a0f1e5a",
       "name": "Arkansas Rooter",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-0ef02d39-3ec6-4213-9c32-4b2705829948",
       "name": "Intertech Maintenance Group",
       "niche": "plumbing",
@@ -520,10 +448,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
+      "id": "osm-way-1114808787",
+      "name": "Central Pipe Supply",
+      "niche": "plumbing",
+      "citySlug": "little-rock",
+      "stateCode": "AR",
+      "address": "6310 Lindsey Road, Little Rock, AR 72206",
+      "phone": "(501) 490-0800",
+      "email": null,
+      "website": "https://centralpipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.99,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 34.71297,
+      "lon": -92.20445,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/1114808787",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 20,
       "id": "ov-fe592812-8d81-4f4e-b43b-410393b4fbee",
       "name": "Rich Sales Inc",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/226313561108576",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-aa57666d-608d-4423-8574-ff51256b6c73",
       "name": "Boggan Plumbing Service",
       "niche": "plumbing",
@@ -568,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "osm-way-1114808787",
-      "name": "Central Pipe Supply",
-      "niche": "plumbing",
-      "citySlug": "little-rock",
-      "stateCode": "AR",
-      "address": "6310 Lindsey Road, Little Rock, AR 72206",
-      "phone": "(501) 490-0800",
-      "email": null,
-      "website": "https://centralpipe.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.09,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 34.71297,
-      "lon": -92.20445,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1114808787",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-67726607-fb46-4085-bd8f-fe9abe4f55e9",
       "name": "US Plumbers Home Service Little Rock",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-2f8c6172-343b-4c71-b0ff-582689559d24",
       "name": "Greg Weideman Plumbing",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-978904e6-9d10-473c-b171-e2881a67f917",
       "name": "Oak Forest Plumbing",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-cef22f34-36b5-4c31-a38b-81644fe6a0fb",
       "name": "Pro Rooter",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-ef05f006-2d60-484d-801d-57c39e3b523a",
       "name": "Emergency Plumbing",
       "niche": "plumbing",
@@ -711,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169095496438151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-2a7c0829-5a12-4e5d-bcb2-eb146128908a",
       "name": "Arkansas Plumbing Pros",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-9ea9390e-7635-43bc-b879-f1dc898023ce",
       "name": "Cogan Plumbing West Little Rock",
       "niche": "plumbing",
@@ -759,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1352224934644748",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-efda5169-6326-4622-a2b6-b63919033cf7",
       "name": "Roto-Rooter Little Rock, AR",
       "niche": "plumbing",
@@ -783,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLittleRockAR",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-bbbd04ca-dbde-4bd5-892e-d8c245ba5322",
       "name": "Myers Rooter & Services Inc",
       "niche": "plumbing",
@@ -807,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1022503434283111",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-d5b70bde-4c96-43b0-8274-50911fb3875b",
       "name": "Houff Don M Plumbing",
       "niche": "plumbing",
@@ -832,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-d66aa76e-9c45-447f-9f4b-66570566036d",
       "name": "Woodbury Technical Services",
       "niche": "plumbing",
@@ -856,7 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -119.7202,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 38,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 37,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-af5221a2-20d1-4ddb-9878-30ae60475de2",
-      "name": "Pacific Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-barbara",
-      "stateCode": "CA",
-      "address": "3617 State St, Santa-Barbara, CA, 93105",
-      "phone": "(805) 869-1871",
-      "email": "jill@pacificplumbingsb.com",
-      "website": "http://www.pacificplumbingsb.com/Home.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.48,
-      "openingHours": null,
-      "lat": 34.43691,
-      "lon": -119.72853,
-      "categories": [
-        "industrial_equipment_manufacturer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-0e40e112-3d59-4785-9937-fdc8358bcf67",
       "name": "The Plumbing Factory",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1696788517225397",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-a39ccfd8-9a17-4846-8609-c2fa25c10e06",
       "name": "Rooter Solutions Plumbers",
       "niche": "plumbing",
@@ -87,8 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/728613123854416",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-2d46d571-c77c-4e36-8cfc-e347965a7509",
+      "name": "Pacific Plumbing",
+      "niche": "plumbing",
+      "citySlug": "santa-barbara",
+      "stateCode": "CA",
+      "address": "3617 State St, Santa Barbara, CA, 93105-2521",
+      "phone": "(805) 682-8484",
+      "email": "jill@pacificplumbingsb.com",
+      "website": "http://www.pacificplumbingsantabarbara.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.36,
+      "openingHours": null,
+      "lat": 34.44028,
+      "lon": -119.74112,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162963777066559",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -127,7 +127,7 @@
       "website": "https://www.wilsonplumbingsantabarbara.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.19,
+      "score": 61.19,
       "openingHours": "Mo-Fr 07:30-16:00; Sa-Su off",
       "lat": 34.41578,
       "lon": -119.69065,
@@ -136,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-5e2ae887-fea1-41a0-91a2-7e434d0d9953",
+      "name": "R J Carroll & Sons",
+      "niche": "plumbing",
+      "citySlug": "santa-barbara",
+      "stateCode": "CA",
+      "address": "625 N Salsipuedes St, Santa Barbara, CA, 93103-3001",
+      "phone": "(805) 963-8711",
+      "email": null,
+      "website": "https://rjcarrollplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.33,
+      "openingHours": "Mo-Fr 07:30-16:30; Sa-Su off",
+      "lat": 34.42452,
+      "lon": -119.69102,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-c4eb33e4-3920-4e6c-91de-17f255629aea",
       "name": "Lee & Sons Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-f57df346-e43a-46d3-b1e9-13194de813c9",
       "name": "Santa Barbara Sewer & Drain",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/708338492957042",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-9f723650-295f-4116-b3eb-5e9edef766c0",
       "name": "Coast Plumbing",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-ecedc430-84d0-43fb-851d-d8062badc1d7",
       "name": "Expert Plumber Santa Barbara CA LLC",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117614591213384",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-0aa3be12-8ddb-42d1-98d5-77eabad45d0a",
       "name": "Lewis Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-b3185285-f2fc-49bd-a07e-b6db0e068b1c",
       "name": "Carroll Plumbing & Maintenance Inc.",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-afa53aac-325c-40f1-8b10-d4c1a36b53b6",
       "name": "Bailey Plumbing",
       "niche": "plumbing",
@@ -303,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/421823648400310",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-821ec1c9-6b8a-449e-a675-e737b543c274",
       "name": "Rincon Plumbing, Inc",
       "niche": "plumbing",
@@ -328,31 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-5e2ae887-fea1-41a0-91a2-7e434d0d9953",
-      "name": "R J Carroll & Sons",
-      "niche": "plumbing",
-      "citySlug": "santa-barbara",
-      "stateCode": "CA",
-      "address": "625 N Salsipuedes St, Santa Barbara, CA, 93103-3001",
-      "phone": "(805) 963-8711",
-      "email": null,
-      "website": "https://rjcarrollplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.33,
-      "openingHours": null,
-      "lat": 34.42452,
-      "lon": -119.69102,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "osm-node-6070277148",
-      "name": "R.J Carroll and Sons",
-      "niche": "plumbing",
-      "citySlug": "santa-barbara",
-      "stateCode": "CA",
-      "address": "625 North Salsipuedes Street, Santa Barbara, CA 93103",
-      "phone": "(805) 963-8711",
-      "email": null,
-      "website": "https://www.rjcarrollplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.23,
-      "openingHours": "Mo-Fr 07:30-16:30; Sa-Su off",
-      "lat": 34.42441,
-      "lon": -119.69108,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/6070277148",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-a26fedaa-b011-4ac2-a417-74542819041f",
       "name": "Channel Plumbing, Inc.",
       "niche": "plumbing",
@@ -612,14 +588,14 @@
       "lat": 34.41634,
       "lon": -119.6842,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-6829b514-9765-4b28-b1dd-fb7feeec9fb8",
       "name": "Chris's Plumbing & Drain Cleaning Service",
       "niche": "plumbing",
@@ -639,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162559237106454",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "osm-node-4452922222",
       "name": "One Call Plumber Santa Barbara",
       "niche": "plumbing",
@@ -655,19 +631,19 @@
       "website": "https://plumbersinsantabarbara.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.21,
+      "score": 52.11,
       "openingHours": null,
       "lat": 34.40495,
       "lon": -119.70587,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/4452922222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "osm-node-13659158159",
       "name": "Construction Plumbing",
       "niche": "plumbing",
@@ -679,19 +655,19 @@
       "website": "http://construction-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.15,
+      "score": 52.05,
       "openingHours": null,
       "lat": 34.42264,
       "lon": -119.68218,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/13659158159",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-76c310dc-8dc7-47c8-834b-a2f3cb6a537f",
       "name": "Primo Plumbing Mechanical, Inc.",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-afa36e54-7244-450c-b4bf-cac0200f0605",
       "name": "Drain Masters",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-ff1f536e-5faf-41f1-b226-c6195005603e",
       "name": "Santa Barbara Plumbing Services",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-b3b173bb-5b65-462b-a480-29e81569b694",
       "name": "Roto Rooter",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-5200de9b-5f3e-41ad-b290-210af861d18f",
       "name": "Santa Barbara Plumbing Experts",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-9d051e7d-cfc2-4443-976d-f16806fff469",
       "name": "Ace plumbing, residential services",
       "niche": "plumbing",
@@ -828,14 +804,14 @@
       "lat": 34.44065,
       "lon": -119.79859,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-a4957ceb-2d1a-4110-a376-fe346fe8998f",
       "name": "Roto-Rooter Santa Barbara, CA",
       "niche": "plumbing",
@@ -855,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSantaBarbaraCountyCA/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-49e15ac3-e4eb-4026-97b9-039e68f70506",
       "name": "Lopez Plumbing Systems",
       "niche": "plumbing",
@@ -879,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106634385680874",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-e7b14d9b-f780-46f3-b4ef-6eb9e8b9d6e4",
       "name": "Rooter Masters",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-36335d6b-7916-4a28-89ab-f7bba350ed7b",
       "name": "Munoz Plumbing",
       "niche": "plumbing",
@@ -927,8 +903,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121176227956855",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

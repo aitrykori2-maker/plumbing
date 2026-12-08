@@ -14,9 +14,9 @@
     "lon": -84.5712,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112441456771116",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-2ae4c1f2-4187-48f4-bb40-d6ec5ef5bd71",
-      "name": "Trinity Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "peachtree-city",
-      "stateCode": "GA",
-      "address": "200 Tiger Way, Peachtree City, GA, 30269",
-      "phone": "(770) 874-0798",
-      "email": null,
-      "website": "https://trinityair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.3,
-      "openingHours": null,
-      "lat": 33.39084,
-      "lon": -84.59274,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-c22ee290-1da0-4989-933e-e92c087ccacf",
       "name": "E. Dennis Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -79,7 +55,7 @@
       "website": "http://www.edennisacinc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.39,
+      "score": 57.3,
       "openingHours": null,
       "lat": 33.39079,
       "lon": -84.59258,
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-20eded0c-8ae7-46b6-80d8-8252b452f1c0",
       "name": "Fitzgerald And Sons Plumbing Company",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-6706c8ca-885b-4623-a6f6-098e4c12e7a6",
       "name": "Peach State Plumbing Services LLC",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-2f9b567e-96ac-46e7-9005-298c2fa151ea",
       "name": "Piedmont Plumbing Company",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1315983518266468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-fe36c58c-a278-4212-9fd7-61b6506ecd76",
       "name": "The Flush Brigade",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-64e8a889-0826-4a25-bc25-0b80d82366b6",
       "name": "Robinson's Remodeling & Restorations",
       "niche": "plumbing",
@@ -208,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

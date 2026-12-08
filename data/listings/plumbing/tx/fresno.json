@@ -15,35 +15,11 @@
     "timezone": "America/Chicago"
   },
   "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-7a5b4b35-7cce-472a-a902-d2fe49fd9c99",
-      "name": "Plumbing Service Fresno",
-      "niche": "plumbing",
-      "citySlug": "fresno",
-      "stateCode": "TX",
-      "address": "4522 Kansas St, Fresno, TX, 77545",
-      "phone": "(281) 766-7821",
-      "email": "christinakameron832@gmail.com",
-      "website": "https://plumbingservicefresno.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.39,
-      "openingHours": null,
-      "lat": 29.51969,
-      "lon": -95.4585,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-1fe8fda3-268c-4b9d-8582-4583fed1a8e2",
       "name": "Plumber Fresno Texas",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1281167555088639",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-7eaabadc-e037-484c-9328-d12fb20bc1cf",
       "name": "Toilet Repair Fresno TX",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-559b43b7-b6f4-46fa-8a5d-d35da26f53c4",
       "name": "Mercury plumbing, Inc.",
       "niche": "plumbing",
@@ -112,7 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-7a5b4b35-7cce-472a-a902-d2fe49fd9c99",
+      "name": "Plumbing Service Fresno",
+      "niche": "plumbing",
+      "citySlug": "fresno",
+      "stateCode": "TX",
+      "address": "4522 Kansas St, Fresno, TX, 77545",
+      "phone": "(281) 766-7821",
+      "email": null,
+      "website": "https://plumbingservicefresno.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.39,
+      "openingHours": null,
+      "lat": 29.51969,
+      "lon": -95.4585,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/paulpauler44062",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

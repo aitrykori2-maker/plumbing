@@ -14,9 +14,9 @@
     "lon": -122.3448,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1222294451132324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-11db4048-0f21-47bd-a15a-9ee60062205f",
+      "name": "Top Water Heater Sewer and Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "washougal",
+      "stateCode": "WA",
+      "address": "2127 N Q St, Washougal, WA, 98671",
+      "phone": "(503) 753-0907",
+      "email": "psj4849@yahoo.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.51,
+      "openingHours": null,
+      "lat": 45.58858,
+      "lon": -122.35015,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-efbd5eb2-f4bb-4cae-a3f0-f6ac2b62e05b",
       "name": "Innovative Leak Detection",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-6eeed21d-eed5-4e72-9c57-e2a6184ffe64",
       "name": "Mcgee Plumbing Company Inc.",
       "niche": "plumbing",
@@ -88,55 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-24e5326a-590d-4335-9b86-9fbbbf5abede",
-      "name": "Root Busters Plumbing and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "washougal",
-      "stateCode": "WA",
-      "address": "2127 N Q St, Washougal, WA, 98671",
-      "phone": "(360) 335-4512",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.52,
-      "openingHours": null,
-      "lat": 45.58843,
-      "lon": -122.34985,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-11db4048-0f21-47bd-a15a-9ee60062205f",
-      "name": "Top Water Heater Sewer and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "washougal",
-      "stateCode": "WA",
-      "address": "2127 N Q St, Washougal, WA, 98671",
-      "phone": "(503) 753-0907",
-      "email": "psj4849@yahoo.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.38,
-      "openingHours": null,
-      "lat": 45.58858,
-      "lon": -122.35015,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1097459753454625",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

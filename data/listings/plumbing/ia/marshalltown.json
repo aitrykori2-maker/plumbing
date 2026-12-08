@@ -14,9 +14,9 @@
     "lon": -92.9067,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/255073927850728",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "osm-node-13316716395",
+      "name": "AAA Septic Service",
+      "niche": "plumbing",
+      "citySlug": "marshalltown",
+      "stateCode": "IA",
+      "address": "303 South 3rd Avenue, Marshalltown, IA 50158",
+      "phone": "(641) 754-9914",
+      "email": "s_brown_75@hotmail.com",
+      "website": "https://aaasepticserviceinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.27,
+      "openingHours": "Mo-Fr 08:00-16:00; Sa,Su closed",
+      "lat": 42.04537,
+      "lon": -92.90863,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13316716395",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-91b89c87-1907-4d60-ac4d-317c1ae1841a",
       "name": "Sentry Plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105334748824543",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-ace13bd0-1a01-4133-8473-a5c50de64cdb",
       "name": "Williams Plumbing",
       "niche": "plumbing",
@@ -88,58 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "osm-node-13316716395",
-      "name": "AAA Septic Service",
-      "niche": "plumbing",
-      "citySlug": "marshalltown",
-      "stateCode": "IA",
-      "address": "303 South 3rd Avenue, Marshalltown, IA 50158",
-      "phone": "(641) 754-9914",
-      "email": "s_brown_75@hotmail.com",
-      "website": "https://aaasepticserviceinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.37,
-      "openingHours": "Mo-Fr 08:00-16:00; Sa,Su closed",
-      "lat": 42.04537,
-      "lon": -92.90863,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13316716395",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-338e6e3b-c5fb-4789-975d-8ecc8ea0b421",
-      "name": "Plumb Supply Company",
-      "niche": "plumbing",
-      "citySlug": "marshalltown",
-      "stateCode": "IA",
-      "address": "207 Iowa Ave E, Marshalltown, IA, 50158",
-      "phone": "(641) 753-2847",
-      "email": null,
-      "website": "http://www.plumbsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 42.00661,
-      "lon": -92.90828,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/326633931275213",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-a5e2544e-4cf3-456c-8636-0610a079825a",
       "name": "Bjelland Plumbing Inc.",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-fe5a6e9f-d5f8-4b86-91d8-f4c7262a20c4",
       "name": "Judge Wayne Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6600fa75-c270-4379-b68a-6193182d4ead",
       "name": "Smith Faucet & Toilet Repair",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100165558005139",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-181c9f66-ed0b-45dd-86c2-952473e6cc12",
       "name": "Hartwig Plumbing & Heating",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-033ff06a-c856-4f02-b897-d14b22e105d9",
       "name": "AB Plumbing, LLC",
       "niche": "plumbing",
@@ -255,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106802775834645",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

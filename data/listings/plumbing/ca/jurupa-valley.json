@@ -15,35 +15,11 @@
     "timezone": "America/Los_Angeles"
   },
   "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-6f2c0ecd-04e7-4cdd-b2d3-e76b60363950",
-      "name": "AAP All American Plumbing",
-      "niche": "plumbing",
-      "citySlug": "jurupa-valley",
-      "stateCode": "CA",
-      "address": "6711 Studio Pl, Jurupa Valley, CA, 92509",
-      "phone": "(951) 363-4698",
-      "email": "office@aap-allamericanplumbing.com",
-      "website": "http://yelp.com/biz/aap-all-american-plumbing-eastvale-2",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.27,
-      "openingHours": null,
-      "lat": 33.97136,
-      "lon": -117.4739,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110543500735154",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-d2ecf8b6-839b-427d-9212-9c9e1934384a",
       "name": "The Magic Snake Plumbing Service",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100979676207661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-61377bfe-ee2d-4750-b1d7-adc95852e607",
       "name": "Tub Pros Reglazing",
       "niche": "plumbing",
@@ -87,8 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/736516349787169",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-6f2c0ecd-04e7-4cdd-b2d3-e76b60363950",
+      "name": "AAP All American Plumbing",
+      "niche": "plumbing",
+      "citySlug": "jurupa-valley",
+      "stateCode": "CA",
+      "address": "6711 Studio Pl, Jurupa Valley, CA, 92509",
+      "phone": "(951) 363-4698",
+      "email": "office@aap-allamericanplumbing.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.27,
+      "openingHours": null,
+      "lat": 33.97136,
+      "lon": -117.4739,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/130517200155366",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

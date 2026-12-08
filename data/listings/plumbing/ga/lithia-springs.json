@@ -14,9 +14,9 @@
     "lon": -84.6485,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101864301556711",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/174439242683566",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-7c3ae1f2-c035-4e58-bbb7-f91d587ab9e4",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lithia-springs",
-      "stateCode": "GA",
-      "address": "2250 Sweetwater Industrial Blvd, Lithia Springs, GA, 30122",
-      "phone": "(678) 528-2040",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 33.77204,
-      "lon": -84.64848,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-1dfadd9b-3164-40e4-8f76-4a4572a31875",
       "name": "Pickle Septic Tank & Plumbing, Inc.",
       "niche": "plumbing",
@@ -160,7 +136,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-cc4c7f91-d4fe-4305-b950-e03c5cefdeb8",
+      "name": "Superior Pro Contractors",
+      "niche": "plumbing",
+      "citySlug": "lithia-springs",
+      "stateCode": "GA",
+      "address": "591 Thornton Rd, Lithia Springs, GA, 30122",
+      "phone": "(229) 230-4545",
+      "email": "info@superiorprocontractors.com",
+      "website": "https://www.spccontractors.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.26,
+      "openingHours": null,
+      "lat": 33.78908,
+      "lon": -84.62423,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-cc4c7f91-d4fe-4305-b950-e03c5cefdeb8",
-      "name": "Superior Pro Contractors",
-      "niche": "plumbing",
-      "citySlug": "lithia-springs",
-      "stateCode": "GA",
-      "address": "591 Thornton Rd, Lithia Springs, GA, 30122",
-      "phone": "(229) 230-4545",
-      "email": "info@superiorprocontractors.com",
-      "website": "https://www.spccontractors.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.17,
-      "openingHours": null,
-      "lat": 33.78908,
-      "lon": -84.62423,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/164094865268091",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-c5533ac0-15e6-490f-9655-afee9aa25f7a",
       "name": "A-Plus Priority Plumbing",
       "niche": "plumbing",
@@ -279,32 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1564711466909833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-a041071f-b7d6-4ecf-adfa-00950806f6f8",
-      "name": "Spc Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "lithia-springs",
-      "stateCode": "GA",
-      "address": "591 Thornton Rd Ste A-B, Lithia Springs, GA, 30122-1546",
-      "phone": "(470) 466-3776",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.26,
-      "openingHours": null,
-      "lat": 33.78878,
-      "lon": -84.62431,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

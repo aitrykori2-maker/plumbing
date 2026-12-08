@@ -14,57 +14,57 @@
     "lon": -86.7626,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b4334b29-3371-4089-9d6e-ac625246b161",
+      "id": "osm-node-12783280372",
       "name": "Hiller Plumbing, Heating, Cooling & Electrical",
       "niche": "plumbing",
       "citySlug": "madison",
       "stateCode": "AL",
-      "address": "1891 Slaughter Rd, Madison, AL, 35758",
-      "phone": "(256) 539-2167",
+      "address": "1891 Slaughter Road, Madison, AL 35758",
+      "phone": "(256) 298-8821",
       "email": "customerservice@happyhiller.com",
-      "website": "https://happyhiller.com/?fbclid=IwAR0gvbLelxKuQWiGeUJwiMQQDqWAJJbvF6Uoxt8tliwGZCuw13ekxAegpKA24/7",
+      "website": "https://happyhiller.com/locations/huntsville/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.95,
+      "score": 65.75,
       "openingHours": "24/7",
-      "lat": 34.75373,
-      "lon": -86.71426,
+      "lat": 34.75295,
+      "lon": -86.71238,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/12783280372",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-f04346b9-8da2-46bd-893b-742da2a6fc4f",
-      "name": "Huntsville Plumbing Inc",
+      "id": "ov-171932a2-5c8a-4df5-b909-2bf13e304af8",
+      "name": "One Source Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
       "citySlug": "madison",
       "stateCode": "AL",
-      "address": "9582 Madison Blvd, Madison, AL, 35758-9107",
-      "phone": "(256) 461-4470",
+      "address": "9582 Madison Blvd, Madison, AL, 35758",
+      "phone": "(256) 286-1446",
       "email": null,
-      "website": "https://huntsvilleplumbinginc.com/",
+      "website": "https://www.onesourceair.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.01,
       "openingHours": null,
-      "lat": 34.66858,
-      "lon": -86.77358,
+      "lat": 34.66807,
+      "lon": -86.77332,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,82 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-49d1d801-0a5e-42ac-b5ba-65a696593011",
-      "name": "Madison Plumbing Service Inc.",
-      "niche": "plumbing",
-      "citySlug": "madison",
-      "stateCode": "AL",
-      "address": "951 Balch Rd, Madison, AL, 35758",
-      "phone": "(256) 285-2253",
-      "email": null,
-      "website": "https://www.madisonplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 34.74341,
-      "lon": -86.7677,
-      "categories": [
-        "b2b_water_treatment_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-373bea52-1ba9-47df-b25e-1aa494f63cf1",
-      "name": "Mpe Services - Madison",
-      "niche": "plumbing",
-      "citySlug": "madison",
-      "stateCode": "AL",
-      "address": "9582 Madison Blvd Ste 4, Madison, AL, 35758-9166",
-      "phone": "(256) 230-0402",
-      "email": null,
-      "website": "https://www.callmpe.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.11,
-      "openingHours": null,
-      "lat": 34.66858,
-      "lon": -86.77358,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-171932a2-5c8a-4df5-b909-2bf13e304af8",
-      "name": "One Source Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "madison",
-      "stateCode": "AL",
-      "address": "9582 Madison Blvd, Madison, AL, 35758",
-      "phone": "(256) 286-1446",
-      "email": null,
-      "website": "https://www.onesourceair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.11,
-      "openingHours": null,
-      "lat": 34.66807,
-      "lon": -86.77332,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-e1e43af9-328b-488d-9e44-a9c9797203d7",
       "name": "1-800-plumber +air",
       "niche": "plumbing",
@@ -184,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-c9d65264-a899-4dad-9131-a7a51a407163",
       "name": "Plumbers & Steamfitters Local 377",
       "niche": "plumbing",
@@ -207,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/294221707338310",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-db79d82a-9c37-43ce-97c1-83cbd955f0f5",
       "name": "Diversified Plumbing",
       "niche": "plumbing",
@@ -232,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-9664d6da-85ef-445d-af06-d444e35ef927",
-      "name": "Plumbers and Steamfitters Health",
-      "niche": "plumbing",
-      "citySlug": "madison",
-      "stateCode": "AL",
-      "address": "9740 Madison Blvd, Madison, AL, 35758",
-      "phone": "(256) 772-0610",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.07,
-      "openingHours": null,
-      "lat": 34.66537,
-      "lon": -86.78143,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/294221707338310",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -81.9956,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 71,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 62,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-9592e406-de5f-45c5-9ed6-8fdf925c5689",
+      "name": "Hers & His Plumbing",
+      "niche": "plumbing",
+      "citySlug": "cape-coral",
+      "stateCode": "FL",
+      "address": "815 SE 47th St, Cape Coral, FL, 33904-9002",
+      "phone": "(407) 863-2790",
+      "email": "gatordrainandplumbing@gmail.com",
+      "website": "http://www.hersandhisplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.53,
+      "openingHours": null,
+      "lat": 26.56488,
+      "lon": -81.95701,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-3b945a79-cf6e-425d-99bc-cf782bff0ece",
       "name": "Personal Plumbers Cape Coral, Fort Myers",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119946657699394",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-b0f5c682-3815-4c04-869e-d2e5116352ce",
       "name": "Exquisite Plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1290519177733020",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-53c5107d-8f19-46a6-978a-11cb885825cf",
       "name": "Riley Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1057979390899278",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-692ab0e4-97e4-44d8-92fc-41ddaa279a29",
       "name": "Plumbing MD",
       "niche": "plumbing",
@@ -111,35 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109699040884995",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-114eb3b3-fd76-4d5e-b89c-74c7959067df",
-      "name": "Moon Plumbing Septic Division",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "1517 SE 20th Ct, Cape Coral, FL, 33990",
-      "phone": "(239) 772-4015",
-      "email": "moonseptic@yahoo.com",
-      "website": "http://www.moonseptic.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.92,
-      "openingHours": null,
-      "lat": 26.62429,
-      "lon": -81.93099,
-      "categories": [
-        "behavioral_or_mental_health_clinic"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-1c494463-b8e1-45b7-99fd-78942eed5f9c",
+      "name": "Noa Plumbing Corp",
+      "niche": "plumbing",
+      "citySlug": "cape-coral",
+      "stateCode": "FL",
+      "address": "1202 Ne Pine Island Rd Ste D, Cape Coral, FL, 33909-2115",
+      "phone": "(239) 314-4002",
+      "email": "service@infinityhome.services",
+      "website": "https://www.noaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.09,
+      "openingHours": null,
+      "lat": 26.66276,
+      "lon": -81.9493,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-7c6bc7e7-541f-46ac-9409-f273f0de0634",
       "name": "Aqua Vita Plumbing",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/847135401819259",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-a8a392f2-4b05-45f5-a186-0046d7f7f752",
       "name": "Oscar's And Sons Plumbing Inc.",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-5c1d8e3a-d43f-41a3-bb49-4134dcfb7129",
       "name": "Florida Plumbing",
       "niche": "plumbing",
@@ -207,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/634915463239793",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-bc1bd5cc-c458-4e76-9108-4aa5aa772521",
-      "name": "Gator Drain and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "815 SE 47th St, Cape Coral, FL, 33904-9002",
-      "phone": "(239) 541-9044",
-      "email": "gatordrainandplumbing@gmail.com",
-      "website": "http://www.gatordrainandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.39,
-      "openingHours": null,
-      "lat": 26.56488,
-      "lon": -81.957,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1004819932928786",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,19 +280,43 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-ad168a02-08e6-4c79-a791-a7ab5faaf298",
-      "name": "Advanced Plumbing & Installations, Inc",
+      "id": "ov-50826947-27fb-419e-ab22-9497d863133e",
+      "name": "Champion Plumbing Cape Coral",
       "niche": "plumbing",
       "citySlug": "cape-coral",
       "stateCode": "FL",
-      "address": "422 Sw 2nd Ter Ste 105, Cape Coral, FL, 33991-1948",
-      "phone": "(239) 458-0026",
+      "address": "931 NE 7th St, Cape Coral, FL, 33909",
+      "phone": "(239) 841-2089",
       "email": null,
-      "website": "https://advancedplumbing-inc.com/",
+      "website": "https://www.championplumbingsewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.12,
+      "openingHours": "24/7",
+      "lat": 26.66531,
+      "lon": -81.95403,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
+      "id": "ov-d569b0d9-d1e1-4c1d-8383-319629fae3ad",
+      "name": "Sunshine Plumbing Services, Llc",
+      "niche": "plumbing",
+      "citySlug": "cape-coral",
+      "stateCode": "FL",
+      "address": "422 Sw 2nd Ter Ste 204, Cape Coral, FL, 33991-1948",
+      "phone": "(239) 324-6776",
+      "email": null,
+      "website": "https://sunshineplumbingservice.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.67,
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-f2e238c0-c0ca-4e35-bbeb-370a39848bd9",
       "name": "Affordable Air And Plumbing",
       "niche": "plumbing",
@@ -328,34 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-05975ec4-630e-43c2-96c3-dbd5dfc0250a",
-      "name": "Swfl Plumbing",
+      "rank": 15,
+      "id": "ov-05a525e4-b97e-4038-819c-012bc5571211",
+      "name": "Plumbing & Cooling Nerds",
       "niche": "plumbing",
       "citySlug": "cape-coral",
       "stateCode": "FL",
-      "address": "1639 Cape Coral Pkwy E Ste 206, Cape Coral, FL, 33904-9601",
-      "phone": "(239) 208-5066",
+      "address": "1639 Cape Coral Pkwy E Ste 201, Cape Coral, FL, 33904",
+      "phone": "(239) 747-7676",
       "email": null,
-      "website": "https://www.swflplumbing.com/",
+      "website": "https://www.plumbingnerds.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.79,
       "openingHours": null,
-      "lat": 26.56302,
-      "lon": -81.94193,
+      "lat": 26.56275,
+      "lon": -81.94195,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-1bdf87eb-bcd1-4e6f-8a97-235c12a877ad",
       "name": "Ibis Plumbing",
       "niche": "plumbing",
@@ -376,31 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-05a525e4-b97e-4038-819c-012bc5571211",
-      "name": "Plumbing & Cooling Nerds",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "1639 Cape Coral Pkwy E Ste 201, Cape Coral, FL, 33904",
-      "phone": "(239) 747-7676",
-      "email": null,
-      "website": "https://www.plumbingnerds.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.69,
-      "openingHours": null,
-      "lat": 26.56275,
-      "lon": -81.94195,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -423,35 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1404886513118612",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-720bf057-0a47-4494-9775-814b2e7d2821",
-      "name": "Next Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "3108 Santa Barbara Blvd, Cape Coral, FL, 33914",
-      "phone": "(239) 540-1444",
-      "email": null,
-      "website": "https://www.asknextplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.37,
-      "openingHours": null,
-      "lat": 26.59415,
-      "lon": -81.97459,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-b53d5bf1-abab-4f8c-a2c6-17452d351c52",
       "name": "Coastal Plumbing Service of SWFL, LLC",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-e3ad060f-0695-4213-8eb1-12276cb63951",
       "name": "A-1 Plumbing Co. Inc.",
       "niche": "plumbing",
@@ -496,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-9592e406-de5f-45c5-9ed6-8fdf925c5689",
-      "name": "Hers & His Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "815 SE 47th St, Cape Coral, FL, 33904-9002",
-      "phone": "(407) 863-2790",
-      "email": null,
-      "website": "http://www.hersandhisplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 26.56488,
-      "lon": -81.95701,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-4bc322c1-d440-4833-aef8-0335ad560d80",
       "name": "Tropical Plumbing Co",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-89149e01-b60c-4a91-9e0e-20d0449917a2",
       "name": "Plumberman",
       "niche": "plumbing",
@@ -568,10 +520,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
+      "id": "ov-d290be43-bd95-4907-b3c9-e483e7c1846f",
+      "name": "Moon Plumbing Septic Division",
+      "niche": "plumbing",
+      "citySlug": "cape-coral",
+      "stateCode": "FL",
+      "address": "205 SW 17th St, Cape Coral, FL, 33991",
+      "phone": "(239) 368-9258",
+      "email": null,
+      "website": "http://www.moonseptic.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.29,
+      "openingHours": null,
+      "lat": 26.6213,
+      "lon": -81.97847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 23,
       "id": "ov-c849886d-1b03-4945-acc8-e198afaf0b83",
       "name": "Jim Smith Plumbing",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-ca49a513-f6a1-4730-ab26-7ddcd902d6af",
       "name": "Nordic Plumbing",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-d54881c7-61b5-405e-9712-1d48aef25814",
       "name": "Franzese Plumbing Inc.",
       "niche": "plumbing",
@@ -640,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-50826947-27fb-419e-ab22-9497d863133e",
-      "name": "Champion Plumbing Cape Coral",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "931 NE 7th St, Cape Coral, FL, 33909",
-      "phone": "(239) 841-2089",
-      "email": null,
-      "website": "https://www.championplumbingsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.12,
-      "openingHours": null,
-      "lat": 26.66531,
-      "lon": -81.95403,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-823ff5be-bff1-4327-9711-95d796ac9585",
       "name": "Water Works Plumbing Corporation",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-8c3c6cc4-987a-45e9-a1e1-9364b988b154",
       "name": "AAAA Cheapest Plumbing",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-8a2d6f0d-8b02-4eda-a7ae-dc033b02eb54",
       "name": "Cape Shore Plumbing",
       "niche": "plumbing",
@@ -736,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-1c494463-b8e1-45b7-99fd-78942eed5f9c",
-      "name": "Noa Plumbing Corp",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "1202 Ne Pine Island Rd Ste D, Cape Coral, FL, 33909-2115",
-      "phone": "(239) 314-4002",
-      "email": null,
-      "website": "https://www.noaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 26.66276,
-      "lon": -81.9493,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-90a027a0-b229-4a95-a07e-a1cb2b009b16",
       "name": "Quality Plumbing, Inc",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-4cab47e1-99ea-4a73-a5f9-b523f57c9c03",
       "name": "Juan's Plumbing",
       "niche": "plumbing",
@@ -808,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-3cd22fd3-9159-4c19-8c21-59bdab57fd23",
       "name": "All Service Plumbing And Irrigation Inc.",
       "niche": "plumbing",
@@ -832,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-552c9412-9359-4540-b201-e0591e0aa578",
       "name": "Cubells Plumbing",
       "niche": "plumbing",
@@ -856,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-bf15050e-0a7f-403e-a645-2e55936564cb",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -879,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-beef9e04-fb25-411e-ad62-43c1c28e3f1b",
       "name": "T & P Plumbing, Inc.",
       "niche": "plumbing",
@@ -904,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 35,
       "id": "ov-5ad95d96-f518-49f5-8739-b5b70d574a88",
       "name": "Avis Plumbing And Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -928,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 36,
       "id": "ov-b744bfa7-5e2c-4e49-bbec-8a5312f93f3e",
       "name": "GP PLUMBING",
       "niche": "plumbing",
@@ -952,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 37,
       "id": "ov-952c47a6-bbf5-4ff9-8108-49355ed80959",
       "name": "Monahan's Plumbing",
       "niche": "plumbing",
@@ -976,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 38,
       "id": "ov-a7c23459-a953-4e0d-a02f-ac6fa82b9599",
       "name": "Peters Plumbing Inc",
       "niche": "plumbing",
@@ -1000,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-0fc9bba0-55cd-410d-8728-cbbd21b88fe6",
       "name": "Aztec Plumbing, Inc.",
       "niche": "plumbing",
@@ -1024,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-d4ea6997-dd23-4e19-8a3e-e5eef38367e5",
       "name": "American Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -1048,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-35210495-b6b2-41c5-a3dd-0e5a765fe8f0",
       "name": "Coastal Irrigation & Plumbing Cape Coral",
       "niche": "plumbing",
@@ -1072,34 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "osm-node-11626904673",
-      "name": "Champion Plumbing Sewer & Drain LLC",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "931 NE 7th St Suite B, Cape Coral, FL 33909",
-      "phone": "(239) 257-2249",
-      "email": null,
-      "website": "https://championplumbingsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.03,
-      "openingHours": "24/7",
-      "lat": 26.66527,
-      "lon": -81.95404,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11626904673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-704f37fa-c99d-4e8b-b98f-961b35623537",
       "name": "A & B Plumbing of SW Florida",
       "niche": "plumbing",
@@ -1119,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/325049230991121",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-50d3a989-57ce-493b-ab4e-2f98b29dbd19",
       "name": "Leak Surgeon, Inc",
       "niche": "plumbing",
@@ -1143,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/490424484789807",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-c7eb098d-11e1-484f-b1a5-c0a96772ea11",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-61d64099-e688-4c90-9ac5-d0be706dc803",
       "name": "The Plumbers Plumber",
       "niche": "plumbing",
@@ -1192,58 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-86ab7a16-1546-4353-aceb-8a51f77968ec",
-      "name": "Rototech Plumbing Contractors Llc",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "422 Sw 2nd Ter Ste 205, Cape Coral, FL, 33991-1948",
-      "phone": "(239) 848-0836",
-      "email": null,
-      "website": "https://rototechplumbingcontractors.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.39,
-      "openingHours": null,
-      "lat": 26.64487,
-      "lon": -81.9847,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-d569b0d9-d1e1-4c1d-8383-319629fae3ad",
-      "name": "Sunshine Plumbing Services, Llc",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "422 Sw 2nd Ter Ste 204, Cape Coral, FL, 33991-1948",
-      "phone": "(239) 324-6776",
-      "email": null,
-      "website": "https://sunshineplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.39,
-      "openingHours": null,
-      "lat": 26.64487,
-      "lon": -81.9847,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
+      "rank": 46,
       "id": "ov-fa6b36d5-fffd-4401-a173-1e07ad1a3bd4",
       "name": "Royal Palm Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 47,
       "id": "ov-b0e17625-2571-4785-9f05-fd2d58a84292",
       "name": "North Fort Myers Plumbing",
       "niche": "plumbing",
@@ -1287,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/177816258743953",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 48,
       "id": "ov-f0725adc-833f-465c-86b6-24bb2d59ee75",
       "name": "Sunrise Irrigation",
       "niche": "plumbing",
@@ -1311,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1280261798495311",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 49,
       "id": "ov-7019b751-0ac6-42ff-a6a5-d4fedba221f0",
       "name": "American Standard Plumbing, Corp",
       "niche": "plumbing",
@@ -1336,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 50,
       "id": "ov-d61bb3fa-ce71-4167-b576-38797f2c9437",
       "name": "Ebenezer Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 51,
       "id": "ov-1f8c0018-51ce-4840-80d8-2bb370e3da61",
       "name": "Ultra Plumbing & Drain Cleaning, Inc.",
       "niche": "plumbing",
@@ -1384,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 52,
       "id": "ov-22e56a2b-b88d-4062-a724-568a3ea38e85",
       "name": "All Septic All Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 53,
       "id": "ov-2a76d0ae-8597-4681-9794-2292840ef3ec",
       "name": "Midwest Plumbing Contractors LLC",
       "niche": "plumbing",
@@ -1428,38 +1284,14 @@
       "lat": 26.5579,
       "lon": -81.96531,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
-      "id": "ov-61780808-c336-4a0f-876b-448209a94a5f",
-      "name": "Personal Plumbers",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "1441 SW 4th St, Cape Coral, FL, 33991",
-      "phone": "(239) 893-7372",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.38,
-      "openingHours": null,
-      "lat": 26.63816,
-      "lon": -82.00522,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
+      "rank": 54,
       "id": "ov-0abac2de-be74-49d0-a460-59aae4bfaa0d",
       "name": "SteadyFlow Plumbing Solutions, LLC",
       "niche": "plumbing",
@@ -1479,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/681180328412706",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 55,
       "id": "ov-fede490d-4487-4a3b-992e-38549c31a282",
       "name": "Five Star Irrigation Services",
       "niche": "plumbing",
@@ -1503,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1410237368842239",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 56,
       "id": "ov-c3b36af8-2a9d-4719-b0bd-f9240ebbfd04",
       "name": "J R Swanson Plumbing",
       "niche": "plumbing",
@@ -1528,34 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
-      "id": "ov-5a7a50e7-fef2-4324-978d-4c4081290d2e",
-      "name": "Infinity Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "1202 NE Pine Island Rd, Cape Coral, FL, 33909-2115",
-      "phone": "(239) 499-8998",
-      "email": "service@infinityhome.services",
-      "website": "https://book.housecallpro.com/book/Infinity-Plumbing/f7d8bbce3d7a42cb84a6baa5c1ff4201?v2=true",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.45,
-      "openingHours": null,
-      "lat": 26.66304,
-      "lon": -81.94926,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/519313387941945",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 65,
+      "rank": 57,
       "id": "ov-90d6576e-bb67-494d-88fa-a3fba1e39419",
       "name": "C & S Plumbing Of Lee Inc.",
       "niche": "plumbing",
@@ -1576,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 58,
       "id": "ov-066b19eb-cbe5-4f2e-b790-fba453ab6710",
       "name": "Superior Plumbing Solutions",
       "niche": "plumbing",
@@ -1599,35 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/506466122835974",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
-      "id": "ov-307ba5e6-e36f-4e7c-ae2d-3c6e6693b615",
-      "name": "Roto-Rooter Cape Coral, FL",
-      "niche": "plumbing",
-      "citySlug": "cape-coral",
-      "stateCode": "FL",
-      "address": "918 Northeast 24th Lane, Cape Coral, FL, 33909",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/capecoralfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.61,
-      "openingHours": null,
-      "lat": 26.62974,
-      "lon": -81.95973,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterFtMyersFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 68,
+      "rank": 59,
       "id": "ov-d27ecb25-7d46-4b2c-b4a9-2363e1b35013",
       "name": "De Russ Plumbing",
       "niche": "plumbing",
@@ -1648,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 60,
       "id": "ov-57112eac-81fa-458e-842a-65dec8b62aaf",
       "name": "Hawk Plumbing & Air Conditioning",
       "niche": "plumbing",
@@ -1671,11 +1455,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/490447397479696",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 61,
       "id": "ov-12698bac-0a93-49ff-bbe6-2da6a903cf2e",
       "name": "Marlin Plumbing",
       "niche": "plumbing",
@@ -1696,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 62,
       "id": "ov-0fe51b25-77d9-446b-9cbc-3cfd3f289ecc",
       "name": "AnacondA sewer,drain & repair",
       "niche": "plumbing",
@@ -1719,8 +1503,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/886603901206396",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

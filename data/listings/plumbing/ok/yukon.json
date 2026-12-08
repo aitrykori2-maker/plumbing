@@ -14,9 +14,9 @@
     "lon": -97.7639,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.prorooterok.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.78,
+      "score": 64.27,
       "openingHours": null,
       "lat": 35.46904,
       "lon": -97.51492,
@@ -39,8 +39,8 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/289593171918398",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,31 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-b3a624d3-31fa-4cf2-bc34-cd4685786f28",
-      "name": "Pro-Rooter Plumbing & Drain Services",
+      "id": "ov-574509b8-bd50-4e13-80ca-47ea24dd99a0",
+      "name": "A+ Drains & Video Line Inspections",
       "niche": "plumbing",
       "citySlug": "yukon",
       "stateCode": "OK",
-      "address": "9501 Timberwind Lane, Yukon, OK, 73099",
-      "phone": "(405) 882-5914",
+      "address": "1013 Majestic St, Yukon, OK, 73099",
+      "phone": "(405) 921-4840",
       "email": null,
-      "website": "https://www.okcprorooter.com/",
+      "website": "http://aplusdrainsok.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.98,
+      "score": 56.1,
       "openingHours": null,
-      "lat": 35.5671,
-      "lon": -97.72665,
+      "lat": 35.49714,
+      "lon": -97.71705,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,11 +132,11 @@
       "lat": 35.49514,
       "lon": -97.75095,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/624517680745020",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-574509b8-bd50-4e13-80ca-47ea24dd99a0",
-      "name": "A+ Drains & Video Line Inspections",
-      "niche": "plumbing",
-      "citySlug": "yukon",
-      "stateCode": "OK",
-      "address": "1013 Majestic St, Yukon, OK, 73099",
-      "phone": "(405) 921-4840",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.1,
-      "openingHours": null,
-      "lat": 35.49714,
-      "lon": -97.71705,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-98861a09-04db-4fc9-bd0b-9ca4094e852f",
-      "name": "Ace's Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "yukon",
-      "stateCode": "OK",
-      "address": "1013 Majestic Ave, Yukon, OK, 73099-3440",
-      "phone": "(405) 551-8850",
-      "email": null,
-      "website": "http://aplusdrainsok.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.53,
-      "openingHours": null,
-      "lat": 35.49714,
-      "lon": -97.71703,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/344837705697110",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-c6d6713c-db13-449e-8ea2-8793d9b3971c",
       "name": "Reddy Rooter",
       "niche": "plumbing",
@@ -255,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138274436335078",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

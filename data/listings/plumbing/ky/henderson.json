@@ -14,9 +14,9 @@
     "lon": -87.5798,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/447368198711447",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-24aa9ce1-c4d2-4fc8-a323-291384d984ac",
-      "name": "MCI Plumbing Heating Cooling",
-      "niche": "plumbing",
-      "citySlug": "henderson",
-      "stateCode": "KY",
-      "address": "9 US Highway 41 S, Henderson, KY, 42420",
-      "phone": "(270) 826-8002",
-      "email": null,
-      "website": "http://www.mci.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.9,
-      "openingHours": null,
-      "lat": 37.824,
-      "lon": -87.56873,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-f6336e1c-bfc3-4808-974d-32ff7fa89507",
       "name": "Moat's Plumbing",
       "niche": "plumbing",
@@ -112,34 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-30e84a42-6b92-40d8-bced-bf91854f8c3f",
-      "name": "Brann's",
+      "rank": 4,
+      "id": "ov-7ee14125-5e57-4757-93eb-f8766421c332",
+      "name": "Brann's Plumbing & Septic Services",
       "niche": "plumbing",
       "citySlug": "henderson",
       "stateCode": "KY",
-      "address": "325 S Alvasia St, Henderson, KY, 42420",
+      "address": "325 N Alvasia St, Henderson, KY, 42420-3007",
       "phone": "(270) 827-9657",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 48.46,
+      "score": 48.58,
       "openingHours": null,
-      "lat": 37.83014,
-      "lon": -87.58907,
+      "lat": 37.83895,
+      "lon": -87.58191,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-f506ae74-4a7c-4fb9-b3f1-3db13a47ee2a",
       "name": "Payne's Home Maintenance",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-7ee14125-5e57-4757-93eb-f8766421c332",
-      "name": "Brann's Plumbing & Septic Services",
-      "niche": "plumbing",
-      "citySlug": "henderson",
-      "stateCode": "KY",
-      "address": "325 N Alvasia St, Henderson, KY, 42420-3007",
-      "phone": "(270) 827-9657",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.48,
-      "openingHours": null,
-      "lat": 37.83895,
-      "lon": -87.58191,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-2f50e721-7f68-486a-996e-3f339c01d261",
       "name": "Phoenix",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/624438290751446",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-ee783e6e-820c-43a8-949e-81fc5589edd0",
       "name": "T. Baskett & Son Plumbing",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

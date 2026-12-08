@@ -14,9 +14,9 @@
     "lon": -117.1909,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 61,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 54,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1003892693025937",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/249856762144406",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-5e8aa00a-5068-48ee-893b-edd8ca7f4a51",
-      "name": "R & R Plumbing",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "26398 Deere Ct Ste 102, Murrieta, CA, 92562-7067",
-      "phone": "(951) 234-7223",
-      "email": "rrplumbingservicesinc@gmail.com",
-      "website": "https://murrieta-plumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.15,
-      "openingHours": null,
-      "lat": 33.53219,
-      "lon": -117.18201,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-177a0f87-a751-4d26-a406-ffcaddacf7fa",
       "name": "Family Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1167410616617307",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-68ae86e5-261e-4a20-b763-ed3c0ca05355",
       "name": "Prestige Plumbing Inc.",
       "niche": "plumbing",
@@ -159,11 +135,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/408559412330861",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-df82af9a-68b5-4634-87af-fafa57519abb",
+      "name": "R&R Murrieta Plumbing",
+      "niche": "plumbing",
+      "citySlug": "murrieta",
+      "stateCode": "CA",
+      "address": "23632 Coast Live Oak Ln, Murrieta, CA, 92562",
+      "phone": "(951) 492-8609",
+      "email": "rrplumbingservicesinc@gmail.com",
+      "website": "https://www.murrieta-plumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.15,
+      "openingHours": null,
+      "lat": 33.58348,
+      "lon": -117.22602,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-a12e20c6-bca3-4aa8-90f6-c95b43bece9d",
+      "name": "Guardian Plumbers Murrieta",
+      "niche": "plumbing",
+      "citySlug": "murrieta",
+      "stateCode": "CA",
+      "address": "25779 Jefferson Ave, Murrieta, CA, 92562",
+      "phone": "(951) 297-9878",
+      "email": null,
+      "website": "https://guardianplumbers.com/locations/murrieta-ca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.62,
+      "openingHours": "Mo-Su 08:00-17:00",
+      "lat": 33.5411,
+      "lon": -117.19117,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-1fe707da-0dd9-4098-a2b5-83ea908bd0cd",
       "name": "JPI Development Group, Inc.",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-7c4c99d0-4d00-4a85-8c1b-1b701e429296",
       "name": "WOW Services",
       "niche": "plumbing",
@@ -207,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109757081917086",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-a12e20c6-bca3-4aa8-90f6-c95b43bece9d",
-      "name": "Guardian Plumbers Murrieta",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "25779 Jefferson Ave, Murrieta, CA, 92562",
-      "phone": "(951) 297-9878",
-      "email": null,
-      "website": "https://guardianplumbers.com/locations/murrieta-ca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.62,
-      "openingHours": null,
-      "lat": 33.5411,
-      "lon": -117.19117,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,58 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "ov-d55b3a4b-4da2-4bff-a76c-14e975e100bb",
-      "name": "Joseph Thorman Plumbing",
+      "id": "ov-1b2531bc-c08b-472b-b4ea-b978be160cd7",
+      "name": "Zazzara Plumbing",
       "niche": "plumbing",
       "citySlug": "murrieta",
       "stateCode": "CA",
-      "address": "40575 California Oaks Rd, Murrieta, CA, 92562",
-      "phone": "(951) 956-8341",
-      "email": null,
-      "website": "http://www.servicemagic.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.47,
-      "openingHours": null,
-      "lat": 33.57418,
-      "lon": -117.20421,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-afb80c62-d597-4342-a459-1f16e016a28b",
-      "name": "Craftsmen Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "24909 Madison Ave, Murrieta, CA, 92562",
-      "phone": "(951) 551-3336",
+      "address": "24909 Madison Ave Unit 1223, Murrieta, CA, 92562",
+      "phone": "(951) 433-5344",
       "email": null,
       "website": "http://www.craftsmenplumbingheatingcooling.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.42,
       "openingHours": null,
-      "lat": 33.55946,
-      "lon": -117.20349,
+      "lat": 33.55915,
+      "lon": -117.20274,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/560085117389127",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-0a23ea99-cb32-458b-9f9c-c12d8e93611e",
       "name": "R Schaefer Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-f5b133fe-2952-40d6-befc-d370dbff4037",
       "name": "Donnie’s Plumbing",
       "niche": "plumbing",
@@ -444,14 +420,14 @@
       "lat": 33.57224,
       "lon": -117.22412,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-fcfd7e8c-2821-4a7f-84e7-f1efb5b67cd4",
       "name": "Plumbing Specialty",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-4129ea62-892f-4d3e-a094-4a9cd9372c21",
       "name": "Atd Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-add7430b-0bbf-4f14-aabb-00a71112d4c9",
       "name": "24 Hour Express Services Inc.",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-c834c2ed-8656-482b-a404-12a537c17229",
       "name": "All Valley Rooter & Plumbing",
       "niche": "plumbing",
@@ -544,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-1e85b3ef-d41b-42d2-bb81-c7899751f63b",
-      "name": "PDS Plumbing and Air",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "41735 Elm St, Murrieta, CA, 92562",
-      "phone": "(951) 963-7376",
-      "email": null,
-      "website": "https://www.pdsplumbingandair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.19,
-      "openingHours": null,
-      "lat": 33.53544,
-      "lon": -117.18417,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-cc1ebe4b-a05a-4b9e-b251-fadada512115",
       "name": "We Care Plumbing, Heating And Air",
       "niche": "plumbing",
@@ -592,10 +544,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
+      "id": "ov-af4067b6-7626-4735-bade-f55f4c989892",
+      "name": "LePew Industrial",
+      "niche": "plumbing",
+      "citySlug": "murrieta",
+      "stateCode": "CA",
+      "address": "41735 Elm St Ste 302, Murrieta, CA, 92562",
+      "phone": "(888) 961-5971",
+      "email": null,
+      "website": "https://www.pdsplumbingandair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.18,
+      "openingHours": null,
+      "lat": 33.53452,
+      "lon": -117.18408,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 24,
       "id": "ov-00db59b0-1596-4eb2-8e3d-d02bb0da1215",
       "name": "Honor Plumbing Co",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-7907bdd9-c78b-47a5-9505-6366099bd79a",
       "name": "Prime Plumbing Co",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-7de9d79d-f4bd-44df-8233-fa5ecc66fc02",
       "name": "Major Leak Plumbing Inc.",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-ea2d1d99-3002-4bae-a0f5-46c6ed6b8aa9",
       "name": "ProFlo Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -684,14 +660,14 @@
       "lat": 33.53275,
       "lon": -117.17504,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/in/proflohvac",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-f14f96d6-ad2f-462f-90ff-003c605a35c1",
       "name": "Veteran’s Choice Plumbing Heating And Air",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-e517188f-7069-4f70-a846-221db6020ff5",
       "name": "AM PM Plumbing",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-2aefbd60-d948-4354-8aea-48427cc3bc12",
       "name": "Big B's Plumbing, Electric, Heating & Air",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-7eec3db6-a4ea-4ed1-8abf-2eba23f74ba8",
       "name": "Liberty Plumbing, Heating & Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-99390e85-4047-43e0-84ee-ed6cf1fd94c2",
       "name": "Reece Plumbing",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-6b05491f-609b-472d-8764-cb2591a23569",
       "name": "Jc Plumbing",
       "niche": "plumbing",
@@ -832,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-6469f5bb-6b9f-4448-9ef3-26c646f90046",
       "name": "Pipeline Plumbing & Drain Specialists",
       "niche": "plumbing",
@@ -856,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-5080985c-e900-48c1-ad96-8f657b073591",
       "name": "So Cal Plumbing Heating & Drain",
       "niche": "plumbing",
@@ -880,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-fda61004-f36f-4566-8d0b-b464fcdc2e52",
       "name": "Gardner Plumbing Company",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-ca012c35-a183-4f02-b31f-ff6b98ab23a6",
       "name": "RS Plumbing And Drain",
       "niche": "plumbing",
@@ -928,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "ov-d827a783-fcb9-4ab5-add3-8a20f19eecd2",
       "name": "Murrieta Valley Plumbing",
       "niche": "plumbing",
@@ -948,38 +924,14 @@
       "lat": 33.53304,
       "lon": -117.17532,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-df82af9a-68b5-4634-87af-fafa57519abb",
-      "name": "R&R Murrieta Plumbing",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "23632 Coast Live Oak Ln, Murrieta, CA, 92562",
-      "phone": "(951) 492-8609",
-      "email": null,
-      "website": "https://www.murrieta-plumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.15,
-      "openingHours": null,
-      "lat": 33.58348,
-      "lon": -117.22602,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-a02debe6-5b57-4e56-b677-8d3db24dba5f",
       "name": "Encore Plumbing and Air Conditioning",
       "niche": "plumbing",
@@ -1000,34 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-4828d244-b747-4567-87a2-f70e7cc277f5",
-      "name": "C A Plumbing",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "26222 Heritage Union Ln, Murrieta, CA, 92563-4082",
-      "phone": "(951) 319-8115",
-      "email": "caplumbingmurrieta@gmail.com",
-      "website": "http://www.homeadvisor.com/rated.CAPlumbing.53452467.html?m=facebookpages",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.72,
-      "openingHours": null,
-      "lat": 33.55394,
-      "lon": -117.15633,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114567149069433",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-bbed9170-20ba-435c-a82f-cb03f3fdf109",
       "name": "Cali's Choice Plumbing & Restoration - 24 Hour Emergency Plumber",
       "niche": "plumbing",
@@ -1048,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/calis_choice",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-a6d74f5f-846b-4297-9d9d-57149da6e7a8",
       "name": "C W Plumbing & Design Inc",
       "niche": "plumbing",
@@ -1072,34 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "ov-1b2531bc-c08b-472b-b4ea-b978be160cd7",
-      "name": "Zazzara Plumbing",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "24909 Madison Ave Unit 1223, Murrieta, CA, 92562",
-      "phone": "(951) 433-5344",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.42,
-      "openingHours": null,
-      "lat": 33.55915,
-      "lon": -117.20274,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-343582b7-b987-4867-9f5f-76d3ed2976e7",
       "name": "Mark Bowyer Plumbing",
       "niche": "plumbing",
@@ -1120,34 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-af4067b6-7626-4735-bade-f55f4c989892",
-      "name": "LePew Industrial",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "41735 Elm St Ste 302, Murrieta, CA, 92562",
-      "phone": "(888) 961-5971",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.18,
-      "openingHours": null,
-      "lat": 33.53452,
-      "lon": -117.18408,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-a5f3e989-af3e-40b2-8e8a-e7215116c8aa",
       "name": "Water Heaters Only, Inc",
       "niche": "plumbing",
@@ -1168,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-71dfc612-4080-4606-8dce-8edf32138b9c",
       "name": "SPS Specialized Plumbing Service",
       "niche": "plumbing",
@@ -1192,34 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-8aa6057e-b9ad-4efe-8e21-be4824152476",
-      "name": "Ford Plumbing",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "23474 Mt Lassen Way, Murrieta, CA, 92562-5031",
-      "phone": "(951) 387-1579",
-      "email": "ford-plumbing@putlook.com",
-      "website": "http://www.ford-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.43,
-      "openingHours": null,
-      "lat": 33.57889,
-      "lon": -117.23795,
-      "categories": [
-        "carpet_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1125886027277563",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 45,
       "id": "ov-3549eace-241a-488a-a8cd-dfd4c4dc2b59",
       "name": "Generations Plumbing Co.",
       "niche": "plumbing",
@@ -1240,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 46,
       "id": "ov-d98ef676-2916-4d49-9735-3d1feda17456",
       "name": "Winder Plumbing Company, Inc.",
       "niche": "plumbing",
@@ -1264,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 47,
       "id": "ov-6ed11934-9521-4ed9-be18-45c6bc9fb87f",
       "name": "Service Champions Plumbing, Heating and Air Conditioning",
       "niche": "plumbing",
@@ -1287,11 +1143,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108411541966304",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 48,
       "id": "ov-1c895b23-2073-4972-844b-2781146d6a9f",
       "name": "24-7 Plumbing And Drain",
       "niche": "plumbing",
@@ -1312,34 +1168,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "osm-node-14063536490",
-      "name": "Guardian Plumbers, Heating, Air & Electrical",
+      "rank": 49,
+      "id": "ov-4828d244-b747-4567-87a2-f70e7cc277f5",
+      "name": "C A Plumbing",
       "niche": "plumbing",
       "citySlug": "murrieta",
       "stateCode": "CA",
-      "address": "25779 Jefferson Avenue, Murrieta, CA 92562",
-      "phone": null,
-      "email": null,
-      "website": "https://guardianplumbers.com/",
+      "address": "26222 Heritage Union Ln, Murrieta, CA, 92563-4082",
+      "phone": "(951) 319-8115",
+      "email": "caplumbingmurrieta@gmail.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 42.16,
-      "openingHours": "Mo-Su 08:00-17:00",
-      "lat": 33.54114,
-      "lon": -117.191,
+      "score": 44.72,
+      "openingHours": null,
+      "lat": 33.55394,
+      "lon": -117.15633,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14063536490",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 50,
       "id": "ov-78214e31-8a94-4923-9313-a88ead63b9f7",
       "name": "West Coast Plumbing and Drains",
       "niche": "plumbing",
@@ -1359,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162697940439968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 51,
       "id": "ov-7ca4f5ba-9297-4453-a3c8-f5e73fbb986f",
       "name": "Roto-Rooter Murrieta, CA",
       "niche": "plumbing",
@@ -1383,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterCoronaCA/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 52,
       "id": "ov-ebbc15a4-4aa4-46a4-b8f7-fba637513d1c",
       "name": "Above All Plumbing Heating & Air",
       "niche": "plumbing",
@@ -1408,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 53,
       "id": "ov-16a0bc71-39b7-4eaa-968c-4bb25a70518d",
       "name": "Mccourt & Sons",
       "niche": "plumbing",
@@ -1432,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 54,
       "id": "ov-e7916416-3931-4deb-b510-cd14d1e59490",
       "name": "Fix It",
       "niche": "plumbing",
@@ -1456,31 +1312,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
-      "id": "ov-b93bbfc8-40b7-4f15-85c1-052cbbfaa5ac",
-      "name": "Watergon",
-      "niche": "plumbing",
-      "citySlug": "murrieta",
-      "stateCode": "CA",
-      "address": "26047 Jefferson Ave, Murrieta, CA, 92562-6944",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 28.12,
-      "openingHours": null,
-      "lat": 33.53802,
-      "lon": -117.18527,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

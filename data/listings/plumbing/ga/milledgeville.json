@@ -14,12 +14,36 @@
     "lon": -83.2414,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-44e0ffbf-5c79-4334-894d-74a29c441fe7",
+      "name": "Ricks Plumbing Services LLC",
+      "niche": "plumbing",
+      "citySlug": "milledgeville",
+      "stateCode": "GA",
+      "address": "390 Turtle Shoals Road, Milledgeville, GA, 31061",
+      "phone": "(478) 453-8571",
+      "email": "ricksplumbingga@gmail.com",
+      "website": "http://www.quickineedrick.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.77,
+      "openingHours": null,
+      "lat": 33.10441,
+      "lon": -83.19938,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-553de609-8f6c-4f79-b57a-bb5d8824b04b",
       "name": "Milledgeville Plumbers",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/861853180596096",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "osm-node-4615839943",
-      "name": "Rick's Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "milledgeville",
-      "stateCode": "GA",
-      "address": "390 Turtle Shoals Rd NE, Milledgeville, GA 31061",
-      "phone": "(478) 453-8571",
-      "email": "ricksplumbingga@gmail.com",
-      "website": "https://ricksplumbing.co/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.09,
-      "openingHours": null,
-      "lat": 33.10413,
-      "lon": -83.20207,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4615839943",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-44e0ffbf-5c79-4334-894d-74a29c441fe7",
-      "name": "Ricks Plumbing Services LLC",
-      "niche": "plumbing",
-      "citySlug": "milledgeville",
-      "stateCode": "GA",
-      "address": "390 Turtle Shoals Road, Milledgeville, GA, 31061",
-      "phone": "(478) 453-8571",
-      "email": null,
-      "website": "http://www.quickineedrick.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.77,
-      "openingHours": null,
-      "lat": 33.10441,
-      "lon": -83.19938,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/Ricksplumbingga",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-5ec4136b-9f12-4143-962d-e66e951041f1",
       "name": "Keith Mcdonald Plumbing Sewer & Septic",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-c5aa16f4-0dd5-43d5-a79b-a9ffaa19d0d6",
       "name": "Nick Baugh Plumbing Llc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-809e9930-660f-4f34-935f-24aec7a8b61a",
       "name": "Martin's Septic",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-953f0eab-c3da-4720-a23b-d250ab502b75",
       "name": "Ll Grimes Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-e2db81cd-d654-40d1-913e-2628c26948f8",
       "name": "PDI Plumbing & Lighting",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117841021610050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-6a00cfc4-75aa-4f27-ab39-97434f50a08d",
       "name": "Clark Brothers Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f760eca9-dd58-4629-9a01-9a166ce1c0c7",
       "name": "Premier Plumbing & Septic Tanks, Llc",
       "niche": "plumbing",
@@ -280,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

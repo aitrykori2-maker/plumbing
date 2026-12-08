@@ -14,12 +14,36 @@
     "lon": -95.1499,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 38,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 34,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-f6554163-01f5-475d-82fe-68cceb7d66a7",
+      "name": "Mission Air Conditioning & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pasadena",
+      "stateCode": "TX",
+      "address": "1220 Harris Ave, Pasadena, TX, 77506-3620",
+      "phone": "(713) 999-3740",
+      "email": "dispatch@missionac.com",
+      "website": "https://missionac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 69.97,
+      "openingHours": "Mo-Fr 07:00-19:00, Sa 08:00-16:00",
+      "lat": 29.69789,
+      "lon": -95.19624,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-403b82ec-1e51-4390-9ae6-a353fec91464",
       "name": "Modern Plumbing Co. Inc.",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157808951040080",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-4fa04861-c649-400a-8140-03f61556bb3e",
       "name": "Du-West Foundation Repair",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/195037092213",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-e88b2c28-a2b4-4f32-b55b-92c20ec1de8d",
       "name": "Plumber Pasadena TX",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-c25e10e4-51ec-46b9-86b0-fe9e4ced67e2",
       "name": "ToDo Plumbing & Heating",
       "niche": "plumbing",
@@ -111,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/398076786728508",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "id": "ov-875a9c9a-cfa3-4374-8dbc-556ad2392456",
+      "name": "Crown Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pasadena",
+      "stateCode": "TX",
+      "address": "2604 Williamsburg Dr, PASADENA, TX, 77502",
+      "phone": "(832) 215-4250",
+      "email": "rexplumbingco@yahoo.com",
+      "website": "http://www.2rexplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.83,
+      "openingHours": null,
+      "lat": 29.6728,
+      "lon": -95.22724,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-7ff448ed-9792-4c16-8bb1-5f3bf1839714",
       "name": "James Plumbing",
       "niche": "plumbing",
@@ -135,59 +183,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111973702199882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "osm-node-11771541574",
-      "name": "Mission AC, Plumbing & Electric Pasadena",
+      "rank": 8,
+      "id": "ov-5b8dba63-9591-403b-8e8b-e1feab4e78b3",
+      "name": "Roto-Rooter Pasadena, TX",
       "niche": "plumbing",
       "citySlug": "pasadena",
       "stateCode": "TX",
-      "address": "1220 Harris Avenue, Pasadena, TX 77506",
-      "phone": "(713) 999-3740",
-      "email": "dispatch@missionac.com",
-      "website": "https://www.missionac.com/locations/pasadena-tx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.87,
-      "openingHours": "Mo-Fr 07:00-19:00, Sa 08:00-16:00",
-      "lat": 29.69794,
-      "lon": -95.19581,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11771541574",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-749aa0ed-ab20-4a7a-ae55-0085c183d021",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "3222 Burke Rd Ste 109, Pasadena, TX, 77504-1871",
+      "address": "3222 Burke Rd, # 109, Pasadena, TX, 77504",
       "phone": "(281) 670-0136",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/pasadenatx/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.64,
+      "score": 58.34,
       "openingHours": null,
-      "lat": 29.66241,
-      "lon": -95.18706,
+      "lat": 29.69813,
+      "lon": -95.20088,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-f0657c81-9d92-4df7-9772-5cadef60c6c4",
       "name": "Drain Cleaning Pasadena TX",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-83db33f6-51a2-48c3-b731-53b4d940ef05",
       "name": "Tommy's Plumbing & Toilet",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-a5b2109f-e0f6-4971-928a-f0c6286a9b73",
       "name": "Plumbing Pasadena Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-c67426bd-3f2d-4822-89bd-183cdd383a9b",
       "name": "Toilet Repair Pasadena TX",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-ba28f2ec-d1c2-4c5a-ad3b-5e3205a8f727",
       "name": "TX Pasadena Plumbing CO",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-9950b833-dffa-40f7-8d1b-7ac88aa9154b",
       "name": "Water Heater Pasadena TX",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-aed8b24f-7003-4cde-9d73-2bd9c66b7f94",
       "name": "911 Toilet Repair Pasadena TX",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-4db02782-ff82-472f-bc58-688326ecf7f6",
       "name": "Deer Park Plumbing And Maintenance Inc.",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-9e7097fe-15d0-410f-89c9-374b845d9c89",
       "name": "Mc Lain Plumbing Llc",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-7ee68fe9-7c0b-43a7-a50d-1bdf7d518a54",
       "name": "Plumbers Pasadena TX",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-20736645-34d1-40a5-9d6a-a7dc1f125f45",
       "name": "Plumbing Service Pasadena",
       "niche": "plumbing",
@@ -448,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-787321ed-48e7-4d04-8fb3-ceaa619b1878",
       "name": "Plumber Of Pasadena TX",
       "niche": "plumbing",
@@ -472,31 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-f6554163-01f5-475d-82fe-68cceb7d66a7",
-      "name": "Mission Air Conditioning & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "1220 Harris Ave, Pasadena, TX, 77506-3620",
-      "phone": "(713) 999-3740",
-      "email": null,
-      "website": "https://missionac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.97,
-      "openingHours": null,
-      "lat": 29.69789,
-      "lon": -95.19624,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -615,8 +615,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/132840016762603",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/peter93298",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
-      "id": "ov-baacea96-13b5-453d-89b5-2c4d3c68c983",
-      "name": "Du-west Total Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "510 W Pasadena Fwy, Pasadena, TX, 77506-1236",
-      "phone": "(713) 475-0004",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.91,
-      "openingHours": null,
-      "lat": 29.71122,
-      "lon": -95.21556,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
       "id": "ov-a92cd22c-bd00-4b24-b91d-9b936ed6098a",
       "name": "Roi Reid Plumbing",
       "niche": "plumbing",
@@ -736,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-875a9c9a-cfa3-4374-8dbc-556ad2392456",
-      "name": "Crown Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "2604 Williamsburg Dr, PASADENA, TX, 77502",
-      "phone": "(832) 215-4250",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.83,
-      "openingHours": null,
-      "lat": 29.6728,
-      "lon": -95.22724,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-9b83c8cf-8381-4e17-acac-b979db567230",
       "name": "Gamez and Sons Plumbing",
       "niche": "plumbing",
@@ -783,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1686565958226644",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-bb0fd83e-fa8f-40b6-a7b7-8a55b1d9f312",
       "name": "G&L Plumbing Company",
       "niche": "plumbing",
@@ -807,35 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/333971086788428",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-fda12e15-9044-426d-a763-11d99c30f8e5",
-      "name": "Awesome plumbing",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "3307 Preston Ave, Pasadena, TX, 77505-2004",
-      "phone": "(832) 215-4250",
-      "email": "rexplumbingco@yahoo.com",
-      "website": "http://www.2rexplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.51,
-      "openingHours": null,
-      "lat": 29.66222,
-      "lon": -95.17178,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/531494323609470",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-7ba58c44-1c99-4cea-ab1d-d97e95a0205e",
       "name": "Turbo Plumbing, Air Conditioning, Electrical & HVAC Repair Services",
       "niche": "plumbing",
@@ -856,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-f49741c8-412a-42b2-8ca9-ccccf10a35a3",
       "name": "Mac Plumbing And Construction",
       "niche": "plumbing",
@@ -880,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-5b8dba63-9591-403b-8e8b-e1feab4e78b3",
-      "name": "Roto-Rooter Pasadena, TX",
-      "niche": "plumbing",
-      "citySlug": "pasadena",
-      "stateCode": "TX",
-      "address": "3222 Burke Rd, # 109, Pasadena, TX, 77504",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/pasadenatx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.34,
-      "openingHours": null,
-      "lat": 29.69813,
-      "lon": -95.20088,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterPasadenaTX/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-ccb60dd2-8c1d-46a9-b2c9-8194509d8c88",
       "name": "J & R Plumbing Service and Repair LLC",
       "niche": "plumbing",
@@ -927,8 +831,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/335031009690558",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

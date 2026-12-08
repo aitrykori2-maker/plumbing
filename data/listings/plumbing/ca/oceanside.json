@@ -14,9 +14,9 @@
     "lon": -117.3083,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 45,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 38,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://integrityrepiping.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.24,
+      "score": 72.24,
       "openingHours": "Mo-Su 08:00-18:00",
       "lat": 33.18955,
       "lon": -117.35898,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-a9d1aedc-e407-4107-b25d-3501056fa806",
+      "name": "1st Choice Plumbing Heating and Air",
+      "niche": "plumbing",
+      "citySlug": "oceanside",
+      "stateCode": "CA",
+      "address": "4035 Oceanside Blvd, Oceanside, CA, 92056-5807",
+      "phone": "(760) 453-5303",
+      "email": "main_1stchoiceplumbing@outlook.com",
+      "website": "http://www.1stchoiceplumbingsd.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.59,
+      "openingHours": null,
+      "lat": 33.20486,
+      "lon": -117.28986,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-3e0f56d1-50fe-4389-a896-4cd736ea6fe5",
       "name": "Andy Rooter Drains and Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-2ac67b30-7d01-4200-9786-b42ecead0d50",
       "name": "Nowakowski Inc.",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204224622778512",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-8c0ca6f4-4f41-4acd-978a-30c796f0fc24",
       "name": "Thompson Plumbing Heating and Air Conditioning",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/174268035934459",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-11ae5983-30b2-421f-8ad4-889fd34b55aa",
       "name": "Pipes Plumbing",
       "niche": "plumbing",
@@ -135,35 +159,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/637193222999960",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-a9d1aedc-e407-4107-b25d-3501056fa806",
-      "name": "1st Choice Plumbing Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "4035 Oceanside Blvd, Oceanside, CA, 92056-5807",
-      "phone": "(760) 453-5303",
-      "email": "main_1stchoiceplumbing@outlook.com",
-      "website": "http://www.1stchoiceplumbingsd.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.32,
-      "openingHours": null,
-      "lat": 33.20486,
-      "lon": -117.28986,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/488064104539374",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-50862cc5-8589-44ab-8111-c8142b824211",
+      "name": "All About Experts -All About Plumbing",
+      "niche": "plumbing",
+      "citySlug": "oceanside",
+      "stateCode": "CA",
+      "address": "3564 Starboard Cir, Oceanside, CA, 92054-4615",
+      "phone": "(760) 231-1333",
+      "email": "gotaquestion@allaboutplumbingsd.com",
+      "website": "http://allaboutplumbingsd.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.28,
+      "openingHours": null,
+      "lat": 33.21162,
+      "lon": -117.33828,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-0091ff8b-d075-46a1-872d-8b86871e3305",
       "name": "Wallace Plumbing",
       "niche": "plumbing",
@@ -183,11 +207,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167928476638400",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "id": "ov-cfeb3c80-0d9e-4349-88d0-9420734de3e1",
+      "name": "Drains 4 Less  - 760.433.8600",
+      "niche": "plumbing",
+      "citySlug": "oceanside",
+      "stateCode": "CA",
+      "address": "825 College Blvd, Oceanside, CA, 92057-6263",
+      "phone": "(760) 433-8600",
+      "email": "info@drains4less.net",
+      "website": "http://www.drains4less.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.28,
+      "openingHours": null,
+      "lat": 33.24055,
+      "lon": -117.29394,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-df8b0025-418b-45aa-bbaa-ffbd51130edf",
       "name": "Vets for You Plumbing",
       "niche": "plumbing",
@@ -207,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103872268776837",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-dd08b121-a676-4c24-ae0a-d3799a06edf7",
       "name": "American Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -232,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-96d3c513-87a1-4e05-81ff-8e8eadd651de",
-      "name": "Welch's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "4035 Oceanside Blvd Ste A1, Oceanside, CA, 92056",
-      "phone": "(760) 753-3042",
-      "email": null,
-      "website": "http://welchsplumbingsandiego.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.61,
-      "openingHours": null,
-      "lat": 33.20352,
-      "lon": -117.2962,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-a993b116-d2c1-4645-8b14-72d01e61e115",
       "name": "yogi's plumber drain and slab leak services",
       "niche": "plumbing",
@@ -280,58 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-89e68dba-0ebb-4765-b0bb-0bf9de056cd2",
-      "name": "Hr Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "4751 Oceanside Blvd Ste C, Oceanside, CA, 92056-3060",
-      "phone": "(760) 630-1637",
-      "email": null,
-      "website": "https://hr-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.14,
-      "openingHours": null,
-      "lat": 33.21529,
-      "lon": -117.27112,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-57755f31-6fbf-4384-ae71-2493cf3d8934",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "4087 Calle Platino, Oceanside, CA, 92056",
-      "phone": "(442) 333-4507",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 33.20657,
-      "lon": -117.29176,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-d80adac8-ffa9-425a-9109-aac13f53d324",
       "name": "Mr. Rogers Neighborhood Plumbing",
       "niche": "plumbing",
@@ -352,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-51b5527a-c610-434d-9f73-685600be65c2",
-      "name": "All About Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "106 Copperwood Way, Oceanside, CA, 92058",
-      "phone": "(760) 231-1333",
-      "email": null,
-      "website": "http://www.quikplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 33.21678,
-      "lon": -117.34037,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-55ea61eb-5809-4d98-a439-b55b1dfeb926",
       "name": "Personal Plumbing Inc",
       "niche": "plumbing",
@@ -400,58 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-b140d09c-b1ea-463a-8035-224b28a316da",
-      "name": "Royal Rooter Inc",
+      "rank": 15,
+      "id": "ov-4564ce12-9f33-4689-a596-26e27f9a9d6c",
+      "name": "Rayta Plumbing",
       "niche": "plumbing",
       "citySlug": "oceanside",
       "stateCode": "CA",
-      "address": "603 Seagaze Dr Ste 216, Oceanside, CA, 92054",
-      "phone": "(760) 435-9310",
+      "address": "603 seagaze Dr, Oceanside, CA, 92054",
+      "phone": "(442) 288-4155",
       "email": null,
       "website": "https://www.royalrooterinc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.25,
       "openingHours": null,
-      "lat": 33.19557,
-      "lon": -117.37791,
+      "lat": 33.19544,
+      "lon": -117.37782,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-12dfa6ad-2d2f-4923-a609-9cb9da61502b",
-      "name": "North County Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "2613 Temple Heights Dr Unit B, Oceanside, CA, 92056",
-      "phone": "(760) 735-4900",
-      "email": null,
-      "website": "http://www.northcountyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.22,
-      "openingHours": null,
-      "lat": 33.21547,
-      "lon": -117.26962,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-86c00251-33b5-4b88-a4e7-f899183402a1",
       "name": "Independent Plumbing & Drain",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-d136d499-99c7-4d60-a960-0cc43dc8ae8b",
       "name": "Magnum Plumbing Company",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-6f8d8662-2509-4703-ac49-1db2c5726c14",
       "name": "Us Plumbing",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-ef095df4-22de-432c-90cc-57490ce34e62",
       "name": "Hocoa Home Repair Network, San Diego",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-978a3eef-d93c-47cb-b05d-2b5e98571f04",
       "name": "Certified Plumbing",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-dd6456d7-bb6c-4f4f-a57f-ca645fcc9a49",
       "name": "EZ Leak Detection - San Diego Slab Leak Detection Experts | 24/7 Plumbing Services San Diego",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-e597ce95-15fb-4674-923f-4431d11e4991",
       "name": "Pieper Plumbing",
       "niche": "plumbing",
@@ -612,14 +540,14 @@
       "lat": 33.23189,
       "lon": -117.27923,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-de0fd50d-5237-45d1-b0e6-cd54e2e8173b",
       "name": "Clearwater Plumbing and Drains, Inc.",
       "niche": "plumbing",
@@ -636,14 +564,14 @@
       "lat": 33.21637,
       "lon": -117.34631,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-73eabe31-2ddc-4b61-9fb1-d680ca2852e5",
       "name": "Diligent Plumbing",
       "niche": "plumbing",
@@ -660,14 +588,14 @@
       "lat": 33.17788,
       "lon": -117.28287,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-ae8d7664-a02f-4936-9e4e-13fcf7b4458b",
       "name": "JJ Plumbing Heat & Air",
       "niche": "plumbing",
@@ -684,14 +612,14 @@
       "lat": 33.19179,
       "lon": -117.37393,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-bae23e08-4135-4411-9ea7-ef4804462a7f",
       "name": "Oceanside Pipes",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-cde3c8c7-94e7-446d-89e1-162afe6bd402",
       "name": "Mission Coast Plumbing",
       "niche": "plumbing",
@@ -736,34 +664,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-50862cc5-8589-44ab-8111-c8142b824211",
-      "name": "All About Experts -All About Plumbing",
+      "rank": 28,
+      "id": "ov-c8214da8-587e-4c2e-b5c4-9c3b4327070e",
+      "name": "All About Plumbing",
       "niche": "plumbing",
       "citySlug": "oceanside",
       "stateCode": "CA",
-      "address": "3564 Starboard Cir, Oceanside, CA, 92054-4615",
-      "phone": "(760) 231-1333",
-      "email": "gotaquestion@allaboutplumbingsd.com",
-      "website": "http://allaboutplumbingsd.com/",
+      "address": "3784 Mission Ave, Oceanside, CA, 92058",
+      "phone": "(855) 255-3232",
+      "email": null,
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 51.11,
+      "score": 48.38,
       "openingHours": null,
-      "lat": 33.21162,
-      "lon": -117.33828,
+      "lat": 33.22772,
+      "lon": -117.33189,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1538223923070598",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-8f47fcad-8108-470c-a3f1-f16fc5020dc2",
       "name": "Local Emergenccy Plumming Oceanside",
       "niche": "plumbing",
@@ -784,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-cfeb3c80-0d9e-4349-88d0-9420734de3e1",
-      "name": "Drains 4 Less  - 760.433.8600",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "825 College Blvd, Oceanside, CA, 92057-6263",
-      "phone": "(760) 433-8600",
-      "email": "info@drains4less.net",
-      "website": "http://www.drains4less.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.29,
-      "openingHours": null,
-      "lat": 33.24055,
-      "lon": -117.29394,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/200433430152697",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-c0d1b6ae-9d13-4189-95ef-c16d2a876816",
       "name": "Eric Page Plumbing",
       "niche": "plumbing",
@@ -832,58 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-487514b5-f6d4-4eb2-ba38-645b26fa5607",
-      "name": "Dfl Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "107 Monroe St, Oceanside, CA, 92057",
-      "phone": "(760) 433-8600",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.2,
-      "openingHours": null,
-      "lat": 33.25005,
-      "lon": -117.29672,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-4564ce12-9f33-4689-a596-26e27f9a9d6c",
-      "name": "Rayta Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "603 seagaze Dr, Oceanside, CA, 92054",
-      "phone": "(442) 288-4155",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.78,
-      "openingHours": null,
-      "lat": 33.19544,
-      "lon": -117.37782,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
+      "rank": 31,
       "id": "ov-cef336c5-edcd-4dd4-91b3-4ce68f5d39f6",
       "name": "The Works Plumbing",
       "niche": "plumbing",
@@ -904,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 32,
       "id": "ov-6c5ab5f6-e98f-4b7f-b79c-333030b2f831",
       "name": "Mwi",
       "niche": "plumbing",
@@ -928,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-7e6dc8c9-1781-464e-8132-d4ff709d161e",
-      "name": "Jeff-n-carl's Plumbing Heating-n-air",
-      "niche": "plumbing",
-      "citySlug": "oceanside",
-      "stateCode": "CA",
-      "address": "1759 Oceanside Blvd Ste C, Oceanside, CA, 92054-3449",
-      "phone": "(760) 332-8482",
-      "email": null,
-      "website": "http://jeffncarlsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.89,
-      "openingHours": null,
-      "lat": 33.18955,
-      "lon": -117.35898,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 33,
       "id": "ov-8bb95200-8bc2-4336-8ed0-46e564b5ec2b",
       "name": "Mednick's Plumbing",
       "niche": "plumbing",
@@ -976,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-bab79f6c-774e-4481-80e4-5bd8196da4cc",
       "name": "Parmley Plumbing",
       "niche": "plumbing",
@@ -999,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/265704296623266",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 35,
       "id": "ov-250648b4-011a-4472-96f2-9ae41dc47361",
       "name": "Leak Star",
       "niche": "plumbing",
@@ -1023,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1337954392742568",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 36,
       "id": "ov-7f10988b-7a59-4781-93e3-a5c26f4280e3",
       "name": "Totalease Plumbing Oceanside",
       "niche": "plumbing",
@@ -1047,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112942291721019",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 37,
       "id": "ov-467694a9-04bf-42f1-8c06-dbcd9324f2b6",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -1071,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134841206566138",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 38,
       "id": "ov-5143f45a-8650-44ea-92df-bbebf2e79da1",
       "name": "Mr. Drain Plumbing Of Oceanside",
       "niche": "plumbing",
@@ -1096,7 +928,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

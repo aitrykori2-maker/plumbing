@@ -14,9 +14,9 @@
     "lon": -88.0338,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,20 +39,20 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/897716890393922",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-20f93672-9a95-4681-b1c5-eceb18d9701e",
-      "name": "Illinois Plumbing & Mechanical Company",
+      "id": "ov-d8e75f3c-4219-4f53-b45f-0e10a2f050f5",
+      "name": "Gil Plumbing",
       "niche": "plumbing",
       "citySlug": "grayslake",
       "stateCode": "IL",
       "address": "995 Progress Dr Ste 103, Grayslake, IL, 60030-7836",
       "phone": "(847) 223-1759",
       "email": null,
-      "website": "http://www.grayslakeplumber.com/",
+      "website": "https://tomruhlplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.79,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-d8e75f3c-4219-4f53-b45f-0e10a2f050f5",
-      "name": "Gil Plumbing",
-      "niche": "plumbing",
-      "citySlug": "grayslake",
-      "stateCode": "IL",
-      "address": "995 Progress Dr Ste 103, Grayslake, IL, 60030-7836",
-      "phone": "(847) 223-1759",
-      "email": null,
-      "website": "https://tomruhlplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.4,
-      "openingHours": null,
-      "lat": 42.34034,
-      "lon": -88.02172,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-57ae9cd0-5d3b-4225-9e45-ff5035ecfe60",
       "name": "Robert's Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

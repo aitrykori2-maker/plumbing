@@ -14,36 +14,12 @@
     "lon": -118.1345,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-fa276e13-2dc3-4bf0-8daa-4f174983b550",
-      "name": "Pedro Handyman | Plumbing",
-      "niche": "plumbing",
-      "citySlug": "altadena",
-      "stateCode": "CA",
-      "address": "3016 Lincoln Ave, Altadena, CA, 91001",
-      "phone": "(323) 412-2369",
-      "email": null,
-      "website": "https://pedro-handyman.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 34.19746,
-      "lon": -118.15858,
-      "categories": [
-        "handyman"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-427bd49e-1f3f-422a-afdc-cb3b855b1b20",
       "name": "Flash Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-5c00de3e-b746-4af1-95a4-8627a57ba911",
       "name": "North Brothers Plumbing & Rooter",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-9cac7630-9e98-42eb-ba4b-01e8ca7de129",
       "name": "Inbound Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/558530404017623",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-62840d0f-5dbc-45a1-9189-fe267f7d7422",
       "name": "West Coast Water Heater Repair",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-3fd09386-ace0-4e5a-8745-1e55bf312952",
       "name": "Robert The Plumber Altadena",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-b80bdae6-4797-4d6f-9c3b-2ce4e8fe3a12",
       "name": "Sevan Plumbing",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

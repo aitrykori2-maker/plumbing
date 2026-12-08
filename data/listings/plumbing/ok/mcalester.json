@@ -14,9 +14,9 @@
     "lon": -95.7698,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/802979582891243",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-6da0748d-cf52-4d8c-adda-157211eba32c",
-      "name": "Blackburn Plumbing & Air of Eastern Oklahoma LLC",
+      "id": "ov-fc26cb5a-a4db-4e27-8e22-e0bbbb49e72f",
+      "name": "Humphrey's Plumbing, Heat & Air",
       "niche": "plumbing",
       "citySlug": "mcalester",
       "stateCode": "OK",
-      "address": "1200 S Main St #6850, McAlester, OK",
+      "address": "1200 S Main St, McAlester, OK, 74501",
       "phone": "(918) 423-2078",
       "email": null,
-      "website": "https://goblackburn.com/",
+      "website": "https://humphreys-plumbing-heat-air.business.site/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.53,
+      "score": 56.52,
       "openingHours": null,
-      "lat": 34.92,
-      "lon": -95.77126,
+      "lat": 34.9195,
+      "lon": -95.77197,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,79 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-fc26cb5a-a4db-4e27-8e22-e0bbbb49e72f",
-      "name": "Humphrey's Plumbing, Heat & Air",
-      "niche": "plumbing",
-      "citySlug": "mcalester",
-      "stateCode": "OK",
-      "address": "1200 S Main St, McAlester, OK, 74501",
-      "phone": "(918) 423-2078",
-      "email": null,
-      "website": "https://humphreys-plumbing-heat-air.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.42,
-      "openingHours": null,
-      "lat": 34.9195,
-      "lon": -95.77197,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-1890c6fe-7693-434a-8892-bf0e3e673a7d",
-      "name": "Blackburn Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mcalester",
-      "stateCode": "OK",
-      "address": "1200 S Main St, McAlester, OK, 74501",
-      "phone": "(918) 423-2078",
-      "email": null,
-      "website": "https://www.goblackburn.com/mcalester",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52,
-      "openingHours": null,
-      "lat": 34.93503,
-      "lon": -95.77058,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-e5e96ce7-f0ce-4011-a8ba-6a1c4a764d2c",
-      "name": "Blackburn Plumbing, Air & Electric of McAlester",
-      "niche": "plumbing",
-      "citySlug": "mcalester",
-      "stateCode": "OK",
-      "address": "1200 S Main St, McAlester, OK, 74501-6850",
-      "phone": "(918) 423-2078",
-      "email": null,
-      "website": "https://blackburneasternok.business.site/#details",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.74,
-      "openingHours": null,
-      "lat": 34.9197,
-      "lon": -95.77161,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100170662876064",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

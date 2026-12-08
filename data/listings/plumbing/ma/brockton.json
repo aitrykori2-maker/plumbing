@@ -14,9 +14,9 @@
     "lon": -71.0242,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/207831822641747",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-ea7e35ca-ebcc-4012-8675-a58d9b266651",
-      "name": "Plumbhunneez Naturalistic",
-      "niche": "plumbing",
-      "citySlug": "brockton",
-      "stateCode": "MA",
-      "address": "80 Franklin St, Brockton, MA, 02301",
-      "phone": "(508) 580-5683",
-      "email": "plumbhunneeznaturalistic@gmail.com",
-      "website": "http://www.plumbhunneez.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.53,
-      "openingHours": null,
-      "lat": 42.08547,
-      "lon": -71.01766,
-      "categories": [
-        "hair_salon"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/plumbhunneez",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-b5202eac-e7ae-4b80-98ec-fa692a54ca48",
       "name": "Emma Plumbing and Drain Services",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115315444812076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-eb6c1cf0-6c34-4f37-ab3c-8e48c71c26f0",
       "name": "Lambert's Plumbing, Heating, And Air Conditioning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-90ef6b2f-9dab-4185-b0cc-2faacfeed864",
       "name": "Drain Remedy Inc",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-cd2b6875-e7f5-4eda-97a8-ace47dbf0199",
       "name": "A1 Discount Plumber - Brockton",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-f066183d-ba8c-4024-9a76-d2aa2ae08638",
       "name": "Mighty Plumbing (Brockton, MA)",
       "niche": "plumbing",
@@ -184,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-f5415b56-c5fd-4280-823c-c9235684473c",
-      "name": "Brockton Plumbing",
-      "niche": "plumbing",
-      "citySlug": "brockton",
-      "stateCode": "MA",
-      "address": "495 Pleasant St. Unit 510, Brockton, MA, 02301",
-      "phone": "(774) 541-7971",
-      "email": null,
-      "website": "https://plumbersinbrockton.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.78,
-      "openingHours": null,
-      "lat": 42.09813,
-      "lon": -71.05669,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/774",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-c35f824a-2f74-45e2-af8d-00a32fdf792b",
       "name": "North Main Plumbing",
       "niche": "plumbing",
@@ -228,14 +180,14 @@
       "lat": 42.08867,
       "lon": -71.01952,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-eebda860-69e2-40c0-8a32-be270c6c0b62",
       "name": "Marek Plumbing",
       "niche": "plumbing",
@@ -255,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117011971693435",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

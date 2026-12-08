@@ -14,9 +14,9 @@
     "lon": -79.8269,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 59,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 49,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "http://sunshinephs.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.04,
+      "score": 70.04,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 36.08689,
       "lon": -79.76619,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123669004174191",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-5c01d798-e1b5-4faf-a45b-8202c8efff21",
+      "name": "Go Green Plumbing, Heating and Air",
+      "niche": "plumbing",
+      "citySlug": "greensboro",
+      "stateCode": "NC",
+      "address": "300 Pomona Drive, Greensboro, NC, 27407",
+      "phone": "(336) 296-1100",
+      "email": "sales@gogreenplumb.com",
+      "website": "https://www.gogreenplumb.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.55,
+      "openingHours": null,
+      "lat": 36.05604,
+      "lon": -79.87567,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/gogreenplumbnc",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-b495b98b-bb86-4472-9cbf-37d8e891a875",
       "name": "All Plumbing Services of the Triad",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/613142768556402",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-de5c98e5-2ca4-4e56-924b-f5fd063a42d0",
       "name": "Platinum Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/181963278510213",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-94ce195b-9642-4112-bfd6-6232f795aaea",
       "name": "Consolidated Pipe & Supply Co.",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/153791887965003",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-f15df1e3-c1d2-4e8e-be4e-57c44c71d7c7",
       "name": "Master Plumbers Heating & Cooling",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221580431351864",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-82524d71-2d5b-4cc3-854f-7e44cac5ce05",
       "name": "Pete Wall Plumbing Co",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312309165466385",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-e3530738-763d-434a-8148-ef2404a9db04",
       "name": "Palacios Labor Services Llc",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/611379688706764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-d66bac2a-d117-459b-8b43-c58a89903130",
       "name": "Fortiline Waterworks",
       "niche": "plumbing",
@@ -207,35 +231,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/388632427914134",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "osm-node-8477382567",
-      "name": "Retro Faucet Parts",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "3800 Spring Garden Street, Greensboro, NC 27407",
-      "phone": "(336) 272-4046",
-      "email": "rfpsupply@gmail.com",
-      "website": "https://retrofaucetparts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.03,
-      "openingHours": "Mo-Fr 08:30-17:00",
-      "lat": 36.0614,
-      "lon": -79.85775,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8477382567",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
+      "id": "ov-8cf816e9-5464-43dd-abeb-84cd89ddb5d4",
+      "name": "Greensboro Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "greensboro",
+      "stateCode": "NC",
+      "address": "6905 Downwind Rd Ste G, Greensboro, NC, 27409",
+      "phone": "(336) 272-0368",
+      "email": "gphdesk@live.com",
+      "website": "http://www.greensboroplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.67,
+      "openingHours": null,
+      "lat": 36.08179,
+      "lon": -79.92881,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
+      "id": "ov-d7a8dfb4-867f-4dda-97e8-e58fdb12f20d",
+      "name": "Blaze Heating, Cooling, Electrical & Plumbing - Triad",
+      "niche": "plumbing",
+      "citySlug": "greensboro",
+      "stateCode": "NC",
+      "address": "7 Lockheed Court, Greensboro, NC, 27409",
+      "phone": "(336) 223-6668",
+      "email": "services@blazeair.com",
+      "website": "https://blazeair.com/triad/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.55,
+      "openingHours": null,
+      "lat": 36.0847,
+      "lon": -79.94267,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-35a92d2e-fd68-431a-aa57-3decd6f9b02d",
       "name": "Practical Plumbing & Water Heater Repair",
       "niche": "plumbing",
@@ -247,7 +295,7 @@
       "website": "http://practicalplumbingservice.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.35,
+      "score": 65.25,
       "openingHours": "24/7",
       "lat": 36.08502,
       "lon": -79.95374,
@@ -255,56 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102388662039289",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-5c01d798-e1b5-4faf-a45b-8202c8efff21",
-      "name": "Go Green Plumbing, Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "300 Pomona Drive, Greensboro, NC, 27407",
-      "phone": "(336) 296-1100",
-      "email": "sales@gogreenplumb.com",
-      "website": "https://www.gogreenplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.48,
-      "openingHours": null,
-      "lat": 36.05604,
-      "lon": -79.87567,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/gogreenplumbnc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-e1ceed45-2bf5-4b7a-9c44-f67404545afd",
-      "name": "The Plumbing & Air Service Co.",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "717 Green Valley Rd, Greensboro, NC, 27408",
-      "phone": "(336) 502-8540",
-      "email": null,
-      "website": "https://www.plumbingserviceco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.8,
-      "openingHours": null,
-      "lat": 36.09241,
-      "lon": -79.82191,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
-      "id": "ov-a8b44c72-6778-4156-9d5f-bb9bce97a686",
-      "name": "Go Green Plumbing, Heating, Air & Electrical",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "300 Pomona Drive, Greensboro, NC, 27407",
-      "phone": "(336) 936-5420",
-      "email": null,
-      "website": "https://www.gogreenplumb.com/?utm_campaign=greensboro%20plumbing%20gmb&utm_medium=gmb&utm_source=google",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.7,
-      "openingHours": null,
-      "lat": 36.06693,
-      "lon": -79.86403,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
       "id": "ov-66469387-cc2c-4278-81b0-d40966aa5900",
       "name": "Aurora Pro Services HVAC, Plumbing, Electrical, & Roofing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-c1109c71-a5e1-4ede-93e2-27f27d1bcca3",
       "name": "Mr. Rooter Plumbing of East Greensboro - Burlington",
       "niche": "plumbing",
@@ -396,14 +372,14 @@
       "lat": 36.09389,
       "lon": -79.81939,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-8b74b51c-c2f4-4d34-a341-b0e82f7e0849",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-55b381cf-ceb2-4c52-b926-2134e59ceb10",
       "name": "Progressive Service Company",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-2d31f79e-48ed-450a-866d-992c314c46bc",
       "name": "Realized Renovations",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-1e2a0f64-9105-40d8-b6fe-6ebef622e02f",
       "name": "Wally Overman Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-19cd1aeb-1fda-4cfe-b783-6ebf9daa9a59",
       "name": "Tim Moss & Sons Trades, Inc",
       "niche": "plumbing",
@@ -520,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-2873e9f6-629c-416d-a0e3-ffa407816deb",
-      "name": "The Plumbing Store",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "3800 Spring Garden St, Greensboro, NC, 27407",
-      "phone": "(336) 272-4046",
-      "email": null,
-      "website": "http://www.retrofaucetparts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.13,
-      "openingHours": null,
-      "lat": 36.06141,
-      "lon": -79.85773,
-      "categories": [
-        "altering_and_remodeling_contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-539d65f3-331a-44a8-92ad-318163642865",
       "name": "Plumbing Joe",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-f2133664-03f7-4b2a-86e8-234e98dc75a9",
       "name": "Edwards Plumbing Nc, Llc",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-ce25d877-e1c2-4cbb-9141-d02d0df7a4ba",
       "name": "Mills Plumbing",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-d544d40b-fb08-4858-829c-cb8fef281bbb",
       "name": "Wilson Plumbing Co.",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-9c8f5cf1-02ff-4e08-8bbd-7b5f264c2148",
       "name": "Phase 3 Plumbing & Water Restoration",
       "niche": "plumbing",
@@ -660,14 +612,14 @@
       "lat": 36.02937,
       "lon": -79.78949,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-ca2e063e-4197-437b-964c-c011ca2fc993",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -688,34 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-8cf816e9-5464-43dd-abeb-84cd89ddb5d4",
-      "name": "Greensboro Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "6905 Downwind Rd Ste G, Greensboro, NC, 27409",
-      "phone": "(336) 272-0368",
-      "email": null,
-      "website": "http://www.greensboroplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.67,
-      "openingHours": null,
-      "lat": 36.08179,
-      "lon": -79.92881,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-edc6d4eb-ce05-448c-b285-cd948c143f34",
       "name": "Williams Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -736,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-d7a8dfb4-867f-4dda-97e8-e58fdb12f20d",
-      "name": "Blaze Heating, Cooling, Electrical & Plumbing - Triad",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "7 Lockheed Court, Greensboro, NC, 27409",
-      "phone": "(336) 223-6668",
-      "email": null,
-      "website": "https://blazeair.com/triad/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.55,
-      "openingHours": null,
-      "lat": 36.0847,
-      "lon": -79.94267,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-53f60591-9b37-432c-b088-472e7dc7ed36",
       "name": "Les Plumbing",
       "niche": "plumbing",
@@ -783,35 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115111301929309",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-b0eb23be-2412-45c0-b7d8-32d1de8a7d14",
-      "name": "Bare Tech Plumbing",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "4546 Pleasant Garden Rd, Greensboro, NC, 27406",
-      "phone": "(336) 282-7994",
-      "email": null,
-      "website": "http://baretechplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.13,
-      "openingHours": null,
-      "lat": 35.97272,
-      "lon": -79.76735,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-7f2db069-bf59-47f2-976e-593b3c57228b",
       "name": "Precision Plumbing",
       "niche": "plumbing",
@@ -832,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-a39a8bcc-1e47-41de-8909-c84a2c79a96f",
       "name": "T. W. Stanley & Son Well Pump & Plumbing Repair",
       "niche": "plumbing",
@@ -856,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-7117b28f-487d-48a4-bd33-6e78683bfec0",
       "name": "Unmatched Plumbing Company",
       "niche": "plumbing",
@@ -876,14 +756,14 @@
       "lat": 36.05812,
       "lon": -79.81474,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-2d8cd405-a688-4a4c-a285-ce6397a5c2af",
       "name": "Hajoca Greensboro",
       "niche": "plumbing",
@@ -904,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-c6522ca6-381c-482e-9928-eec09afb0869",
-      "name": "Go-Forth HVAC Plumbing And Electrical",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "4260 Piedmont Pkwy, Greensboro, NC, 27410",
-      "phone": "(704) 914-7942",
-      "email": null,
-      "website": "https://www.go-forth.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.35,
-      "openingHours": null,
-      "lat": 36.05478,
-      "lon": -79.94389,
-      "categories": [
-        "marketing_agency"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 33,
       "id": "ov-4fa54cbe-61bc-4b8b-9416-84127326054f",
       "name": "Rob & Son's Plumbing",
       "niche": "plumbing",
@@ -948,38 +804,14 @@
       "lat": 36.01237,
       "lon": -79.73507,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
-      "id": "ov-c732e72e-faff-43c1-abe8-ea2341ffb93e",
-      "name": "Greensboro Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "1013 N Elm St, Greensboro, NC, 27401-1431",
-      "phone": "(336) 272-0368",
-      "email": "gphdesk@live.com",
-      "website": "http://www.greensboroplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.01,
-      "openingHours": null,
-      "lat": 36.08703,
-      "lon": -79.78918,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1610836559196629",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-b91f922d-dff3-49d0-9554-8cc87af234f7",
       "name": "Affordable Plumbing Heating & Air, Inc.",
       "niche": "plumbing",
@@ -999,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/421156534965791",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 35,
       "id": "ov-997cd763-1937-4cd9-aa12-6d5035467795",
       "name": "Water Masters",
       "niche": "plumbing",
@@ -1024,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 36,
       "id": "ov-bb85e3b0-4380-49de-ae13-9d140e4b611c",
       "name": "J N Mayberry & Sons Inc",
       "niche": "plumbing",
@@ -1048,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 37,
       "id": "ov-98d27183-ac5e-4d9c-ac05-61956c09d1a7",
       "name": "Drip Doctors Plumbing",
       "niche": "plumbing",
@@ -1071,83 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/832485919949886",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
-      "id": "ov-85f2ef96-389d-4e95-b9ab-185967396b5a",
-      "name": "Williams Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "1051 Grecade St, Greensboro, NC, 27408-8707",
-      "phone": "(336) 275-1328",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.35,
-      "openingHours": null,
-      "lat": 36.08393,
-      "lon": -79.80414,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-997f20d5-3e80-4cef-93e1-eedd67f1ff28",
-      "name": "Blaze Heating, Cooling, Plumbing and Electric",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "7 Lockheed Ct, Greensboro, NC, 27409",
-      "phone": "(336) 223-6668",
-      "email": "services@blazeair.com",
-      "website": "http://blazeair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.22,
-      "openingHours": null,
-      "lat": 36.08469,
-      "lon": -79.94266,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/318760620654",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
-      "id": "ov-a720f501-7758-481e-aa8e-88675d8c60a2",
-      "name": "Mac Vann Inc",
-      "niche": "plumbing",
-      "citySlug": "greensboro",
-      "stateCode": "NC",
-      "address": "200 Pomona Dr Ste D, Greensboro, NC, 27407-1637",
-      "phone": "(336) 697-3097",
-      "email": null,
-      "website": "https://mac-vann.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.06,
-      "openingHours": null,
-      "lat": 36.06763,
-      "lon": -79.86204,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
+      "rank": 38,
       "id": "ov-0766bd33-59be-4acc-8d28-048e52c5e446",
       "name": "Pronto Plumbing",
       "niche": "plumbing",
@@ -1168,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 39,
       "id": "ov-b12cb45a-6f8b-44f6-be44-73398021d6fe",
       "name": "Scott's Sewer & Drain Svc",
       "niche": "plumbing",
@@ -1192,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 40,
       "id": "ov-ac5df331-281e-4dbb-b41e-bffb5aa82eca",
       "name": "MASTER PLUMBERS OF NORTH CAROLINA",
       "niche": "plumbing",
@@ -1212,14 +972,14 @@
       "lat": 36.07047,
       "lon": -79.86647,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 41,
       "id": "ov-ed35b759-c7e1-4b5f-8182-e93c02c49b7b",
       "name": "Go Green Plumbing",
       "niche": "plumbing",
@@ -1236,14 +996,14 @@
       "lat": 36.05622,
       "lon": -79.8755,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 42,
       "id": "ov-ff46c453-b066-486e-9cbe-5a42630e4f50",
       "name": "Hnh Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 43,
       "id": "ov-3f639908-e27c-4c61-9008-903df3217c49",
       "name": "Triple M Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 44,
       "id": "ov-7b30b17d-723f-49db-9cef-107a2088fa88",
       "name": "Roto-Rooter Greensboro, NC",
       "niche": "plumbing",
@@ -1311,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGreensboroNC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 45,
       "id": "ov-f0dbab59-502f-4d67-bad8-b587089e8769",
       "name": "Greensboro Plumbing",
       "niche": "plumbing",
@@ -1336,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 46,
       "id": "ov-3febb157-f740-403a-a16a-86750dbe8bd8",
       "name": "Rolling Plumbing Repair Shop",
       "niche": "plumbing",
@@ -1360,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 47,
       "id": "ov-6494f940-72c0-4595-a4fa-52cf9b071b1c",
       "name": "Phillips Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 48,
       "id": "ov-f0cb87a4-53a9-436a-bc26-62f625981a16",
       "name": "J W Smith Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 49,
       "id": "ov-0ea27ba5-7170-4bd4-b63d-683eb34753ac",
       "name": "Phil Orr Plumbing",
       "niche": "plumbing",
@@ -1432,7 +1192,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

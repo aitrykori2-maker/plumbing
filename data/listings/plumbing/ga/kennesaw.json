@@ -14,9 +14,9 @@
     "lon": -84.6177,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 30,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 24,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-b30a70e2-c9b8-4314-9520-4ac1e46ea330",
-      "name": "Te Certified Electrical, Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "3400 Cobb International Blvd NW, Kennesaw, GA, 30152-7601",
-      "phone": "(678) 942-6153",
-      "email": null,
-      "website": "https://tecertifiedelectricians.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.43,
-      "openingHours": null,
-      "lat": 34.00121,
-      "lon": -84.6133,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-a290f3b1-0449-4d5c-8413-ed5f82c43203",
       "name": "Superior Plumbing",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-82b80500-9def-4d61-a579-947098519502",
-      "name": "Reliable Heating & Air Plumbing and Electrical",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "1305 Chastain Rd NW Ste 500, Kennesaw, GA, 30144",
-      "phone": "(770) 594-9969",
-      "email": null,
-      "website": "https://reliableair.com/?utm_source=microsoftkennesaw&utm_medium=referral",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.9,
-      "openingHours": null,
-      "lat": 34.02865,
-      "lon": -84.58916,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-5aee8740-511e-4350-a487-007a0d80bc0e",
       "name": "Pike Plumbing",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-2449ad98-ac86-4849-9f64-838ff7b5e02e",
       "name": "Paramount Plumbing",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-1bff5af2-be55-4cbe-98b6-be63e4cb4fc2",
       "name": "Tiger Plumbing, Inc.",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-ac19e816-060c-4107-ac21-37572134b0e6",
       "name": "Pell Plumbing Co. Inc.",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-b272bdaf-828c-4f1b-8f8f-b097b1fbf381",
       "name": "Repco Sales of Georgia",
       "niche": "plumbing",
@@ -255,11 +207,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1264505917060193",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
+      "id": "ov-89230c0e-c3bc-46c5-8e0f-ac21578122c6",
+      "name": "Ansley Park Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "kennesaw",
+      "stateCode": "GA",
+      "address": "2255 McCollum Pkwy, Kennesaw, GA, 30144-7814",
+      "phone": "(404) 872-5788",
+      "email": null,
+      "website": "https://ansleyparkplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.42,
+      "openingHours": null,
+      "lat": 34.0182,
+      "lon": -84.60117,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-c23d9626-d535-4ae4-94e3-85ea145c8d6f",
       "name": "Allstar Plumbing Services",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-5b82750e-b106-4872-9248-3cdafcc17025",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "2750 Mccollum Pkwy NW, Kennesaw, GA, 30144",
-      "phone": "(770) 429-1530",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.38,
-      "openingHours": null,
-      "lat": 34.02029,
-      "lon": -84.59472,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-b8e2a209-9c87-4db2-99d0-99fed3ad62ef",
       "name": "Hot Water Solutions LLC",
       "niche": "plumbing",
@@ -328,19 +280,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-6b2310cc-1ce5-46d6-b1eb-b4703fe1d124",
-      "name": "Presto Plumbing",
+      "rank": 12,
+      "id": "ov-b7bb63c1-eebc-4447-9e3e-bfae1e835f68",
+      "name": "Best Choice Plumbing",
       "niche": "plumbing",
       "citySlug": "kennesaw",
       "stateCode": "GA",
-      "address": "2070 Attic Pkwy Nw Ste 304, Kennesaw, GA, 30152-7608",
-      "phone": "(770) 686-4056",
+      "address": "2070 Attic Pkwy Nw Ste 103, Kennesaw, GA, 30152-7602",
+      "phone": "(770) 426-7400",
       "email": null,
-      "website": "http://prestoplumbingjax.com/",
+      "website": "http://bcplumbingcolumbus.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.32,
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-a6621025-12af-461e-9ccc-3b7d3c6db566",
       "name": "Pro-Home-Plus",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-b293e231-7b0c-49d4-8cc9-eeeff98d0124",
       "name": "Dalmatian Plumbing",
       "niche": "plumbing",
@@ -396,38 +348,14 @@
       "lat": 34.0509,
       "lon": -84.57996,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-28e042ca-4d84-4155-bee8-3c446d23ccc4",
-      "name": "Thompson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "2687 Mccollum Pkwy NW, Kennesaw, GA, 30144",
-      "phone": "(770) 256-1324",
-      "email": null,
-      "website": "https://thompsonplumbingco.com/service-area/kennesaw-ga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.32,
-      "openingHours": null,
-      "lat": 34.01873,
-      "lon": -84.59986,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-636791e0-9d1d-4fcb-a97c-115a210e5de9",
       "name": "Davis Plumbing",
       "niche": "plumbing",
@@ -447,35 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/171602699538703",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-89230c0e-c3bc-46c5-8e0f-ac21578122c6",
-      "name": "Ansley Park Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "2255 McCollum Pkwy, Kennesaw, GA, 30144-7814",
-      "phone": "(404) 872-5788",
-      "email": null,
-      "website": "https://ansleyparkplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.32,
-      "openingHours": null,
-      "lat": 34.0182,
-      "lon": -84.60117,
-      "categories": [
-        "building_or_construction_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-93712a86-6817-4e2c-82ac-cbff76ce28f3",
       "name": "Devore & Johnson",
       "niche": "plumbing",
@@ -496,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-e298409d-2242-447e-9d9f-c1a551267ac2",
-      "name": "Sundial Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "2255 Mccollum Pkwy Ste 500, Kennesaw, GA, 30144-7834",
-      "phone": "(770) 427-1998",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.42,
-      "openingHours": null,
-      "lat": 34.0182,
-      "lon": -84.60117,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 17,
       "id": "ov-4e557062-3a94-4018-981c-440086286cae",
       "name": "Kenneth Black Plumbing",
       "niche": "plumbing",
@@ -544,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 18,
       "id": "ov-a0d34ecb-f2aa-4c6f-adc4-aeb98773142f",
       "name": "Victory Plumbing Service",
       "niche": "plumbing",
@@ -568,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 19,
       "id": "ov-6a5125f7-19d8-4aed-b6ef-7b62e76445be",
       "name": "Hm Plumbing",
       "niche": "plumbing",
@@ -592,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 20,
       "id": "ov-d3eb3d42-ffb0-43ec-aac7-315e8552cea2",
       "name": "All Airs Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -615,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/434431693082258",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-9396fd73-7646-4d4e-ae20-54afbd3b7c29",
       "name": "The Neighborly Plumber",
       "niche": "plumbing",
@@ -639,35 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/404354102752076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-b7bb63c1-eebc-4447-9e3e-bfae1e835f68",
-      "name": "Best Choice Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kennesaw",
-      "stateCode": "GA",
-      "address": "2070 Attic Pkwy Nw Ste 103, Kennesaw, GA, 30152-7602",
-      "phone": "(770) 426-7400",
-      "email": null,
-      "website": "http://bcplumbingcolumbus.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.22,
-      "openingHours": null,
-      "lat": 34.00426,
-      "lon": -84.60338,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 22,
       "id": "ov-1fb00c8c-318b-45eb-a9a5-8304bcb78dbf",
       "name": "Batylin Plumbing Co., Inc.",
       "niche": "plumbing",
@@ -687,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/396857957032232",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 23,
       "id": "ov-7f9772b0-2c38-480c-bcdb-9bb717f4fdeb",
       "name": "Ips Plumbing",
       "niche": "plumbing",
@@ -712,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 24,
       "id": "ov-d51e6164-ecd0-48a9-b983-b144d6a2ca29",
       "name": "Vinny's Toolbox Plumbing",
       "niche": "plumbing",
@@ -735,8 +591,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100113135083267",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

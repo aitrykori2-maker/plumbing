@@ -14,12 +14,36 @@
     "lon": -74.853,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-5c42ea36-aaad-40fa-9cf7-93d901c59e78",
+      "name": "Robert Goldey & Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "levittown",
+      "stateCode": "PA",
+      "address": "95 Ivy Hill Rd, Levittown, PA, 19057",
+      "phone": "(215) 943-4748",
+      "email": "goldeyplumbing@comcast.net",
+      "website": "http://www.goldeyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.43,
+      "openingHours": null,
+      "lat": 40.14478,
+      "lon": -74.86859,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-7c8880a3-4984-41a3-b367-12fb7267699c",
       "name": "Solution Based Plumbing & Heating, Inc",
       "niche": "plumbing",
@@ -39,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/433940916794006",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": "ov-27291ad3-9569-4def-8061-24b3e89e497f",
+      "name": "Cope Plumbing",
+      "niche": "plumbing",
+      "citySlug": "levittown",
+      "stateCode": "PA",
+      "address": "32 Holly Dr, Levittown, PA, 19055",
+      "phone": "(855) 444-8074",
+      "email": "copeplumbing@comcast.net",
+      "website": "http://www.copeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.37,
+      "openingHours": null,
+      "lat": 40.16212,
+      "lon": -74.84223,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-88d8e60b-2122-4154-9065-e39b772e5749",
       "name": "Mcclain Bros. Llc",
       "niche": "plumbing",
@@ -64,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "ov-1454aa10-4abc-46f8-8fef-e3cb7d7fb35e",
       "name": "Barner Murphy Inc",
       "niche": "plumbing",
@@ -88,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-fe576cfd-a5f1-44c3-a89a-98c1218f46d4",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -112,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-a1cb49f0-f814-4c02-87b1-94e14a0c7035",
       "name": "Mchales Inc.",
       "niche": "plumbing",
@@ -136,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-8b11328b-fb21-47d3-8e08-d8f3aba585bf",
       "name": "J&M Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-c92e06ab-9dd8-44ec-a1cb-8b268d3cf7ea",
       "name": "Roto Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -184,55 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-41da2cdd-fa77-449f-8652-c6bec9463b97",
-      "name": "Goldey Plumbing",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": "179 Fallsington-Tullytown Rd, Levittown, PA, 19054-4002",
-      "phone": "(215) 943-4748",
-      "email": null,
-      "website": "https://goldeyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 40.1505,
-      "lon": -74.81382,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-9cefb45b-2e30-4098-bfb9-78366965e2a8",
-      "name": "COPE Plumbing & Heating Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": "32 Holly Dr, Levittown, PA, 19055",
-      "phone": "(855) 444-8074",
-      "email": null,
-      "website": "http://www.copeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.36,
-      "openingHours": null,
-      "lat": 40.1617,
-      "lon": -74.84032,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,35 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159920474030885",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-5c42ea36-aaad-40fa-9cf7-93d901c59e78",
-      "name": "Robert Goldey & Sons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": "95 Ivy Hill Rd, Levittown, PA, 19057",
-      "phone": "(215) 943-4748",
-      "email": "goldeyplumbing@comcast.net",
-      "website": "http://www.goldeyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.6,
-      "openingHours": null,
-      "lat": 40.14478,
-      "lon": -74.86859,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/658016607712082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-f241443d-f12e-47f9-9bf2-51df06ced8e6",
       "name": "MSG Plumbing",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1127039010498347",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-5762fe23-0e4a-438d-9188-48a332ac056b",
       "name": "Clements Brothers",
       "niche": "plumbing",
@@ -352,79 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-72bac23e-c452-4a17-8afa-3d55b6395a46",
-      "name": "Solution Based - Plumbing • Heating • A/C",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": null,
-      "phone": "(215) 584-2098",
-      "email": "office@sbphinc.com",
-      "website": "http://www.sbphinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.62,
-      "openingHours": null,
-      "lat": 40.16043,
-      "lon": -74.88708,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1551914915099768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-7490ff5a-c23e-4f53-9dd9-8b560f9fb2f2",
-      "name": "NexGen Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": "8806 New Falls Rd, Levittown, PA, 19054",
-      "phone": "(267) 930-2687",
-      "email": null,
-      "website": "http://www.nexgenplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 34.3,
-      "openingHours": null,
-      "lat": 40.17454,
-      "lon": -74.8305,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/341104239365912",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-27291ad3-9569-4def-8061-24b3e89e497f",
-      "name": "Cope Plumbing",
-      "niche": "plumbing",
-      "citySlug": "levittown",
-      "stateCode": "PA",
-      "address": "32 Holly Dr, Levittown, PA, 19055",
-      "phone": null,
-      "email": "copeplumbing@comcast.net",
-      "website": "http://www.copeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.92,
-      "openingHours": null,
-      "lat": 40.16212,
-      "lon": -74.84223,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/173659296376051",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

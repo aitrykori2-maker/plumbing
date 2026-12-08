@@ -14,36 +14,12 @@
     "lon": -96.9823,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 36,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 33,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-dd0135b0-de8c-4775-ad25-2c7dd1d1c95c",
-      "name": "Plumbing Lewisville TX Pro",
-      "niche": "plumbing",
-      "citySlug": "lewisville",
-      "stateCode": "TX",
-      "address": "501 E Purnell Rd, Lewisville, TX, 75057",
-      "phone": "(682) 268-3890",
-      "email": "braxtonsean504@gmail.com",
-      "website": "https://plumbinglewisvilletx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.53,
-      "openingHours": null,
-      "lat": 33.04362,
-      "lon": -96.9896,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-a28d29c0-28f6-49fa-b779-a8e6ec77e8d6",
       "name": "Noblitt Contractors",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-64d154f6-86bf-4677-baaa-69e5180d60ef",
       "name": "Master Fix Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/865897426824504",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-939fd71a-ca43-468d-9ed9-7f54d8b383c9",
       "name": "Super Sprinkler LLC",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/402056859651551",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-bc97fe7d-d3d3-4356-ba7b-636153ab5800",
       "name": "Emergency Plumbing Service",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/318536118332444",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-8f98b4d2-9e66-40d3-9fe5-6592a60f3ad6",
       "name": "A#1 Air, Plumbing & Electrical",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/anumber1air",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-43279837-db25-410e-a6f3-56a7eca7c7dc",
       "name": "Lewisville Plumbing Service",
       "niche": "plumbing",
@@ -184,7 +160,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
+      "id": "ov-a04de984-2055-421d-b2be-6d65abe7d338",
+      "name": "Cwe Group, Inc.",
+      "niche": "plumbing",
+      "citySlug": "lewisville",
+      "stateCode": "TX",
+      "address": "1890 Midway Rd, Lewisville, TX, 75056",
+      "phone": "(972) 395-2597",
+      "email": null,
+      "website": "http://www.candwplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.08,
+      "openingHours": "24/7",
+      "lat": 33.04675,
+      "lon": -96.93758,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -228,11 +228,11 @@
       "lat": 33.04082,
       "lon": -97.01052,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/margaretyo54501",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbinglewisvi",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -444,11 +444,11 @@
       "lat": 33.04403,
       "lon": -96.99636,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -492,62 +492,14 @@
       "lat": 33.06276,
       "lon": -97.00292,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "osm-node-13068357854",
-      "name": "CW Service Pros Plumbing, Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "lewisville",
-      "stateCode": "TX",
-      "address": "1890 Midway Road, Lewisville, TX 75056",
-      "phone": "(972) 845-8220",
-      "email": null,
-      "website": "https://www.cwservicepros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.08,
-      "openingHours": "24/7",
-      "lat": 33.04642,
-      "lon": -96.9376,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13068357854",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-a04de984-2055-421d-b2be-6d65abe7d338",
-      "name": "Cwe Group, Inc.",
-      "niche": "plumbing",
-      "citySlug": "lewisville",
-      "stateCode": "TX",
-      "address": "1890 Midway Rd, Lewisville, TX, 75056",
-      "phone": "(972) 395-2597",
-      "email": null,
-      "website": "http://www.candwplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.08,
-      "openingHours": null,
-      "lat": 33.04675,
-      "lon": -96.93758,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-745eca4f-0807-45dc-867d-0bc58dc792ef",
       "name": "Imperial Plumbing",
       "niche": "plumbing",
@@ -567,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1157082430817494",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-07e61322-389c-49b6-b14b-26ff5cd037b9",
       "name": "Water Heater Repair Lewisville",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/waterlewisville",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-83937238-43fc-451e-992f-f75180007b31",
       "name": "Lewisville Plumbing Pros",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-2a95b4aa-772b-43f3-8ab5-0ea50548f52f",
       "name": "Texas Plumb Mechanical",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-083e5d63-3719-45b9-8c2c-0491bd9edbf1",
       "name": "Highland Village Plumbing Service",
       "niche": "plumbing",
@@ -664,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-53e31c9f-7f93-45dc-8554-c81fd1639024",
       "name": "Plumber Lewisville Texas",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-1029972f-f1f9-4492-a77c-aaa6dd2ddd12",
       "name": "Pink's Plumbing",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-bd014980-80cf-4275-8221-bd1302479fe4",
       "name": "1-800-Plumber +Air of Flower Mound",
       "niche": "plumbing",
@@ -735,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/729082033612932",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-698c02e9-56be-47fd-a3df-1e6a3a5c5982",
       "name": "Old Town Plumbing",
       "niche": "plumbing",
@@ -756,14 +708,14 @@
       "lat": 33.03376,
       "lon": -97.01585,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-c50440a9-3201-4d44-9021-9c56a8d4c282",
       "name": "1-800-Plumber +Air of Frisco",
       "niche": "plumbing",
@@ -783,35 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/759030983967664",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-7be0e808-6914-4d24-aa2b-f2e1bce67b8a",
-      "name": "plumbingrepairlewisvilletx.",
-      "niche": "plumbing",
-      "citySlug": "lewisville",
-      "stateCode": "TX",
-      "address": "500 W Main St, Lewisville, TX, 75057",
-      "phone": "(469) 977-2243",
-      "email": "service@lewisville.plumbingrepairtx.com",
-      "website": "http://lewisville.plumbingrepairtx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.39,
-      "openingHours": null,
-      "lat": 33.04527,
-      "lon": -97.00466,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/966009676594830",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-c6e93e3c-ecb4-4219-b0bb-28e042544bce",
       "name": "Wave Plumbing",
       "niche": "plumbing",
@@ -831,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1932224897046118",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-9e2a263d-c688-4a3a-b381-365082de8af7",
       "name": "Poseidon’s Elite Plumbing, Inc.",
       "niche": "plumbing",
@@ -855,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/672826709242846",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-b59f315d-5884-401c-9f93-c91e6274c086",
       "name": "RapidRooter Plumber Lewisville",
       "niche": "plumbing",
@@ -879,8 +807,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/593399573866797",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

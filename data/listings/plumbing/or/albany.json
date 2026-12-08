@@ -14,9 +14,9 @@
     "lon": -123.0966,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-1c566e3e-5429-4bc8-8607-1061d4bb49bd",
-      "name": "American Rooter",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "OR",
-      "address": "149 41st Ave SE, Albany, OR, 97322-3891",
-      "phone": "(541) 497-5164",
-      "email": null,
-      "website": "https://www.americanrooter.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 44.60215,
-      "lon": -123.09942,
-      "categories": [
-        "septic_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-8226480a-5b3c-40d4-83f5-8d3acf1e1c02",
       "name": "Linn Benton Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-5181c586-a13e-4a3c-81de-0a7d5372e5e8",
       "name": "Stutzman Services",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-3a10b965-701a-4560-92c3-37df366e5850",
-      "name": "Ron Knight Plumbing",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "OR",
-      "address": "2694 NW Happy Dr, Albany, OR, 97321",
-      "phone": "(541) 928-7279",
-      "email": null,
-      "website": "http://ronknightplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.99,
-      "openingHours": null,
-      "lat": 44.6677,
-      "lon": -123.14828,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-b12b0ef3-471f-4bf9-8360-bb199adf3b2b",
       "name": "Einstein Pros Plumbing Albany Oregon",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-0940833a-932b-4ad0-84dd-82a5317d7a6e",
       "name": "Brass Plumbing Inc",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-117c2317-e776-45c1-9a22-348bb194226f",
       "name": "Caravan Plumbing Curtis Savage",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-a46c9159-2237-42ad-a77c-c1fe4dd2ddf6",
       "name": "Weis Plumbing LLC",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-5a6cb52b-c830-4a5f-8e33-149752ea4a5f",
       "name": "Stovall Plumbing",
       "niche": "plumbing",
@@ -300,14 +252,14 @@
       "lat": 44.63321,
       "lon": -123.13956,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-129add39-5b50-4403-9fb1-0ddddbbc8cd3",
       "name": "Complete Plumbing Systems",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-9255828d-dfe6-453c-8067-9e8ed3ac14c0",
       "name": "Plumbing Pros, Inc.",
       "niche": "plumbing",
@@ -348,38 +300,14 @@
       "lat": 44.54806,
       "lon": -122.99977,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-38d8c892-02e6-422a-9009-328e9e80e482",
-      "name": "Underground Tech.",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "OR",
-      "address": "Rise Services, 3011 Salem Ave SE, Albany, OR, 97321-4549",
-      "phone": "(541) 239-3541",
-      "email": "shane@undergroundtech.net",
-      "website": "https://www.undergroundtech.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.59,
-      "openingHours": null,
-      "lat": 44.59449,
-      "lon": -122.58168,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1258059377388473",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-744134c6-4748-4fff-95ab-30ddc102d310",
       "name": "American Rooter Sewer & Septic",
       "niche": "plumbing",
@@ -399,8 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/975259289207308",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -15,8 +15,8 @@
     "timezone": "America/New_York"
   },
   "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1540105092977485",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://valbruniplumbingandheating.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.4,
+      "score": 60.4,
       "openingHours": "Mo-Fr 08:00-16:30",
       "lat": 41.4284,
       "lon": -74.42903,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -84,11 +84,11 @@
       "lat": 41.4622,
       "lon": -74.36453,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/AstarHeatingandAir/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/595587687258968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -127,16 +127,16 @@
       "website": "https://a1sewerserviceny.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.44,
+      "score": 52.34,
       "openingHours": null,
       "lat": 41.45043,
       "lon": -74.42807,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/681186572",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/189771947732683",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,10 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
+      "id": "osm-way-549847734",
+      "name": "Comfortzone Mechanical Services Inc.",
+      "niche": "plumbing",
+      "citySlug": "middletown",
+      "stateCode": "NY",
+      "address": "73 Watkins Avenue, Middletown, NY 10940",
+      "phone": "(845) 344-4424",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.26,
+      "openingHours": null,
+      "lat": 41.45805,
+      "lon": -74.41755,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/549847734",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-62b54af0-71eb-4232-af40-d67550fbbd08",
       "name": "G Richard Truex Plumbing & Heating",
       "niche": "plumbing",
@@ -280,31 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "osm-way-549847734",
-      "name": "Comfortzone Mechanical Services Inc.",
-      "niche": "plumbing",
-      "citySlug": "middletown",
-      "stateCode": "NY",
-      "address": "73 Watkins Avenue, Middletown, NY 10940",
-      "phone": "(845) 344-4424",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.36,
-      "openingHours": null,
-      "lat": 41.45805,
-      "lon": -74.41755,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/549847734",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

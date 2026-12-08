@@ -14,12 +14,36 @@
     "lon": -88.1162,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 47,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 41,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-e3da68fd-094d-48ec-b42b-492dbf7103c7",
+      "name": "Hughes Plumbing & Utility",
+      "niche": "plumbing",
+      "citySlug": "mobile",
+      "stateCode": "AL",
+      "address": "3425 Anton St, Mobile, AL, 36612-1616",
+      "phone": "(251) 476-5002",
+      "email": "tjackson@hpuconline.com",
+      "website": "https://www.hpuconline.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.75,
+      "openingHours": null,
+      "lat": 30.74581,
+      "lon": -88.1244,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-ee888326-b006-4d07-955b-4e024fa7da41",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-6aa8c953-a98d-46c5-8524-56b114ea7bbe",
       "name": "Hansen Plumbpros",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/hansenplumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-3e95bb58-5ee7-4fe5-a94c-0774c42499ee",
       "name": "Quick and Easy Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101535025950320",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-6934865f-c010-4896-908d-7c6c73e6eeca",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-453d5a40-55ba-4683-b013-0fa240d56c2e",
       "name": "Moody Plumbing Co.",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-e461c1a1-b760-4b08-9b08-9dd228498935",
       "name": "Dyson Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-1cc1a91e-f8cd-4f0a-b9ab-fd198834c215",
       "name": "Ez-flow Plumbing And Drain Cleaning",
       "niche": "plumbing",
@@ -184,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-c3ee7edc-83f6-4cc2-99de-2efa4f5a86ef",
-      "name": "Rowe Plumbing And Irrigation Llc",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "2601 Halls Mill Rd, Mobile, AL, 36606-4608",
-      "phone": "(251) 605-3141",
-      "email": null,
-      "website": "http://roweplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 30.65445,
-      "lon": -88.10292,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -372,38 +372,14 @@
       "lat": 30.67156,
       "lon": -88.09734,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-77c1677d-2897-4eab-b8fa-1491bc4281d0",
-      "name": "Womack Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "7154 Oakbriar Dr N, Mobile, AL, 36619",
-      "phone": "(251) 272-2012",
-      "email": null,
-      "website": "http://www.homeadvisor.com/rated.WomackPlumbing.57866582.html?m=facebookpages",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.4,
-      "openingHours": null,
-      "lat": 30.60618,
-      "lon": -88.2091,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-b89650f9-0c81-40f3-918f-a2a0ed6dbe3c",
       "name": "Quality Septic LLC",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-264c36ba-d930-4ba0-94e9-b6dc18a0e4e8",
       "name": "Ellison Plumbing & Piping Inc",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-1be5b7db-9973-405f-b794-b25de519f747",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -471,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204500222921999",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-b0702315-b229-4c5f-9f6b-04264c7301a4",
       "name": "DrainBusters Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-e12eafa8-3dbc-4de4-aa2c-f963b7e28f4a",
       "name": "Coastal Plumbing Solutions",
       "niche": "plumbing",
@@ -516,14 +492,14 @@
       "lat": 30.60918,
       "lon": -88.2617,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-44dec17a-86b3-4ae2-8678-c4bcf8b38adf",
       "name": "Gaines Plumbing Llc",
       "niche": "plumbing",
@@ -544,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-5260299d-9044-4031-b096-927bf718a230",
-      "name": "UA Local 119 Plumbers and Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "2456 Old Shell Rd, Mobile, AL, 36607",
-      "phone": "(251) 476-0035",
-      "email": "bm@ualocal119.org",
-      "website": "http://www.ualocal119.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.06,
-      "openingHours": null,
-      "lat": 30.69027,
-      "lon": -88.09817,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148707199298613",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-6182b1f2-6105-4aae-b1b9-2e5e7f485a03",
       "name": "One Call Plumbing Service",
       "niche": "plumbing",
@@ -591,59 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/741280435919093",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-e3da68fd-094d-48ec-b42b-492dbf7103c7",
-      "name": "Hughes Plumbing & Utility",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "3425 Anton St, Mobile, AL, 36612-1616",
-      "phone": "(251) 476-5002",
-      "email": null,
-      "website": "https://www.hpuconline.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.75,
-      "openingHours": null,
-      "lat": 30.74581,
-      "lon": -88.1244,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-eef8a538-8b35-4759-923e-0ad6a5504500",
-      "name": "Hughes Construction, Plumbing, and Utility Contractors",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "2473 Eslava Creek Pkwy, Mobile, AL, 36606-2034",
-      "phone": "(251) 476-5002",
-      "email": "tjackson@hpuconline.com",
-      "website": "http://hpuconline.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.59,
-      "openingHours": null,
-      "lat": 30.67029,
-      "lon": -88.09917,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/508186942529675",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-78b61956-9960-4019-93b7-b6a8abb0eefd",
       "name": "Donaghey James B Inc Mechanical Contractors",
       "niche": "plumbing",
@@ -664,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-a985a5cb-362b-4b4e-94cd-08b9db308126",
       "name": "Walley Plumbing Company",
       "niche": "plumbing",
@@ -687,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/285390555148850",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-14aeb7a9-79ad-45f1-840a-1bcc77ac5357",
       "name": "Mike Flynn Plumbing Co Inc",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-2155cff9-30bb-40bc-90e1-936d1526bd07",
       "name": "Williams Plumbing, LLC",
       "niche": "plumbing",
@@ -736,34 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-a5fdac41-f83d-495d-87d1-7fe98d41429e",
-      "name": "Advanced Service Plus Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "3800 Halls Mells Rd, Mobile, AL, 36693",
-      "phone": "(251) 272-3830",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.06,
-      "openingHours": null,
-      "lat": 30.63205,
-      "lon": -88.13044,
-      "categories": [
-        "plastics_company"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-718656da-bd84-4fe7-9b7a-6d56222a15d7",
       "name": "Premier Plumbing & Piping Inc",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-15e922b2-a6f4-41d0-bdc1-1392d4183107",
       "name": "Quality Plumbing Co",
       "niche": "plumbing",
@@ -808,34 +688,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-dca77a0f-2b17-4d33-a4e1-e861f59aea8f",
-      "name": "EZ-Flow Plumbing and Drain",
+      "rank": 29,
+      "id": "ov-77c1677d-2897-4eab-b8fa-1491bc4281d0",
+      "name": "Womack Plumbing",
       "niche": "plumbing",
       "citySlug": "mobile",
       "stateCode": "AL",
-      "address": "507 Holcombe Ave, Mobile, AL, 36606",
-      "phone": "(251) 661-3131",
+      "address": "7154 Oakbriar Dr N, Mobile, AL, 36619",
+      "phone": "(251) 272-2012",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 46.23,
+      "score": 47.4,
       "openingHours": null,
-      "lat": 30.67261,
-      "lon": -88.08913,
+      "lat": 30.60618,
+      "lon": -88.2091,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-fd638b82-547f-4edf-9ab6-9def792438d9",
       "name": "Surfside Services",
       "niche": "plumbing",
@@ -856,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-9f69ca78-7b9b-499d-86fe-a67459634208",
       "name": "Surfside Plumbing",
       "niche": "plumbing",
@@ -880,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-44786236-8a3e-454b-b861-22719493e841",
       "name": "QPI Services Inc. Plumbing & Gas",
       "niche": "plumbing",
@@ -903,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1653307024692379",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-26cd2f07-87bb-41c7-a0f7-42b7866a70ba",
       "name": "Jarvis Plumbing",
       "niche": "plumbing",
@@ -928,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-728d803d-ca5e-4a86-a780-d622ea67d2f6",
       "name": "Advanced Plumbing Service Company",
       "niche": "plumbing",
@@ -952,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 35,
       "id": "ov-f882436a-3de9-4475-8956-07dfc17b0b7f",
       "name": "SLC Plumbing",
       "niche": "plumbing",
@@ -975,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/378121292043502",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 36,
       "id": "ov-ad29d53e-4c31-46fa-b679-a950bd43715b",
       "name": "Gulf Plumbing",
       "niche": "plumbing",
@@ -1000,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 37,
       "id": "ov-f7d409af-1b0f-4ebf-8d36-2b9769359665",
       "name": "All Clear Plumbing and Drain",
       "niche": "plumbing",
@@ -1023,35 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1741840772505475",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-8cccd6ca-ae67-4f8d-b87a-1ca2011f5c6c",
-      "name": "Roto-Rooter Mobile, AL",
-      "niche": "plumbing",
-      "citySlug": "mobile",
-      "stateCode": "AL",
-      "address": "2001 West I-65 Service Road North, Mobile, AL, 36618",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/mobileal/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.25,
-      "openingHours": null,
-      "lat": 30.69536,
-      "lon": -88.03989,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-98b2c085-059e-4e36-82f3-bc008993f4f4",
       "name": "Manley Plumbing Co",
       "niche": "plumbing",
@@ -1072,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-fd489413-9834-4bce-bef8-e071e04f4f3b",
       "name": "Advanced Service Plus Plumbing & Drain",
       "niche": "plumbing",
@@ -1096,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 40,
       "id": "ov-19f95edf-9d35-487a-924d-c053f69f5802",
       "name": "Blackstone Plumbing & Piping",
       "niche": "plumbing",
@@ -1120,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 41,
       "id": "ov-3c47472d-1a58-455f-82fa-05762cbbde7f",
       "name": "PIRTEK",
       "niche": "plumbing",
@@ -1143,8 +999,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/859566537244649",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

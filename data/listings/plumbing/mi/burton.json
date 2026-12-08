@@ -14,33 +14,33 @@
     "lon": -83.6175,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-a3c340b9-b144-4bf7-8379-6ebf6dc2938f",
-      "name": "Steve's Plumbing and Heating",
+      "id": "ov-34efa9fb-125a-4982-8864-b7dcdd315350",
+      "name": "Steve Plumbing and Excavating LLC",
       "niche": "plumbing",
       "citySlug": "burton",
       "stateCode": "MI",
       "address": "1212 N Genesee Rd, Burton, MI, 48509",
       "phone": "(810) 742-4270",
-      "email": "stevesplumbingisgood@yahoo.com",
-      "website": "http://armstrongair.com/",
+      "email": "info@stevesphc.com",
+      "website": "http://stevesphc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.29,
       "openingHours": null,
-      "lat": 43.02478,
-      "lon": -83.61471,
+      "lat": 43.02479,
+      "lon": -83.61481,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.youtube.com/@RockServicePros",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-34efa9fb-125a-4982-8864-b7dcdd315350",
-      "name": "Steve Plumbing and Excavating LLC",
-      "niche": "plumbing",
-      "citySlug": "burton",
-      "stateCode": "MI",
-      "address": "1212 N Genesee Rd, Burton, MI, 48509",
-      "phone": "(810) 742-4270",
-      "email": "info@stevesphc.com",
-      "website": "http://stevesphc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.79,
-      "openingHours": null,
-      "lat": 43.02479,
-      "lon": -83.61481,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105848595179347",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-f83267e9-1f33-4da9-8233-8f3719a883d9",
       "name": "Kopec Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

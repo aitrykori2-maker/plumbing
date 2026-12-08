@@ -14,9 +14,9 @@
     "lon": -79.8962,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,20 +87,20 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/496858783982756",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-5f0b3908-14da-401f-9a8e-b93da9f83064",
-      "name": "Dr Waterheater",
+      "id": "ov-1b055f66-26d1-46e9-9e5b-fdbf89b19073",
+      "name": "A Rooter Man",
       "niche": "plumbing",
       "citySlug": "butler",
       "stateCode": "PA",
       "address": "218 S Washington St, Butler, PA, 16001-5754",
-      "phone": "(724) 284-1312",
+      "phone": "(724) 283-3338",
       "email": null,
-      "website": "https://www.drwaterheaterinc.com/",
+      "website": "https://www.rooterman.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 48.47,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-1b055f66-26d1-46e9-9e5b-fdbf89b19073",
-      "name": "A Rooter Man",
-      "niche": "plumbing",
-      "citySlug": "butler",
-      "stateCode": "PA",
-      "address": "218 S Washington St, Butler, PA, 16001-5754",
-      "phone": "(724) 283-3338",
-      "email": null,
-      "website": "https://www.rooterman.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.47,
-      "openingHours": null,
-      "lat": 40.85917,
-      "lon": -79.89734,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-bd1feaf4-96d9-4af9-9f3c-3b56cb09c0f4",
       "name": "Atlas Plumbing North",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109869788312062",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-20b71c53-9e16-40ba-859a-c4ad8f933c2d",
       "name": "Pouring Rain Plumbing LLC",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/610440742152364",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

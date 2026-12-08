@@ -14,9 +14,9 @@
     "lon": -108.7423,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/502480402957457",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100171728493734",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,31 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-8f9d0fc7-aa61-41ab-863d-3b06d45f32fe",
-      "name": "Williams Plumbing",
+      "id": "ov-6d916d9d-c846-46e7-bbbd-57450775464a",
+      "name": "Roto-Rooter Gallup, NM",
       "niche": "plumbing",
       "citySlug": "gallup",
       "stateCode": "NM",
       "address": "600 W Maloney Ave, Gallup, NM, 87301",
       "phone": "(505) 722-4461",
       "email": null,
-      "website": "https://www.getwilliamsplumbing.com/",
+      "website": "https://www.rotorooter.com/gallupnm/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.46,
+      "score": 56.51,
       "openingHours": null,
-      "lat": 35.52965,
-      "lon": -108.74942,
+      "lat": 35.52631,
+      "lon": -108.74201,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1963559966996616",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-6d916d9d-c846-46e7-bbbd-57450775464a",
-      "name": "Roto-Rooter Gallup, NM",
-      "niche": "plumbing",
-      "citySlug": "gallup",
-      "stateCode": "NM",
-      "address": "600 W Maloney Ave, Gallup, NM, 87301",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/gallupnm/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.91,
-      "openingHours": null,
-      "lat": 35.52631,
-      "lon": -108.74201,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-78d58418-a761-4654-b69e-cb5a7f895bc8",
       "name": "Om Construction",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

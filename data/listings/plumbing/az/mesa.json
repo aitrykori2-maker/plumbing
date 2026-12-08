@@ -14,9 +14,9 @@
     "lon": -111.718,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 163,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://itsjustplumbsmart.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.12,
+      "score": 70.12,
       "openingHours": "24/7",
       "lat": 33.41577,
       "lon": -111.76654,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://www.smithservicesaz.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.08,
+      "score": 70.08,
       "openingHours": "24/7",
       "lat": 33.44775,
       "lon": -111.72074,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/257292591228",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-fec9e6c6-79d9-4108-bedd-42095ffd0125",
+      "name": "Farnsworth Heating Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "460 S Greenfield Rd Ste 5, Mesa, AZ, 85206-2062",
+      "phone": "(480) 830-6200",
+      "email": "bruce@farnsworthheatingandcooling.com",
+      "website": "https://www.farnsworthheatingandcooling.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.87,
+      "openingHours": null,
+      "lat": 33.40677,
+      "lon": -111.73692,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-4fc28778-1d40-4b7d-a53e-028f2dfbac1c",
       "name": "Rooter 1",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-33b96d5e-705b-4a4a-9308-68709c3bd165",
       "name": "BENJAMIN PLUMBING LLC",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/benjamin_plumbing_az/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-30018832-4bd8-4000-b461-78af794a78a4",
       "name": "Ryco Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-f0e87aed-a47b-4895-bdf0-9f69733a4be4",
       "name": "Desert Eagle Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-8ca7fb5d-df3c-46a5-82cd-becc464362b8",
       "name": "Adair Plumbing, Llc.",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-1160bfb2-e087-4070-b231-c8c02e5e688c",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-5651b2c2-3f6b-4dff-ae2f-e8a35fb41dd0",
       "name": "Paar Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "id": "ov-44fa1b3b-1e5a-470b-baaa-0339f6fd96b9",
+      "name": "Total Plumbing & Drain",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4835 E Indigo St, Mesa, AZ, 85205",
+      "phone": "(480) 915-3968",
+      "email": "thetotalplumbing@gmail.com",
+      "website": "http://www.thetotalplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.11,
+      "openingHours": null,
+      "lat": 33.44498,
+      "lon": -111.72627,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-8a809822-4bbf-4c90-b78e-3da698664f03",
       "name": "J and H Plumbing LLC",
       "niche": "plumbing",
@@ -279,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166170493409821",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": "ov-b9f5460f-0626-48af-b10d-cf28dc1106c4",
       "name": "Wrigley's Water Works LLC",
       "niche": "plumbing",
@@ -303,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1024060267467653",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "id": "ov-078b71d0-7970-40ec-87bc-5f738b64d8ee",
       "name": "Basic Plumbing & Rooter",
       "niche": "plumbing",
@@ -328,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "ov-6a3c8cdd-af65-4a57-864b-58e3586d8ea7",
       "name": "Tameron's Plumbing and Septic Service",
       "niche": "plumbing",
@@ -351,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/245407835469918",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-4a3e6649-8cd9-4c07-8bc6-15c7e7a9b6bb",
       "name": "Jon Robinson's Solar & Plumbing",
       "niche": "plumbing",
@@ -375,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141706860026304",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "id": "ov-5f03f770-15df-4ac5-873b-36be31f222b5",
       "name": "State 48 Plumbing",
       "niche": "plumbing",
@@ -400,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "id": "ov-995fcacf-825a-4da2-a5f3-69c3c268e852",
       "name": "The Plumbing Company",
       "niche": "plumbing",
@@ -423,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/152468838142317",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "id": "ov-50cd5ffd-763e-4163-ba3a-990c1b45f0f8",
       "name": "Mesa Plumbing Company",
       "niche": "plumbing",
@@ -448,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-1c13da2b-6562-4aef-87d1-538e4ce2251a",
-      "name": "Farnsworth Heating, Cooling and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "2341 S Signal Butte Rd, Mesa, AZ, 85209",
-      "phone": "(480) 830-6200",
-      "email": "bruce@farnsworthheatingandcooling.com",
-      "website": "http://www.farnsworthheatingandcooling.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.47,
-      "openingHours": null,
-      "lat": 33.37324,
-      "lon": -111.6011,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-d3e627fb-ea37-4ea5-900d-d30bf6bc311b",
       "name": "Mighty Rooter",
       "niche": "plumbing",
@@ -496,34 +520,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-4af8de97-9cf1-496d-9396-5c2c16752681",
-      "name": "Schroeder Plumbing",
+      "rank": 22,
+      "id": "ov-f00f5b89-70b7-40fc-b06b-a5d95b6a205d",
+      "name": "ON Services Mechanical, Electrical, Plumbing, & HVAC",
       "niche": "plumbing",
       "citySlug": "mesa",
       "stateCode": "AZ",
-      "address": "633 W 2nd Ave, Mesa, AZ, 85210",
-      "phone": "(480) 326-6959",
+      "address": "633 W 2ND Ave, MESA, AZ, 85210",
+      "phone": "(480) 447-5299",
       "email": "info@schroederplumbing.com",
-      "website": "https://www.schroederplumbing.com/",
+      "website": "https://onservicesllc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.41,
       "openingHours": null,
-      "lat": 33.41055,
-      "lon": -111.84521,
+      "lat": 33.41144,
+      "lon": -111.84527,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-277d9c7f-7c64-4973-9cc6-aef80d7932ba",
       "name": "All Star Plumbing",
       "niche": "plumbing",
@@ -543,32 +567,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166151456735517",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-21bfd19b-cf8d-4e97-9c2f-20a3f5e32a40",
-      "name": "One Call Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "1855 E Southern Ave, Mesa, AZ, 85204-5210",
-      "phone": "(480) 663-2255",
-      "email": "contact@azplumbers.com",
-      "website": "http://www.azplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.81,
-      "openingHours": "Mo-Su 09:00-09:00",
-      "lat": 33.39293,
-      "lon": -111.79108,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1828851587335865",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -583,43 +583,67 @@
       "website": "https://hydroplumbingllc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.26,
+      "score": 65.16,
       "openingHours": "Mo-Fr 08:00-16:00; Sa, Su off",
       "lat": 33.36982,
       "lon": -111.84595,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/11385129639",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
-      "id": "ov-9384ffad-f22d-4036-b125-dcf919434603",
-      "name": "Delta Mechanical",
+      "id": "ov-a95e2aee-79e3-489b-b3f7-157205ddd424",
+      "name": "Water Heater Warehouse",
       "niche": "plumbing",
       "citySlug": "mesa",
       "stateCode": "AZ",
-      "address": "6056 E Baseline Rd., Unit 155, Mesa, AZ, 85206",
-      "phone": "(866) 898-0007",
-      "email": "marty@deltamechanical.com",
-      "website": "https://deltamechanical.com/",
+      "address": "1830 S Alma School Rd Ste 116, Mesa, AZ, 85210-3086",
+      "phone": "(480) 663-2255",
+      "email": "contact@azplumbers.com",
+      "website": "https://waterheaterwarehouseaz.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.81,
-      "openingHours": null,
-      "lat": 33.38025,
-      "lon": -111.70012,
+      "score": 65.07,
+      "openingHours": "Mo-Su 09:00-09:00",
+      "lat": 33.38228,
+      "lon": -111.85952,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/deltamechanica1",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
+      "id": "ov-aa656ad6-ad87-4a96-86e1-b8bcee69d47b",
+      "name": "Delta Plumbing Repipe and Drains",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "6056 E Baseline Rd Ste 155, Mesa, AZ, 85206",
+      "phone": "(623) 439-5060",
+      "email": "marty@deltamechanical.com",
+      "website": "https://www.deltaplumbingdrains.com/service-area/arizona/mesa-plumbing-repipe-drains",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.21,
+      "openingHours": null,
+      "lat": 33.38091,
+      "lon": -111.69901,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 27,
       "id": "ov-b274d79f-5b1c-48a6-95a7-4e7aa98dcff7",
       "name": "Travis & Sons Plumbing & Rooter Inc",
       "niche": "plumbing",
@@ -639,11 +663,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2178572302354430",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "ov-f9809df0-bd8b-42e8-971d-7803cb6d50a4",
       "name": "Sun Valley Plumbing Inc",
       "niche": "plumbing",
@@ -664,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "ov-8d07dcb7-f5bf-439e-ad9e-c4550002aff0",
       "name": "The Cooling & Plumbing Co",
       "niche": "plumbing",
@@ -684,14 +708,14 @@
       "lat": 33.41561,
       "lon": -111.72263,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "ov-f97423b5-9d66-4791-b59c-a14170ddc2bf",
       "name": "Jb Water & Air",
       "niche": "plumbing",
@@ -712,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "ov-1dd29274-d493-4ba0-bdfd-bba2a626fe88",
       "name": "Reliable Rooter and Plumbing",
       "niche": "plumbing",
@@ -735,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100935961574652",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "ov-6348180f-2461-46d9-a9bb-8438047b6e86",
       "name": "Around The Clock Plumbing",
       "niche": "plumbing",
@@ -759,32 +783,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121590874565910",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
-      "id": "ov-fec9e6c6-79d9-4108-bedd-42095ffd0125",
-      "name": "Farnsworth Heating Cooling & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "460 S Greenfield Rd Ste 5, Mesa, AZ, 85206-2062",
-      "phone": "(480) 830-6200",
-      "email": null,
-      "website": "https://www.farnsworthheatingandcooling.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.87,
-      "openingHours": null,
-      "lat": 33.40677,
-      "lon": -111.73692,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -807,32 +807,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106492672392446",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
-      "id": "ov-297ca73e-20ef-4b44-a779-d32ed84c95ab",
+      "id": "ov-04099b8a-5cbd-4320-9ce3-ff245e8c033a",
       "name": "Matrix Plumbing & Mechanical",
       "niche": "plumbing",
       "citySlug": "mesa",
       "stateCode": "AZ",
-      "address": "1817 S Horne, Mesa, AZ, 85204-6526",
+      "address": "4008 E Presidio St, Mesa, AZ, 85215",
       "phone": "(480) 832-0356",
       "email": "service@mpmarizona.com",
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 57.69,
+      "score": 57.77,
       "openingHours": null,
-      "lat": 33.38243,
-      "lon": -111.81289,
+      "lat": 33.47299,
+      "lon": -111.7441,
       "categories": [
-        "gutter_service"
+        "contractor"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
@@ -855,8 +855,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106918919000186",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
@@ -880,7 +880,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -904,7 +904,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
@@ -924,11 +924,11 @@
       "lat": 33.39362,
       "lon": -111.83678,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 39,
@@ -952,7 +952,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 40,
@@ -976,7 +976,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 41,
@@ -1000,7 +1000,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 42,
@@ -1024,7 +1024,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 43,
@@ -1048,7 +1048,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 44,
@@ -1072,7 +1072,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 45,
@@ -1096,34 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 46,
-      "id": "ov-086fa41e-d7a5-4305-b9ab-9c2ea668e5be",
-      "name": "Action Plumbing Heating Air & Electric",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "3707 E Southern Ave Ste 6622, Mesa, AZ, 85206",
-      "phone": "(928) 275-3725",
-      "email": null,
-      "website": "https://actionplumbing.net/?loc=az_1",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.28,
-      "openingHours": null,
-      "lat": 33.39235,
-      "lon": -111.75072,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
       "id": "ov-53b627dd-ff9c-43af-99c1-044e3a834fe4",
       "name": "Rad Plumbing",
       "niche": "plumbing",
@@ -1140,14 +1116,14 @@
       "lat": 33.37926,
       "lon": -111.74448,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-b9a50da1-15b7-415d-a988-01d80bea8ff7",
       "name": "Judds Plumbing LLC",
       "niche": "plumbing",
@@ -1164,62 +1140,14 @@
       "lat": 33.44227,
       "lon": -111.70087,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
-      "id": "ov-f70416a6-7f9f-4ad2-9471-d230193c454f",
-      "name": "Newwaterheater",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "4835 E Indigo St Ste 102, Mesa, AZ, 85205-3236",
-      "phone": "(800) 381-1698",
-      "email": null,
-      "website": "https://newwaterheater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.11,
-      "openingHours": null,
-      "lat": 33.44503,
-      "lon": -111.72632,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-ff61bb99-31f1-4697-a77e-b545daba05cb",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "4863 E Ingram St, Mesa, AZ, 85205",
-      "phone": "(480) 265-3636",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 33.44662,
-      "lon": -111.72522,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-7086415e-b5c5-4690-b843-6921a003d909",
       "name": "The Plumber",
       "niche": "plumbing",
@@ -1240,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "ov-f23d5603-82b9-4cc9-9283-0c8953b58451",
       "name": "Irontree Construction Inc",
       "niche": "plumbing",
@@ -1264,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "ov-d86a91d2-f30e-408b-b200-6ed297efe93b",
       "name": "Pipes Mechanical Services",
       "niche": "plumbing",
@@ -1288,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-62dafd9d-86cb-45ec-a715-df8b3a130513",
       "name": "Rainforest Plumbing & Air",
       "niche": "plumbing",
@@ -1312,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-9a3ad39f-411b-4d7b-91f4-b59df51e6f1e",
       "name": "Davis Plumbing & Drain Service",
       "niche": "plumbing",
@@ -1336,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-47211ff9-fa63-45ab-b185-66e669ace2ef",
       "name": "Pro Main Drain & Plumber Mesa",
       "niche": "plumbing",
@@ -1360,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "ov-97d131f1-a247-48b9-ba64-b6e9e3ec8d48",
       "name": "911 Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -1384,58 +1312,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-439cce60-b824-4f25-b3be-918514276210",
-      "name": "Howard Family Plumbing",
+      "rank": 55,
+      "id": "ov-eb97bebf-6574-4403-97bc-eff82189b246",
+      "name": "Reidhead Plumbing And Solar",
       "niche": "plumbing",
       "citySlug": "mesa",
       "stateCode": "AZ",
-      "address": "4710 E Falcon Dr, Mesa, AZ, 85215",
-      "phone": "(480) 300-3040",
+      "address": "2309 E Main St, Mesa, AZ, 85213-9110",
+      "phone": "(480) 306-7442",
       "email": null,
-      "website": "https://www.howardfamilyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.01,
-      "openingHours": null,
-      "lat": 33.45378,
-      "lon": -111.72891,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
-      "id": "ov-3657c61d-fc31-4568-9e7b-883627804922",
-      "name": "All Time Plumbing and Drains",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "2309 E Main St, Mesa, AZ, 85213",
-      "phone": "(602) 679-9080",
-      "email": null,
-      "website": "https://www.alltimeplumbinganddrains.com/",
+      "website": "https://www.reidheadplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.99,
       "openingHours": null,
-      "lat": 33.41504,
+      "lat": 33.41498,
       "lon": -111.78152,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 56,
       "id": "ov-9d1ab290-0d40-4f26-95b2-1b58114eeed1",
       "name": "Lawson Family Plumbing, Inc.",
       "niche": "plumbing",
@@ -1456,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 57,
       "id": "ov-dc3f416e-57e0-4902-81f1-2254fc2b1d62",
       "name": "Paramount Plumbing",
       "niche": "plumbing",
@@ -1480,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 58,
       "id": "ov-2b546f15-9205-4d3c-8c75-04a782d074b6",
       "name": "Arizona's Dukes Of Air & Plumbing",
       "niche": "plumbing",
@@ -1504,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-58607ee8-f0eb-48ea-8689-7ef81ce5b3bd",
-      "name": "Mesa Gateway Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "3445 E Norwood Cir, Mesa, AZ, 85213",
-      "phone": "(480) 695-4399",
-      "email": null,
-      "website": "http://mesagatewayplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.83,
-      "openingHours": null,
-      "lat": 33.46274,
-      "lon": -111.75637,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 59,
       "id": "ov-046855ce-4e9b-450d-982f-000097efd2ae",
       "name": "Tucker Plumbing, Inc.",
       "niche": "plumbing",
@@ -1552,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 60,
       "id": "ov-4ca6cbd5-4108-4e34-923a-c2199d257fd5",
       "name": "Compton Plumbing Services",
       "niche": "plumbing",
@@ -1576,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 61,
       "id": "ov-d4f63e2c-5e7e-4f39-ab8c-5f7062f2fa5c",
       "name": "Master Rooter",
       "niche": "plumbing",
@@ -1600,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 62,
       "id": "ov-4eac8e2f-ae26-40a0-b235-d2d1d52f7bc8",
       "name": "Right Now Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 63,
       "id": "ov-76fa90a2-bb52-4ebe-bf2b-1dc6d881f2e2",
       "name": "Armer Corporation",
       "niche": "plumbing",
@@ -1648,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 64,
       "id": "ov-d9dd2bef-91d6-409a-8eb6-4d06d144da9e",
       "name": "Prestige Plumbing Co.",
       "niche": "plumbing",
@@ -1672,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 65,
       "id": "ov-279056fe-cb6a-4ce8-85f3-dee42892bb98",
       "name": "Cactus Plumbing And Air",
       "niche": "plumbing",
@@ -1696,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 66,
       "id": "ov-1724b54f-b9b3-4081-b611-31821cf365be",
       "name": "S3 Plumbing",
       "niche": "plumbing",
@@ -1716,14 +1596,14 @@
       "lat": 33.47774,
       "lon": -111.72835,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 67,
       "id": "ov-aec2b13a-3c33-4cf7-a055-76cd9b10825d",
       "name": "Arnett Plumbing",
       "niche": "plumbing",
@@ -1744,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 68,
       "id": "ov-1a2977ee-6a64-49db-aebc-8fe21a9ea4d8",
       "name": "One Stop Plumbing Services",
       "niche": "plumbing",
@@ -1768,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 69,
       "id": "ov-3df4c445-b05d-412c-b338-a3c875422571",
       "name": "Pipetech Plumbing & Rooter",
       "niche": "plumbing",
@@ -1792,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 70,
       "id": "ov-03a618dd-8b20-490a-8837-3a3ea7b28dd6",
       "name": "Nexlvl Services",
       "niche": "plumbing",
@@ -1816,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 71,
       "id": "ov-2f06432f-2e87-4f20-9bd0-8e8847162c70",
       "name": "Pm Plumbing & Mechanical, Inc.",
       "niche": "plumbing",
@@ -1840,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 72,
       "id": "ov-a1ca1af9-ce28-4e29-ae26-74b77ef066a5",
       "name": "THE PLUMBING DR.",
       "niche": "plumbing",
@@ -1864,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 73,
       "id": "ov-1aa190bb-ac20-49ca-ab60-b63ce7bd0946",
       "name": "Camcor Plumbing & Water Treatment",
       "niche": "plumbing",
@@ -1888,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 74,
       "id": "ov-7082791e-023f-484b-99ea-b12d6a3e9d7a",
       "name": "Plumbing Stars",
       "niche": "plumbing",
@@ -1912,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 75,
       "id": "ov-54b43537-59e5-495e-96b5-8cb784c309ca",
       "name": "Freedom Air Conditioning Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -1936,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 76,
       "id": "ov-911bfeec-5c26-47f0-9287-2851136fe256",
       "name": "Gilbert Plumbing Co",
       "niche": "plumbing",
@@ -1960,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 77,
       "id": "ov-0d53a783-9091-4987-98cb-9bdd3e3565cf",
       "name": "Whitton Plumbing",
       "niche": "plumbing",
@@ -1984,34 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
-      "id": "ov-fc5eaa5c-2aa5-4e23-ae3d-ed8e2425851d",
-      "name": "BSJ Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "211 E 10th Dr Ste 1, Mesa, AZ, 85210",
-      "phone": "(480) 325-0886",
-      "email": null,
-      "website": "https://www.bsjplumbing.com/?utm_source=bing&utm_medium=organic&utm_campaign=bp",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.58,
-      "openingHours": null,
-      "lat": 33.39548,
-      "lon": -111.82722,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 84,
+      "rank": 78,
       "id": "ov-3d7105e7-ae95-42c7-b4dd-a62b8c6fed5a",
       "name": "Chas Roberts A/c & Plumbing",
       "niche": "plumbing",
@@ -2032,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 79,
       "id": "ov-28517c27-3a49-4828-b191-40efcea8567e",
       "name": "Kendall Plumbing & Rooter",
       "niche": "plumbing",
@@ -2056,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 80,
       "id": "ov-5279b26b-53bc-49f7-b8e1-01cc178e6fe7",
       "name": "Gold Canyon Plumbing",
       "niche": "plumbing",
@@ -2080,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 81,
       "id": "ov-60b36030-352a-41f4-bc79-294ac895d068",
       "name": "Universal Plumbing Pros",
       "niche": "plumbing",
@@ -2104,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 82,
       "id": "ov-3a84ac80-d6eb-4f9b-ad2c-55fb4bf1a6b9",
       "name": "Aloha Air Conditioning And Plumbing",
       "niche": "plumbing",
@@ -2128,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 83,
       "id": "ov-9ca80ade-8ba5-41d1-b9d5-d54141246a3b",
       "name": "Mr. Rooter Plumbing of Phoenix Arizona",
       "niche": "plumbing",
@@ -2148,14 +2004,14 @@
       "lat": 33.41205,
       "lon": -111.83985,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
+      "rank": 84,
       "id": "ov-fc8afd59-4653-4bde-a475-ae6f5f6bae90",
       "name": "J Decca Enterprises",
       "niche": "plumbing",
@@ -2176,58 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
-      "id": "ov-07fbd2c0-2004-4d80-a440-97f89d156ae2",
-      "name": "J&L Plumbing and Air",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "535 W Iron Ave, Mesa, AZ, 85210",
-      "phone": "(480) 720-7809",
-      "email": null,
-      "website": "https://www.jlplumbingaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.42,
-      "openingHours": null,
-      "lat": 33.38457,
-      "lon": -111.84361,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 92,
-      "id": "ov-2ba232ea-57aa-4c52-b8bd-1f3ab2ad95f4",
-      "name": "Simply Better Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "535 W Iron Ave Ste 105, Mesa, AZ, 85210",
-      "phone": "(480) 993-2230",
-      "email": null,
-      "website": "https://www.simplybetterplumbinganddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.42,
-      "openingHours": null,
-      "lat": 33.38457,
-      "lon": -111.84361,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 93,
+      "rank": 85,
       "id": "ov-ca5752ef-dcb9-4888-94f4-aa1c3bf0dd70",
       "name": "TruFlow Plumbing",
       "niche": "plumbing",
@@ -2248,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 86,
       "id": "ov-25ce687b-c0ca-4bff-b2c3-460bb1b90622",
       "name": "Cadiente Plumbing",
       "niche": "plumbing",
@@ -2272,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 87,
       "id": "ov-3279e4f3-423d-4eb1-aec2-1f3e69c0dd51",
       "name": "Hansen Family Plumbing & Air",
       "niche": "plumbing",
@@ -2296,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 88,
       "id": "ov-f4729cfb-fe2d-4f07-9943-532fabd8a115",
       "name": "Mercenary Mechanical & Plumbing",
       "niche": "plumbing",
@@ -2320,58 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
-      "id": "ov-f00f5b89-70b7-40fc-b06b-a5d95b6a205d",
-      "name": "ON Services Mechanical, Electrical, Plumbing, & HVAC",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "633 W 2ND Ave, MESA, AZ, 85210",
-      "phone": "(480) 447-5299",
-      "email": null,
-      "website": "https://onservicesllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.41,
-      "openingHours": null,
-      "lat": 33.41144,
-      "lon": -111.84527,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 98,
-      "id": "ov-4b825402-7f66-4597-bad1-810db6615fca",
-      "name": "Pipeliners",
-      "niche": "plumbing",
-      "citySlug": "mesa",
-      "stateCode": "AZ",
-      "address": "633 W 2nd Ave, Mesa, AZ, 85210-1203",
-      "phone": "(480) 447-5345",
-      "email": null,
-      "website": "https://pipelinersusa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.41,
-      "openingHours": null,
-      "lat": 33.41013,
-      "lon": -111.84521,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 99,
+      "rank": 89,
       "id": "ov-d357cc07-7e3f-4de7-a466-a62a8f8853c1",
       "name": "City Wide Plumbing of Mesa",
       "niche": "plumbing",
@@ -2392,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumberexpert",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 90,
       "id": "ov-b1dc80d9-e8a9-49a2-905c-637acc90ee69",
       "name": "Always Plumbing",
       "niche": "plumbing",
@@ -2416,7 +2176,1759 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 91,
+      "id": "ov-e57d4a69-ed4f-48af-a606-09a7332f0013",
+      "name": "Cactus Rooter",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1417 N Bel Air Dr, Mesa, AZ, 85201",
+      "phone": "(480) 228-5395",
+      "email": null,
+      "website": "http://www.cactusrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.37,
+      "openingHours": null,
+      "lat": 33.44119,
+      "lon": -111.84174,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 92,
+      "id": "ov-6d2248e6-7272-42c2-aa6a-6cb52407ed43",
+      "name": "Norfleet Family Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "636 W Kiowa Ave, Mesa, AZ, 85210",
+      "phone": "(480) 681-1764",
+      "email": null,
+      "website": "https://www.norfleetfamilyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.35,
+      "openingHours": null,
+      "lat": 33.37502,
+      "lon": -111.84814,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-4f3a182d-2d1a-4627-ae23-bbfde7e6a833",
+      "name": "Now Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "3050 S Country Club Dr Ste 10, Mesa, AZ, 85210-8342",
+      "phone": "(480) 294-6072",
+      "email": null,
+      "website": "https://www.nowplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.35,
+      "openingHours": null,
+      "lat": 33.35942,
+      "lon": -111.84276,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-9eb4361d-1c28-46c2-83b5-319cc0902f59",
+      "name": "Northstar Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "916 E Impala Ave, Mesa, AZ, 85204",
+      "phone": "(480) 563-4117",
+      "email": null,
+      "website": "https://www.nstarplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.08,
+      "openingHours": null,
+      "lat": 33.38357,
+      "lon": -111.81197,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-34eba482-6dc9-4db1-80e3-67b62f09876e",
+      "name": "Pj&J",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1954 S Dobson Rd Ste 2, Mesa, AZ, 85202",
+      "phone": "(623) 873-2622",
+      "email": null,
+      "website": "http://www.my-prowellness.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.08,
+      "openingHours": null,
+      "lat": 33.37895,
+      "lon": -111.87888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-9051f05a-8619-4b25-9c65-d09946f8fdbc",
+      "name": "State 48 Drain Service",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2266 S Dobson Rd Ste 200, Mesa, AZ, 85202-6412",
+      "phone": "(480) 477-8842",
+      "email": null,
+      "website": "https://www.state48drains.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.05,
+      "openingHours": null,
+      "lat": 33.37371,
+      "lon": -111.88081,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-344f95f1-bf35-40d5-8264-5280ad4e7c05",
+      "name": "Mesa Plumbing Pros",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4121 E Auto Valley Dr Ste 3, Mesa, AZ, 85206",
+      "phone": "(480) 746-7788",
+      "email": null,
+      "website": "https://www.mesaplumbingpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.16,
+      "openingHours": null,
+      "lat": 33.38052,
+      "lon": -111.744,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-c8e21337-19c7-4343-b32b-711cb9381af9",
+      "name": "Arizona Pipe Pros",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "9221 E Baseline Rd 109, Mesa, AZ, 85209",
+      "phone": "(480) 999-4909",
+      "email": null,
+      "website": "http://www.arizonapipepros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.68,
+      "openingHours": null,
+      "lat": 33.37745,
+      "lon": -111.63452,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-9daee97b-fa39-4223-bd13-61b9561d5235",
+      "name": "Drip Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "952 E Baseline Rd Ste 123, Mesa, AZ, 85204",
+      "phone": "(480) 573-7316",
+      "email": null,
+      "website": "https://dripplumbingaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.6,
+      "openingHours": null,
+      "lat": 33.37897,
+      "lon": -111.81081,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-e304056d-8e43-4aaa-9092-d7e4faf448ed",
+      "name": "Mesa Septic & Rooter Service",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "11418 E Monterey Ave, Mesa, AZ, 85209",
+      "phone": "(480) 602-9951",
+      "email": null,
+      "website": "https://mesa-septic.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.23,
+      "openingHours": null,
+      "lat": 33.36845,
+      "lon": -111.58765,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-1c5b82e2-2ab0-4ebd-a4f1-9816a0b46148",
+      "name": "Pipe Masters Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "11237 E Renfield Ave, Mesa, AZ, 85212",
+      "phone": "(480) 707-3067",
+      "email": null,
+      "website": "https://www.pipemastersaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.12,
+      "openingHours": null,
+      "lat": 33.33767,
+      "lon": -111.59085,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-ff0d3b34-b6a2-401d-9ddc-7f2a239b3f58",
+      "name": "Crum Brothers",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4441 E Virginia St Ste 102, Mesa, AZ, 85215",
+      "phone": "(480) 830-4005",
+      "email": null,
+      "website": "http://crumbrosinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.25,
+      "openingHours": null,
+      "lat": 33.47697,
+      "lon": -111.73425,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-8c06e5e0-13fa-49a3-9243-f4cd684b059f",
+      "name": "Ferrin Ryco",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "6209 E Baseline Rd, Mesa, AZ, 85206-4800",
+      "phone": "(480) 834-7374",
+      "email": null,
+      "website": "http://www.rycoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.2,
+      "openingHours": null,
+      "lat": 33.37877,
+      "lon": -111.7006,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-7ca2d8d5-a305-4cbc-81a5-7b29dc0a3dd5",
+      "name": "Desert Rain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "540 W Iron Ave Ste 105, Mesa, AZ, 85210-6026",
+      "phone": "(480) 675-7861",
+      "email": null,
+      "website": "https://www.desertrainplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.31,
+      "openingHours": null,
+      "lat": 33.38508,
+      "lon": -111.84438,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-6ad04a21-1a89-46cb-a3c7-3eb9ac2803b5",
+      "name": "Elevate Plumbers",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2500 S Power Rd, Mesa, AZ, 85209-6686",
+      "phone": "(480) 313-5529",
+      "email": null,
+      "website": "https://elevateplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.41,
+      "openingHours": null,
+      "lat": 33.36872,
+      "lon": -111.68855,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-0af6f426-3e17-47ad-a5ad-154d4a8e1c4a",
+      "name": "Anchor Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2733 N Power Rd Ste 102-230, Mesa, AZ, 85215-1682",
+      "phone": "(602) 463-9751",
+      "email": "info@sweetdreamsplumbing.com",
+      "website": "https://anchorplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.4,
+      "openingHours": null,
+      "lat": 33.46572,
+      "lon": -111.68233,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-0e5b7748-12a6-458b-9625-5e3ab18e7308",
+      "name": "Plumb Bros Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "7107 E Southern Ave, Mesa, AZ, 85209",
+      "phone": "(602) 908-5383",
+      "email": "info@plumbbrosaz.com",
+      "website": "http://plumbbrosaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.96,
+      "openingHours": null,
+      "lat": 33.39264,
+      "lon": -111.67844,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-c31444a5-a3ad-41d9-994c-0d128b3320f0",
+      "name": "Always First Plumbing Llc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "7165 E University Dr, Mesa, AZ, 85207-6400",
+      "phone": "(480) 985-4489",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.15,
+      "openingHours": null,
+      "lat": 33.41985,
+      "lon": -111.67543,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-ab365a81-e7da-4de0-92bf-b7e5ff4bb8aa",
+      "name": "Above All The Rest Plumbing and Sewer",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "6024 E Hillview St, Mesa, AZ, 85205",
+      "phone": "(480) 258-2376",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.11,
+      "openingHours": null,
+      "lat": 33.44274,
+      "lon": -111.70074,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-40925e05-a5ce-4532-a7a4-33383bca29e3",
+      "name": "Rainbow Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2356 E Garnet Ave, Mesa, AZ, 85204",
+      "phone": "(480) 326-8615",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.01,
+      "openingHours": null,
+      "lat": 33.39223,
+      "lon": -111.78018,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-7a2dbd50-a5ea-4836-ade2-30d4fb7f0901",
+      "name": "Voss Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "632 N Overland, Mesa, AZ, 85207",
+      "phone": "(480) 582-1136",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.98,
+      "openingHours": null,
+      "lat": 33.42684,
+      "lon": -111.65928,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-32c0fd85-0624-42ad-aa3c-2b8e4c4289d5",
+      "name": "Jimmy Joe's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "8156 E Ensenada St, Mesa, AZ, 85207",
+      "phone": "(480) 250-5455",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.92,
+      "openingHours": null,
+      "lat": 33.43245,
+      "lon": -111.65496,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-a54b4310-88c8-429a-9cff-5f4d5b6ba9ab",
+      "name": "Iron Horse Companies LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1925 N Lindsay Rd, Mesa, AZ, 85213",
+      "phone": "(480) 830-2865",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.87,
+      "openingHours": null,
+      "lat": 33.45062,
+      "lon": -111.77033,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-8faec453-5a10-4af3-b550-7c16f6142c51",
+      "name": "Manchester Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1107 S Center St, Mesa, AZ, 85210",
+      "phone": "(480) 590-6050",
+      "email": "yoselyncalles@manchesterp.com",
+      "website": "https://manchesterplumbingaz.hibuwebsites.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.6,
+      "openingHours": null,
+      "lat": 33.39501,
+      "lon": -111.83033,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-68c0c245-e7d5-46b3-b365-6ee6de978de1",
+      "name": "Newtech Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "320 E 10th Dr Ste F, Mesa, AZ, 85210",
+      "phone": "(480) 326-3307",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.6,
+      "openingHours": null,
+      "lat": 33.39584,
+      "lon": -111.82481,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-b4cb38f8-e146-4884-b90d-ece7c45d382d",
+      "name": "Out House Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "115 S Noble, Mesa, AZ, 85208",
+      "phone": "(480) 503-2427",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.53,
+      "openingHours": null,
+      "lat": 33.41289,
+      "lon": -111.604,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-789e58c0-e0e7-41f0-8c59-2c8ad08bcb8e",
+      "name": "Budget Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "136 W Main St # 203, Mesa, AZ, 85201-7351",
+      "phone": "(480) 425-2452",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.5,
+      "openingHours": null,
+      "lat": 33.41549,
+      "lon": -111.83545,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-bcbe6bc8-c711-4ed9-8b27-5caa0db4b251",
+      "name": "Advantage Reline Services",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "7665 E Velocity Way, Mesa, AZ, 85212-6425",
+      "phone": "(855) 663-6788",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.37,
+      "openingHours": null,
+      "lat": 33.2992,
+      "lon": -111.66852,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "ov-9f02a791-673b-482f-bd59-0405720196a9",
+      "name": "General Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "257 W 2nd Ave Ste 1, Mesa, AZ, 85210-1347",
+      "phone": "(480) 844-8310",
+      "email": null,
+      "website": "https://generalplumbing.us/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.37,
+      "openingHours": null,
+      "lat": 33.41025,
+      "lon": -111.83882,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-416d917a-ff6f-4242-b781-d5ad78efcb72",
+      "name": "Dream Team Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "652 N Palo Verde St, Mesa, AZ, 85207-6612",
+      "phone": "(602) 540-8869",
+      "email": "dreamteam@plumbingdreams.com",
+      "website": "http://dreamteamplumbingaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.61,
+      "openingHours": null,
+      "lat": 33.42746,
+      "lon": -111.66421,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-b681409c-f0e6-461f-9c55-e4227a23b1c9",
+      "name": "The Mesa Plumbers",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "6040 E Main St, Mesa, AZ, 85205-8928",
+      "phone": "(480) 331-5170",
+      "email": "themesaplumbers@gmail.com",
+      "website": "http://www.themesaplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.28,
+      "openingHours": null,
+      "lat": 33.41696,
+      "lon": -111.70003,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-b6e03389-d5f7-4c5d-bba3-c7bd73315b1f",
+      "name": "STORM Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(602) 856-0601",
+      "email": null,
+      "website": "https://stormarizona.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.04,
+      "openingHours": null,
+      "lat": 33.4154,
+      "lon": -111.83052,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/stormplumbingaz",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-96116b28-ef7e-4a29-8f7e-b8d7037a2231",
+      "name": "Mesa Emergency Plumbing Service LLP",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "8754 E Capri Ave, Mesa, AZ, 85208",
+      "phone": "(623) 600-2723",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.79,
+      "openingHours": null,
+      "lat": 33.40575,
+      "lon": -111.64208,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-0e7fc7ae-429a-4eb0-8e19-81f39b63f610",
+      "name": "Nerd Plumbing and Drain",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2118 N Chestnut Circle, Mesa, AZ, 85213",
+      "phone": "(480) 210-9259",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.65,
+      "openingHours": null,
+      "lat": 33.45425,
+      "lon": -111.78431,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-c383e3c2-3a88-458c-ae75-f4b22c33994c",
+      "name": "Pink Plumbing and Sewer",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2918 N 90th St, Mesa, AZ, 85207",
+      "phone": "(480) 400-9109",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.44,
+      "openingHours": null,
+      "lat": 33.4685,
+      "lon": -111.6364,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-76ad718d-9a4f-4b25-9219-76a129ac322f",
+      "name": "Mr. Rooter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "260 S Alma School Rd 107, Mesa, AZ, 85210",
+      "phone": "(480) 350-9941",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.2,
+      "openingHours": null,
+      "lat": 33.4099,
+      "lon": -111.8579,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 127,
+      "id": "ov-825fbe43-08d9-430a-96d8-18c634a59435",
+      "name": "Aqua Pros Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2853 E Minton St, Mesa, AZ, 85213",
+      "phone": "(480) 455-8273",
+      "email": "aquaprosplumbing@gmail.com",
+      "website": "http://www.aquaprosplumbingaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.97,
+      "openingHours": null,
+      "lat": 33.46118,
+      "lon": -111.76871,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 128,
+      "id": "ov-8fc5920b-bc28-46c9-8501-44078b53440c",
+      "name": "Steve's Plumbing And Drain LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "-, Mesa, AZ, 85209",
+      "phone": "(480) 620-6992",
+      "email": "steven@stevesplumbinganddrain.com",
+      "website": "https://stevesplumbinganddrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.86,
+      "openingHours": null,
+      "lat": 33.41403,
+      "lon": -111.83157,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 129,
+      "id": "ov-db0d026f-11a3-40de-b59d-b28af880402d",
+      "name": "Plumbserve",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1837 S Mesa Dr, Mesa, AZ, 85210-6246",
+      "phone": "(480) 428-0091",
+      "email": null,
+      "website": "https://www.plumbservellc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.51,
+      "openingHours": null,
+      "lat": 33.38229,
+      "lon": -111.82222,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 130,
+      "id": "ov-8aa5d726-240a-49a6-b3f1-72978ea10c72",
+      "name": "Alas Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2651 W Guadalupe Rd Ste 106, Mesa, AZ, 85202-7250",
+      "phone": "(602) 448-5326",
+      "email": null,
+      "website": "https://rittergis.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.84,
+      "openingHours": null,
+      "lat": 33.36346,
+      "lon": -111.8909,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 131,
+      "id": "ov-5882c595-f04d-476d-8917-ebbf6e47fcdb",
+      "name": "Starrick Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1065 S Center St, Mesa, AZ, 85210-3601",
+      "phone": "(520) 590-4900",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.36,
+      "openingHours": null,
+      "lat": 33.39514,
+      "lon": -111.83023,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 132,
+      "id": "ov-3b048fb3-f5c7-4f23-a5de-fb1523212b49",
+      "name": "Kerns Plumbing Llc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2630 N Ogden Rd Ste 108, Mesa, AZ, 85215-1099",
+      "phone": "(480) 264-3990",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.78,
+      "openingHours": null,
+      "lat": 33.46399,
+      "lon": -111.73914,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 133,
+      "id": "ov-1312f2e6-9495-47ee-a383-17e32c281ce4",
+      "name": "Superstition Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "501 W 8th Ave, Mesa, AZ, 85210",
+      "phone": "(480) 833-3112",
+      "email": "service@superstitionplumbing.com",
+      "website": "https://www.superstitionplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.45,
+      "openingHours": null,
+      "lat": 33.39973,
+      "lon": -111.84151,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 134,
+      "id": "ov-1b0df35a-b1e3-4f1e-89ac-a1af475b34e6",
+      "name": "Mountain Vista Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "3707 E Southern Ave Ste 1081, Mesa, AZ, 85206-6208",
+      "phone": "(480) 847-9769",
+      "email": null,
+      "website": "http://mountainvistaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.18,
+      "openingHours": null,
+      "lat": 33.39232,
+      "lon": -111.75104,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 135,
+      "id": "ov-c0b91c1f-9958-4307-9f70-944737f20c65",
+      "name": "BT Property Services LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4838 E Baseline Rd Ste 123, Mesa, AZ, 85206",
+      "phone": "(480) 389-1511",
+      "email": "support@btproservices.com",
+      "website": "https://btproservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.83,
+      "openingHours": null,
+      "lat": 33.38214,
+      "lon": -111.72888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 136,
+      "id": "ov-1c94b2a9-b40c-4d5e-b8d2-04b37c6e0864",
+      "name": "Desert Drain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "6859 E Rembrandt Ave Ste 128-U5, Mesa, AZ, 85212",
+      "phone": "(480) 327-6183",
+      "email": "customerservice@desertdrain.com",
+      "website": "https://desertdrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.41,
+      "openingHours": null,
+      "lat": 33.34074,
+      "lon": -111.68402,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 137,
+      "id": "ov-c246ab25-7541-489a-9922-0ec04e1545c9",
+      "name": "Call Saul Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(480) 787-0971",
+      "email": "service@callsaulplumbing.com",
+      "website": "http://callsaulplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.78,
+      "openingHours": null,
+      "lat": 33.38155,
+      "lon": -111.74913,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 138,
+      "id": "ov-a20341e0-0854-47bd-b76d-63a862685962",
+      "name": "Los Plumbers Rooter and Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1910 S Stapley Dr, Mesa, AZ, 85204-6674",
+      "phone": "(480) 765-3020",
+      "email": "losplumbersaz@gmail.com",
+      "website": "http://www.losplumbersaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.3,
+      "openingHours": null,
+      "lat": 33.38053,
+      "lon": -111.80888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 139,
+      "id": "ov-f023ca17-4ed4-40ec-8101-4c064d7df92f",
+      "name": "Roto-Rooter Mesa, AZ",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "7227 E Baseline Rd, Ste 104-101, Mesa, AZ, 85209",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/mesaaz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.94,
+      "openingHours": null,
+      "lat": 33.41519,
+      "lon": -111.83147,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 140,
+      "id": "ov-20ca6daa-db2f-4a90-ab6c-dec1c71812d8",
+      "name": "Affordable Plumber Az Llc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "127 W Juanita Ave, Mesa, AZ, 85210-6111",
+      "phone": "(480) 702-6165",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.4,
+      "openingHours": null,
+      "lat": 33.3818,
+      "lon": -111.83454,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 141,
+      "id": "ov-f38539b5-bab1-4488-aab1-89ee38a217b7",
+      "name": "Tch Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4904 S Power Rd Ste 103-613, Mesa, AZ, 85212-3609",
+      "phone": "(602) 910-3151",
+      "email": null,
+      "website": "https://www.tchplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.63,
+      "openingHours": null,
+      "lat": 33.32705,
+      "lon": -111.68839,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 142,
+      "id": "ov-9bcb5110-b7d9-4325-b851-68ee89054900",
+      "name": "Dyenamic Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "Smith Plumbing, 5135 E Ingram St, Mesa, AZ, 85205-3463",
+      "phone": "(602) 893-7155",
+      "email": "dyenamicplumbing@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.54,
+      "openingHours": null,
+      "lat": 33.42144,
+      "lon": -111.70975,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 143,
+      "id": "ov-dcf61622-cec0-4404-bc6a-a5aae0792514",
+      "name": "Red Mountain Plumbing Services LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1905 S MacDonald #8, Mesa, AZ, 85210",
+      "phone": "(480) 450-8583",
+      "email": "redmountainplumbingaz@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.47,
+      "openingHours": null,
+      "lat": 33.37988,
+      "lon": -111.83353,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 144,
+      "id": "ov-1f1da285-492d-4e1c-90a3-cb50737d6ac5",
+      "name": "Specialized Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1810 N Rosemont Ste 101, Mesa, AZ, 85205-3351",
+      "phone": "(480) 636-7602",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.98,
+      "openingHours": null,
+      "lat": 33.44827,
+      "lon": -111.72286,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 145,
+      "id": "ov-05b486ed-f8f3-49d2-b510-f89514808f0a",
+      "name": "Stapley Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "4045 E Oasis St, Mesa, AZ, 85215-1137",
+      "phone": "(480) 980-6900",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.73,
+      "openingHours": null,
+      "lat": 33.46799,
+      "lon": -111.74113,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 146,
+      "id": "ov-d4ad4b46-2be0-459a-bf31-5c0f16d0ae44",
+      "name": "Combination Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "50 N Mesa Dr, Mesa, AZ, 85201-7414",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.51,
+      "openingHours": null,
+      "lat": 33.41654,
+      "lon": -111.82333,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 147,
+      "id": "ov-47abb1c6-303f-4343-b93a-b8ca0cbb5b29",
+      "name": "American Home Services",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1108 S Lewis, Mesa, AZ, 85210-8714",
+      "phone": "(480) 654-4291",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.46,
+      "openingHours": null,
+      "lat": 33.39498,
+      "lon": -111.82928,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 148,
+      "id": "ov-40ac4240-1b37-4df0-adc0-2e166469ef13",
+      "name": "Cactus Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1205 N Freestone, Mesa, AZ, 85203-4338",
+      "phone": "(602) 703-6368",
+      "email": null,
+      "website": "http://cactusplumbingaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.45,
+      "openingHours": null,
+      "lat": 33.43744,
+      "lon": -111.81145,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 149,
+      "id": "ov-57a32f2e-14be-4a9d-b32a-b7e3a75cb9d6",
+      "name": "New Island Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(480) 442-2658",
+      "email": "newislandplumbingaz@gmail.com",
+      "website": "https://aznewislandplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.43,
+      "openingHours": null,
+      "lat": 33.414,
+      "lon": -111.83199,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 150,
+      "id": "ov-a98c29f1-734e-4946-8955-66fb6d140cc3",
+      "name": "911 Rooter",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "45 S Beverly, Mesa, AZ, 85210-8402",
+      "phone": "(602) 738-1020",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.23,
+      "openingHours": null,
+      "lat": 33.41377,
+      "lon": -111.85392,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 151,
+      "id": "ov-4d156ce6-f78e-43b7-996f-1ad7fa7b748f",
+      "name": "Prime Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1225 W Main St, Mesa, AZ, 85201-7034",
+      "phone": "(866) 487-9357",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.2,
+      "openingHours": null,
+      "lat": 33.41308,
+      "lon": -111.85721,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 152,
+      "id": "ov-92d8b5fe-a0ec-4662-b2d1-e6a35a1cdd33",
+      "name": "Select Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1533 N Alma School Rd, Mesa, AZ, 85201-2451",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.14,
+      "openingHours": null,
+      "lat": 33.44353,
+      "lon": -111.85584,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 153,
+      "id": "ov-86176680-b965-4ee5-b6c1-d7e8ac0dc184",
+      "name": "1st Choice Commercial & Residential Services",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1815 W 1st Ave, Mesa, AZ, 85202-1146",
+      "phone": "(480) 409-4880",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.09,
+      "openingHours": null,
+      "lat": 33.41181,
+      "lon": -111.86954,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 154,
+      "id": "ov-9c4b94fd-47a8-477c-8814-33afbea272cd",
+      "name": "All American Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(480) 832-6012",
+      "email": "allamerplumbing@gmail.com",
+      "website": "https://www.allamericanplumbingaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.71,
+      "openingHours": null,
+      "lat": 33.41705,
+      "lon": -111.83147,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 155,
+      "id": "ov-66a56808-5e32-406a-8148-fdb0b8bc2e1e",
+      "name": "Plumb EZ",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(480) 550-1948",
+      "email": "justin.plumbez@gmail.com",
+      "website": "https://plumbez-az.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.58,
+      "openingHours": null,
+      "lat": 33.36397,
+      "lon": -111.61156,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 156,
+      "id": "ov-723d6f09-1e8b-4229-ae67-7e7db025df8c",
+      "name": "G&M Solutions",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": null,
+      "phone": "(623) 456-7083",
+      "email": "office@gandmbuilds.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.76,
+      "openingHours": null,
+      "lat": 33.44191,
+      "lon": -111.81847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 157,
+      "id": "osm-node-7811775144",
+      "name": "Integrity Water Solutions",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1610 North Rosemont, Mesa, AZ 85205",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.91,
+      "openingHours": null,
+      "lat": 33.4456,
+      "lon": -111.72273,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/7811775144",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 158,
+      "id": "osm-way-1259560883",
+      "name": "J&H Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "3015 North Norfolk, Mesa, AZ 85215",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.61,
+      "openingHours": null,
+      "lat": 33.47037,
+      "lon": -111.74051,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/1259560883",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 159,
+      "id": "osm-way-809856887",
+      "name": "JB Water",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1128 East Main Street, Mesa, AZ 85203",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.56,
+      "openingHours": null,
+      "lat": 33.41538,
+      "lon": -111.80668,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/809856887",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 160,
+      "id": "osm-way-997902547",
+      "name": "Rowley Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "1801 North Horne, Mesa, AZ 85203",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.39,
+      "openingHours": null,
+      "lat": 33.4486,
+      "lon": -111.81123,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/997902547",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 161,
+      "id": "osm-way-318476236",
+      "name": "The Plumbers Crack",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "50 West Hoover Avenue, Mesa, AZ 85210",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.32,
+      "openingHours": null,
+      "lat": 33.38925,
+      "lon": -111.83375,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/318476236",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 162,
+      "id": "osm-way-995030596",
+      "name": "North Star Services Inc",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "414 South Grand, Mesa, AZ 85210",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.31,
+      "openingHours": null,
+      "lat": 33.40739,
+      "lon": -111.8356,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/995030596",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 163,
+      "id": "osm-node-9231408353",
+      "name": "Hughes Supply - Mesa",
+      "niche": "plumbing",
+      "citySlug": "mesa",
+      "stateCode": "AZ",
+      "address": "2450 West Broadway Road, Mesa, AZ 85202",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 30.85,
+      "openingHours": null,
+      "lat": 33.40826,
+      "lon": -111.88472,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9231408353",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -121.968,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101766481780992",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147439051970538",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/hugplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,11 +255,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterVacavilleCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
+      "id": "osm-way-614140914",
+      "name": "UA Plumbers and Steamfitters Local 343",
+      "niche": "plumbing",
+      "citySlug": "vacaville",
+      "stateCode": "CA",
+      "address": "220 Peabody Road, Vacaville, CA 95687",
+      "phone": "(707) 644-4071",
+      "email": null,
+      "website": "http://www.local343.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.26,
+      "openingHours": "Mo-Th 07:30-17:00; Fr 08:00-12:00; PH closed",
+      "lat": 38.34977,
+      "lon": -121.97807,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/614140914",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-1988aa53-1a46-4c7b-b1b9-8dfc925413e1",
       "name": "Worshams Pump Co",
       "niche": "plumbing",
@@ -280,34 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-b6e34952-30d7-400c-b70c-4a2111abfe21",
-      "name": "Plumbers And Steamfitters U.a. Local 343",
-      "niche": "plumbing",
-      "citySlug": "vacaville",
-      "stateCode": "CA",
-      "address": "220 Peabody Rd, Vacaville, CA, 95687-4733",
-      "phone": "(707) 648-7066",
-      "email": null,
-      "website": "http://www.local343.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.49,
-      "openingHours": null,
-      "lat": 38.34978,
-      "lon": -121.97807,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
+      "id": "osm-node-10300130902",
+      "name": "ABC Plumbing",
+      "niche": "plumbing",
+      "citySlug": "vacaville",
+      "stateCode": "CA",
+      "address": "7699 Hartley Road, Vacaville, CA 95688",
+      "phone": "(707) 452-1364",
+      "email": null,
+      "website": "https://abcplumbingca.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.5,
+      "openingHours": "24/7",
+      "lat": 38.43766,
+      "lon": -121.94362,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10300130902",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
       "id": "ov-1aed3cb4-0eea-493e-9f18-931f49307281",
       "name": "My Legacy Plumbing",
       "niche": "plumbing",
@@ -324,62 +348,14 @@
       "lat": 38.36008,
       "lon": -121.97937,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "osm-way-614140914",
-      "name": "UA Plumbers and Steamfitters Local 343",
-      "niche": "plumbing",
-      "citySlug": "vacaville",
-      "stateCode": "CA",
-      "address": "220 Peabody Road, Vacaville, CA 95687",
-      "phone": "(707) 644-4071",
-      "email": null,
-      "website": "http://www.local343.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.36,
-      "openingHours": "Mo-Th 07:30-17:00; Fr 08:00-12:00; PH closed",
-      "lat": 38.34977,
-      "lon": -121.97807,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/614140914",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "osm-node-10300130902",
-      "name": "ABC Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vacaville",
-      "stateCode": "CA",
-      "address": "7699 Hartley Road, Vacaville, CA 95688",
-      "phone": "(707) 452-1364",
-      "email": null,
-      "website": "https://abcplumbingca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.6,
-      "openingHours": "24/7",
-      "lat": 38.43766,
-      "lon": -121.94362,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/10300130902",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
       "id": "ov-0af8d2dc-f11c-4901-8c5c-84ff7c181445",
       "name": "Advanced Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-16be0d56-2aba-4926-9197-b2a8091ea062",
       "name": "Oak Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-76eac24b-19f9-4dd5-b62f-134473d085b3",
       "name": "Jensen & Sons plumbing service",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1215761908288906",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-62f0ba89-52fe-44a1-855b-c2541139460f",
       "name": "D&d Plumbing Heating And Cooling",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-9aa052fa-4808-4075-b86d-be0f8514dc84",
       "name": "Budget Plumbing Vacaville CA",
       "niche": "plumbing",
@@ -495,56 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102700845642018",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-cd01e7ff-0d3a-423c-a21c-5ff199c53325",
-      "name": "Roto-Rooter Vacaville, CA",
-      "niche": "plumbing",
-      "citySlug": "vacaville",
-      "stateCode": "CA",
-      "address": "831 Alamo Dr, Suite 5C, Vacaville, CA, 95688",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/vacavilleca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.83,
-      "openingHours": null,
-      "lat": 38.35658,
-      "lon": -121.98774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterVacavilleCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-ca1d2b36-01d2-436c-94b9-09f424f5dc4a",
-      "name": "Plumbline Nutrition",
-      "niche": "plumbing",
-      "citySlug": "vacaville",
-      "stateCode": "CA",
-      "address": "6680 Willow Rd, Vacaville, CA, 95687-9469",
-      "phone": "(707) 280-4498",
-      "email": null,
-      "website": "http://www.plumblinenutrition.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.48,
-      "openingHours": null,
-      "lat": 38.3818,
-      "lon": -121.92402,
-      "categories": [
-        "vitamin_and_supplement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/427993670642680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

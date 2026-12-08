@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { getStates, getTopCities } from "@/lib/data";
-import { SITE } from "@/lib/site";
+import { getNicheStats, getStates, getTopCities } from "@/lib/data";
+import { CURRENT_YEAR, SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — Best Local Plumbers Across 2,200+ US Cities`,
-    template: `%s | ${SITE.name}`,
+    default: `Plumbing Companies in the USA (${CURRENT_YEAR}) | ${SITE.fullName}`,
+    template: `%s | ${SITE.fullName}`,
   },
   description: SITE.description,
   openGraph: {
     type: "website",
-    siteName: `${SITE.name} ${SITE.suffix}`,
+    siteName: SITE.fullName,
     locale: "en_US",
   },
   twitter: {
@@ -34,13 +34,19 @@ export default function RootLayout({
 }>) {
   const topCities = getTopCities(8);
   const states = getStates();
+  const stats = getNicheStats("plumbing");
 
   return (
     <html lang="en">
       <body className="flex min-h-screen flex-col">
         <Navbar />
         <main className="flex-1">{children}</main>
-        <Footer topCities={topCities} states={states} />
+        <Footer
+          topCities={topCities}
+          states={states}
+          cityCount={stats.cities}
+          businessCount={stats.uniqueBusinesses}
+        />
       </body>
     </html>
   );

@@ -14,12 +14,36 @@
     "lon": -87.847,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-b56843a6-c22e-4420-b42d-1e40bd2ed18f",
+      "name": "Suburban Plumbing Sewer Line And Drain Cleaning Experts",
+      "niche": "plumbing",
+      "citySlug": "brookfield",
+      "stateCode": "IL",
+      "address": "9100 Plainfield Rd Ste 9a, Brookfield, IL, 60513-2458",
+      "phone": "(708) 729-9249",
+      "email": "info@daddybearplumbing.com",
+      "website": "https://suburbanplumbingexperts.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.77,
+      "openingHours": null,
+      "lat": 41.80559,
+      "lon": -87.84776,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-cb3baf0c-9793-489a-994e-b0cdc0ca896e",
       "name": "Hoffman Plumbing",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-b56843a6-c22e-4420-b42d-1e40bd2ed18f",
-      "name": "Suburban Plumbing Sewer Line And Drain Cleaning Experts",
-      "niche": "plumbing",
-      "citySlug": "brookfield",
-      "stateCode": "IL",
-      "address": "9100 Plainfield Rd Ste 9a, Brookfield, IL, 60513-2458",
-      "phone": "(708) 729-9249",
-      "email": null,
-      "website": "https://suburbanplumbingexperts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.77,
-      "openingHours": null,
-      "lat": 41.80559,
-      "lon": -87.84776,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,11 +132,11 @@
       "lat": 41.83177,
       "lon": -87.85081,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,82 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-02cea3aa-fe2d-4a53-a92d-ca7e4ca430b3",
-      "name": "Twilight Plumbing",
-      "niche": "plumbing",
-      "citySlug": "brookfield",
-      "stateCode": "IL",
-      "address": "9100 Plainfield Rd Unit C, Brookfield, IL, 60513",
-      "phone": "(708) 255-1111",
-      "email": null,
-      "website": "https://twilightplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.63,
-      "openingHours": null,
-      "lat": 41.80613,
-      "lon": -87.84689,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-5b6cedc1-6f82-49c0-a3f6-b7b88d51ad36",
-      "name": "Daddy Bear Plumbing",
-      "niche": "plumbing",
-      "citySlug": "brookfield",
-      "stateCode": "IL",
-      "address": "9100 Plainfield Rd Unit 3, Brookfield, IL, 60513",
-      "phone": "(708) 252-3065",
-      "email": "info@daddybearplumbing.com",
-      "website": "http://www.daddybearplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.49,
-      "openingHours": null,
-      "lat": 41.80635,
-      "lon": -87.84727,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1134346383101283",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-58a49f61-c7a9-40aa-a5c4-c6832db7d539",
-      "name": "Chicago Plumbing Experts",
-      "niche": "plumbing",
-      "citySlug": "brookfield",
-      "stateCode": "IL",
-      "address": "9100 Plainfield Rd Ste 9b, Brookfield, IL, 60513-2458",
-      "phone": "(773) 599-9181",
-      "email": null,
-      "website": "https://www.chicagoplumbingexperts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.29,
-      "openingHours": null,
-      "lat": 41.80559,
-      "lon": -87.84776,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-85571970-be51-4137-9fb5-15fb0996743a",
       "name": "A.E. Power Plumbing Sewer & Electric",
       "niche": "plumbing",
@@ -255,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/897155096805054",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

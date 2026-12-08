@@ -14,9 +14,9 @@
     "lon": -120.9625,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/321220167746764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-01bc7fb9-5a7b-423a-a0a2-419654f2c196",
-      "name": "Applegate Teeples Drilling Co.",
-      "niche": "plumbing",
-      "citySlug": "ceres",
-      "stateCode": "CA",
-      "address": "4425 Farm Supply Dr, Ceres, CA, 95307",
-      "phone": "(209) 581-0480",
-      "email": "office@ateeplesinc.com",
-      "website": "http://teeplesplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.3,
-      "openingHours": null,
-      "lat": 37.57401,
-      "lon": -120.98209,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/331381090251047",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-94ca2129-e794-489a-bd2a-aa7a0db5bb2d",
       "name": "Ability Access Plumbing and Rooter",
       "niche": "plumbing",
@@ -111,59 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/438936996443309",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-d0794243-db18-4f7c-8d65-a532cb72685f",
+      "name": "Applegate Teeples Drilling Company",
+      "niche": "plumbing",
+      "citySlug": "ceres",
+      "stateCode": "CA",
+      "address": "4221 Brew Master Dr, Ceres, CA, 95307",
+      "phone": "(209) 236-1700",
+      "email": null,
+      "website": "https://teeplesplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.35,
+      "openingHours": null,
+      "lat": 37.57776,
+      "lon": -120.97939,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-c9529ff6-2bd4-45df-8806-c9583a85f3c8",
-      "name": "Dutchman Drains & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "ceres",
-      "stateCode": "CA",
-      "address": "2030 Rockefeller Dr, Ceres, CA, 95307",
-      "phone": "(209) 583-3995",
-      "email": null,
-      "website": "https://www.dutchmandrains.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.52,
-      "openingHours": null,
-      "lat": 37.59924,
-      "lon": -120.96992,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-14366645-6ddc-45a0-8f0f-068943fc4ae4",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "ceres",
-      "stateCode": "CA",
-      "address": "2209 Rockefeller Dr, Ceres, CA, 95307",
-      "phone": "(209) 208-9216",
-      "email": null,
-      "website": "https://rotorooterca.com/plumber/ceres-ca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.52,
-      "openingHours": null,
-      "lat": 37.59795,
-      "lon": -120.97035,
-      "categories": [
-        "auto_body_shop"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-7c3c6524-c26f-4471-9cc3-15eea536a038",
       "name": "A-1 Quality Plumbing",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-4d3ec25e-07a0-4a4e-bc50-5be391b84125",
       "name": "Stanislaus Plumbing Inc",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-59073957-5872-4e83-b908-ad7d254e91fb",
       "name": "HPI Plumbing Services",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/567191053352993",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-f9ac51fc-79dc-44e8-8fa6-ae25e53ccdc2",
       "name": "Roto-rooter Plumbing & Restoration Of Ceres",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-9a1e489a-4016-47ed-9414-2e1ffa465425",
       "name": "Chief Drain & Plumbing",
       "niche": "plumbing",
@@ -280,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

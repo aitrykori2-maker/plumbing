@@ -14,9 +14,9 @@
     "lon": -90.0059,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-97f9e632-7989-4131-9225-0f080838d96b",
-      "name": "Tiger Plumbing, Heating, Air Conditioning, & Electrical Services",
-      "niche": "plumbing",
-      "citySlug": "collinsville",
-      "stateCode": "IL",
-      "address": "1902 Vandalia St #100, Collinsville, IL, 62234",
-      "phone": "(618) 344-1118",
-      "email": null,
-      "website": "http://www.trusttiger.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.62,
-      "openingHours": null,
-      "lat": 38.69452,
-      "lon": -89.968,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-bcbc76f7-404e-4c42-93e3-e7b3790d9d27",
       "name": "Koehne Plumbing & Heating",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-d685d2ca-e3a0-443e-8ec0-11c0c60ec17d",
       "name": "Dale Hendricks Plumbing Inc",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-ab22faaa-1179-47f0-8da2-69b574543d57",
       "name": "Mars Plumbing & Heating",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-fe6385b7-051a-4a37-801f-0d0ba685897e",
-      "name": "Plumbers & Gasfitters Local 360",
-      "niche": "plumbing",
-      "citySlug": "collinsville",
-      "stateCode": "IL",
-      "address": "5 Meadow Heights Professional Park, Collinsville, IL, 62234-4471",
-      "phone": "(618) 346-2560",
-      "email": null,
-      "website": "https://ualocal360.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 38.68685,
-      "lon": -89.97632,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-da8af329-ac85-45df-867a-f309a06cefbd",
       "name": "Polar Aire Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -208,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-f2a60cb9-1a0e-4d7e-b12f-abd14c1df41e",
-      "name": "Tiger Plumbing, Heating, AC & Electrical Svcs",
-      "niche": "plumbing",
-      "citySlug": "collinsville",
-      "stateCode": "IL",
-      "address": "1902 Vandalia St, Collinsville, IL, 62234",
-      "phone": "(618) 589-1229",
-      "email": null,
-      "website": "http://www.trusttiger.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.12,
-      "openingHours": null,
-      "lat": 38.69489,
-      "lon": -89.9688,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-44be55a9-2879-4a32-bed9-b4906fded73f",
       "name": "Crafton Plumbing And Home Services",
       "niche": "plumbing",
@@ -255,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158287950877747",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-15d5c60c-7f86-44f7-b5bf-7334f75e06cc",
       "name": "Circle Sewer Service",
       "niche": "plumbing",
@@ -280,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

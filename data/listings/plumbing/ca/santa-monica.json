@@ -14,60 +14,12 @@
     "lon": -118.4813,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-9ad4f8d0-a184-48ff-8539-c54c145be75d",
-      "name": "Ferguson Enterprises",
-      "niche": "plumbing",
-      "citySlug": "santa-monica",
-      "stateCode": "CA",
-      "address": "2218 Broadway, Santa Monica, CA, 90404-2914",
-      "phone": "(310) 829-3371",
-      "email": "charles.wentworth@ferguson.com",
-      "website": "https://www.ferguson.com/branch/santa-monica-ca-plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.63,
-      "openingHours": null,
-      "lat": 34.02876,
-      "lon": -118.4763,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151810581527174",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-8293b63b-56f7-40ea-a662-d698aed8644a",
-      "name": "Plumb Line Pilates and Physical Therapy, Inc.",
-      "niche": "plumbing",
-      "citySlug": "santa-monica",
-      "stateCode": "CA",
-      "address": "1913 Wilshire Blvd, Santa Monica, CA, 90403",
-      "phone": "(310) 453-2369",
-      "email": "hello@plumblinewellness.com",
-      "website": "http://www.plumblinewellness.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.51,
-      "openingHours": null,
-      "lat": 34.03106,
-      "lon": -118.48388,
-      "categories": [
-        "pilates_studio"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114643445235313",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-3ca6fffe-0627-4cd8-960e-d5c89280e162",
       "name": "Richards Rooter and Plumbing",
       "niche": "plumbing",
@@ -88,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/24_hr_plumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "id": "ov-c098c559-5f9b-4fc0-b71e-42b412545c38",
       "name": "Santa Monica Plumbing & Heating",
       "niche": "plumbing",
@@ -100,10 +52,10 @@
       "address": "726 Marine St, Santa Monica, CA, 90405-5633",
       "phone": "(310) 399-0225",
       "email": "411@santamonicaplumbing.com",
-      "website": "http://www.yelp.com/biz/santa-monica-plumbing-and-heating-santa-monica",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 66.36,
+      "score": 58.36,
       "openingHours": null,
       "lat": 34.00259,
       "lon": -118.47288,
@@ -111,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/687446354633312",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-b073bea9-71ed-4f32-9a00-04fc3da0ebd5",
       "name": "JMS Express Plumbing Santa Monica",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-f8574a46-92f4-4109-ac80-df7474f7e5ff",
       "name": "Ned Bodolay Plumbing Inc.",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-8121cc07-7782-417d-ae57-0147d8ba7cd6",
       "name": "Right Size Plumbing & Drain of Santa Monica",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/best_plumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-fe9f9f22-4d4c-4a78-a968-18c2e2aec673",
       "name": "Pacific Coast Plumbing Co.",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-762b2782-081c-461e-a06f-db36f67fa54e",
       "name": "Monkey Wrench Plumbing, Heating, Air & Electric",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-052a2ffa-6bfb-41cf-88cd-02566e0b99c5",
       "name": "Larry La Brie Plumbing",
       "niche": "plumbing",
@@ -256,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-3481a8e3-fc57-499b-a66f-d5a6ee5f8114",
-      "name": "Enviro Plumbing INC.",
-      "niche": "plumbing",
-      "citySlug": "santa-monica",
-      "stateCode": "CA",
-      "address": "3019 Ocean Park Blvd, Santa Monica, CA, 90405",
-      "phone": "(310) 450-8180",
-      "email": null,
-      "website": "https://enviroplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.89,
-      "openingHours": null,
-      "lat": 34.02055,
-      "lon": -118.4534,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-a0f51ddb-5ae3-45f7-aa1f-bd7cfd579e7f",
       "name": "Borghese Plumbing",
       "niche": "plumbing",
@@ -303,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1015808754950413",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-fb879748-50e6-44f0-a5a0-b99c9325bd5f",
       "name": "D&L Plumbing Supplies and More",
       "niche": "plumbing",
@@ -327,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1484166818466914",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-c0bffd77-f5c5-4f00-bbed-91a6585bf541",
       "name": "Ricard General Contractors",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-a049dcfe-0bbf-4ab1-a4a5-0713d0346603",
       "name": "Oak Park Plumbing",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-de6f2e49-a92d-4626-84d4-d152a3197ef5",
       "name": "Alpha Plumbing and Rooter",
       "niche": "plumbing",
@@ -396,14 +324,14 @@
       "lat": 34.02786,
       "lon": -118.48087,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-422de0e5-fbc1-4a60-aa59-e3da3d13eb76",
       "name": "Santa Monica Rooter",
       "niche": "plumbing",
@@ -423,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/977155195477642",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-7ff0ff8e-9b2a-4632-a32e-9a23e01ef62f",
       "name": "Rocket Plumbing",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/218613042421448",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-48025117-5c31-4c5a-a7fd-6d8aefe96e71",
       "name": "Dennis Bohaty Plumbing",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-95be98a8-aed4-43ea-b27f-7347c3554627",
       "name": "Michael Rossi Plumbing",
       "niche": "plumbing",
@@ -496,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -112.4475,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1728789710698861",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-bebc76fd-2d2a-4734-a5ef-602abce55ff9",
-      "name": "ACE Home Services",
-      "niche": "plumbing",
-      "citySlug": "prescott",
-      "stateCode": "AZ",
-      "address": "1302 Rhinestone Drive, Prescott, AZ, 86301",
-      "phone": "(928) 683-7898",
-      "email": null,
-      "website": "https://acehomeaz.com/areas-served/prescott/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.91,
-      "openingHours": null,
-      "lat": 34.562,
-      "lon": -112.37807,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.youtube.com/@acehomeservices5205",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-3d6e1fd4-2fce-482f-8e2b-db6b5645600a",
       "name": "Benjamin Franklin Plumbing of Prescott",
       "niche": "plumbing",
@@ -184,7 +160,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
+      "id": "ov-cce427b8-4756-4860-875f-e129b82bc3fa",
+      "name": "ACE Home Services (formerly Yavapai Plumbing & Heating)",
+      "niche": "plumbing",
+      "citySlug": "prescott",
+      "stateCode": "AZ",
+      "address": "1302 Rhinestone Dr, Prescott, AZ, 86301",
+      "phone": "(928) 683-7898",
+      "email": null,
+      "website": "https://acehomeaz.com/areas-served/prescott/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.37,
+      "openingHours": null,
+      "lat": 34.62725,
+      "lon": -112.32336,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-cce427b8-4756-4860-875f-e129b82bc3fa",
-      "name": "ACE Home Services (formerly Yavapai Plumbing & Heating)",
-      "niche": "plumbing",
-      "citySlug": "prescott",
-      "stateCode": "AZ",
-      "address": "1302 Rhinestone Dr, Prescott, AZ, 86301",
-      "phone": "(928) 683-7898",
-      "email": null,
-      "website": "https://acehomeaz.com/areas-served/prescott/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.27,
-      "openingHours": null,
-      "lat": 34.62725,
-      "lon": -112.32336,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-ac188b2c-0f85-4b2c-b9c1-5c610c0b5fd4",
       "name": "The Plumbing Store",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120538321395147",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-8f0eb7cc-5af7-4962-8a9e-5582e03f1255",
       "name": "Stellar Plumbing",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1476893739279665",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-41601838-374d-42bd-819b-71c7a568734f",
       "name": "AZ Super Plumber",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-870fc5ce-2c7a-4b68-9ab2-356f777faad6",
       "name": "Cook Pump & Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-e225eceb-6c42-4b32-ac04-aef07b35be15",
       "name": "George Henry's Plumbing, Heating, & Cooling LLC",
       "niche": "plumbing",
@@ -351,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/982222824972467",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-4a494f3c-a6b8-42fd-a2f0-f01b42f8a00d",
       "name": "Ace Cooling Heating Plumbing Electrical of Northern Arizona",
       "niche": "plumbing",
@@ -375,35 +351,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/730320483507165",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-592ae0d2-eaf0-42f8-abe5-718e4d83e227",
-      "name": "Plumbing Store",
-      "niche": "plumbing",
-      "citySlug": "prescott",
-      "stateCode": "AZ",
-      "address": "620 Miller Valley Rd, Prescott, AZ, 86301-2316",
-      "phone": null,
-      "email": null,
-      "website": "https://plumbingstoreaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.03,
-      "openingHours": null,
-      "lat": 34.55206,
-      "lon": -112.4802,
-      "categories": [
-        "accountant"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-02ddc4e5-8448-4308-8cc8-fdc5168ede69",
       "name": "Commercial Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-7f5dfab0-19c1-4f2b-8dad-2bc63c5abbb1",
       "name": "Hughes Supply - Prescott",
       "niche": "plumbing",
@@ -447,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/909757862214350",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

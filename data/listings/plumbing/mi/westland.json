@@ -14,9 +14,9 @@
     "lon": -83.3805,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/fivewestland",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-da23581f-eaeb-4b60-bc0c-cfdd5434acfb",
+      "name": "D W G Plumbing & Excavating",
+      "niche": "plumbing",
+      "citySlug": "westland",
+      "stateCode": "MI",
+      "address": "37655 Ford Rd, Westland, MI, 48185-7672",
+      "phone": "(734) 721-0290",
+      "email": "office@dwgplumbing.com",
+      "website": "https://www.dwgplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.34,
+      "openingHours": null,
+      "lat": 42.3236,
+      "lon": -83.41174,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-659ec505-d202-4f7d-8f10-90dcc89ebf28",
       "name": "Westland Plumbing Co",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/255276708675512",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-9e138920-9fbd-408b-9f5f-d7c37fbba662",
       "name": "RootBGone Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-641189aa-8daf-46c2-9f61-c10f8b2716bd",
       "name": "Dearborn Plumbing",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1673290199587343",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-6a8278ed-4239-4d5b-be22-f4de7ed2afad",
-      "name": "DWG Plumbing and Excavating",
-      "niche": "plumbing",
-      "citySlug": "westland",
-      "stateCode": "MI",
-      "address": "38265 N Executive Dr, Westland, MI, 48185-1971",
-      "phone": "(734) 721-0290",
-      "email": "office@dwgplumbing.com",
-      "website": "https://www.dwgplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.52,
-      "openingHours": null,
-      "lat": 42.32921,
-      "lon": -83.41669,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1275861115607453",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-da23581f-eaeb-4b60-bc0c-cfdd5434acfb",
-      "name": "D W G Plumbing & Excavating",
-      "niche": "plumbing",
-      "citySlug": "westland",
-      "stateCode": "MI",
-      "address": "37655 Ford Rd, Westland, MI, 48185-7672",
-      "phone": "(734) 721-0290",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.34,
-      "openingHours": null,
-      "lat": 42.3236,
-      "lon": -83.41174,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-4a993dc1-6044-4d03-a090-ff0417cff744",
       "name": "Atomic Sewer & Drain Cleaners",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/761614134020029",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

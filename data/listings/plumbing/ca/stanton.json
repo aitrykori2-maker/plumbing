@@ -14,12 +14,36 @@
     "lon": -117.9935,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-f891bac8-1c87-48f5-a8a0-72ad1334f2b3",
+      "name": "Tankless Done Right",
+      "niche": "plumbing",
+      "citySlug": "stanton",
+      "stateCode": "CA",
+      "address": "10644 Rose St, Stanton, CA, 90680",
+      "phone": "(714) 252-6153",
+      "email": "info@scottharrisonplumbing.com",
+      "website": "https://www.scottharrisonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.88,
+      "openingHours": null,
+      "lat": 33.80792,
+      "lon": -117.99522,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-27d9e775-f356-4bb0-9380-91c4bbfd553b",
       "name": "Plumbing & Maintenance Supply",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-fff19a22-b605-400f-b065-853e070e7da0",
-      "name": "Scott Harrison Plumbing And Heating, Inc.",
-      "niche": "plumbing",
-      "citySlug": "stanton",
-      "stateCode": "CA",
-      "address": "10644 Rose St, Stanton, CA, 90680-2348",
-      "phone": "(714) 400-2725",
-      "email": null,
-      "website": "https://scottharrisonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.88,
-      "openingHours": null,
-      "lat": 33.80799,
-      "lon": -117.99511,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-f891bac8-1c87-48f5-a8a0-72ad1334f2b3",
-      "name": "Tankless Done Right",
-      "niche": "plumbing",
-      "citySlug": "stanton",
-      "stateCode": "CA",
-      "address": "10644 Rose St, Stanton, CA, 90680",
-      "phone": "(714) 252-6153",
-      "email": "info@scottharrisonplumbing.com",
-      "website": "https://www.scottharrisonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.16,
-      "openingHours": null,
-      "lat": 33.80792,
-      "lon": -117.99522,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/139485464704",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-91e962ab-7edc-4181-8094-cf97d0a64252",
       "name": "R. A. Hart Plumbing, Inc.",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134471210034500",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-59ef6d8f-9c2a-4c9a-be72-1c13b13f6924",
       "name": "Empire Plumbing, Heating And Cooling",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-58640ae0-9145-4e92-96c3-e48a3aa030fd",
-      "name": "D Johnson Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "stanton",
-      "stateCode": "CA",
-      "address": "7510 Orangewood Ave Unit E, Stanton, CA, 90680",
-      "phone": "(714) 724-5325",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.41,
-      "openingHours": null,
-      "lat": 33.7956,
-      "lon": -118.00093,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-8b38e0db-9a06-4baf-9f6b-64a25012f2b5",
       "name": "Coast 2 Coast Plumbing",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-108205dc-f08f-4328-a9fc-310470f59779",
       "name": "Fixitflow Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104180444430764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-a66f1130-81e6-4c42-ba40-879db10d39d7",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-e80cda00-99d0-43a3-96b5-4956080da458",
       "name": "Thompsons Plumbing Service",
       "niche": "plumbing",
@@ -280,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

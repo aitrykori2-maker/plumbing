@@ -14,36 +14,12 @@
     "lon": -80.3459,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-14de7e94-36b5-4c3d-a7c7-c50a3df38fa4",
-      "name": "Bill's Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "new-castle",
-      "stateCode": "PA",
-      "address": "1594 Patterson Rd, New Castle, PA, 16101",
-      "phone": "(724) 656-1311",
-      "email": "billsplumbingandelectric@gmail.com",
-      "website": "http://billsplumbingelectrical.placeweb.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.61,
-      "openingHours": null,
-      "lat": 41.03145,
-      "lon": -80.23804,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-6bd441c8-2e2f-4f61-9657-b5bf8662a0b8",
       "name": "D J Hannon & Sons Inc",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-ad015027-8d87-424a-98ed-e30f12ffa495",
       "name": "Central Heating & Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-b54bc8e5-160b-470a-9cd8-3158f8194a39",
       "name": "Hall's Heating & Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-c977115a-2cd2-4046-8ccf-7114c4e74816",
       "name": "Pontius Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-90177082-8716-49be-a596-1b56b2f37d0e",
       "name": "Perfection Plumbing Service",
       "niche": "plumbing",
@@ -159,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/583315371696399",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

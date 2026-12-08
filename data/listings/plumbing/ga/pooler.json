@@ -14,36 +14,12 @@
     "lon": -81.2568,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-1e7b8d1a-8259-46fd-8b41-f781fe8afc76",
-      "name": "Ferguson Waterworks",
-      "niche": "plumbing",
-      "citySlug": "pooler",
-      "stateCode": "GA",
-      "address": "70 Columbia Dr, Pooler, GA, 31322",
-      "phone": "(912) 330-0140",
-      "email": "josh.davis@ferguson.com",
-      "website": "https://www.ferguson.com/store/ga/pooler/waterworks-0312",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.6,
-      "openingHours": null,
-      "lat": 32.10438,
-      "lon": -81.22184,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/144945892193844",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-360aa111-e80b-4c49-8082-39fad27bb0f0",
       "name": "Benjamin Franklin Plumbing of Savannah Metro",
       "niche": "plumbing",
@@ -55,7 +31,7 @@
       "website": "https://benjaminfranklinplumbing.com/savannah-metro/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.94,
+      "score": 65.84,
       "openingHours": "Mo-Su 00:00-24:00",
       "lat": 32.09207,
       "lon": -81.19962,
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/909953322208440",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-74b3fab8-28d2-4047-9f83-695e1f90dfd6",
       "name": "Service Emperor Heating, Air Conditioning, Plumbing, Electrical & More...",
       "niche": "plumbing",
@@ -84,14 +60,14 @@
       "lat": 32.12311,
       "lon": -81.26536,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-e6e8758f-ab76-4dcb-8785-1bc5de5b55fa",
       "name": "Canady's Heating, Air, & Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-91286791-ca52-4bdb-9ebb-f60315a64f89",
       "name": "Jenkins Plumbing Co Lc",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-6d99c684-214e-46b0-91b7-941ecb81a0fb",
       "name": "Gary Mcbride Plumbing Services",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-55a7f2d8-e9d8-4411-ab68-1f1144617c59",
       "name": "PlumbPro - Savannah Plumber",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

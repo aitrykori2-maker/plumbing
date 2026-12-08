@@ -14,9 +14,9 @@
     "lon": -88.4096,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/629974487439096",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-faaa94bf-a1e8-4fe2-a6db-ef6f39849585",
+      "name": "Benton's Maintenance and Mechanical",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "MS",
+      "address": "248 Chubby Dr, Columbus, MS, 39705",
+      "phone": "(662) 657-2583",
+      "email": "info@bentonsinc.com",
+      "website": "http://www.bentonsinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.12,
+      "openingHours": null,
+      "lat": 33.53662,
+      "lon": -88.43427,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-381b8cb7-339a-4ae3-b681-7ab8c450cdaf",
       "name": "Columbus Rubber & Gasket Co. Inc.",
       "niche": "plumbing",
@@ -63,59 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100516663340772",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-faaa94bf-a1e8-4fe2-a6db-ef6f39849585",
-      "name": "Benton's Maintenance and Mechanical",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "MS",
-      "address": "248 Chubby Dr, Columbus, MS, 39705",
-      "phone": "(662) 657-2583",
-      "email": "info@bentonsinc.com",
-      "website": "http://www.bentonsinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 33.53662,
-      "lon": -88.43427,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2049430871997957",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-f3761fab-ce25-4dd4-8faf-bc0212e6cdcb",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "MS",
-      "address": "229-A Tuscaloosa Rd, Columbus, MS, 39702",
-      "phone": "(662) 327-4161",
-      "email": null,
-      "website": "https://www.rotorooter.com/columbusms/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 33.51556,
-      "lon": -88.38589,
-      "categories": [
-        "gutter_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-8dcb52d2-2db2-4255-a83c-bb176d6310ce",
       "name": "Klutts Plumbing LLC",
       "niche": "plumbing",
@@ -136,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-96ba8f69-fee0-4cc6-9022-aea2d5e33e45",
-      "name": "Benton's Maintenance and Mechanical: Heating, Cooling, Plumbing, Electrical",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "MS",
-      "address": "1030 Military Rd, Columbus, MS, 39701",
-      "phone": "(662) 657-2583",
-      "email": null,
-      "website": "http://www.bentonsinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.4,
-      "openingHours": null,
-      "lat": 33.50661,
-      "lon": -88.4197,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-97f51b1b-644f-47f4-84ff-fb979578096b",
       "name": "R & D Plumbing",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-c1c13115-120f-4093-a2d7-fa9c07b75caa",
       "name": "Evans Plumbing & Ac",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-fb60c447-8f22-4b56-b86c-40ff3c150722",
       "name": "Caddis Industrial Services",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-f1ef737e-61a2-43c8-839c-49c61b6e2b92",
       "name": "Sanderson Plumbing Products",
       "niche": "plumbing",
@@ -255,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125907247465050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-432539d0-c340-4cc7-812b-76645d795166",
       "name": "Roto-Rooter Columbus, MS",
       "niche": "plumbing",
@@ -279,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-e8d7a4c3-58bf-4209-85d7-555f176c64c7",
       "name": "Foster's Plumbing",
       "niche": "plumbing",
@@ -303,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1039701292723723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

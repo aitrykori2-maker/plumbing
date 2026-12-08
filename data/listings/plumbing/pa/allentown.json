@@ -14,9 +14,9 @@
     "lon": -75.4756,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://fredjmoyer.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.9,
+      "score": 72.9,
       "openingHours": "Mo-Fr 07:00-16:00",
       "lat": 40.60385,
       "lon": -75.47972,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/280470002110719",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166260626903254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221914361169468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
-      "id": "osm-way-1528620916",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "allentown",
-      "stateCode": "PA",
-      "address": "401 North 14th Street, Allentown, PA 18102",
-      "phone": "(610) 820-6804",
-      "email": null,
-      "website": "https://www.ferguson.com/store/pa/allentown/plumbingpvf-5931",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.36,
-      "openingHours": "Mo-Fr 07:30-16:00",
-      "lat": 40.6043,
-      "lon": -75.48845,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1528620916",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
       "id": "ov-06aad78a-34bd-4a76-87c6-b0f440b51a2c",
       "name": "Mendez Plumbing & Heating",
       "niche": "plumbing",
@@ -376,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-668b2eea-08b8-4707-b908-eabd6c89e6bb",
-      "name": "Schuler Kitchens & Baths",
-      "niche": "plumbing",
-      "citySlug": "allentown",
-      "stateCode": "PA",
-      "address": "1314 W Tilghman St, Allentown, PA, 18102",
-      "phone": "(484) 291-7648",
-      "email": null,
-      "website": "http://www.schulerservice.com/remodeling/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.32,
-      "openingHours": null,
-      "lat": 40.6083,
-      "lon": -75.48917,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-ea206069-51a8-4bb5-94d1-996aac115527",
       "name": "Plumbing Contractors in Allentown, PA",
       "niche": "plumbing",
@@ -420,14 +372,14 @@
       "lat": 40.5959,
       "lon": -75.54083,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-0b64be3c-04ae-4f80-ae4f-2c2cdf32dceb",
       "name": "Clear Flow Plumbing & Heating",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-bb58e605-7941-489c-a526-57246bc2a9bc",
       "name": "Roto-Rooter Plumbing, Drain, & Water Damage Cleanup Service",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-521a6ff4-9eb6-4f2c-87a0-b5646401d483",
       "name": "Bago Plumbing",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/370820636108646",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-28994996-1444-41dc-ac79-e01ed907bf49",
       "name": "Allentown PA Plumber",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-08b03a65-bd21-42bc-b4c3-53a9ef933951",
       "name": "Rooterman",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-c53d353f-5171-4887-8457-6e8ef2e00ee5",
       "name": "Solder And Company Plumbing And Heating Llc.",
       "niche": "plumbing",
@@ -568,31 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "osm-way-849823248",
-      "name": "Maitz Home Services",
-      "niche": "plumbing",
-      "citySlug": "allentown",
-      "stateCode": "PA",
-      "address": "3320 Hamilton Boulevard, Allentown, PA 18103",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.05,
-      "openingHours": null,
-      "lat": 40.57829,
-      "lon": -75.52392,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/849823248",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

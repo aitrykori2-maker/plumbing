@@ -14,9 +14,9 @@
     "lon": -73.6507,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-ba55d6c4-ef3e-47cc-aa9e-4ba4432d24c8",
-      "name": "Abner Plumbing & Heating Corporation",
-      "niche": "plumbing",
-      "citySlug": "west-hempstead",
-      "stateCode": "NY",
-      "address": "20 Hempstead Tpke, West Hempstead, NY, 11552-2162",
-      "phone": "(516) 481-3788",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.35,
-      "openingHours": null,
-      "lat": 40.70553,
-      "lon": -73.63862,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-a4a28324-387a-4351-9407-ca280853eef2",
       "name": "Abner Plumbing & Heating",
       "niche": "plumbing",
@@ -103,7 +79,7 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 37.46,
+      "score": 40.46,
       "openingHours": null,
       "lat": 40.69915,
       "lon": -73.6511,
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-cbd4cfab-c67c-4f10-8a61-5c90a5458b03",
       "name": "Temp Art",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-8cd820ac-c075-446a-b689-bf69126e86b1",
       "name": "Bayview Plumbing And Heating Corp",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

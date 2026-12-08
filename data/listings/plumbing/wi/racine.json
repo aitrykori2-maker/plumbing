@@ -14,60 +14,36 @@
     "lon": -87.8135,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-a1fa71d4-df21-4441-b1c1-ba66404682cb",
-      "name": "Plumb Gold",
+      "id": "ov-9ad352cf-d57e-4852-857b-b870cff8141f",
+      "name": "Econo Sewer & Drain",
       "niche": "plumbing",
       "citySlug": "racine",
       "stateCode": "WI",
-      "address": "322 Main St, Racine, WI, 53403",
-      "phone": "(262) 632-5022",
-      "email": "info@plumbgoldjewelry.com",
-      "website": "http://www.plumbgoldjewelry.com/",
+      "address": "2101 Lathrop Ave, Racine, WI, 53405",
+      "phone": "(262) 515-9151",
+      "email": "info@econoseweranddrain.com",
+      "website": "http://econoseweranddrain.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.75,
+      "score": 68.7,
       "openingHours": null,
-      "lat": 42.72992,
-      "lon": -87.78357,
+      "lat": 42.70392,
+      "lon": -87.82558,
       "categories": [
-        "jewelry_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/273520443410",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-4e990625-9a02-498d-b837-4aec4119973d",
-      "name": "Building Waters Plumbing, Heating, Cooling, Electrical And Remodeling",
-      "niche": "plumbing",
-      "citySlug": "racine",
-      "stateCode": "WI",
-      "address": "2101 Lathrop Ave, Racine, WI, 53405-4134",
-      "phone": "(262) 277-4255",
-      "email": null,
-      "website": "https://www.buildingwaters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.7,
-      "openingHours": null,
-      "lat": 42.70391,
-      "lon": -87.82552,
-      "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-fd0abd18-5c8a-48b7-9bb2-9bd643dd9b56",
       "name": "Karlsen Plumbing Inc.",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-9fb466e2-af05-489a-8ddd-0f5823327f87",
       "name": "Feiner Plumbing Co",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-6df9eb1b-d6ed-4c0d-82e9-39e4c5d2e85d",
       "name": "Ray Rasmussen Plumbing, Inc",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-900999f9-88da-47a7-b61d-670e49342765",
       "name": "Rubel Plumbing",
       "niche": "plumbing",
@@ -159,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/267857353274822",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-9ad352cf-d57e-4852-857b-b870cff8141f",
-      "name": "Econo Sewer & Drain",
-      "niche": "plumbing",
-      "citySlug": "racine",
-      "stateCode": "WI",
-      "address": "2101 Lathrop Ave, Racine, WI, 53405",
-      "phone": "(262) 515-9151",
-      "email": "info@econoseweranddrain.com",
-      "website": "http://econoseweranddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.31,
-      "openingHours": null,
-      "lat": 42.70392,
-      "lon": -87.82558,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/755321394509421",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

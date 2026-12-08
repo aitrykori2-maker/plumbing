@@ -14,9 +14,9 @@
     "lon": -96.6218,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213448948668774",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-678c2a16-35d3-42dd-af18-cfea00afc60c",
+      "name": "Ironclad Plumbing",
+      "niche": "plumbing",
+      "citySlug": "sherman",
+      "stateCode": "TX",
+      "address": "1612 N Grand Ave, Sherman, TX, 75090",
+      "phone": "(903) 892-1733",
+      "email": "service@ironcladplumbingtx.com",
+      "website": "https://pruittplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.22,
+      "openingHours": null,
+      "lat": 33.65495,
+      "lon": -96.5975,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-f306e746-cfc1-4669-a60d-e752f8aaa093",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-bfabbff8-1fe4-4dac-9620-7191646b2f49",
       "name": "Dwayne's Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/215544408572954",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-2651fdd0-d6f1-4226-a903-38ce0d819bb9",
       "name": "Blackburn Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-9ebb0d34-05f8-427e-bf07-9625eefe8146",
-      "name": "Pruitt Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sherman",
-      "stateCode": "TX",
-      "address": "1612 N Grand Ave, Sherman, TX, 75090-3969",
-      "phone": "(903) 892-1733",
-      "email": null,
-      "website": "https://pruittplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.22,
-      "openingHours": null,
-      "lat": 33.65494,
-      "lon": -96.59749,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-63f919f7-03b8-4040-8431-eeda74b0f82e",
-      "name": "Benjamin Franklin Plumbing of Sherman",
-      "niche": "plumbing",
-      "citySlug": "sherman",
-      "stateCode": "TX",
-      "address": "1109 S Sam Rayburn, Ste 300, Sherman, TX, 75090",
-      "phone": "(903) 309-6163",
-      "email": null,
-      "website": "https://www.benjaminfranklinplumbing.com/sherman/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.84,
-      "openingHours": null,
-      "lat": 33.62434,
-      "lon": -96.61195,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-7b76f2ee-670e-48e9-8574-8795edb41f05",
       "name": "Dodson Plumbing",
       "niche": "plumbing",
@@ -207,35 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109915301628679",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-678c2a16-35d3-42dd-af18-cfea00afc60c",
-      "name": "Ironclad Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sherman",
-      "stateCode": "TX",
-      "address": "1612 N Grand Ave, Sherman, TX, 75090",
-      "phone": "(903) 892-1733",
-      "email": "service@ironcladplumbingtx.com",
-      "website": "https://www.instagram.com/ironcladplumbingtx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.15,
-      "openingHours": null,
-      "lat": 33.65495,
-      "lon": -96.5975,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1029464256918809",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-f3ea4c80-33a8-4ea1-ac1b-c6f00de0b209",
       "name": "Red River Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-2db8798a-73ee-4bb6-a071-11acf411face",
       "name": "Epiphany Plumbing Solutions",
       "niche": "plumbing",
@@ -279,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/376148798924053",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-63283e29-d29b-4570-8367-3a3f43a4170b",
       "name": "Hogan's Plumbing",
       "niche": "plumbing",
@@ -300,14 +252,14 @@
       "lat": 33.65271,
       "lon": -96.62013,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-a8559d58-1771-47a4-8ff2-c892432376aa",
       "name": "Price Wise Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-644353f5-cfa1-4db2-b58b-1c1f4b59a548",
       "name": "Faro Plumbing",
       "niche": "plumbing",
@@ -351,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101469782419417",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

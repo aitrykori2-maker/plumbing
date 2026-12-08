@@ -14,9 +14,9 @@
     "lon": -78.7089,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-7664b383-6cbc-4a13-8083-f70f845f1dc4",
-      "name": "Rooter-Man Raleigh Durham",
-      "niche": "plumbing",
-      "citySlug": "north-myrtle-beach",
-      "stateCode": "SC",
-      "address": "1000 11th Ave N Unit 122, North Myrtle Beach, SC, 29582",
-      "phone": "(843) 633-2400",
-      "email": null,
-      "website": "https://www.rootermanraleighdurham.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.08,
-      "openingHours": null,
-      "lat": 33.83633,
-      "lon": -78.66545,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-ce54e57a-7d74-4d20-9339-5a61d6c9ed3d",
       "name": "Hunley Plumbing",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1072961222574968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

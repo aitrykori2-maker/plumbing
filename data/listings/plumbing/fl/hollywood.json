@@ -14,12 +14,60 @@
     "lon": -80.1679,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 32,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 27,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-0475e75c-c668-4299-b555-1d9995385951",
+      "name": "All Year Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "hollywood",
+      "stateCode": "FL",
+      "address": "2113 Lincoln St, Hollywood, FL, 33020-3916",
+      "phone": "(954) 610-6620",
+      "email": "aiplumbing@aiplumbing.us",
+      "website": "https://www.allyearcooling.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.28,
+      "openingHours": null,
+      "lat": 26.01776,
+      "lon": -80.14998,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-b9913ef3-b3bc-453a-9e91-84b69a438729",
+      "name": "Charlie Swain Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "hollywood",
+      "stateCode": "FL",
+      "address": "6299 Johnson St, Hollywood, FL, 33024-5931",
+      "phone": "(954) 961-5527",
+      "email": "ldeliteplumbinginc555@gmail.com",
+      "website": "https://charlieswainplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.03,
+      "openingHours": null,
+      "lat": 26.01782,
+      "lon": -80.21363,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-10dc49fa-407f-400b-8053-846f85c27902",
       "name": "Designer's Plumbing Studio",
       "niche": "plumbing",
@@ -39,59 +87,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113881102282603",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-98e896e0-d9d5-4b96-99cb-57f88ed64447",
-      "name": "Plumbers Of Hollywood",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "2719 Hollywood Blvd Ste A-857, Hollywood, FL, 33020",
-      "phone": "(954) 210-5131",
-      "email": "plumbersofhollywood@gmail.com",
-      "website": "https://www.plumbersofhollywood.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.4,
-      "openingHours": null,
-      "lat": 26.0121,
-      "lon": -80.16226,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/plumbhollywood",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-334f9ad9-7ced-4544-a740-3fc55d92618e",
-      "name": "A & I Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "2113 Lincoln St, Hollywood, FL, 33020",
-      "phone": "(954) 466-0942",
-      "email": "aiplumbing@aiplumbing.us",
-      "website": "http://aiplumbing.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.38,
-      "openingHours": null,
-      "lat": 26.0176,
-      "lon": -80.15017,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/137182062970083",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-75798dce-8e14-4bc5-bae9-8cf4dd207e37",
+      "name": "Sunshine Plumbers",
+      "niche": "plumbing",
+      "citySlug": "hollywood",
+      "stateCode": "FL",
+      "address": "2719 Hollywood Blvd, Hollywood, FL, 33020-4821",
+      "phone": "(954) 399-7117",
+      "email": "plumbersofhollywood@gmail.com",
+      "website": "https://www.sunshine-plumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.39,
+      "openingHours": null,
+      "lat": 26.01143,
+      "lon": -80.16186,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-24368df1-cfe5-4ff5-a5a4-098c542c094f",
+      "name": "Plumbers 24x7 - Emergency Broward Plumbers",
+      "niche": "plumbing",
+      "citySlug": "hollywood",
+      "stateCode": "FL",
+      "address": "251 Berkley Rd Apt 205, Hollywood, FL, 33024",
+      "phone": "(786) 694-1905",
+      "email": "usaplumbers24x7@gmail.com",
+      "website": "https://www.plumbers24x7.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.32,
+      "openingHours": null,
+      "lat": 26.01136,
+      "lon": -80.14937,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/plumbers_24x7",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-7c07a353-ee8b-4a82-aa04-23ec30951d22",
       "name": "Executive Plumbing Contractors",
       "niche": "plumbing",
@@ -111,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162782990416921",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-79a2cfa0-6305-4a2e-8a68-4c22f9827712",
       "name": "Sparky Plumbing",
       "niche": "plumbing",
@@ -135,56 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/682571544948506",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-a7ead9a2-6aa9-4bcf-9b42-b0a19f21ea09",
-      "name": "Plumbers 24x7",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "251 Berkley Rd #205, Hollywood, FL, 33024",
-      "phone": "(786) 694-1905",
-      "email": "usaplumbers24x7@gmail.com",
-      "website": "https://www.plumbers24x7.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.97,
-      "openingHours": null,
-      "lat": 26.04443,
-      "lon": -80.22861,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106328668394810",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-24368df1-cfe5-4ff5-a5a4-098c542c094f",
-      "name": "Plumbers 24x7 - Emergency Broward Plumbers",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "251 Berkley Rd Apt 205, Hollywood, FL, 33024",
-      "phone": "(786) 694-1905",
-      "email": "usaplumbers24x7@gmail.com",
-      "website": "https://www.plumbers24x7.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.83,
-      "openingHours": null,
-      "lat": 26.01136,
-      "lon": -80.14937,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/plumbers_24x7",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-0475e75c-c668-4299-b555-1d9995385951",
-      "name": "All Year Cooling & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "2113 Lincoln St, Hollywood, FL, 33020-3916",
-      "phone": "(954) 610-6620",
-      "email": null,
-      "website": "https://www.allyearcooling.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.28,
-      "openingHours": null,
-      "lat": 26.01776,
-      "lon": -80.14998,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-b9913ef3-b3bc-453a-9e91-84b69a438729",
-      "name": "Charlie Swain Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "6299 Johnson St, Hollywood, FL, 33024-5931",
-      "phone": "(954) 961-5527",
-      "email": null,
-      "website": "https://charlieswainplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.03,
-      "openingHours": null,
-      "lat": 26.01782,
-      "lon": -80.21363,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-acafd09e-8d8b-4580-a09b-a3a5860bf5db",
       "name": "Atlas Plumbing Of Hollywood",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-89f3a88c-7a4b-442a-aeea-0bc481bf1ea8",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-4b4d571a-4dcc-4b14-8436-ddc7d57e5dbc",
       "name": "Top Choice Plumbing & Inspections",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-1c180023-4299-47da-ae6f-16f56f70a977",
       "name": "Pompa plumbing group",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-538ed72b-fd22-4167-a82f-77168a777d22",
       "name": "Bamboo Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-5028257e-f069-4f54-bdbc-a21750d4bf9a",
       "name": "MGR Plumbing Services",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-1b07bccc-8f53-4428-ba6b-3aad61efe63a",
       "name": "Leak Troopers",
       "niche": "plumbing",
@@ -424,10 +376,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
+      "id": "osm-node-9852332990",
+      "name": "Unclog Plumbing Services 24/7 Hollywood",
+      "niche": "plumbing",
+      "citySlug": "hollywood",
+      "stateCode": "FL",
+      "address": "1912 Sherman Street, Hollywood, FL 33020",
+      "phone": "(954) 994-2235",
+      "email": null,
+      "website": "https://unclogplumbingservices247.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.18,
+      "openingHours": "24/7",
+      "lat": 26.03247,
+      "lon": -80.1458,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9852332990",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 17,
       "id": "ov-759628d8-1e55-415c-8f14-b14c99ab5cad",
       "name": "Jw Plumbing",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-f6de6eb0-3f1c-47e1-aef7-69646ef4d4b3",
       "name": "Express Drain & Sewer Cleaning - Plumber & Storm Drains",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-b9e18c0f-244d-4813-ac49-836ed88f7b7b",
       "name": "Brookway Plumbing & Drain, Hollywood LLC",
       "niche": "plumbing",
@@ -496,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "osm-node-9852332990",
-      "name": "Unclog Plumbing Services 24/7 Hollywood",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "1912 Sherman Street, Hollywood, FL 33020",
-      "phone": "(954) 994-2235",
-      "email": null,
-      "website": "https://unclogplumbingservices247.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": "24/7",
-      "lat": 26.03247,
-      "lon": -80.1458,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9852332990",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-72d2b9a1-58da-4cca-8941-1f66da25b8c7",
       "name": "Hollywood Plumbing & Drainage Pro",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-4a479748-c565-40cc-b64f-c6c69d15bf54",
       "name": "A-1 Backflow Service, Corp",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-a309d93f-3dd9-42c8-ade3-24313a997141",
       "name": "Freeway Plumbing Inc.",
       "niche": "plumbing",
@@ -592,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-1d71922d-5fca-4e5f-8a75-c5885a4dbdef",
-      "name": "Sonic Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "2980 Simms St, Hollywood, FL, 33020-1511",
-      "phone": "(954) 828-0238",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.53,
-      "openingHours": null,
-      "lat": 26.03548,
-      "lon": -80.16721,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-8213217a-7d61-445f-841a-3177afb5b955",
       "name": "E. H. Whitson Plumbing",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-b325915b-cbc0-4baa-a67e-c638d95c8286",
       "name": "Best-way Plumbing",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-e2004e26-3158-491e-bbda-768ad0207d9d",
       "name": "Two Brothers Water Filtration System, And Plumbing",
       "niche": "plumbing",
@@ -684,62 +612,14 @@
       "lat": 26.01601,
       "lon": -80.17168,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-75798dce-8e14-4bc5-bae9-8cf4dd207e37",
-      "name": "Sunshine Plumbers",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "2719 Hollywood Blvd, Hollywood, FL, 33020-4821",
-      "phone": "(954) 399-7117",
-      "email": null,
-      "website": "https://www.sunshine-plumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.29,
-      "openingHours": null,
-      "lat": 26.01143,
-      "lon": -80.16186,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "ov-e9e75544-0e4f-4b51-b3db-070453f1393b",
-      "name": "A-Y Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "hollywood",
-      "stateCode": "FL",
-      "address": "3000 N 28th Terrace, Hollywood, FL, 33020",
-      "phone": "(888) 766-7771",
-      "email": "ayplumbingservices@gmail.com",
-      "website": "https://www.instagram.com/ayplumbing/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.13,
-      "openingHours": null,
-      "lat": 26.03713,
-      "lon": -80.16467,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/143798332157988",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-9fd6c8cf-2f2f-4e7e-830d-5652b95caf7f",
       "name": "SoFlow Plumbing",
       "niche": "plumbing",
@@ -759,32 +639,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/789344850919032",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-856654ef-1e7d-47ff-ad9b-dad1d8327bfc",
-      "name": "LD Elite Plumbing",
+      "rank": 27,
+      "id": "ov-e9e75544-0e4f-4b51-b3db-070453f1393b",
+      "name": "A-Y Plumbing Services",
       "niche": "plumbing",
       "citySlug": "hollywood",
       "stateCode": "FL",
-      "address": "6299 Johnson St, Hollywood, FL, 33024",
-      "phone": "(954) 799-6420",
-      "email": "ldeliteplumbinginc555@gmail.com",
+      "address": "3000 N 28th Terrace, Hollywood, FL, 33020",
+      "phone": "(888) 766-7771",
+      "email": "ayplumbingservices@gmail.com",
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 37.22,
+      "score": 33.13,
       "openingHours": null,
-      "lat": 26.01783,
-      "lon": -80.21359,
+      "lat": 26.03713,
+      "lon": -80.16467,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/790176847513203",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

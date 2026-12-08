@@ -14,12 +14,36 @@
     "lon": -117.9601,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 29,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-7b6e328a-6ef5-46c3-8359-9e4ec6684440",
+      "name": "Minuteman Industries",
+      "niche": "plumbing",
+      "citySlug": "garden-grove",
+      "stateCode": "CA",
+      "address": "11562 Trask Ave, Garden Grove, CA, 92843",
+      "phone": "(951) 281-3826",
+      "email": "customerservice@minutemanplumbing.net",
+      "website": "http://www.minutemanplumbingservices.net/about.php",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.65,
+      "openingHours": null,
+      "lat": 33.7667,
+      "lon": -117.92797,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-38ca1dbe-1e52-43ce-a085-3526a87f0bce",
       "name": "Niagara Plumbing Inc",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/300686786661712",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-c0c81d53-e193-434b-ae04-10e9f4d9f583",
       "name": "Instant plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104472171304995",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-db399300-eda9-47c2-89e7-d64bf0a6011c",
       "name": "KLRCO Services",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/350543591762833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-659ab58b-9155-40c4-8aae-55f97192eea6",
       "name": "Orange Coast Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/orangecplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-ca28c80e-8bd8-438a-8833-8db283f21881",
       "name": "A-Ames Plumbing & Heating, Corp",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/128407567250104",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-92afdf9f-7516-4ce5-a4b7-aa94f0708002",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "garden-grove",
-      "stateCode": "CA",
-      "address": "13591 Harbor Blvd, Garden Grove, CA, 92843",
-      "phone": "(714) 635-3131",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.58,
-      "openingHours": null,
-      "lat": 33.76549,
-      "lon": -117.9219,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-45994320-1fb0-4bbf-8aa6-0ef1cd7554e9",
-      "name": "Minuteman Plumbing and Drain Services",
-      "niche": "plumbing",
-      "citySlug": "garden-grove",
-      "stateCode": "CA",
-      "address": "11562 Trask Ave, Garden Grove, CA, 92735",
-      "phone": "(714) 590-3800",
-      "email": null,
-      "website": "http://www.minutemanplumbingservices.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.65,
-      "openingHours": null,
-      "lat": 33.76676,
-      "lon": -117.92786,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-02b4311b-a08f-4257-b7a8-8a20a5a1c78d",
       "name": "Bass & Sons Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-91bff58c-acf5-43e5-8a82-34683c0eb343",
       "name": "RK Plumbing Heating Air Conditioning",
       "niche": "plumbing",
@@ -252,14 +228,14 @@
       "lat": 33.78893,
       "lon": -117.96061,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-693217a5-93bd-4254-aa5f-db1e70fc4a01",
       "name": "Geyser Plumbing",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-a9a744bd-9cf8-44b4-af81-a7c904d4075b",
       "name": "Jacot Plumbing, Inc.",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-188d84ef-6ac5-4518-af2e-6bc3a0fb9acc",
       "name": "Professional Plumbing Inc",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-688e3c48-9952-4d52-af66-2dd9cc86d396",
       "name": "EZ PLUMBING",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-b3c66bb1-2e48-49f1-b993-3f853f222b0a",
       "name": "Amazing Rooter",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-c7f24b37-631d-46c0-9315-6d1ebb232cda",
       "name": "Scott Harrison Plumbing",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-f27c7dd9-fd3a-4513-a4ce-5fdf5747922a",
       "name": "P&m Plumbing",
       "niche": "plumbing",
@@ -424,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-7b6e328a-6ef5-46c3-8359-9e4ec6684440",
-      "name": "Minuteman Industries",
-      "niche": "plumbing",
-      "citySlug": "garden-grove",
-      "stateCode": "CA",
-      "address": "11562 Trask Ave, Garden Grove, CA, 92843",
-      "phone": "(951) 281-3826",
-      "email": "customerservice@minutemanplumbing.net",
-      "website": "http://www.minutemanplumbingservices.net/about.php",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.92,
-      "openingHours": null,
-      "lat": 33.7667,
-      "lon": -117.92797,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106885555141132",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-bb41b2f2-dc7a-4663-baaa-9bed8513e682",
       "name": "8 PLUMBING COMPANY",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-10eb7aa1-07cf-420e-b4ce-c494efd80501",
       "name": "SoKlean Plumbing",
       "niche": "plumbing",
@@ -492,14 +444,14 @@
       "lat": 33.78242,
       "lon": -117.97829,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-477f6dcf-b4a6-45d6-a4dc-8d3db5d65123",
       "name": "Restore Plumbing & Drain",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/538502002897529",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-f5ec8971-648e-4977-8b3d-49f3612d6ab0",
       "name": "Prime Plumbers Garden Grove",
       "niche": "plumbing",
@@ -543,35 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111971425152001",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-dcb739e0-27d5-4371-ad1e-2f2cab18897f",
-      "name": "SOS Plumbing Rooter",
-      "niche": "plumbing",
-      "citySlug": "garden-grove",
-      "stateCode": "CA",
-      "address": "12888 Western Ave, Garden Grove, CA, 92841",
-      "phone": "(714) 905-5943",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.21,
-      "openingHours": null,
-      "lat": 33.77528,
-      "lon": -118.00137,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-fc7e6ee1-cd74-4ea3-94db-b1e5837aa1e7",
       "name": "Sawtell Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -588,14 +516,14 @@
       "lat": 33.78061,
       "lon": -118.03054,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-62022c2e-1a14-4165-9d11-70ba7472dec5",
       "name": "Roos's Rooter and Plumbing",
       "niche": "plumbing",
@@ -615,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/144744956007245",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-b7a6aedf-955d-4e82-a88d-3c8b55af80fc",
       "name": "Simonds Machinery Company",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-44d8f127-826c-4822-8f32-a9ddbd91e848",
       "name": "First And Local Plumbing",
       "niche": "plumbing",
@@ -663,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1437105459635143",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-4ce94c3a-bdb6-4016-a214-d5d2b5a5d269",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-63f57e35-6d0c-40c0-a953-f6d8208ece37",
       "name": "Greg's Rooter & Plumbing",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-108e67d0-7ad5-4f4d-88ba-90467c5f2fde",
       "name": "Maukovich L Bob Services",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-e0fe002c-35ce-48a6-b538-8eda46ebfefb",
       "name": "S O S Plumbing & Expert Drain Cleaning Service",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-b96843bc-f6ad-46f2-9f4b-163d5f5d3372",
       "name": "Coast 2 Coast Plumbing Inc & Construction Services",
       "niche": "plumbing",
@@ -784,31 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-25e36411-7d07-4f17-b167-d73babab3a4a",
-      "name": "Nock Plumbing",
-      "niche": "plumbing",
-      "citySlug": "garden-grove",
-      "stateCode": "CA",
-      "address": "11612 Knott St Ste 17, Garden Grove, CA, 92841-1822",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.01,
-      "openingHours": null,
-      "lat": 33.79413,
-      "lon": -118.00993,
-      "categories": [
-        "lodging"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

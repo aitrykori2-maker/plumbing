@@ -14,9 +14,9 @@
     "lon": -84.8707,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-87d9c817-ab96-45cf-98d3-eb1ed2a3b154",
-      "name": "Bill Owens Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cleveland",
-      "stateCode": "TN",
-      "address": "6141 Bates Pike SE, Cleveland, TN, 37323",
-      "phone": "(423) 479-1129",
-      "email": "mitchowens57@gmail.com",
-      "website": "http://www.billowensplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.32,
-      "openingHours": null,
-      "lat": 35.10297,
-      "lon": -84.76868,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-050c3aaf-f37a-43cd-b656-c2767efe049a",
       "name": "American Rooter & Septic Tank Service",
       "niche": "plumbing",
@@ -87,8 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103498866384348",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-a71b7a0d-fdc3-4ef5-ae86-d81d666df038",
+      "name": "Williams Plumbing",
+      "niche": "plumbing",
+      "citySlug": "cleveland",
+      "stateCode": "TN",
+      "address": "5647 Blue Springs Rd, Cleveland, TN, 37311",
+      "phone": "(423) 883-1490",
+      "email": "clevelandtnplumbing@gmail.com",
+      "website": "https://www.williamsplumbingchatt.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.18,
+      "openingHours": null,
+      "lat": 35.06787,
+      "lon": -84.91335,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,23 +180,23 @@
       "lat": 35.15624,
       "lon": -84.87756,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-5428ecd1-9d4d-4c8b-9cc6-597d320167d9",
-      "name": "Southeast Rooter And Plumbing",
+      "id": "ov-4719f4ba-49df-4eb5-bd65-72081fddd4c9",
+      "name": "Patriot Services- Plumbing & Hvac Contractor",
       "niche": "plumbing",
       "citySlug": "cleveland",
       "stateCode": "TN",
-      "address": "1300 25th St Nw Ste 9, Cleveland, TN, 37311-3614",
-      "phone": "(423) 331-2204",
+      "address": "1300 25th St Nw Ste 5, Cleveland, TN, 37311-3614",
+      "phone": "(423) 331-5060",
       "email": null,
-      "website": "http://southeastrooterandplumbing.com/",
+      "website": "https://mypatriot.us/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.39,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-cf60fa9d-3a1e-478b-a5b7-3ba4e7daf0f5",
-      "name": "Emergency No More 24/7 Septic, Drain Cleaning & More",
-      "niche": "plumbing",
-      "citySlug": "cleveland",
-      "stateCode": "TN",
-      "address": "1501 S Lee Hwy, Cleveland, TN, 37311",
-      "phone": "(423) 351-4360",
-      "email": null,
-      "website": "https://www.emergencynomore.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.2,
-      "openingHours": null,
-      "lat": 35.15292,
-      "lon": -84.89584,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-3624b624-f23d-4385-9ad5-a9bf2b471fc8",
       "name": "DynaMech Heating, Cooling, Electrical & Plumbing",
       "niche": "plumbing",
@@ -300,62 +276,14 @@
       "lat": 35.20415,
       "lon": -84.87579,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-a71b7a0d-fdc3-4ef5-ae86-d81d666df038",
-      "name": "Williams Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cleveland",
-      "stateCode": "TN",
-      "address": "5647 Blue Springs Rd, Cleveland, TN, 37311",
-      "phone": "(423) 883-1490",
-      "email": null,
-      "website": "https://www.williamsplumbingchatt.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.18,
-      "openingHours": null,
-      "lat": 35.06787,
-      "lon": -84.91335,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-4719f4ba-49df-4eb5-bd65-72081fddd4c9",
-      "name": "Patriot Services- Plumbing & Hvac Contractor",
-      "niche": "plumbing",
-      "citySlug": "cleveland",
-      "stateCode": "TN",
-      "address": "1300 25th St Nw Ste 5, Cleveland, TN, 37311-3614",
-      "phone": "(423) 331-5060",
-      "email": null,
-      "website": "https://mypatriot.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.39,
-      "openingHours": null,
-      "lat": 35.18928,
-      "lon": -84.87928,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-b6c2fd50-d70e-4380-bb2e-5e798a35f57f",
       "name": "Absolute Plumbing",
       "niche": "plumbing",
@@ -375,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105501006181739",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-cf4a850a-305f-4e0a-a0ce-6ca02facba5a",
       "name": "Above All Plumbing",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-a1fb70b2-894a-4228-a769-a0eace77098b",
       "name": "Rick's Plumbing Service",
       "niche": "plumbing",
@@ -424,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-445dfb99-cdb0-47b7-a477-70c0b843a00f",
-      "name": "Cleveland Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cleveland",
-      "stateCode": "TN",
-      "address": "5647 Blue Springs Rd, Cleveland, TN, 37311",
-      "phone": "(423) 432-5893",
-      "email": "clevelandtnplumbing@gmail.com",
-      "website": "https://clevelandtnplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.81,
-      "openingHours": null,
-      "lat": 35.06799,
-      "lon": -84.91369,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1596606220661095",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-6b6aa0b3-0efe-4fee-934a-b6bc310eb628",
       "name": "ServeStar",
       "niche": "plumbing",
@@ -471,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1045956118907034",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-fae43908-aaf1-4f7e-a1f7-bb90acaa882d",
       "name": "Roto-Rooter Cleveland, TN",
       "niche": "plumbing",
@@ -495,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/pages/Roto-Rooter-of-Cleveland-TNDalton-GA/227295370720884",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-4d8fd1b9-32b2-4f21-9afd-b5b46a978e6e",
       "name": "Ray Turnbull Plumbing",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-6e6431ed-d80d-40f0-85af-528f6a70e025",
       "name": "Appalachian Electric & Plumbing",
       "niche": "plumbing",
@@ -543,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/369844772875605",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-83a7079d-9cff-4dc1-8552-ac88c82b5bfd",
       "name": "Moore's Plumbing",
       "niche": "plumbing",
@@ -567,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/499097490454129",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

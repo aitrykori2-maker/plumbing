@@ -14,9 +14,9 @@
     "lon": -117.9135,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 54,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 46,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://mikediamondservices.com/services/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.33,
+      "score": 70.33,
       "openingHours": "24/7",
       "lat": 33.67827,
       "lon": -117.88806,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199321700432147",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1661637170811060",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/604466616301298",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204650712889643",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "osm-node-14244590864",
+      "name": "Costa Mesa Leak Fix Pros",
+      "niche": "plumbing",
+      "citySlug": "costa-mesa",
+      "stateCode": "CA",
+      "address": "1982 Newport Blvd, Costa Mesa, CA 92627",
+      "phone": "(949) 804-1138",
+      "email": "info@leakdetectioncostamesa.com",
+      "website": "https://leakdetectioncostamesa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.18,
+      "openingHours": "24/7",
+      "lat": 33.64699,
+      "lon": -117.91249,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14244590864",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-15ba636b-dabd-473b-b18d-d203726746ac",
       "name": "Benrich Service Company",
       "niche": "plumbing",
@@ -159,35 +183,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116317821777330",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "osm-node-14244590864",
-      "name": "Costa Mesa Leak Fix Pros",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1982 Newport Blvd, Costa Mesa, CA 92627",
-      "phone": "(949) 804-1138",
-      "email": "info@leakdetectioncostamesa.com",
-      "website": "https://leakdetectioncostamesa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.28,
-      "openingHours": "24/7",
-      "lat": 33.64699,
-      "lon": -117.91249,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14244590864",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
+      "id": "ov-031eb9f2-5e67-475f-a810-b1f1fa14bc77",
+      "name": "Express Pipe & Supply",
+      "niche": "plumbing",
+      "citySlug": "costa-mesa",
+      "stateCode": "CA",
+      "address": "1916 Placentia Ave, Costa Mesa, CA, 92627-6247",
+      "phone": "(949) 574-8188",
+      "email": "info@expresspipe.com",
+      "website": "https://www.expresspipe.com/?y_source=1_OTg4MjU2OS00NDAtbG9jYXRpb24ud2Vic2l0ZQ==",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.8,
+      "openingHours": null,
+      "lat": 33.64387,
+      "lon": -117.93107,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-804be865-440d-4693-bab7-707c36ce1573",
       "name": "JustinTime Plumbing Heating and Air",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-bf4e65d7-8053-4727-9ced-1b18b3c3bdfb",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-9af8644b-1650-42a6-9fb6-e942decfa626",
       "name": "Kick's Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-38d5f741-6f5c-4cc9-9766-b8442d0115af",
       "name": "John Janis Plumbing",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-43d1e8ed-e848-473b-b88b-6c955583cac7",
       "name": "Handy Heating & Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-2ef598c3-6366-40c7-aca0-bdb725dd7267",
       "name": "Priority Plumbers Costa Mesa",
       "niche": "plumbing",
@@ -327,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100776402951461",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-3b5636c5-c3d3-4788-979d-5b69f5a6dae5",
       "name": "Reliable Rooter & Plumbing",
       "niche": "plumbing",
@@ -352,19 +376,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-ce2d64cd-f422-44ce-bdcc-df5a4a3fb058",
-      "name": "Family Plumbing & Rooter",
+      "rank": 16,
+      "id": "ov-64821313-2d87-4afc-84d8-a1b5eb93c725",
+      "name": "Mr. Speedy Plumbing",
       "niche": "plumbing",
       "citySlug": "costa-mesa",
       "stateCode": "CA",
-      "address": "1835 Newport Blvd Ste A109-510, Costa Mesa, CA, 92627-5031",
-      "phone": "(949) 648-6645",
+      "address": "1835 Newport Blvd Ste A109, Costa Mesa, CA, 92627-5007",
+      "phone": "(949) 566-8471",
       "email": null,
-      "website": "https://www.familyplumbingoc.com/",
+      "website": "https://www.mrspeedyplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.31,
@@ -376,31 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-0e98e279-7a97-41f2-95dc-1e98a63cbf75",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "824 W 18th St Ste B, Costa Mesa, CA, 92627",
-      "phone": "(949) 574-8188",
-      "email": null,
-      "website": "https://expresspipe.reece.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 33.64409,
-      "lon": -117.93152,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,58 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
-      "id": "ov-abb82058-9185-489f-b1dc-3f988bb248fa",
-      "name": "Sos Plumbing Rooter",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1720 Whittier Ave, Costa Mesa, CA, 92627-4509",
-      "phone": "(800) 400-4767",
-      "email": null,
-      "website": "https://sosplumbingrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 33.63695,
-      "lon": -117.94025,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-031eb9f2-5e67-475f-a810-b1f1fa14bc77",
-      "name": "Express Pipe & Supply",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1916 Placentia Ave, Costa Mesa, CA, 92627-6247",
-      "phone": "(949) 574-8188",
-      "email": "info@expresspipe.com",
-      "website": "https://www.expresspipe.com/?y_source=1_OTg4MjU2OS00NDAtbG9jYXRpb24ud2Vic2l0ZQ==",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.93,
-      "openingHours": null,
-      "lat": 33.64387,
-      "lon": -117.93107,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/177426222440446",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
       "id": "ov-f1d4450a-9dc6-4faf-9394-cee6029634b5",
       "name": "Repipe Top Team",
       "niche": "plumbing",
@@ -583,7 +535,7 @@
       "website": "https://www.repipetopteam.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.8,
+      "score": 56.1,
       "openingHours": "Mo-Sa 08:00-18:00",
       "lat": 33.6718,
       "lon": -117.8821,
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-2569986c-73e3-4ac6-8532-deae274526ac",
       "name": "Nothing but Plumbing",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-35698fd5-0326-4600-96eb-713c95048549",
       "name": "A1 Plumbing Heating & AC Repairs",
       "niche": "plumbing",
@@ -640,34 +592,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-37ccfd67-71b0-4690-a3ea-1a9c4765d287",
-      "name": "Ronco Plumbing Service Inc",
+      "rank": 25,
+      "id": "ov-2a669d62-133c-42ce-a158-749a0fb9ce1d",
+      "name": "C & R Drains",
       "niche": "plumbing",
       "citySlug": "costa-mesa",
       "stateCode": "CA",
-      "address": "1525 Macarthur Blvd Ste 11, Costa Mesa, CA, 92626",
-      "phone": "(949) 646-0622",
+      "address": "1525 Macarthur Blvd Ste 11, Costa Mesa, CA, 92626-1413",
+      "phone": "(714) 641-1545",
       "email": null,
-      "website": "http://www.candrdrains.com/",
+      "website": "https://candrdrains.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.1,
+      "score": 54.11,
       "openingHours": null,
-      "lat": 33.70202,
-      "lon": -117.92081,
+      "lat": 33.70109,
+      "lon": -117.92106,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-40b1047d-a62c-4f69-9782-2e3620bcc36b",
       "name": "Total Rooter and Plumbing",
       "niche": "plumbing",
@@ -687,35 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/142415242472668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-2a669d62-133c-42ce-a158-749a0fb9ce1d",
-      "name": "C & R Drains",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1525 Macarthur Blvd Ste 11, Costa Mesa, CA, 92626-1413",
-      "phone": "(714) 641-1545",
-      "email": null,
-      "website": "https://candrdrains.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.98,
-      "openingHours": null,
-      "lat": 33.70109,
-      "lon": -117.92106,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-3884507f-3d6b-42cb-ac65-132d797b8847",
       "name": "Plumbing Costa Mesa And Drain Main",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-98535f2b-6edb-4345-9492-97e9de3ea03b",
       "name": "A-1 Speedy Rooter & Plumbing",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-a772db24-1249-4064-b304-4661a10c5a19",
       "name": "Pristine Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -783,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/247449265126136",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-5014d383-0941-4b41-a59f-1cec377899e6",
       "name": "Gruber Co Plumbing and Heating",
       "niche": "plumbing",
@@ -807,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/315536925207094",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-b215471a-d4c6-4e0c-9941-f0927ddef81a",
       "name": "Michaels Valley Plumbing",
       "niche": "plumbing",
@@ -832,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-ca55fa95-92d5-4962-a512-a461d5474468",
-      "name": "Plumb Lines",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "112 E 18th St, Costa Mesa, CA, 92627-3035",
-      "phone": "(949) 548-9289",
-      "email": "plumblines@hotmail.com",
-      "website": "http://www.plumblines.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.24,
-      "openingHours": null,
-      "lat": 33.64018,
-      "lon": -117.91861,
-      "categories": [
-        "gym"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141618139211970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-ea788b39-b777-4a7e-8ade-570049378ca4",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -880,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-df285119-ce78-4453-a656-5bb8304e92ff",
-      "name": "Plumbar Spine",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "3195 Airport Loop Dr, Costa Mesa, CA, 92626-3406",
-      "phone": "(949) 875-0484",
-      "email": "plumbarspine@gmail.com",
-      "website": "http://plumbarspine.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.97,
-      "openingHours": null,
-      "lat": 33.68471,
-      "lon": -117.8672,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/811394862066933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-72f5768e-86c0-4906-b106-54b4b44fbd7e",
       "name": "Green Globe Plumbing",
       "niche": "plumbing",
@@ -927,35 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/224926937590786",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-64821313-2d87-4afc-84d8-a1b5eb93c725",
-      "name": "Mr. Speedy Plumbing",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1835 Newport Blvd Ste A109, Costa Mesa, CA, 92627-5007",
-      "phone": "(949) 566-8471",
-      "email": null,
-      "website": "https://www.mrspeedyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.21,
-      "openingHours": null,
-      "lat": 33.64135,
-      "lon": -117.91925,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 34,
       "id": "ov-0487b414-e6f1-4315-87c2-a05ffcc6fff0",
       "name": "California Plumbing & Rooter",
       "niche": "plumbing",
@@ -976,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 35,
       "id": "ov-f987b1e2-171c-47e8-8fd7-c14c8f7926aa",
       "name": "Bennett's Plumbing",
       "niche": "plumbing",
@@ -1000,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 36,
       "id": "ov-4d505b52-938c-4e6d-bc4f-9436a766aaf0",
       "name": "Creative Design Plumbing",
       "niche": "plumbing",
@@ -1024,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 37,
       "id": "ov-04391a99-160a-4f1b-acd1-7319c3ec3f23",
       "name": "Shoreline Plumbing",
       "niche": "plumbing",
@@ -1048,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-f9e49850-3b2e-4e87-9d98-f92e5f103ab9",
       "name": "Orange County Royal Plumbing",
       "niche": "plumbing",
@@ -1072,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-63486e0f-cd46-46ff-8304-efe2d1df649b",
       "name": "Professional Plumbing Inc",
       "niche": "plumbing",
@@ -1095,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/319564228140064",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 40,
       "id": "ov-56a95894-7c7f-4ad8-b816-9f4d2c81a1bc",
       "name": "Hybrid Plumbing",
       "niche": "plumbing",
@@ -1120,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 41,
       "id": "ov-bf0abec1-4bd8-4e16-a61c-d5edfa7ceda4",
       "name": "Lyle Lint Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 42,
       "id": "ov-6fd33134-e726-4650-9406-6cd923dc1b44",
       "name": "Superior Plumbing Contractors",
       "niche": "plumbing",
@@ -1168,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 43,
       "id": "ov-d2880ad7-f9f9-4a7d-9b6d-8037ccd11937",
       "name": "California Sprinkler Maintenance Service",
       "niche": "plumbing",
@@ -1192,34 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-6a3eb106-a5e9-4a80-b91b-c1acbfd9ed6d",
-      "name": "Ford J B Plumbing",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1835 Whittier Ave Ste F11, Costa Mesa, CA, 92627-4575",
-      "phone": "(949) 631-2947",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.12,
-      "openingHours": null,
-      "lat": 33.64071,
-      "lon": -117.94096,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 44,
       "id": "ov-3e6bb176-774b-418a-a3d4-8a887eb9dbe9",
       "name": "Teddy Bear Plumbing",
       "niche": "plumbing",
@@ -1240,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 45,
       "id": "ov-2001e57f-431b-49ae-a032-a8c8153bb7c4",
       "name": "The Earl's Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 46,
       "id": "ov-693b9efd-c891-4311-b2d9-ce2bd8d32e31",
       "name": "KCB Plumbing",
       "niche": "plumbing",
@@ -1287,32 +1119,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1062955136895889",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 54,
-      "id": "ov-e93589fc-9286-4dc6-888a-511a0ebfd40e",
-      "name": "Plumb Crazy Plumbers",
-      "niche": "plumbing",
-      "citySlug": "costa-mesa",
-      "stateCode": "CA",
-      "address": "1662 Newport Blvd, Costa Mesa, CA, 92627-3703",
-      "phone": "(844) 532-5537",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 32.08,
-      "openingHours": null,
-      "lat": 33.63513,
-      "lon": -117.92094,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/270141563376711",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

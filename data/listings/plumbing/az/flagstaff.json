@@ -14,12 +14,36 @@
     "lon": -111.6195,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 37,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 31,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-0869895e-78e8-450a-9ace-6dd800527245",
+      "name": "T.C.R. Rooter & Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "flagstaff",
+      "stateCode": "AZ",
+      "address": "1612 N West St, Flagstaff, AZ, 86004",
+      "phone": "(928) 773-4905",
+      "email": "servicecalls@tcrrooter.com",
+      "website": "http://www.tcrrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.31,
+      "openingHours": null,
+      "lat": 35.22531,
+      "lon": -111.57246,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-576022be-ddef-489c-8239-f6c4247ab516",
       "name": "Central Arizona Supply",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1424979644236417",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-59cc0f29-e0ee-4b0c-a03d-a013be7cd10a",
       "name": "Good Neighbor Plumbing Company",
       "niche": "plumbing",
@@ -64,55 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-0869895e-78e8-450a-9ace-6dd800527245",
-      "name": "T.C.R. Rooter & Plumbing Repair",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "1612 N West St, Flagstaff, AZ, 86004",
-      "phone": "(928) 773-4905",
-      "email": "servicecalls@tcrrooter.com",
-      "website": "http://www.tcrrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.5,
-      "openingHours": null,
-      "lat": 35.22531,
-      "lon": -111.57246,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-95f9bb7d-32bc-4e5c-be5b-4ab89c1ad916",
-      "name": "T.c.r. Rooter And Plumbing Repair",
+      "id": "ov-c9f0bb75-832e-4264-8524-d0068bbfa6d9",
+      "name": "Mortensen Custom Plumbing",
       "niche": "plumbing",
       "citySlug": "flagstaff",
       "stateCode": "AZ",
-      "address": "1612 N West St, Flagstaff, AZ, 86004-4926",
-      "phone": "(928) 773-4905",
-      "email": null,
-      "website": "http://www.tcrrooter.com/",
+      "address": "2501 N 4th St Ste 3, FLAGSTAFF, AZ, 86004",
+      "phone": "(928) 774-4357",
+      "email": "marty@callbearhug.com",
+      "website": "http://www.mortensencustomplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.74,
+      "score": 66.31,
       "openingHours": null,
-      "lat": 35.20312,
-      "lon": -111.62097,
+      "lat": 35.21255,
+      "lon": -111.61364,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108817672585580",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,11 +180,11 @@
       "lat": 35.24515,
       "lon": -111.54326,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-c9f0bb75-832e-4264-8524-d0068bbfa6d9",
-      "name": "Mortensen Custom Plumbing",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "2501 N 4th St Ste 3, FLAGSTAFF, AZ, 86004",
-      "phone": "(928) 774-4357",
-      "email": null,
-      "website": "http://www.mortensencustomplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 35.21255,
-      "lon": -111.61364,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-73e3c934-15b8-4cc9-a320-9893a47fdc87",
       "name": "Royal Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-5c538f87-87fd-4abf-ad65-8a4226c91774",
       "name": "ACE Home Services",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/acehomeaz1",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-7b44b2e0-cf60-4906-93a7-bcdb0b02804b",
       "name": "Iron Horse Companies LLC",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-938a2320-af6d-42d2-ab0e-b662b0a1e3d9",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-1c4ce619-0ca6-4e9a-8f60-e2995f8ba9f7",
       "name": "Davidson Plumbing & Heating",
       "niche": "plumbing",
@@ -400,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-79102ab4-f464-4bb6-b626-26cf9845cd3e",
-      "name": "Pinewood Plumbing",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "919 Omaha, Flagstaff, AZ, 86005",
-      "phone": "(928) 723-3399",
-      "email": null,
-      "website": "http://plumbingflagstaff.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.39,
-      "openingHours": null,
-      "lat": 35.08572,
-      "lon": -111.66734,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-19fdc357-8bf5-46f0-8e65-771fdd1a9322",
       "name": "PT Plumbing Inc",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168048630304459",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-556be550-f6db-4361-85eb-7dca63ecf41a",
       "name": "Fiscor Plumbing and Air",
       "niche": "plumbing",
@@ -468,14 +420,14 @@
       "lat": 35.18495,
       "lon": -111.67166,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-95fd6107-d610-4881-b6c6-e177528ffb89",
       "name": "Mammoth Plumbing",
       "niche": "plumbing",
@@ -496,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-b83784a8-b7a4-4fb5-9716-3677951cb9d1",
-      "name": "Plumbing & Electrical Concepts",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "2001 E Huntington Dr Ste B, Flagstaff, AZ, 86004-8939",
-      "phone": "(928) 773-1441",
-      "email": null,
-      "website": "https://www.plumbingandelectricalconcepts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.44,
-      "openingHours": null,
-      "lat": 35.1937,
-      "lon": -111.62598,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-ca8179d0-f191-4dd4-97f2-f6331fe660d6",
       "name": "Lynlee Plumbing",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-164bd255-8087-46cd-bc41-c4b948abd628",
       "name": "Hatch Plumbing",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-86a56ba0-2462-4bb2-96b4-1f74b85b3bbc",
       "name": "Rks Plumbing & Mechanical Inc.",
       "niche": "plumbing",
@@ -592,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-d5bdf534-5e0a-4dc4-88a8-e01de827f2da",
-      "name": "Jana Fix",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "5440 E Commerce Ave, Flagstaff, AZ, 86004",
-      "phone": "(928) 527-1445",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.93,
-      "openingHours": null,
-      "lat": 35.22903,
-      "lon": -111.56621,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-e67583b9-6e16-4c1a-ae81-ecd10338e235",
       "name": "Intermountain Plumbing & Mechanical",
       "niche": "plumbing",
@@ -640,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-d6fbf39f-d7d4-4c90-9199-dd3b6410d1a4",
       "name": "Above The Rim Plumbing and Repair",
       "niche": "plumbing",
@@ -663,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/223049251554182",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-da2b60c4-0137-4fd3-9bb7-e601ad7d2845",
       "name": "Canyon Plumbing Solutions",
       "niche": "plumbing",
@@ -687,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/574068065797460",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-ea4d51b7-1bd4-4f19-ad09-60adb7377850",
-      "name": "Bear Hug Plumbing",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "809 W Riordan Rd, Flagstaff, AZ, 86001-0801",
-      "phone": "(928) 774-4357",
-      "email": "marty@callbearhug.com",
-      "website": "https://callbearhug.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.6,
-      "openingHours": null,
-      "lat": 35.19096,
-      "lon": -111.66245,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/209012749137305",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-e48ac61d-19d3-4c5f-8792-038a44deff2e",
       "name": "Element Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -735,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/911259698735763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-e1463ad6-336e-4278-a1ad-435d7a44eb30",
       "name": "Gold Star Plumbing & Drain Northern Arizona",
       "niche": "plumbing",
@@ -759,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/886964281171184",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-30ee1015-e3d2-453d-b357-2f316289695c",
       "name": "Liberty Plumbing And Solar",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-8a2ce660-df9e-4e46-bd99-8d918d807364",
       "name": "Premium Plumbing Service",
       "niche": "plumbing",
@@ -808,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-e41b3675-10ba-4d23-a506-61db550e4de0",
-      "name": "Roto-Rooter Flagstaff, AZ",
-      "niche": "plumbing",
-      "citySlug": "flagstaff",
-      "stateCode": "AZ",
-      "address": "5440 E Commerce, Suite E, Flagstaff, AZ, 86004",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/flagstaffaz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.69,
-      "openingHours": null,
-      "lat": 35.19828,
-      "lon": -111.65131,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-ad9e2d66-818c-4c2d-aa5a-3db0722094ff",
       "name": "Tracy & Sons Plumbing Inc.",
       "niche": "plumbing",
@@ -856,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-a7a8c2d8-fb55-40de-a4aa-cc6e3954343f",
       "name": "First Class Septic Pumping",
       "niche": "plumbing",
@@ -880,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 31,
       "id": "ov-88549bd1-4270-4484-9d27-5c7d5736b967",
       "name": "Drye Plumbing",
       "niche": "plumbing",
@@ -904,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

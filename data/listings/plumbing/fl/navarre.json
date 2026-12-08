@@ -14,9 +14,9 @@
     "lon": -86.8907,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,58 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-01cfa084-f593-4a13-b62a-404bfb3fcfb9",
-      "name": "Panhandle Plumbing and Pools",
-      "niche": "plumbing",
-      "citySlug": "navarre",
-      "stateCode": "FL",
-      "address": "1828 Prado St, Navarre, FL, 32566-1008",
-      "phone": "(850) 362-9295",
-      "email": "panhandleplumbingandpoolsllc@gmail.com",
-      "website": "https://www.youtube.com/@PANHANDLEPLUMBINGANDPOOLS",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.31,
-      "openingHours": null,
-      "lat": 30.40299,
-      "lon": -86.86501,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/849750984886694",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-f47679b4-b44d-4513-8011-4d6a24b3deb7",
-      "name": "Navarre Plumbing",
-      "niche": "plumbing",
-      "citySlug": "navarre",
-      "stateCode": "FL",
-      "address": "65 Navarre Pkwy, Navarre, FL, 32566",
-      "phone": "(850) 939-2900",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.66,
-      "openingHours": null,
-      "lat": 30.4097,
-      "lon": -86.80313,
-      "categories": [
-        "water_heater_installation_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-ae4610a0-bee2-43f0-a9a2-6e6647e7804a",
       "name": "Affordable Plumbing, Gas and Drain",
       "niche": "plumbing",
@@ -183,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104567168080876",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "id": "ov-01cfa084-f593-4a13-b62a-404bfb3fcfb9",
+      "name": "Panhandle Plumbing and Pools",
+      "niche": "plumbing",
+      "citySlug": "navarre",
+      "stateCode": "FL",
+      "address": "1828 Prado St, Navarre, FL, 32566-1008",
+      "phone": "(850) 362-9295",
+      "email": "panhandleplumbingandpoolsllc@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.31,
+      "openingHours": null,
+      "lat": 30.40299,
+      "lon": -86.86501,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-3c85ea22-6590-4d9a-80ef-a19545ae838a",
       "name": "Rooter Man Of Nwfl",
       "niche": "plumbing",
@@ -208,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

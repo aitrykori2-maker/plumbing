@@ -14,9 +14,9 @@
     "lon": -79.8129,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/732868199917789",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-930c3edb-1f94-48f6-a401-d4824c2814ff",
-      "name": "Kinney's Plumbing and Home Repair",
-      "niche": "plumbing",
-      "citySlug": "asheboro",
-      "stateCode": "NC",
-      "address": "1551 Buckford Rd, Asheboro, NC, 27205-0200",
-      "phone": "(336) 381-3880",
-      "email": "deankinney369@yahoo.com",
-      "website": "http://www.kinneysplumbingandhomerepair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.5,
-      "openingHours": null,
-      "lat": 35.57429,
-      "lon": -79.84566,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167557473428043",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-6be900ff-2bb3-42bc-89f2-cfe2c6fe6e5c",
       "name": "Mitchell Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-78468b37-c673-42ac-8d94-9ddd347d09f4",
       "name": "Burroughs Plumbing Inc.",
       "niche": "plumbing",
@@ -112,34 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-9a3071a2-019f-437d-a8e0-ceba3da72615",
+      "rank": 4,
+      "id": "ov-228e8b8c-4e7b-4341-bf42-efa6cd1566f2",
       "name": "Delta Plumbing & Electrical Contractor",
       "niche": "plumbing",
       "citySlug": "asheboro",
       "stateCode": "NC",
-      "address": "651 Karla Dr, Asheboro, NC, 27205",
+      "address": "2920 Zoo Pkwy, Asheboro, NC, 27205",
       "phone": "(336) 629-2060",
       "email": null,
       "website": "https://deltaplumbingandelectrical.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.15,
+      "score": 56.01,
       "openingHours": null,
-      "lat": 35.67791,
-      "lon": -79.79555,
+      "lat": 35.66496,
+      "lon": -79.79407,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-ceba9ecb-eb49-46d9-8743-fd3425a88b79",
       "name": "Saunders Plumbing Inc.",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-e6fd1591-e9e4-4aae-9bc0-7ca55f4aa7bf",
       "name": "New Elevation Plumbing LLC",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-49f01a27-074d-442e-b09a-c45d56f1ffdc",
       "name": "Pride Plumbing - Asheboro",
       "niche": "plumbing",
@@ -204,11 +180,35 @@
       "lat": 35.70517,
       "lon": -79.78094,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-930c3edb-1f94-48f6-a401-d4824c2814ff",
+      "name": "Kinney's Plumbing and Home Repair",
+      "niche": "plumbing",
+      "citySlug": "asheboro",
+      "stateCode": "NC",
+      "address": "1551 Buckford Rd, Asheboro, NC, 27205-0200",
+      "phone": "(336) 381-3880",
+      "email": "deankinney369@yahoo.com",
+      "website": "http://www.kinneysplumbingandhomerepair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.68,
+      "openingHours": null,
+      "lat": 35.57429,
+      "lon": -79.84566,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,31 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-017b747e-48ec-4592-ac9a-ff97c18bd843",
-      "name": "Delta Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "asheboro",
-      "stateCode": "NC",
-      "address": "928-B S Fayetteville St, Asheboro, NC, 27203",
-      "phone": "(336) 629-2060",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 28.15,
-      "openingHours": null,
-      "lat": 35.69486,
-      "lon": -79.81617,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/937902169415003",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -119.0359,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 83,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 69,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/930353897141469",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-dad89787-a736-4ffa-8dda-8ed61bda2bdd",
-      "name": "Robo Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "406 E 18th St, Bakersfield, CA, 93305",
-      "phone": "(661) 323-6000",
-      "email": "support@roboplumbing.com",
-      "website": "http://www.roboplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.18,
-      "openingHours": null,
-      "lat": 35.37491,
-      "lon": -118.99825,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-3db158f1-b06b-426e-83d6-caacbca6484e",
       "name": "Precision Plumbing and Drain",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105458022001473",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-10089b47-6b7c-411a-a556-013d48018b4a",
       "name": "Ruiz Plumbing and Rooter Co",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110009895005084",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-9812241e-f8f7-4223-9a90-e16a7817cd5c",
       "name": "HPS Plumbing Services",
       "niche": "plumbing",
@@ -135,32 +111,56 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/331045947788",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-5ec9c05d-e3b0-4f51-b3a9-bfac38b22b79",
-      "name": "Kern Plumber and Backflow Services",
+      "rank": 5,
+      "id": "ov-ea23e33f-3de5-42e3-8543-18a9ed2e6970",
+      "name": "Titan Plumbing",
       "niche": "plumbing",
       "citySlug": "bakersfield",
       "stateCode": "CA",
-      "address": "9530 Hageman Rd Ste B-140, Bakersfield, CA, 93312",
-      "phone": "(661) 203-2390",
-      "email": "office@kernpbs.com",
-      "website": "http://www.thehonestplumbers.com/",
+      "address": "3535 Bowman Ct, Bakersfield, CA, 93308-5000",
+      "phone": "(661) 323-6000",
+      "email": "support@roboplumbing.com",
+      "website": "https://www.roboplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.76,
+      "score": 65.94,
       "openingHours": null,
-      "lat": 35.39931,
-      "lon": -119.10846,
+      "lat": 35.39172,
+      "lon": -119.09066,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/438182829374910",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-0bf7c57b-3a6d-4089-b014-b4a97b4a4f1a",
+      "name": "Thomas Plumbing And Affordable Drain Service",
+      "niche": "plumbing",
+      "citySlug": "bakersfield",
+      "stateCode": "CA",
+      "address": "9530 Hageman Rd Ste B153, Bakersfield, CA, 93312-3959",
+      "phone": "(661) 587-6788",
+      "email": "office@kernpbs.com",
+      "website": "https://www.thomasplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.76,
+      "openingHours": null,
+      "lat": 35.39927,
+      "lon": -119.10812,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,10 +208,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
+      "id": "ov-bcf51752-14c6-4ee3-8acc-a3d085a5b734",
+      "name": "Ben Franklin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "bakersfield",
+      "stateCode": "CA",
+      "address": "3129 Allen Rd Ste B, Bakersfield, CA, 93314",
+      "phone": "(661) 588-6444",
+      "email": "customerservice@ontimehomepros.com",
+      "website": "https://www.callcandocrew.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.53,
+      "openingHours": null,
+      "lat": 35.38797,
+      "lon": -119.1457,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-dc3a9e7b-350b-4ec4-9cb1-937390211197",
       "name": "Advanced Plumbing Service",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-fb35a7c3-4081-4a65-aebf-a8ad9324f842",
       "name": "McKee Ward Mechanical Inc.",
       "niche": "plumbing",
@@ -255,11 +279,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1493985634244441",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "id": "ov-617ca153-2152-4dad-8322-83a1f2564fb4",
+      "name": "The Plumbing Doc, a Subsidiary of Rick Clemmons Construction, Bakersfield, Ca.",
+      "niche": "plumbing",
+      "citySlug": "bakersfield",
+      "stateCode": "CA",
+      "address": "1730 18th St, Bakersfield, CA, 93301-4307",
+      "phone": "(661) 836-1620",
+      "email": "reclemmons@sbcglobal.net",
+      "website": "http://www.plumbingdoc.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.22,
+      "openingHours": null,
+      "lat": 35.37554,
+      "lon": -119.02197,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-c90ac8b5-a5a2-49da-b751-3f29be96498f",
       "name": "A1 Plumbing",
       "niche": "plumbing",
@@ -279,35 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104697242354918",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-878a94ea-13f3-4271-ac9a-e6e2bde4b887",
-      "name": "Can Do Crew Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "4204 Armour Ave, Bakersfield, CA, 93308",
-      "phone": "(661) 588-6444",
-      "email": "customerservice@ontimehomepros.com",
-      "website": "https://www.callcandocrew.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.5,
-      "openingHours": null,
-      "lat": 35.3963,
-      "lon": -119.07494,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100233752006704",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-06b1e353-d4b5-4bf2-bec4-26b27a1982c9",
       "name": "PIECon Plumbing",
       "niche": "plumbing",
@@ -327,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/899075279946296",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-d45f0861-1ff2-47f0-901c-272ec7df454d",
       "name": "Slater Plumbing & Mechanical",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-534bbf6a-faf6-4101-8853-e53521bf2026",
       "name": "Leak Detection by Dave -O",
       "niche": "plumbing",
@@ -375,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1420764884889673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-d7c51cbd-0284-4b90-a4fa-86d28f35555f",
       "name": "Can Do Crew Plumbing Heating & AC",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-42c395d8-2d32-4c0c-af2f-13f962a09e78",
       "name": "Tommy's Plumbing Service",
       "niche": "plumbing",
@@ -424,10 +448,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
+      "id": "ov-7e57a1ed-da8f-4314-9be4-d0fa1667e53e",
+      "name": "Bics Plumbing",
+      "niche": "plumbing",
+      "citySlug": "bakersfield",
+      "stateCode": "CA",
+      "address": "5620 District Blvd Ste 109 Ste 109, Bakersfield, CA, 93313",
+      "phone": "(661) 398-1090",
+      "email": null,
+      "website": "http://george.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.99,
+      "openingHours": null,
+      "lat": 35.31334,
+      "lon": -119.06528,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 20,
       "id": "ov-7f3a267b-f404-40c1-83a2-df1a45439760",
       "name": "US Plumbers Home Service Bakersfield",
       "niche": "plumbing",
@@ -448,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 21,
       "id": "ov-a3a07744-cdf2-4425-bb77-35c23cbb15a1",
       "name": "Hector's Plumbing",
       "niche": "plumbing",
@@ -471,35 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/288144197707786",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-f09d5048-f748-48e5-8ad6-ce8e6bfbc45c",
-      "name": "Zip Appliance & Plumbing Repair",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "1405 Commercial Way Ste 100, Bakersfield, CA, 93309-0620",
-      "phone": "(661) 387-2282",
-      "email": null,
-      "website": "https://www.ziprepairservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 35.367,
-      "lon": -119.06077,
-      "categories": [
-        "appliance_repair_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-bcd69ae3-1f17-4dee-9874-a0fefea5e092",
       "name": "Garrett's Plumbing Company",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-82e8ab17-59aa-44be-849f-26499892525f",
       "name": "Roto-Rooter Plumbing",
       "niche": "plumbing",
@@ -544,31 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-bf135671-7d7c-437a-9e62-d04094ed18d9",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "3004 Antonino Ave, Bakersfield, CA, 93308",
-      "phone": "(661) 323-0990",
-      "email": null,
-      "website": "https://www.rotorooter.com/bakersfieldca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 35.39021,
-      "lon": -119.03941,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
-      "id": "ov-7e57a1ed-da8f-4314-9be4-d0fa1667e53e",
-      "name": "Bics Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "5620 District Blvd Ste 109 Ste 109, Bakersfield, CA, 93313",
-      "phone": "(661) 398-1090",
-      "email": null,
-      "website": "http://george.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 35.31334,
-      "lon": -119.06528,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
       "id": "ov-471a3748-e7ce-49de-a7ac-dc4da4b6fc43",
       "name": "Frontier Plumbing",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-04310bc2-514b-4527-9c05-2e85b8b9bb0f",
       "name": "ROMAN ROOTER PLUMBING LLC",
       "niche": "plumbing",
@@ -688,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-ab7b2012-5c81-4025-97e1-c4dc9f629cc4",
       "name": "Western Mechanical Plumbing",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-9be27d9d-1704-49dc-a234-cf7826507114",
       "name": "Wiseman Plumbing",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-0bc0c61d-b1a9-4477-828f-95c06a17ad40",
       "name": "All Heart Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-21a0e8f3-f6f4-4524-8da3-508f464b8e6b",
       "name": "Bakersfield | Plumbing Repairs",
       "niche": "plumbing",
@@ -784,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-ea23e33f-3de5-42e3-8543-18a9ed2e6970",
-      "name": "Titan Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "3535 Bowman Ct, Bakersfield, CA, 93308-5000",
-      "phone": "(661) 323-6000",
-      "email": null,
-      "website": "https://www.roboplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.94,
-      "openingHours": null,
-      "lat": 35.39172,
-      "lon": -119.09066,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-9a5f45af-7b33-41c7-9e8c-66d89a8e01b1",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -832,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-e29ab131-1916-4ddc-8bfb-4e938932314d",
       "name": "Sky Royal Plumbing",
       "niche": "plumbing",
@@ -852,14 +804,14 @@
       "lat": 35.40745,
       "lon": -119.07728,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-2497adb7-ee41-4b0d-9184-cd8790c39e21",
       "name": "Brad's Plumbing",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-5a308047-4de5-451d-96a5-046beab4e5e6",
       "name": "Liberty Plumbing and Septic Service",
       "niche": "plumbing",
@@ -904,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-e988d822-a7a7-40b9-84bf-53c8ae7e464c",
       "name": "J Noble Binns Plumbing",
       "niche": "plumbing",
@@ -928,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-292f6cd7-3417-4e47-a5c6-ba398cbf6728",
       "name": "Center Line Plumbing",
       "niche": "plumbing",
@@ -952,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-cc5cabc6-f5bb-48e2-b9fb-a5d3c0cb472c",
       "name": "Rescue Hero Plumbing and Pumping",
       "niche": "plumbing",
@@ -976,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-ad9a0b6c-74f0-4a64-9e4a-161b35b0cb7e",
       "name": "Plumbers & Steamfitters Local 460",
       "niche": "plumbing",
@@ -999,11 +951,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160612790627191",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-366a38ea-388b-4c58-b9aa-fc21c6e4a389",
       "name": "Ron's Speedy Rooter and Plumbing Repair",
       "niche": "plumbing",
@@ -1023,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1778777579080301",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": "ov-54a6f557-366f-40f0-a395-006fff31ace4",
       "name": "Andco Plumbing Service",
       "niche": "plumbing",
@@ -1044,14 +996,14 @@
       "lat": 35.35468,
       "lon": -119.03799,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-7eb6987c-51d0-4337-86f8-3810da2f5c46",
       "name": "Plumber Bakersfield Area",
       "niche": "plumbing",
@@ -1068,14 +1020,14 @@
       "lat": 35.37601,
       "lon": -119.01864,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "id": "ov-5de5e80a-3d70-4c30-a92e-3f5c966f674e",
       "name": "Landeros Plumbing",
       "niche": "plumbing",
@@ -1092,14 +1044,14 @@
       "lat": 35.40688,
       "lon": -118.98211,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 44,
       "id": "ov-51f3e5d9-28e9-46b4-bec3-abdd6346905e",
       "name": "Plumber in Bakersfield PIB",
       "niche": "plumbing",
@@ -1116,38 +1068,14 @@
       "lat": 35.36564,
       "lon": -118.91005,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
-      "id": "ov-617ca153-2152-4dad-8322-83a1f2564fb4",
-      "name": "The Plumbing Doc, a Subsidiary of Rick Clemmons Construction, Bakersfield, Ca.",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "1730 18th St, Bakersfield, CA, 93301-4307",
-      "phone": "(661) 836-1620",
-      "email": "reclemmons@sbcglobal.net",
-      "website": "http://www.plumbingdoc.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.15,
-      "openingHours": null,
-      "lat": 35.37554,
-      "lon": -119.02197,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/220661324769511",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "ov-a7db7488-df87-49a1-9cbc-c69cfa91df1c",
       "name": "Payless Plumbing & Rooter",
       "niche": "plumbing",
@@ -1168,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "ov-903883d0-2266-48da-928c-4a35a5f8057b",
       "name": "Drain Pro Rooter & Septic, Inc",
       "niche": "plumbing",
@@ -1192,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "ov-2290088c-738c-4a3e-8c5e-93e45688169b",
       "name": "Forward Bound Plumbing",
       "niche": "plumbing",
@@ -1215,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/463836793822205",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-a09b6199-936f-4894-a4fa-7faa13cf68a2",
       "name": "Hudson Valve Co",
       "niche": "plumbing",
@@ -1240,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "ov-a1631dfa-7281-4fe8-ac8d-4a376e7f2673",
       "name": "Frye Plumbing Inc",
       "niche": "plumbing",
@@ -1264,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "ov-55936e49-f0fe-4a61-81a9-1d0486f385eb",
       "name": "Jim Woody Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-ad69bce4-7824-487f-bc31-bdcb8e6fb059",
       "name": "Gophers Septic and Plumbing",
       "niche": "plumbing",
@@ -1311,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/516742545148089",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-1ded9a3e-e6d9-41b0-92a7-29abef662dd6",
       "name": "One Stop Plumbing and Drain Service",
       "niche": "plumbing",
@@ -1332,14 +1260,14 @@
       "lat": 35.34938,
       "lon": -119.01283,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-ab9936a0-336f-40fd-b021-d3c49406e2c8",
       "name": "AAM & Kline Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "ov-ddc61ad5-d895-4698-b4ca-af4803b8b79a",
       "name": "Prime Plumbing Inc",
       "niche": "plumbing",
@@ -1384,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 55,
       "id": "ov-e9cc4225-9515-4713-87ea-c9b7ddf6bb34",
       "name": "Rescue Heros Plumbing and Pumping",
       "niche": "plumbing",
@@ -1408,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 56,
       "id": "ov-704e0bca-0098-40a7-a4c2-b065e8311955",
       "name": "Rons Speedy Rooter",
       "niche": "plumbing",
@@ -1432,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 57,
       "id": "ov-c7d720c6-5dff-4598-b10b-ddc4c3104685",
       "name": "Sunset Mechanical",
       "niche": "plumbing",
@@ -1456,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 58,
       "id": "ov-1fdbc722-7874-4009-83cf-778276149224",
       "name": "Amen Plumbing and Drain",
       "niche": "plumbing",
@@ -1480,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
-      "id": "ov-bcf51752-14c6-4ee3-8acc-a3d085a5b734",
-      "name": "Ben Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "3129 Allen Rd Ste B, Bakersfield, CA, 93314",
-      "phone": "(661) 588-6444",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.53,
-      "openingHours": null,
-      "lat": 35.38797,
-      "lon": -119.1457,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
+      "rank": 59,
       "id": "ov-5d02a80f-a31d-48ae-80be-b05a140000cf",
       "name": "Alpha Omega Disc plumbing and Drain",
       "niche": "plumbing",
@@ -1528,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 60,
       "id": "ov-ad268062-f444-4e67-bc01-93fd36a932eb",
       "name": "Icon Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 61,
       "id": "ov-866517b6-3142-49b3-919c-7d36e0b8e3b2",
       "name": "Loyal Plumbing Inc",
       "niche": "plumbing",
@@ -1575,35 +1479,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/726505883880060",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
-      "id": "ov-765714cc-3ee0-4355-a516-b745db6b82f4",
-      "name": "Plumbing Doc",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "1805 Lawson Rd, Bakersfield, CA, 93307",
-      "phone": "(661) 836-1620",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.18,
-      "openingHours": null,
-      "lat": 35.33838,
-      "lon": -119.00524,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 62,
       "id": "ov-ab644ed8-6b74-4207-81b5-3b0d9c25a894",
       "name": "Ray's Plumbing Heating & Air",
       "niche": "plumbing",
@@ -1620,14 +1500,14 @@
       "lat": 35.38742,
       "lon": -119.01221,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 63,
       "id": "ov-d98a9638-d289-420c-9667-4c06505ac2e0",
       "name": "Harbor Plumbing Co.",
       "niche": "plumbing",
@@ -1647,11 +1527,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/524474837413368",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 64,
       "id": "ov-f5f99b83-3f58-4448-980b-0802b0fec5b4",
       "name": "H & S Hose & Supply",
       "niche": "plumbing",
@@ -1671,11 +1551,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134263736617996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 65,
       "id": "ov-f1faba6d-c969-4d1f-9a4a-206703aca925",
       "name": "J's Plumbing",
       "niche": "plumbing",
@@ -1695,11 +1575,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1121070047751040",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 66,
       "id": "ov-6287afd6-0292-4ead-ab74-74bb19cb7771",
       "name": "Quik Rooter",
       "niche": "plumbing",
@@ -1720,202 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
-      "id": "ov-e86330c9-e70f-4fc2-aff1-37939efbf102",
-      "name": "Heros Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "9530 Hageman Rd Ste B365, Bakersfield, CA, 93312-3959",
-      "phone": "(661) 829-2100",
-      "email": null,
-      "website": "http://herosplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.67,
-      "openingHours": null,
-      "lat": 35.39927,
-      "lon": -119.10812,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 73,
-      "id": "ov-0dc3ba8f-278c-4e8d-b558-f43b3ba08b4b",
-      "name": "The Honest Plumber",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "9530 Hageman Rd Ste B-118, Bakersfield, CA, 93312-3959",
-      "phone": "(661) 392-1455",
-      "email": null,
-      "website": "http://www.thehonestplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.67,
-      "openingHours": null,
-      "lat": 35.39927,
-      "lon": -119.10812,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 74,
-      "id": "ov-0bf7c57b-3a6d-4089-b014-b4a97b4a4f1a",
-      "name": "Thomas Plumbing And Affordable Drain Service",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "9530 Hageman Rd Ste B153, Bakersfield, CA, 93312-3959",
-      "phone": "(661) 587-6788",
-      "email": null,
-      "website": "https://www.thomasplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.67,
-      "openingHours": null,
-      "lat": 35.39927,
-      "lon": -119.10812,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
-      "id": "ov-9105cbf0-95e0-44ea-9e3a-6fec23777d66",
-      "name": "Do it Right Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "P.O. Box 9412, Bakersfield, CA, 93389",
-      "phone": "(661) 748-4067",
-      "email": "dispatch@dirplumbing661.com",
-      "website": "https://www.dirplumping661.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.51,
-      "openingHours": null,
-      "lat": 35.36007,
-      "lon": -119.01376,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1249108671625016",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 76,
-      "id": "ov-78d65fba-5373-4144-9594-d99658fb8d97",
-      "name": "Rooters Haven",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "4900 California Ave, Bakersfield, CA, 93309-7024",
-      "phone": "(559) 825-0167",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.27,
-      "openingHours": null,
-      "lat": 35.36524,
-      "lon": -119.05636,
-      "categories": [
-        "charity_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 77,
-      "id": "ov-754937f5-905b-4941-817e-c1155acd5ac9",
-      "name": "Gold Rush Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "9530 Hageman Rd Ste B-115, Bakersfield, CA, 93312-3959",
-      "phone": "(661) 204-8728",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.67,
-      "openingHours": null,
-      "lat": 35.39927,
-      "lon": -119.10812,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
-      "id": "ov-d7df0a6d-69c6-4033-bdc7-7224b1500f40",
-      "name": "Roto-Rooter Bakersfield, CA",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "5801 State Road, Bakersfield, CA, 93308",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/bakersfieldca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.73,
-      "openingHours": null,
-      "lat": 35.37351,
-      "lon": -119.02048,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 79,
-      "id": "ov-f8755a49-8051-4134-bdad-6567b747e9ab",
-      "name": "A+ Plumber Bakersfield Corp",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "1905 17th St, Bakersfield, CA, 93301-4201",
-      "phone": "(661) 493-8730",
-      "email": null,
-      "website": "http://aplumberbakersfieldcorp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.06,
-      "openingHours": null,
-      "lat": 35.37418,
-      "lon": -119.02384,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102716576049835",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 80,
+      "rank": 67,
       "id": "ov-841a1b59-ad59-4ef5-ac71-71d1b5ac1d92",
       "name": "Big Chunks Plumbing",
       "niche": "plumbing",
@@ -1932,14 +1620,14 @@
       "lat": 35.36954,
       "lon": -118.98267,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/612101201996784",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 68,
       "id": "ov-f612ec7d-078e-48f6-8440-4362c7416197",
       "name": "Agape Air",
       "niche": "plumbing",
@@ -1960,34 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
-      "id": "ov-8c232875-b1b7-4743-86d7-86a0a475d949",
-      "name": "George A Bics Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "bakersfield",
-      "stateCode": "CA",
-      "address": "5620 District Blvd, Bakersfield, CA, 93313-2179",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.99,
-      "openingHours": null,
-      "lat": 35.31341,
-      "lon": -119.06528,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 83,
+      "rank": 69,
       "id": "ov-92dc25f7-f273-4636-9ff8-b0d4903a7a7e",
       "name": "Kangarooter",
       "niche": "plumbing",
@@ -2008,7 +1672,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

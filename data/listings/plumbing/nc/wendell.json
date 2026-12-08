@@ -14,9 +14,9 @@
     "lon": -78.3962,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -28,10 +28,10 @@
       "address": "8110 Applewhite Rd, Wendell, NC, 27591",
       "phone": "(919) 780-8764",
       "email": "briansplumbingllc.1@gmail.com",
-      "website": "http://www.facebook.com/BRIANSPLUMBINGLLC",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 66.37,
+      "score": 58.37,
       "openingHours": null,
       "lat": 35.78435,
       "lon": -78.37067,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/402849513094427",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-b0a205cc-11d6-4b7c-bd19-489a258e5613",
-      "name": "Dean's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wendell",
-      "stateCode": "NC",
-      "address": "299 Liles Dean Rd, Wendell, NC, 27591",
-      "phone": "(919) 365-7019",
-      "email": null,
-      "website": "http://www.nclicensing.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 35.79157,
-      "lon": -78.38897,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-15369221-23e5-420a-b3eb-ac522e91ed84",
       "name": "SPC Mechanical Corp.",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119064018755323",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-233cbd16-482b-4df2-a61f-e4edb21efa31",
       "name": "Carnell's Plumbing Co",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151272908789646",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-661edae6-c299-4484-b553-5d61f4cba3ac",
       "name": "919-Plumber",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-fd9cab6a-77b4-43f0-b2bc-5787c3f3fc1b",
       "name": "Big Blue Restoration",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109988317009110",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-4f07a07f-8a23-4ddc-aed6-b35b771d0afe",
       "name": "Pearce Pump & Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-f5422a71-a144-493f-84b7-2b8107e6b1dd",
       "name": "Heritage Plumbing Company",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183713284993526",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-b23083e8-af5e-4952-b18b-4b3b9ef494ad",
       "name": "Fuller Services",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

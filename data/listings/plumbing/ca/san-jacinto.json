@@ -14,18 +14,18 @@
     "lon": -116.9916,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-25705fca-c45a-422e-8f94-3a42b709ff62",
-      "name": "Elite Heating and Air Conditioning",
+      "id": "ov-0e618f50-7244-4b89-9ab9-0edff6741e8e",
+      "name": "Retired Plumber & Son",
       "niche": "plumbing",
       "citySlug": "san-jacinto",
       "stateCode": "CA",
-      "address": "250 E 3rd St, San Jacinto, CA, 92583",
+      "address": "250 E 3rd St, San Jacinto, CA, 92583-3508",
       "phone": "(951) 927-2420",
       "email": "elite-hvac@verizon.net",
       "website": "http://www.elitehvacsocal.com/",
@@ -33,14 +33,14 @@
       "reviewCount": 0,
       "score": 66.25,
       "openingHours": null,
-      "lat": 33.78475,
-      "lon": -116.9571,
+      "lat": 33.78448,
+      "lon": -116.95712,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166410127396650",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/theamazingplumber",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,58 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-2a1da236-7dd6-4ec6-9eda-9a0d4e182433",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-3ec468e8-cae1-4104-a73d-1ccd201550ca",
+      "name": "Roto-Rooter San Jacinto, CA",
       "niche": "plumbing",
       "citySlug": "san-jacinto",
       "stateCode": "CA",
       "address": "470 S Grand Ave, San Jacinto, CA, 92582",
       "phone": "(951) 257-9986",
       "email": null,
-      "website": "https://rotorooterca.com/plumber/san-jacinto-ca/",
+      "website": "https://www.rotorooter.com/sanjacintoca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.39,
+      "score": 56.26,
       "openingHours": null,
-      "lat": 33.78468,
-      "lon": -116.97529,
+      "lat": 33.78391,
+      "lon": -116.95864,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-32ea84c5-44d9-4a8f-934e-4935df773d57",
-      "name": "Romeril Plumbing & Hardware",
-      "niche": "plumbing",
-      "citySlug": "san-jacinto",
-      "stateCode": "CA",
-      "address": "601 S San Jacinto Ave, San Jacinto, CA, 92583",
-      "phone": "(951) 654-1777",
-      "email": null,
-      "website": "http://stores.truevalue.com/ca/san-jacinto/9941/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 33.7819,
-      "lon": -116.95885,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-704c22b8-b46a-4b34-b594-7c36690c7559",
       "name": "A Fast Plumbing & Drain",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-cba67a80-4453-43f1-bfc2-a99b2e137e6f",
       "name": "America's Plumbing",
       "niche": "plumbing",
@@ -183,59 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/173850559294880",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-3ec468e8-cae1-4104-a73d-1ccd201550ca",
-      "name": "Roto-Rooter San Jacinto, CA",
-      "niche": "plumbing",
-      "citySlug": "san-jacinto",
-      "stateCode": "CA",
-      "address": "470 S Grand Ave, San Jacinto, CA, 92582",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/sanjacintoca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.66,
-      "openingHours": null,
-      "lat": 33.78391,
-      "lon": -116.95864,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterCoronaCA/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-0e618f50-7244-4b89-9ab9-0edff6741e8e",
-      "name": "Retired Plumber & Son",
-      "niche": "plumbing",
-      "citySlug": "san-jacinto",
-      "stateCode": "CA",
-      "address": "250 E 3rd St, San Jacinto, CA, 92583-3508",
-      "phone": "(951) 927-2420",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.15,
-      "openingHours": null,
-      "lat": 33.78448,
-      "lon": -116.95712,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-e7b85a31-1480-4c85-9877-d467ad69e228",
       "name": "Ramon's Plumbing",
       "niche": "plumbing",
@@ -255,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/959047800857321",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

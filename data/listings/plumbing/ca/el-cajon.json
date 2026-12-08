@@ -14,9 +14,9 @@
     "lon": -116.9605,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 63,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 49,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122101553096010059",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101558868219753",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151884644886340",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/424172018131369",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/442747009236928",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,11 +183,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1395160230623112",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
+      "id": "ov-f063e9ef-c237-4883-8d7d-ff1e0a57c4a1",
+      "name": "A Jeff Smith & Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "el-cajon",
+      "stateCode": "CA",
+      "address": "132 S Johnson Ave, El Cajon, CA, 92020",
+      "phone": "(619) 440-6737",
+      "email": "doug.kirk@kohler.com",
+      "website": "http://www.kirkplumbingsupply.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.37,
+      "openingHours": null,
+      "lat": 32.79444,
+      "lon": -116.97102,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-85ec6203-6bd0-4a15-b248-708bd1439ded",
       "name": "Mauzy Cooling Heating Plumbing Electrical",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/MauzyCoolingHeatingPlumbingElectrical/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-e32610b7-4555-44e4-b1c9-13818d59d660",
       "name": "Cable Pipe & Leak Detection",
       "niche": "plumbing",
@@ -232,31 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-c2983148-4220-4df3-848d-8591a0a84a98",
-      "name": "Anderson Plumbing, Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1830 John Towers Ave, El Cajon, CA, 92020",
-      "phone": "(619) 866-4996",
-      "email": null,
-      "website": "https://www.andersonplumbingheatingandair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.42,
-      "openingHours": null,
-      "lat": 32.82139,
-      "lon": -116.98016,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105149274486418",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,11 +351,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/413149632121699",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
+      "id": "ov-90ea141c-528a-42dc-94f9-d9b6fcb0c36b",
+      "name": "Roto-Rooter El Cajon, CA",
+      "niche": "plumbing",
+      "citySlug": "el-cajon",
+      "stateCode": "CA",
+      "address": "1400 Hill St, El Cajon, CA, 92020",
+      "phone": "(619) 956-7960",
+      "email": null,
+      "website": "https://www.rotorooter.com/elcajonca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.52,
+      "openingHours": null,
+      "lat": 32.79477,
+      "lon": -116.96253,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 16,
       "id": "ov-830ef3f2-3419-4de8-9c05-b9c3d9931782",
       "name": "Friar's Plumbing Heating & Air",
       "niche": "plumbing",
@@ -376,31 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-968696ce-70d8-4efd-937d-4eb261849daa",
-      "name": "Plumbers El Cajon",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "270 E Douglas Ave Ste 214, El Cajon, CA, 92020",
-      "phone": "(619) 552-2301",
-      "email": null,
-      "website": "https://www.plumberselcajon.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 32.79416,
-      "lon": -116.95924,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,31 +448,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "ov-4e9b1ee5-63a8-4db2-8d5a-563ad38157c2",
-      "name": "Voyager Plumbing",
+      "id": "ov-e13a5af5-dee6-4e17-b10e-bd09377fa176",
+      "name": "A To Z Plumbing",
       "niche": "plumbing",
       "citySlug": "el-cajon",
       "stateCode": "CA",
-      "address": "1050 Pioneer Way Unit P, El Cajon, CA, 92020",
-      "phone": "(619) 202-1421",
+      "address": "1050 Pioneer Way Ste Q, El Cajon, CA, 92020-1943",
+      "phone": "(619) 229-7789",
       "email": null,
-      "website": "https://www.voyagerplumbing.com/",
+      "website": "https://www.atozplumbinginc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.48,
+      "score": 56.47,
       "openingHours": null,
-      "lat": 32.81027,
-      "lon": -116.96775,
+      "lat": 32.81029,
+      "lon": -116.96879,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,58 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
-      "id": "ov-560695a1-5ee0-431b-b34e-f563925b8e70",
-      "name": "Comfort Bros Heating Air & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1597 N Johnson Ave, El Cajon, CA, 92020",
-      "phone": "(619) 639-4050",
-      "email": null,
-      "website": "https://comfortbros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 32.81663,
-      "lon": -116.97102,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-e15fe665-832c-4650-a8ed-2f8449f89fb0",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "180 Denny Way, El Cajon, CA, 92020",
-      "phone": "(619) 596-0888",
-      "email": null,
-      "website": "http://www.rotorooter.com/sandiego",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 32.82055,
-      "lon": -116.96348,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
       "id": "ov-0a86f88e-bba2-49f5-969d-16dd990d5b23",
       "name": "Competitive Plumbing & Drains, Inc.",
       "niche": "plumbing",
@@ -592,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-445f221a-340d-44f2-982c-ed9f67593186",
-      "name": "Roto-Rooter Plumbing & Water Cleanup of El Cajon",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1400 Hill Street, El Cajon, CA, 92020",
-      "phone": "(619) 956-7960",
-      "email": null,
-      "website": "https://www.rotorooter.com/elcajonca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 32.78673,
-      "lon": -116.97774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterElCajon",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-766c6323-6c4a-448d-a964-9c1f686856d7",
       "name": "Matrix Plumbing & Services Inc",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-6a46d114-7377-4c6e-b84e-1d5b9697b2b5",
       "name": "Sedco Plumbing",
       "niche": "plumbing",
@@ -664,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-1c15ce82-df82-4f31-8bf1-8d4243ae5595",
-      "name": "Floyd & Howerton Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1269 Greenfield Dr, El Cajon, CA, 92021",
-      "phone": "(619) 444-3040",
-      "email": null,
-      "website": "http://www.fandhplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 32.81285,
-      "lon": -116.9369,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-2b4fe59d-9dca-43b0-86c8-cf9a542b338c",
       "name": "Steele Plumbing Inc.",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-dd397451-6675-4e0d-9cce-fb4c3229b9db",
       "name": "Stride Plumbing And Drains",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-54b2ded6-ee6f-4cc6-9392-61349af018a0",
       "name": "El Cajon Plumbing & Heating Supply Co.",
       "niche": "plumbing",
@@ -759,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/311841188835461",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-c94cb6b8-debc-4dac-875e-9ce2d88f6356",
       "name": "Kings Rooter Drain Cleaning",
       "niche": "plumbing",
@@ -780,86 +684,14 @@
       "lat": 32.79775,
       "lon": -116.96287,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "osm-way-956998512",
-      "name": "Ferguson Plumbing (El Cajon)",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1149 North Marshall Avenue, El Cajon, CA 92020",
-      "phone": "(619) 596-5600",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/el-cajon-ca",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": "Mo-Fr 06:00-16:00",
-      "lat": 32.81109,
-      "lon": -116.97532,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/956998512",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "osm-node-596440029",
-      "name": "Ferguson Waterworks (El Cajon)",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1149 North Marshall Avenue, El Cajon, CA 92020",
-      "phone": "(858) 391-3700",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/el-cajon-ca-waterworks",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": "Mo-Fr 06:00-16:00",
-      "lat": 32.81091,
-      "lon": -116.97546,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/596440029",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "osm-way-956998513",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1224 North Marshall Avenue, El Cajon, CA 92020",
-      "phone": "(619) 258-9328",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/el-cajon-ca-hvac",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.31,
-      "openingHours": "Mo-Fr 07:00-16:00",
-      "lat": 32.81256,
-      "lon": -116.9765,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/956998513",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 29,
       "id": "ov-82150202-8167-43db-9e71-22d704ccef9b",
       "name": "San Diego Backflow Testing",
       "niche": "plumbing",
@@ -879,11 +711,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2032558070377031",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 30,
+      "id": "osm-node-9185141771",
+      "name": "Helix Mechanical Inc",
+      "niche": "plumbing",
+      "citySlug": "el-cajon",
+      "stateCode": "CA",
+      "address": "1100 North Magnolia Avenue, El Cajon, CA 92020",
+      "phone": "(619) 447-6675",
+      "email": null,
+      "website": "https://helixmechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.29,
+      "openingHours": null,
+      "lat": 32.81087,
+      "lon": -116.96374,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9185141771",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 31,
       "id": "ov-8a235594-88f1-4504-899f-40977c2ef75d",
       "name": "R.E. Glenn Plumbing",
       "niche": "plumbing",
@@ -904,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "osm-node-9185141771",
-      "name": "Helix Mechanical Inc",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1100 North Magnolia Avenue, El Cajon, CA 92020",
-      "phone": "(619) 447-6675",
-      "email": null,
-      "website": "https://helixmechanical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.39,
-      "openingHours": null,
-      "lat": 32.81087,
-      "lon": -116.96374,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9185141771",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 32,
       "id": "ov-3e61e1a4-564d-487c-9d05-0b20d37ef078",
       "name": "Sun Plumbing",
       "niche": "plumbing",
@@ -952,58 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-f2fcc90a-4d65-487f-aa66-3a0a85f89b82",
-      "name": "Advance Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "9423, El Cajon, CA, 92021",
-      "phone": "(619) 447-2770",
-      "email": null,
-      "website": "http://advanceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.09,
-      "openingHours": null,
-      "lat": 32.84948,
-      "lon": -116.86919,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
-      "id": "ov-6e44e285-27dc-460c-ac95-97d353c8ad8f",
-      "name": "CML Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1235 Broadway, El Cajon, CA, 92021-4902",
-      "phone": "(619) 635-2121",
-      "email": "cmlplumbingoffice@gmail.com",
-      "website": "https://www.yelp.com/biz/cml-plumbing-el-cajon",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.84,
-      "openingHours": null,
-      "lat": 32.80737,
-      "lon": -116.93787,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/778623148960204",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 33,
       "id": "ov-09fb9650-b1b4-41ac-98ee-afa7011d0726",
       "name": "ASSURE PLUMBING",
       "niche": "plumbing",
@@ -1024,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 34,
       "id": "ov-f7f9b1d3-24e1-4ed8-9816-5d5400873403",
       "name": "Pride Plumbing Inc.",
       "niche": "plumbing",
@@ -1048,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 35,
       "id": "ov-d58a18f0-2ded-4f58-8646-ae9a30a316d1",
       "name": "Mark Harris Plumbing",
       "niche": "plumbing",
@@ -1072,10 +856,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 36,
+      "id": "ov-04efde27-2af0-4f9b-9729-369d6f7b884b",
+      "name": "Voyager Plumbing",
+      "niche": "plumbing",
+      "citySlug": "el-cajon",
+      "stateCode": "CA",
+      "address": "1679 Whigham Pl, El Cajon, CA, 92019",
+      "phone": "(619) 493-9003",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.21,
+      "openingHours": null,
+      "lat": 32.80297,
+      "lon": -116.9189,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 37,
       "id": "ov-8898e615-8441-4da8-afb7-ea60a02bc3f4",
       "name": "S.A.M. Plumbing",
       "niche": "plumbing",
@@ -1096,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 38,
       "id": "ov-0e33eae1-5676-4218-8401-813e0f47924c",
       "name": "Lifetime Plumbing & Drains",
       "niche": "plumbing",
@@ -1119,59 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1028957413630244",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
-      "id": "ov-f063e9ef-c237-4883-8d7d-ff1e0a57c4a1",
-      "name": "A Jeff Smith & Sons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "132 S Johnson Ave, El Cajon, CA, 92020",
-      "phone": "(619) 440-6737",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.37,
-      "openingHours": null,
-      "lat": 32.79444,
-      "lon": -116.97102,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
-      "id": "ov-8960c5ba-7796-48d4-9a59-1c0cdb8b3f76",
-      "name": "Kirk Plumbing Supplies",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "132 S Johnson Ave, El Cajon, CA, 92020",
-      "phone": "(619) 440-6737",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.37,
-      "openingHours": null,
-      "lat": 32.79444,
-      "lon": -116.97102,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
+      "rank": 39,
       "id": "ov-f2912672-1258-45cb-bd9c-a2f7840d753e",
       "name": "San Diego Plumbing and Drain",
       "niche": "plumbing",
@@ -1191,35 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1070561759479819",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 50,
-      "id": "ov-e13a5af5-dee6-4e17-b10e-bd09377fa176",
-      "name": "A To Z Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1050 Pioneer Way Ste Q, El Cajon, CA, 92020-1943",
-      "phone": "(619) 229-7789",
-      "email": null,
-      "website": "https://www.atozplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.38,
-      "openingHours": null,
-      "lat": 32.81029,
-      "lon": -116.96879,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 40,
       "id": "ov-b25a0ab1-dab8-4191-8584-dfa8e44aca77",
       "name": "Prestigious Building Solutions",
       "niche": "plumbing",
@@ -1239,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1075658218955683",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 41,
       "id": "ov-19ee3856-a362-4267-89c1-9a37b4bb9e77",
       "name": "Pacific Production Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 42,
       "id": "ov-3d3dd291-6403-436c-94c6-c191fb373541",
       "name": "America's Finest Plumbing Company",
       "niche": "plumbing",
@@ -1288,58 +1024,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
-      "id": "ov-17e655b6-67b5-45d5-a1c5-ea74e7c10d1d",
-      "name": "Kirk & Sons Plumbing",
+      "rank": 43,
+      "id": "ov-6e44e285-27dc-460c-ac95-97d353c8ad8f",
+      "name": "CML Plumbing",
       "niche": "plumbing",
       "citySlug": "el-cajon",
       "stateCode": "CA",
-      "address": "132 S Johnson Ave, El Cajon, CA, 92020",
-      "phone": null,
-      "email": "doug.kirk@kohler.com",
-      "website": "http://www.kirkplumbingsupply.com/",
+      "address": "1235 Broadway, El Cajon, CA, 92021-4902",
+      "phone": "(619) 635-2121",
+      "email": "cmlplumbingoffice@gmail.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 44.16,
+      "score": 42.84,
       "openingHours": null,
-      "lat": 32.79446,
-      "lon": -116.97138,
+      "lat": 32.80737,
+      "lon": -116.93787,
       "categories": [
-        "plumbing"
+        "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/130271090324439",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-90ea141c-528a-42dc-94f9-d9b6fcb0c36b",
-      "name": "Roto-Rooter El Cajon, CA",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1400 Hill St, El Cajon, CA, 92020",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/elcajonca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.92,
-      "openingHours": null,
-      "lat": 32.79477,
-      "lon": -116.96253,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSanDiegoCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 44,
       "id": "ov-6b644179-c3f0-4858-bc77-1d2053e08caf",
       "name": "Commercial Plumbing, Inc.",
       "niche": "plumbing",
@@ -1360,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 45,
       "id": "osm-way-1002514113",
       "name": "Bath Fitter",
       "niche": "plumbing",
@@ -1375,43 +1087,19 @@
       "website": "https://www.bathfitter.com/location/sandiegosw/",
       "rating": null,
       "reviewCount": 0,
-      "score": 39.39,
+      "score": 40.29,
       "openingHours": null,
       "lat": 32.79689,
       "lon": -116.97062,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1002514113",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-8ccf2eb0-0ba7-47bb-9880-3cb378fd0f61",
-      "name": "Allgood El Cajon Plumber",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1071 Industrial Pl, El Cajon, CA, 92020-3107",
-      "phone": "(619) 937-3209",
-      "email": null,
-      "website": "http://allgoodelcajonplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.37,
-      "openingHours": null,
-      "lat": 32.79723,
-      "lon": -116.97514,
-      "categories": [
-        "architectural_designer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112869371694896",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
+      "rank": 46,
       "id": "ov-b52c3fff-2160-4cca-ad52-406e2596f671",
       "name": "Mr. Drain Plumbing Of El Cajon",
       "niche": "plumbing",
@@ -1432,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 47,
       "id": "ov-3e349d78-5243-4b86-9b30-f1874958ef61",
       "name": "D G Plumbing",
       "niche": "plumbing",
@@ -1456,58 +1144,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
-      "id": "osm-node-9484306806",
-      "name": "Rodger's Plumbing",
+      "rank": 48,
+      "id": "osm-way-1099741577",
+      "name": "Advance Plumbing CO.",
       "niche": "plumbing",
       "citySlug": "el-cajon",
       "stateCode": "CA",
-      "address": "1100 North Magnolia Avenue, El Cajon, CA 92020",
+      "address": "9423 Bond Avenue, El Cajon, CA 92021",
       "phone": null,
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.39,
+      "score": 31.4,
       "openingHours": null,
-      "lat": 32.81088,
-      "lon": -116.96334,
+      "lat": 32.84949,
+      "lon": -116.86927,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9484306806",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": "https://www.openstreetmap.org/way/1099741577",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
-      "id": "osm-node-9185141756",
-      "name": "Kohler",
-      "niche": "plumbing",
-      "citySlug": "el-cajon",
-      "stateCode": "CA",
-      "address": "1220 North Magnolia Avenue, El Cajon, CA 92020",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.37,
-      "openingHours": null,
-      "lat": 32.813,
-      "lon": -116.96273,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9185141756",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
+      "rank": 49,
       "id": "ov-2a37f43f-6962-43c5-8ad4-220b93d41de2",
       "name": "South Coast Plumbing",
       "niche": "plumbing",
@@ -1527,8 +1191,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/753787718154492",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

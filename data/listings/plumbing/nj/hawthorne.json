@@ -14,9 +14,9 @@
     "lon": -74.1581,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167397409938950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-9664eefd-9a4c-4ac7-876b-ecfb3d03670c",
-      "name": "Henrys Plumbing & Heating Supply Co. Inc",
-      "niche": "plumbing",
-      "citySlug": "hawthorne",
-      "stateCode": "NJ",
-      "address": "1100 Goffle Rd, Hawthorne, NJ, 07506-2011",
-      "phone": "(973) 427-7116",
-      "email": "henry@henrys.bz",
-      "website": "http://henrys.bz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.71,
-      "openingHours": null,
-      "lat": 40.96962,
-      "lon": -74.15327,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167397409938950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-ae03e539-0542-424f-9eac-783f687a6436",
       "name": "Hawthorne Mechanical Contractors",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114160253561693",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-bb281b54-f7fe-4faf-885a-999c9bb92cae",
       "name": "Green Apple Mechanical",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1546281828737661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-24671c59-982e-437e-aec6-95a270eb3339",
       "name": "Galdi Mechanicals Corp",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/194885294003584",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-ca3735cc-3abb-4550-9517-18028dab941f",
       "name": "Super Plumbers Heating and Air Conditioning",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-cfeebf44-8808-4e6f-ac8d-e69e86fe7e88",
       "name": "Bobby Van Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-1027a28d-7942-423f-b8a8-5762f02c65f6",
       "name": "DRAIN SOLUTIONS PLUS",
       "niche": "plumbing",
@@ -208,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-205893e9-11f9-4afb-b1d0-bf78b3c4d7b7",
-      "name": "Royal Pro Plumbing Heating Air Condtioning & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "hawthorne",
-      "stateCode": "NJ",
-      "address": "730 Goffle Rd, Hawthorne, NJ, 07506",
-      "phone": "(201) 843-6789",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.57,
-      "openingHours": null,
-      "lat": 40.95882,
-      "lon": -74.16168,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-ab4ec0bd-cbca-402a-9a19-9c77f2b96f09",
       "name": "Hudson Plumbing AC and Drain Cleaning, Inc.",
       "niche": "plumbing",
@@ -252,14 +204,14 @@
       "lat": 40.93935,
       "lon": -74.16866,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-c6ee2f35-506d-4de1-a948-1552876fa4c0",
       "name": "AmPm Sewer and Drain Cleaning",
       "niche": "plumbing",
@@ -279,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/863950293457741",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

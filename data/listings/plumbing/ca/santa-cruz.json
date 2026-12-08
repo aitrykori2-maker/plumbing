@@ -14,9 +14,9 @@
     "lon": -122.0346,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 22,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/852907368055729",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-6d0603d7-c75a-4f69-a84d-f9cb4543f663",
+      "name": "𝗔𝗻𝘆𝘁𝗶𝗺𝗲 𝗣𝗹𝘂𝗺𝗯𝗶𝗻𝗴 𝗜𝗻𝗰 [santa Cruz Plumbers]",
+      "niche": "plumbing",
+      "citySlug": "santa-cruz",
+      "stateCode": "CA",
+      "address": "3020 Prather Ln, Santa Cruz, CA, 95065-1817",
+      "phone": "(831) 431-6593",
+      "email": "admin@anytimeplumbing.net",
+      "website": "https://anytimeplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.97,
+      "openingHours": null,
+      "lat": 36.98878,
+      "lon": -121.97647,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-0a1335ce-5b2a-447b-9557-718df0d1646f",
       "name": "Affordable Plumbing & Drain",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/511013748938861",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-176be99c-8c1a-4222-9f5c-ac7be6ddeaf4",
-      "name": "Anytime Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "santa-cruz",
-      "stateCode": "CA",
-      "address": "3020 Prather Ln, Santa Cruz, CA, 95065",
-      "phone": "(831) 431-6593",
-      "email": "admin@anytimeplumbing.net",
-      "website": "https://anytimeplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.07,
-      "openingHours": null,
-      "lat": 36.98886,
-      "lon": -121.97667,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111368407860361",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/248386701994465",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-6d0603d7-c75a-4f69-a84d-f9cb4543f663",
-      "name": "𝗔𝗻𝘆𝘁𝗶𝗺𝗲 𝗣𝗹𝘂𝗺𝗯𝗶𝗻𝗴 𝗜𝗻𝗰 [santa Cruz Plumbers]",
-      "niche": "plumbing",
-      "citySlug": "santa-cruz",
-      "stateCode": "CA",
-      "address": "3020 Prather Ln, Santa Cruz, CA, 95065-1817",
-      "phone": "(831) 431-6593",
-      "email": null,
-      "website": "https://anytimeplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.97,
-      "openingHours": null,
-      "lat": 36.98878,
-      "lon": -121.97647,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-979870b0-c177-4496-8bf2-7bf0765172aa",
       "name": "Mr. Rooter Plumbing of Santa Cruz",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-19d96d26-83a0-4501-9954-c872c58d01f1",
       "name": "Eco Water Heaters",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/542768625594338",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-6eb9accd-c216-474f-9bfb-9bb059cfe47b",
       "name": "Benjamin Franklin Plumbing of Santa Cruz",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-39563560-7ac4-41f9-8306-63efc3877c4b",
       "name": "Rosenthal Plumbing",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-ad0e8e58-4899-42f1-bd59-723f94e17d71",
       "name": "Duncan Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-da67c4dc-fec6-4a7c-bb88-b521f001cacc",
       "name": "Super Rooter Plumbing",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/677208169043983",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-6bd0a11f-f820-4a6c-bf93-237562f37fff",
       "name": "Buddy Griggs Plumbing",
       "niche": "plumbing",
@@ -348,14 +324,14 @@
       "lat": 36.95823,
       "lon": -121.97292,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-99e2a07b-84a5-4565-87c4-ca9ead4757d7",
       "name": "Poseidon Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-b0cd6b2f-24d2-467d-8683-96f300e6b00a",
       "name": "Mr. Drain Plumbing of Santa Cruz",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-23aeecc4-b93e-4733-b01c-0d98c53a7c4c",
       "name": "Cimarelli's Laurel Plumbing",
       "niche": "plumbing",
@@ -424,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-903b5dfe-49e9-4eae-addc-69f300f02bff",
-      "name": "Eco-Flow Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-cruz",
-      "stateCode": "CA",
-      "address": "208 Washburn Ave, Santa Cruz, CA, 95060",
-      "phone": "(831) 818-6331",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.46,
-      "openingHours": null,
-      "lat": 36.983,
-      "lon": -122.02054,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-1f1d1ae8-eef8-4a80-9009-1e0539825f3c",
       "name": "Mr Rescue Plumbing & Drains",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-ecb91110-3b4a-450e-adad-5576b342035a",
       "name": "Luke Plumbing Contractors",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-c3f304ae-e70e-4f09-9163-33d1d7ffe23b",
       "name": "Pelican Plumbing Inc.",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-77cf3700-4846-488f-b8f9-0e9ed7dc1924",
       "name": "Sunra Plumbing",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-71360bf8-90a3-459d-ac61-40850aea638d",
       "name": "Jimmie Smith Plumbing",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-89ee4e42-5466-4ece-8a9d-2c1b940a6f03",
       "name": "Anchor Pipe & Drain",
       "niche": "plumbing",
@@ -591,8 +543,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/171452676387793",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

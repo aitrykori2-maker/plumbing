@@ -14,9 +14,9 @@
     "lon": -88.4507,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107323998945008",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-5f257af5-89ac-411d-95a4-3c2cca47bcaf",
+      "name": "Patriot Plumbing Water Conditioning Sewer and Drain",
+      "niche": "plumbing",
+      "citySlug": "yorkville",
+      "stateCode": "IL",
+      "address": "1203 Deer St, Yorkville, IL, 60560",
+      "phone": "(630) 553-8700",
+      "email": "info@patriotplumbingil.com",
+      "website": "http://patriotplumbingil.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.3,
+      "openingHours": null,
+      "lat": 41.63048,
+      "lon": -88.44344,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-7ec19823-41b0-40ce-876f-480d4fa2060b",
       "name": "Martin Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-9946d95a-3073-410c-9fdb-2a8856a902ca",
       "name": "Summers Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-0b9b1506-3440-40fb-8a3c-ddc7f023a0b4",
-      "name": "Benjamin Franklin Plumbing of Yorkville",
-      "niche": "plumbing",
-      "citySlug": "yorkville",
-      "stateCode": "IL",
-      "address": "1203 Deer St, Yorkville, IL, 60560",
-      "phone": "(630) 474-6193",
-      "email": null,
-      "website": "http://www.benjaminfranklinplumbing.com/yorkville",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 41.63061,
-      "lon": -88.44303,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-5f257af5-89ac-411d-95a4-3c2cca47bcaf",
-      "name": "Patriot Plumbing Water Conditioning Sewer and Drain",
-      "niche": "plumbing",
-      "citySlug": "yorkville",
-      "stateCode": "IL",
-      "address": "1203 Deer St, Yorkville, IL, 60560",
-      "phone": "(630) 553-8700",
-      "email": "info@patriotplumbingil.com",
-      "website": "http://patriotplumbingil.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.26,
-      "openingHours": null,
-      "lat": 41.63048,
-      "lon": -88.44344,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/985456781321519",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-9a5db9af-e357-457f-8048-5885273bce0e",
       "name": "Frontline Plumbing",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106711068853814",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-507f53e3-f80d-4cf4-9f7e-f0c672f04515",
       "name": "Principle Plumbing, Inc",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

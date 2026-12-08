@@ -14,9 +14,9 @@
     "lon": -116.9934,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/552903844868438",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-e938da06-a6c0-4c22-9c92-bee61aab84dd",
+      "name": "Roto-Rooter Lewiston, ID",
+      "niche": "plumbing",
+      "citySlug": "lewiston",
+      "stateCode": "ID",
+      "address": "2924 Hatwai Road, Lewiston, ID, 83501",
+      "phone": "(208) 746-4282",
+      "email": null,
+      "website": "https://www.rotorooter.com/lewistonid/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.46,
+      "openingHours": null,
+      "lat": 46.40409,
+      "lon": -117.00201,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-a26ca988-87eb-471e-8e37-71a45172abc7",
       "name": "Guardian Plumbing & Heating",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-0469710f-350c-4ca6-99ee-3563c0ab26e3",
       "name": "Hixx Plumbing",
       "niche": "plumbing",
@@ -84,35 +108,11 @@
       "lat": 46.37433,
       "lon": -116.96751,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-ce5e13e7-6015-421a-a274-f71f2e0f7124",
-      "name": "Roto-rooter Service",
-      "niche": "plumbing",
-      "citySlug": "lewiston",
-      "stateCode": "ID",
-      "address": "2924 Hatwai Rd, Lewiston, ID, 83501-1763",
-      "phone": "(208) 746-4282",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 46.43119,
-      "lon": -116.98911,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,11 +132,11 @@
       "lat": 46.37785,
       "lon": -116.98595,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 46.39191,
       "lon": -117.0145,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,32 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115170447859882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-e938da06-a6c0-4c22-9c92-bee61aab84dd",
-      "name": "Roto-Rooter Lewiston, ID",
-      "niche": "plumbing",
-      "citySlug": "lewiston",
-      "stateCode": "ID",
-      "address": "2924 Hatwai Road, Lewiston, ID, 83501",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/lewistonid/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 46.40409,
-      "lon": -117.00201,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

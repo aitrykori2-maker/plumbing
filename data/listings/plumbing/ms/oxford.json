@@ -14,9 +14,9 @@
     "lon": -89.5336,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,43 +31,19 @@
       "website": "https://happypipesplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.61,
+      "score": 61.61,
       "openingHours": "24/7",
       "lat": 34.35833,
       "lon": -89.47798,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-8da4560e-2330-40e2-85b1-9e93153bad0d",
-      "name": "Rick's Plumbing And Electric",
-      "niche": "plumbing",
-      "citySlug": "oxford",
-      "stateCode": "MS",
-      "address": "11 County Road 324, Oxford, MS, 38655",
-      "phone": "(662) 236-5985",
-      "email": null,
-      "website": "https://ricksplumbingandelectric.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.17,
-      "openingHours": null,
-      "lat": 34.36017,
-      "lon": -89.58054,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-1cd4d31d-d0f6-416e-b4c2-077b7a934d5c",
       "name": "GreenPro Septic and Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-2cf3e177-d487-40f8-8b24-8d7a03a802e3",
       "name": "Freeman Jetting Service Inc",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-321a826b-eb78-476b-bfa5-3dbcdee320c8",
       "name": "Emergency Plumber",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/484945241711400",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-ddc55387-45bb-4add-b216-e95f63e4e250",
       "name": "TCS Jetting & Plumbing",
       "niche": "plumbing",
@@ -159,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/421254954403970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

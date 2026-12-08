@@ -14,12 +14,36 @@
     "lon": -96.5161,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-ceed213d-3462-45c2-b6b0-ff21c6ea7915",
+      "name": "Aubrey Plumbing Company LLC",
+      "niche": "plumbing",
+      "citySlug": "wylie",
+      "stateCode": "TX",
+      "address": "3332 S State Hwy 78 Ste 9, Wylie, TX, 75098",
+      "phone": "(972) 442-9523",
+      "email": "service@happydayplumbing.com",
+      "website": "https://aubreyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.35,
+      "openingHours": null,
+      "lat": 33.02358,
+      "lon": -96.49454,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-de5c6d40-e043-472a-a53b-aa2018877d90",
       "name": "Best Quality Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/218234654920655",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-96f45324-f6ee-48ae-b0bd-d58cc554f02e",
       "name": "Hole In One Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-0c1e2bf7-b452-4b0c-b4d8-bf9ff8b1c6db",
+      "name": "DeWolfes Affordable Plumbing",
+      "niche": "plumbing",
+      "citySlug": "wylie",
+      "stateCode": "TX",
+      "address": "1109 Sheppard Ln, Wylie, TX, 75098-5232",
+      "phone": "(972) 632-9935",
+      "email": "dewolfesaffordableplumbing@yahoo.com",
+      "website": "https://dewolfesaffordableplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.31,
+      "openingHours": null,
+      "lat": 33.01951,
+      "lon": -96.51514,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-e475d7b4-6d0b-46f2-be59-702554234874",
       "name": "Plumbing Wylie TX",
       "niche": "plumbing",
@@ -88,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-ceed213d-3462-45c2-b6b0-ff21c6ea7915",
-      "name": "Aubrey Plumbing Company LLC",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "3332 S State Hwy 78 Ste 9, Wylie, TX, 75098",
-      "phone": "(972) 442-9523",
-      "email": null,
-      "website": "https://aubreyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 33.02358,
-      "lon": -96.49454,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-4d887d0a-b1e8-4d83-a5b2-86e9cf7f12b6",
       "name": "Sean's Plumber Wylie TX",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-ce2ba0a2-5ce8-4519-958e-138c749886df",
       "name": "Blue Star Plumbing LLC",
       "niche": "plumbing",
@@ -160,10 +184,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "id": "ov-f560d09c-8b18-4fa1-b1ad-e28cf6721e51",
+      "name": "Rains Plumbing",
+      "niche": "plumbing",
+      "citySlug": "wylie",
+      "stateCode": "TX",
+      "address": "2355 W FM 544, Wylie, TX, 75098-4933",
+      "phone": "(972) 941-6677",
+      "email": null,
+      "website": "http://www.rainesplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.04,
+      "openingHours": null,
+      "lat": 33.0103,
+      "lon": -96.56697,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-c719f122-c71a-4043-beb0-f520fdb8b1d3",
       "name": "Mike Raines Plumbing",
       "niche": "plumbing",
@@ -184,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-b423ab70-0dae-451f-b263-a38bbfe1d19e",
       "name": "Kenny Bunch Plumbing",
       "niche": "plumbing",
@@ -207,56 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/266130116835425",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-45bdcaf4-6c25-4f36-8be3-220d2835feda",
-      "name": "DeWolfe's Affordable Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "1109 Sheppard Ln, Wylie, TX, 75098",
-      "phone": "(972) 632-9935",
-      "email": null,
-      "website": "https://dewolfesaffordableplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.01,
-      "openingHours": null,
-      "lat": 32.99617,
-      "lon": -96.53806,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-0ace5821-740c-4fc5-95dc-fb606f7c67f6",
-      "name": "Happy Day Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "3332 S State Hwy 78 Ste 9, Wylie, TX, 75098",
-      "phone": "(972) 442-9523",
-      "email": "service@happydayplumbing.com",
-      "website": "https://happydayplumbing.com/promotions/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.07,
-      "openingHours": null,
-      "lat": 33.02414,
-      "lon": -96.49461,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1526780544209066",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/pipedreamswylie",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-dc330e9e-4e71-4917-b3a9-c1d9255ca260",
-      "name": "Plumber Wylie TX",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "106 N Ballard Ave, Wylie, TX, 75098",
-      "phone": "(972) 439-5801",
-      "email": null,
-      "website": "https://plumberwylietx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.52,
-      "openingHours": null,
-      "lat": 32.99431,
-      "lon": -96.55375,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/plumberwylietx",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-b1e5c469-e69b-4649-8abd-a9e290a0c144",
       "name": "Precision Plumbing Ntx",
       "niche": "plumbing",
@@ -328,79 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-8e8e391f-ef0a-42a0-9d43-68452aea1b61",
-      "name": "Best Of The West Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "2355 W FM 544, Wylie, TX, 75098-4933",
-      "phone": "(972) 509-0224",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.04,
-      "openingHours": null,
-      "lat": 33.0103,
-      "lon": -96.56697,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-f560d09c-8b18-4fa1-b1ad-e28cf6721e51",
-      "name": "Rains Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "2355 W FM 544, Wylie, TX, 75098-4933",
-      "phone": "(972) 941-6677",
-      "email": null,
-      "website": "http://www.rainesplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.95,
-      "openingHours": null,
-      "lat": 33.0103,
-      "lon": -96.56697,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-0c1e2bf7-b452-4b0c-b4d8-bf9ff8b1c6db",
-      "name": "DeWolfes Affordable Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wylie",
-      "stateCode": "TX",
-      "address": "1109 Sheppard Ln, Wylie, TX, 75098-5232",
-      "phone": "(972) 632-9935",
-      "email": "dewolfesaffordableplumbing@yahoo.com",
-      "website": "https://dewolfesaffordableplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.76,
-      "openingHours": null,
-      "lat": 33.01951,
-      "lon": -96.51514,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/187160721317021",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

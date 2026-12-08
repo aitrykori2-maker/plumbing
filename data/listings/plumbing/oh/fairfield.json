@@ -14,9 +14,9 @@
     "lon": -84.5409,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,59 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160250773996182",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c5bdd3a2-5e8e-4ab5-911e-f8a678d222cc",
-      "name": "Thomas & Galbraith Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "fairfield",
-      "stateCode": "OH",
-      "address": "9520 LeSaint Dr, Fairfield, OH",
-      "phone": "(513) 914-2898",
-      "email": "service@thomasgalbraith.com",
-      "website": "https://thomasgalbraith.com/?utm_source=NAPW&utm_medium=directory&utm_campaign=directory_msg-cin_home_everyone_napw",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.04,
-      "openingHours": null,
-      "lat": 39.31914,
-      "lon": -84.47806,
-      "categories": [
-        "hvac_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-6c81df88-d6c7-4aca-8c7a-4115d55ef09c",
-      "name": "Ferguson Waterworks",
-      "niche": "plumbing",
-      "citySlug": "fairfield",
-      "stateCode": "OH",
-      "address": "8350 Seward Rd, Fairfield, OH, 45011-8650",
-      "phone": "(513) 942-2525",
-      "email": "mark.touhey@ferguson.com",
-      "website": "https://www.ferguson.com/branch/cincinnati-oh-waterworks",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.47,
-      "openingHours": null,
-      "lat": 39.34905,
-      "lon": -84.49075,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/137433582964817",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-1727bb59-1250-4019-b54a-12f21d51a043",
       "name": "C J Hughes & Sons Plumbing Co",
       "niche": "plumbing",
@@ -112,34 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-b635c99d-9310-43e2-9e6d-c9f85affa026",
-      "name": "True Plumbing & Excavating",
+      "rank": 3,
+      "id": "ov-ddcb999d-a98e-4303-9ed0-aecefe9f9dff",
+      "name": "True Plumbing & Drain Cleaning LLC",
       "niche": "plumbing",
       "citySlug": "fairfield",
       "stateCode": "OH",
-      "address": "3120 Homeward Way Ste 13, Fairfield, OH, 45014-4281",
+      "address": "5353 Dixie Hwy, Fairfield, OH, 45014",
       "phone": "(513) 431-1342",
       "email": null,
       "website": "http://trueplumbinghydrojetting.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.11,
+      "score": 57.26,
       "openingHours": null,
-      "lat": 39.32855,
-      "lon": -84.5083,
+      "lat": 39.33618,
+      "lon": -84.52835,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-cc81f997-2b43-4675-86a3-c3bbbcb2fab0",
       "name": "Rooter-Man",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-b264f884-9885-4888-ae09-d1c6331c5073",
       "name": "Lh Plumbing Services Llc",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-c6a71be2-ff87-4635-b595-9b162888a252",
       "name": "Aa Plumbing",
       "niche": "plumbing",
@@ -208,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-ddcb999d-a98e-4303-9ed0-aecefe9f9dff",
-      "name": "True Plumbing & Drain Cleaning LLC",
-      "niche": "plumbing",
-      "citySlug": "fairfield",
-      "stateCode": "OH",
-      "address": "5353 Dixie Hwy, Fairfield, OH, 45014",
-      "phone": "(513) 431-1342",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.47,
-      "openingHours": null,
-      "lat": 39.33618,
-      "lon": -84.52835,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-5dcab2d3-f091-4599-84dd-0abe0870fa02",
       "name": "Plum Perfect Plumbing",
       "niche": "plumbing",
@@ -256,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-2edf0729-9e69-43e9-9f95-6fc8c4675841",
       "name": "Queen City Plumbing",
       "niche": "plumbing",
@@ -279,11 +207,11 @@
         "building_or_construction_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101205095711338",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-6d2cdd53-be36-45a5-97e6-add925ae4701",
       "name": "Pembroke Plumbing",
       "niche": "plumbing",
@@ -303,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111885578161950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

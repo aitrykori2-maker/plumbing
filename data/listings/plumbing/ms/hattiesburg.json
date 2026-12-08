@@ -14,9 +14,9 @@
     "lon": -89.317,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114400967051231",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-323e70b0-1949-4926-843a-39a1cd8a9a08",
-      "name": "Roto-Rooter of Hattiesburg",
+      "id": "ov-a6ff4eb5-d073-453b-9efa-0001d5777bd3",
+      "name": "Roto-Rooter Plumbing & Drain Service",
       "niche": "plumbing",
       "citySlug": "hattiesburg",
       "stateCode": "MS",
-      "address": "602 Adeline Street, Hattiesburg, MS, 39401",
+      "address": "602 Adeline St Apt 2, Hattiesburg, MS, 39401",
       "phone": "(601) 261-1111",
       "email": null,
-      "website": "https://rotorooterse.com/",
+      "website": "https://www.rotorooter.com/hattiesburgms",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.57,
+      "score": 58.61,
       "openingHours": null,
-      "lat": 31.32421,
-      "lon": -89.29757,
+      "lat": 31.32539,
+      "lon": -89.3085,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/176662315696108",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-a6ff4eb5-d073-453b-9efa-0001d5777bd3",
-      "name": "Roto-Rooter Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "hattiesburg",
-      "stateCode": "MS",
-      "address": "602 Adeline St Apt 2, Hattiesburg, MS, 39401",
-      "phone": "(601) 261-1111",
-      "email": null,
-      "website": "https://www.rotorooter.com/hattiesburgms",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.88,
-      "openingHours": null,
-      "lat": 31.32539,
-      "lon": -89.3085,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-f05d1c23-75bd-407d-b9ad-8c4a69161a64",
       "name": "Floyd Plumbing Company",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/604101496118951",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-d78ebbd4-dfc2-4331-8865-a235ae767dd6",
       "name": "John The Plumber",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/729369223595386",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-f40a4064-7308-4b98-9daa-8c393967bae4",
       "name": "Great American Services",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -79.0611,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/377524528976779",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-62016e24-f16a-48cf-89c4-bd5e16e47448",
+      "name": "Roto-Rooter Staunton, VA",
+      "niche": "plumbing",
+      "citySlug": "staunton",
+      "stateCode": "VA",
+      "address": "66 International Lane, Suite 104, Staunton, VA, 24401",
+      "phone": "(540) 886-4954",
+      "email": null,
+      "website": "https://www.rotorooter.com/stauntonva/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.44,
+      "openingHours": null,
+      "lat": 38.14942,
+      "lon": -79.0737,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-0490b2f0-39b9-4586-a894-dca6f4963260",
       "name": "Dave's Cooling Heating & Plumbing",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-c13edf77-52e7-44f4-b4dd-d99b4f07a9f1",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "staunton",
-      "stateCode": "VA",
-      "address": "66 International Ln Ste 104, Staunton, VA, 24401",
-      "phone": "(540) 886-4954",
-      "email": null,
-      "website": "https://www.rotorooter.com/stauntonva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.98,
-      "openingHours": null,
-      "lat": 38.10426,
-      "lon": -79.06972,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/784823021594960",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-62016e24-f16a-48cf-89c4-bd5e16e47448",
-      "name": "Roto-Rooter Staunton, VA",
-      "niche": "plumbing",
-      "citySlug": "staunton",
-      "stateCode": "VA",
-      "address": "66 International Lane, Suite 104, Staunton, VA, 24401",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/stauntonva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 38.14942,
-      "lon": -79.0737,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-2bf8c6b5-d3f9-4688-a1a3-a023580a4f05",
       "name": "Bobby Jones Plumbing & Excavation",
       "niche": "plumbing",
@@ -255,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1190472564302541",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

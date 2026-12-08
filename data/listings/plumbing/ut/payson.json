@@ -14,12 +14,36 @@
     "lon": -111.7395,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-3c5cf434-483d-4490-9bbd-9547ac29b3c8",
+      "name": "All Star Service and Repair",
+      "niche": "plumbing",
+      "citySlug": "payson",
+      "stateCode": "UT",
+      "address": "762 S 300 W, Payson, UT, 84651",
+      "phone": "(801) 792-2428",
+      "email": "office@happycraphomes.com",
+      "website": "http://allstarrepairutah.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.45,
+      "openingHours": null,
+      "lat": 40.03202,
+      "lon": -111.73626,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a0962286-f3b6-49a2-9d26-1e2b66a928eb",
       "name": "Mule Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100074996388968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-c5a89db3-ddd5-4c9e-ab2c-5102ae946942",
       "name": "Progressive Plumbing And Piping Inc.",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-3c5cf434-483d-4490-9bbd-9547ac29b3c8",
-      "name": "All Star Service and Repair",
-      "niche": "plumbing",
-      "citySlug": "payson",
-      "stateCode": "UT",
-      "address": "762 S 300 W, Payson, UT, 84651",
-      "phone": "(801) 792-2428",
-      "email": null,
-      "website": "http://allstarrepairutah.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.45,
-      "openingHours": null,
-      "lat": 40.03202,
-      "lon": -111.73626,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/487706101103698",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-ac8c16c0-280e-47f1-93bc-751d77b86307",
-      "name": "Happy Crap",
-      "niche": "plumbing",
-      "citySlug": "payson",
-      "stateCode": "UT",
-      "address": "762 S 300 W, Payson, UT, 84651-2812",
-      "phone": "(385) 438-0421",
-      "email": "office@happycraphomes.com",
-      "website": "https://www.happycrap.homes/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.54,
-      "openingHours": null,
-      "lat": 40.03205,
-      "lon": -111.73632,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/297987180056316",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-bb06b14a-b3c7-4106-97a7-0f6661df610f",
       "name": "E-Z Plumbing And Drain",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-47442438-9461-4588-bd4e-863f20241e7d",
       "name": "Admiral Plumbing Heating Cooling Inc.",
       "niche": "plumbing",
@@ -180,11 +156,11 @@
       "lat": 40.03281,
       "lon": -111.76254,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -122.0772,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 49,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 41,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116100658450043",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,79 +64,79 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-dd032d66-ccb6-4b8e-909b-09539eb96859",
-      "name": "E-Z Plumbing Company, Inc.",
+      "id": "ov-42116be6-77f1-49e0-a604-004acea23c00",
+      "name": "Service Hero Plumbing & Air of Bay Area East",
       "niche": "plumbing",
       "citySlug": "hayward",
       "stateCode": "CA",
-      "address": "25655 Dollar St, Hayward, CA, 94544-2534",
-      "phone": "(510) 728-8588",
-      "email": "info@ezplumbingcompanyinc.net",
-      "website": "https://www.ezplumbingcompanyinc.net/",
+      "address": "24800 Industrial Blvd, Hayward, CA, 94545",
+      "phone": "(510) 224-5466",
+      "email": "service@servicehero.com",
+      "website": "https://www.serviceheros.com/local-plumber-hayward-ca",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.37,
+      "score": 66.24,
       "openingHours": null,
-      "lat": 37.65303,
-      "lon": -122.07121,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151423395467613",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-8b9d3c61-5261-4a8a-b451-31550abc120f",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "3524 Breakwater Avenue, Hayward, CA, 94545",
-      "phone": "(510) 731-1085",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/haywardca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.21,
-      "openingHours": null,
-      "lat": 37.62886,
-      "lon": -122.12115,
+      "lat": 37.63962,
+      "lon": -122.11739,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterHaywardCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-d9798179-7ea3-4c6d-b8d4-1bbb0bfb709c",
-      "name": "Water Shield Leak Detection",
+      "rank": 4,
+      "id": "ov-f4f23dd4-56d0-436f-9d3b-9023ffe0318f",
+      "name": "Hydroworks Plumbing",
       "niche": "plumbing",
       "citySlug": "hayward",
       "stateCode": "CA",
       "address": "3526 Investment Blvd #209, Hayward, CA, 94545",
-      "phone": "(510) 930-8063",
-      "email": "watershieldleakdetection@gmail.com",
-      "website": "https://www.watershieldleakdetection.com/",
+      "phone": "(415) 939-2154",
+      "email": "infohydroworksplumbing@gmail.com",
+      "website": "http://hydroworksplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.2,
       "openingHours": null,
-      "lat": 37.62417,
+      "lat": 37.62418,
       "lon": -122.12041,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/692697447249486",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-79f4cadf-00dc-4de5-b640-9bfb5248ec3a",
+      "name": "Roto-Rooter Hayward, CA",
+      "niche": "plumbing",
+      "citySlug": "hayward",
+      "stateCode": "CA",
+      "address": "3524 Breakwater Ave, Ste 103, Hayward, CA, 94545",
+      "phone": "(510) 731-1085",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/haywardca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.2,
+      "openingHours": null,
+      "lat": 37.66877,
+      "lon": -122.081,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,11 +159,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1139047385950852",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-fb23d443-b556-48df-ae20-329b774626e4",
+      "name": "USA Leak Detector",
+      "niche": "plumbing",
+      "citySlug": "hayward",
+      "stateCode": "CA",
+      "address": "769 W A St, Hayward, CA, 94541-5826",
+      "phone": "(510) 901-8765",
+      "email": "usaleakdetedtor@gmail.com",
+      "website": "https://www.usaleakdetector.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.1,
+      "openingHours": null,
+      "lat": 37.66615,
+      "lon": -122.11457,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-2e13c77e-d69c-4cb2-ae94-11b9e8e30890",
       "name": "Lil Rooter",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2160915257466436",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-d6e2c401-e00b-4c21-ae77-445c46277d7f",
       "name": "Monarch Plumbing And Rooter Inc",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-23071e6a-5a6e-4aec-b23f-33e638c2d76a",
       "name": "ABC Cooling, Heating & Plumbing - Hayward",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-22f19855-6135-4079-898b-9c781b2c27cc",
       "name": "Plumbing 1 builders Inc",
       "niche": "plumbing",
@@ -252,14 +276,14 @@
       "lat": 37.64754,
       "lon": -122.09105,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-3fd7131d-9645-42b1-bfb1-05f609f66c3d",
       "name": "Kbeck Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-b7f38479-ab3b-4c58-9288-8b2a81c5b013",
       "name": "CastleWorks Home Services",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-47b2d00c-99c4-4a9e-88a1-f795c3a1069d",
       "name": "Evenflow Plumbing Co",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-ac07467d-47c9-4067-975e-1f424ec57af7",
       "name": "Wave Plumbing & Heating-Hayward Plumber",
       "niche": "plumbing",
@@ -352,10 +376,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
+      "id": "ov-dd032d66-ccb6-4b8e-909b-09539eb96859",
+      "name": "E-Z Plumbing Company, Inc.",
+      "niche": "plumbing",
+      "citySlug": "hayward",
+      "stateCode": "CA",
+      "address": "25655 Dollar St, Hayward, CA, 94544-2534",
+      "phone": "(510) 728-8588",
+      "email": "info@ezplumbingcompanyinc.net",
+      "website": "https://www.ezplumbingcompanyinc.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.39,
+      "openingHours": null,
+      "lat": 37.65303,
+      "lon": -122.07121,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 17,
       "id": "ov-9b60ab38-f0ce-4aee-87bb-c9ee320af737",
       "name": "CAL-STEAM",
       "niche": "plumbing",
@@ -376,55 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-7f3b4237-8988-41c4-a2bc-a7dbe36736bb",
-      "name": "Bell Brothers Plumbing Heating & Air - Hayward",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "3266 Investment Blvd, Hayward, CA, 94545-3807",
-      "phone": "(510) 916-3542",
-      "email": null,
-      "website": "https://www.bellbroshvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 37.62697,
-      "lon": -122.11564,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-5996f8d4-140d-4466-b243-8fc35b5f1c42",
-      "name": "ARS / Rescue Rooter",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "24800 Industrial Blvd, Hayward, CA, 94545",
-      "phone": "(877) 454-4910",
-      "email": null,
-      "website": "https://www.ars.com/bay-area-east",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 37.63929,
-      "lon": -122.11784,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "ov-d07a4291-5893-4384-ac83-ac53b1304ee6",
-      "name": "Plumbing Guys",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "769 W A St, Hayward, CA, 94541",
-      "phone": "(510) 800-8229",
-      "email": null,
-      "website": "https://www.bayareaplumbingguys.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.1,
-      "openingHours": null,
-      "lat": 37.66621,
-      "lon": -122.11469,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-14a015ae-3930-4710-9107-f572528cc081",
       "name": "Paco Plumbing & Rooter",
       "niche": "plumbing",
@@ -616,58 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-c02175f3-4fd8-4a10-abfb-cb8f1ce05177",
-      "name": "Excalibur Rooter and Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "515 Willow Ave, Hayward, CA, 94541",
-      "phone": "(510) 688-8414",
-      "email": null,
-      "website": "https://excaliburrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 37.67581,
-      "lon": -122.09993,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-cd071bea-d431-4a1f-9558-d16ae4939370",
-      "name": "Nexgen Rooter and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "558 Shirley Ave, Hayward, CA, 94541",
-      "phone": "(510) 876-3549",
-      "email": null,
-      "website": "http://www.nexgenrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 37.67124,
-      "lon": -122.11785,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-5fad730c-341d-44a9-b894-b3efaa26fe4c",
       "name": "JC PLUMBING & ROOTER",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-720ad951-f2d4-40aa-a82e-08a3ae7f89e4",
       "name": "Albert Nahman Plumbing, Heating, and Cooling",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-192f4491-377b-4887-949a-99d7285e7b9f",
       "name": "Plumbing The Bay",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-fdcd4066-8623-4b87-9f41-02f272384bcd",
       "name": "E-Z Plumbing Trenchless Sewer Company",
       "niche": "plumbing",
@@ -756,14 +684,14 @@
       "lat": 37.63295,
       "lon": -122.06528,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-2e5e4381-b063-4c33-b452-6e2aab94c60a",
       "name": "Chris' Plumbing, Inc.",
       "niche": "plumbing",
@@ -780,14 +708,38 @@
       "lat": 37.65716,
       "lon": -122.12481,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
+      "id": "ov-12875b9e-8e82-4878-8a7e-a3ffb0f60ace",
+      "name": "Excalibur Rooter and Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "hayward",
+      "stateCode": "CA",
+      "address": "2365 Occidental Road, Hayward, CA, 94545",
+      "phone": "(510) 688-8414",
+      "email": null,
+      "website": "https://excaliburrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.76,
+      "openingHours": null,
+      "lat": 37.64072,
+      "lon": -122.11475,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 31,
       "id": "ov-d048dd8d-d114-4afd-87e6-e92d810cae3f",
       "name": "Pj Plumbing Inc",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-03800ced-56bb-45c0-a0a0-6378e85b0e9f",
       "name": "Aqua Clear Plumbing",
       "niche": "plumbing",
@@ -832,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-1041959c-53ee-42a0-bcf8-e03db18f8452",
       "name": "Jesmar Mechanical Inc",
       "niche": "plumbing",
@@ -856,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-b0d3936f-f5c7-4481-9cab-8626815915fd",
       "name": "Sky Rooter And Plumbing Inc",
       "niche": "plumbing",
@@ -880,34 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-797c296e-a602-47cc-9ad4-50c4c3f2df67",
-      "name": "Plumbing Products Group",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "25050 Industrial Blvd, Hayward, CA, 94545-2349",
-      "phone": "(510) 781-4800",
-      "email": null,
-      "website": "http://www.ppg-sales.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.16,
-      "openingHours": null,
-      "lat": 37.63784,
-      "lon": -122.11554,
-      "categories": [
-        "manufacturer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 35,
       "id": "ov-8f09f594-afc4-46d8-81c1-eefab1e33949",
       "name": "Absolute Pro Plumbing Inc.",
       "niche": "plumbing",
@@ -928,34 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-42116be6-77f1-49e0-a604-004acea23c00",
-      "name": "Service Hero Plumbing & Air of Bay Area East",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "24800 Industrial Blvd, Hayward, CA, 94545",
-      "phone": "(510) 224-5466",
-      "email": "service@servicehero.com",
-      "website": "https://www.serviceheros.com/local-plumber-hayward-ca",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.84,
-      "openingHours": null,
-      "lat": 37.63962,
-      "lon": -122.11739,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/211299955686627",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-63f2623b-e3ec-41f8-916f-70d13397c78a",
       "name": "California Water Heaters",
       "niche": "plumbing",
@@ -976,34 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-fb23d443-b556-48df-ae20-329b774626e4",
-      "name": "USA Leak Detector",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "769 W A St, Hayward, CA, 94541-5826",
-      "phone": "(510) 901-8765",
-      "email": "usaleakdetedtor@gmail.com",
-      "website": "https://www.usaleakdetector.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.05,
-      "openingHours": null,
-      "lat": 37.66615,
-      "lon": -122.11457,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/615411348318466",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 37,
       "id": "ov-40d8ae22-c798-4e95-b985-8da8f8817752",
       "name": "Roto-rooter",
       "niche": "plumbing",
@@ -1024,58 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-fd065341-9804-4465-85c2-9c55605046fa",
-      "name": "Ars/rescue Rooter Bay East",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "24800 Industrial Blvd, Hayward, CA, 94545-2224",
-      "phone": "(510) 729-6000",
-      "email": null,
-      "website": "https://www.rescuerooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.14,
-      "openingHours": null,
-      "lat": 37.63941,
-      "lon": -122.11746,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
-      "id": "ov-f4f23dd4-56d0-436f-9d3b-9023ffe0318f",
-      "name": "Hydroworks Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "3526 Investment Blvd #209, Hayward, CA, 94545",
-      "phone": "(415) 939-2154",
-      "email": "infohydroworksplumbing@gmail.com",
-      "website": "http://hydroworksplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.01,
-      "openingHours": null,
-      "lat": 37.62418,
-      "lon": -122.12041,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1099382906598925",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
+      "rank": 38,
       "id": "ov-88ba1a5f-fc30-40ad-b79e-af9becc9ee76",
       "name": "The Craig Brown Company",
       "niche": "plumbing",
@@ -1095,35 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/712192205464833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-79f4cadf-00dc-4de5-b640-9bfb5248ec3a",
-      "name": "Roto-Rooter Hayward, CA",
-      "niche": "plumbing",
-      "citySlug": "hayward",
-      "stateCode": "CA",
-      "address": "3524 Breakwater Ave, Ste 103, Hayward, CA, 94545",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/haywardca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.6,
-      "openingHours": null,
-      "lat": 37.66877,
-      "lon": -122.081,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterHaywardCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 39,
       "id": "ov-b5852574-e849-4526-a44a-0bfdcb24327f",
       "name": "Progressive Plumbing and Rooters",
       "niche": "plumbing",
@@ -1143,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112576040397666",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 40,
       "id": "ov-5c198cab-e6b8-48b8-ac93-cedfbadfa80b",
       "name": "Authorized Plumbing",
       "niche": "plumbing",
@@ -1168,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 41,
       "id": "ov-225e0135-330a-4940-a122-a59c39dd240d",
       "name": "Msp Plumbing Inc",
       "niche": "plumbing",
@@ -1192,7 +1000,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

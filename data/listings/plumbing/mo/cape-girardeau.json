@@ -14,9 +14,9 @@
     "lon": -89.5597,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -60,14 +60,38 @@
       "lat": 37.33234,
       "lon": -89.55022,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-493e89a9-8c27-4a5b-ab7d-bef9958590b2",
+      "name": "Roto-Rooter Cape Girardeau, MO",
+      "niche": "plumbing",
+      "citySlug": "cape-girardeau",
+      "stateCode": "MO",
+      "address": "822 Enterprise St, Cape Girardeau, MO, 63703",
+      "phone": "(573) 203-5252",
+      "email": null,
+      "website": "https://www.rotorooter.com/capegirardeaumo/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.23,
+      "openingHours": null,
+      "lat": 37.30588,
+      "lon": -89.51814,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-dd12681a-ab75-40f2-8694-3943bd0b4fc4",
       "name": "Ram Power Environmental Services",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-0eab696a-09ff-46ce-8abb-7ccf49bf4fe4",
       "name": "Sensible Solutions Services - Heating/Cooling/Plumbing/Electrical",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-f0e00a92-f7b5-4456-bc05-be93dd29d02e",
       "name": "Speedy Sewer & Drain",
       "niche": "plumbing",
@@ -136,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-df322526-73fd-4002-a961-fa0b603c70ea",
-      "name": "Ua Local 562 Plumbers & Pipefitters Joint Apprenticeship",
-      "niche": "plumbing",
-      "citySlug": "cape-girardeau",
-      "stateCode": "MO",
-      "address": "417 N Spring St, Cape Girardeau, MO, 63701-5106",
-      "phone": "(573) 334-3209",
-      "email": null,
-      "website": "https://local562.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.4,
-      "openingHours": null,
-      "lat": 37.31231,
-      "lon": -89.54896,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-abf4e123-1a4e-4eb4-b672-2788759925ec",
-      "name": "Roto-Rooter Plumbing and Drain Cleaning Service",
-      "niche": "plumbing",
-      "citySlug": "cape-girardeau",
-      "stateCode": "MO",
-      "address": "822 Enterprise St, Cape Girardeau, MO, 63703",
-      "phone": "(573) 203-5252",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.32,
-      "openingHours": null,
-      "lat": 37.28604,
-      "lon": -89.55874,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-4cdd40c3-e774-4d70-a192-5c84b5459e2e",
       "name": "Prestige Plumbing And Air",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 37.28091,
       "lon": -89.55283,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-4e916887-38cb-4648-895d-f25e913c5095",
       "name": "Al's Rapid Rooter Sewer & Drain",
       "niche": "plumbing",
@@ -231,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1059266134126809",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-493e89a9-8c27-4a5b-ab7d-bef9958590b2",
-      "name": "Roto-Rooter Cape Girardeau, MO",
-      "niche": "plumbing",
-      "citySlug": "cape-girardeau",
-      "stateCode": "MO",
-      "address": "822 Enterprise St, Cape Girardeau, MO, 63703",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/capegirardeaumo/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.63,
-      "openingHours": null,
-      "lat": 37.30588,
-      "lon": -89.51814,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-b126fe2d-49d9-49f9-a70b-4064664f9e36",
       "name": "Halbert Inc",
       "niche": "plumbing",
@@ -280,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

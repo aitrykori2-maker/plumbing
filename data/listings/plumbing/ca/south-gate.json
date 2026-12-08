@@ -14,9 +14,9 @@
     "lon": -118.1926,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/349286781917188",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-4defa80c-10e5-4251-96b3-1e1c4784616b",
-      "name": "Morfin plumbing inc",
-      "niche": "plumbing",
-      "citySlug": "south-gate",
-      "stateCode": "CA",
-      "address": "3183 Ohio ave, South Gate, CA, 90280",
-      "phone": "(323) 458-8892",
-      "email": "ivan@morfinplumbing.com",
-      "website": "http://www.morfinplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.25,
-      "openingHours": null,
-      "lat": 33.94954,
-      "lon": -118.21452,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/991242044063549",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-4a1328cf-5d45-4344-baf7-6f7267946e11",
       "name": "Arnie Winnor Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-540754da-39b1-4aad-b05c-a856814ce459",
       "name": "Lpc Plumbing",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

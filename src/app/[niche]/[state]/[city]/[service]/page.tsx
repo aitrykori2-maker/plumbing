@@ -27,7 +27,7 @@ import {
   getSymptomGuide,
   rankBusinessesForService,
 } from "@/lib/plumbing-services";
-import { NICHE_SCHEMA_TYPE, SITE } from "@/lib/site";
+import { CURRENT_YEAR, NICHE_SCHEMA_TYPE, SITE } from "@/lib/site";
 
 type Params = Promise<{ niche: string; state: string; city: string; service: string }>;
 
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
   const place = `${city.city}, ${city.stateCode}`;
   const canonical = `/${niche.slug}/${city.stateSlug}/${city.slug}/${service.slug}/`;
-  const title = `Best ${service.pluralName} in ${place} (2026) — ${service.serviceLabel}`;
+  const title = `Best ${service.pluralName} in ${place} (${CURRENT_YEAR}) — ${service.serviceLabel}`;
   const description = `Compare verified local ${service.pluralName.toLowerCase()} based in ${city.city}, ${city.state}. ${service.heroSummary} Typical cost: ${service.costRange}.`;
 
   return {
@@ -189,7 +189,7 @@ export default async function CityServiceMoneyPage({ params }: { params: Params 
 
       <div className="shell grid gap-8 py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div>
-          <ListingBrowser listings={listings} />
+          <ListingBrowser listings={listings} cityName={place} />
         </div>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">

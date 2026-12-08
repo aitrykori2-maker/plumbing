@@ -14,9 +14,9 @@
     "lon": -96.8355,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/356090231231665",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-6cbdf4b0-32e8-40f8-b728-bd46ee5b3bb0",
-      "name": "Plumbing Addison",
+      "id": "ov-c728fe9f-5231-42de-b95b-f35f47c0c290",
+      "name": "Plumbing Addison TX",
       "niche": "plumbing",
       "citySlug": "addison",
       "stateCode": "TX",
-      "address": "14131 Midway Rd, Addison, TX, 75001-2500",
+      "address": "14131 Midway Road Our Service Location, Addison, TX, 75001",
       "phone": "(972) 914-9125",
       "email": "service@plumbingaddison.com",
-      "website": "http://www.plumbingaddison.com/",
+      "website": "http://plumbingaddison.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.22,
+      "score": 66.42,
       "openingHours": null,
-      "lat": 32.94245,
-      "lon": -96.83994,
+      "lat": 32.9751,
+      "lon": -96.83537,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/959196977275298",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-c728fe9f-5231-42de-b95b-f35f47c0c290",
-      "name": "Plumbing Addison TX",
-      "niche": "plumbing",
-      "citySlug": "addison",
-      "stateCode": "TX",
-      "address": "14131 Midway Road Our Service Location, Addison, TX, 75001",
-      "phone": "(972) 914-9125",
-      "email": null,
-      "website": "http://plumbingaddison.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.42,
-      "openingHours": null,
-      "lat": 32.9751,
-      "lon": -96.83537,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-ac77aef7-c398-4453-b0aa-d3df83863ccd",
       "name": "Plumber Addison TX expert plumber",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-ff9ab05c-ab9e-4529-bb87-ce9ec1b04809",
       "name": "Plumber Addison TX",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-72123169-52a0-4dd5-a1fd-a31a6ce6084e",
       "name": "Water Heater Addison TX",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-78f06f81-0c84-4d38-8453-d4dbd09f4d9d",
       "name": "Waterside Home Maintenance Concierge",
       "niche": "plumbing",
@@ -232,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

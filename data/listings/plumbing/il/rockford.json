@@ -14,12 +14,36 @@
     "lon": -89.0641,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 22,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-1e8dbf03-6f72-4a51-b984-15012daef9cd",
+      "name": "Total Plumbing & Heating Ltd",
+      "niche": "plumbing",
+      "citySlug": "rockford",
+      "stateCode": "IL",
+      "address": "754 Southrock Dr, Rockford, IL, 61102-4665",
+      "phone": "(815) 443-3536",
+      "email": "service@totalph.net",
+      "website": "https://totalph.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.41,
+      "openingHours": null,
+      "lat": 42.22473,
+      "lon": -89.11507,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-3f681980-7856-43d6-9473-ac730b5ced5a",
       "name": "Evergreen Irrigation Inc",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158407957522859",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-03613a6c-d57f-47e7-a7f7-b2476e637532",
       "name": "Smeltzer Plumbing Systems",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-59119df4-8127-45e4-b5d8-206cae08da7d",
       "name": "RPO Plumbing",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119162534837679",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-1e8dbf03-6f72-4a51-b984-15012daef9cd",
-      "name": "Total Plumbing & Heating Ltd",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "754 Southrock Dr, Rockford, IL, 61102-4665",
-      "phone": "(815) 443-3536",
-      "email": null,
-      "website": "https://totalph.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.41,
-      "openingHours": null,
-      "lat": 42.22473,
-      "lon": -89.11507,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,14 +180,38 @@
       "lat": 42.25667,
       "lon": -89.06171,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
+      "id": "ov-224eba49-2a7e-44f6-a957-a363bd484cc7",
+      "name": "Roto-Rooter Rockford, IL",
+      "niche": "plumbing",
+      "citySlug": "rockford",
+      "stateCode": "IL",
+      "address": "5291 28th Ave, Rockford, IL, 61109",
+      "phone": "(815) 282-8800",
+      "email": null,
+      "website": "https://www.rotorooter.com/rockfordil/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.38,
+      "openingHours": null,
+      "lat": 42.26772,
+      "lon": -89.08777,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-31b5f851-e7c5-4061-838b-9f1cdb258693",
       "name": "RN Plumbing",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/126108614110141",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-ac34345a-7cb9-407f-8262-80510333e51e",
       "name": "Black Diamond Plumbing & Mechanical Inc.",
       "niche": "plumbing",
@@ -232,58 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-b268d0d7-55c7-4d31-ab73-4a9d60d4e447",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "5291 28th Ave, Rockford, IL, 61109",
-      "phone": "(815) 282-8800",
-      "email": null,
-      "website": "https://www.rotorooter.com/rockfordil/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.07,
-      "openingHours": null,
-      "lat": 42.23151,
-      "lon": -89.01289,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-0742f3f2-e2e2-4beb-8be8-a8a1477dd572",
-      "name": "Plumbers and Pipefitters Local Union 23",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "4525 Boeing Dr, Rockford, IL, 61109",
-      "phone": "(815) 397-0350",
-      "email": null,
-      "website": "http://www.ualocal23.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.06,
-      "openingHours": null,
-      "lat": 42.21585,
-      "lon": -89.09092,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/279828642833023",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-a14d4ecc-adb2-4ec6-a2b9-74a4c72cbe86",
       "name": "EDWARDS SEWER & DRAIN",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-32580f75-a647-4428-ad87-49dca9846eaa",
       "name": "Lungo's Plumbing Services",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-551e56e7-5b54-4a67-99b2-ae624259dccd",
       "name": "Rockford Plumbers",
       "niche": "plumbing",
@@ -352,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-75d09a42-6dd0-49f1-801b-6eab39ed7a7a",
-      "name": "Illinois Plumbing Consultants",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "3548 35th St, Rockford, IL, 61109-2502",
-      "phone": "(866) 608-9523",
-      "email": null,
-      "website": "https://illinoisplumbingconsultants.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51,
-      "openingHours": null,
-      "lat": 42.22086,
-      "lon": -89.03292,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-97c9f1a4-3cd7-4aca-bfd1-c566dda091be",
       "name": "Mr. Plumber",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-f454f153-fd72-4eb5-98d0-2d4194c077d3",
       "name": "Abel Plumbing Inc",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-395b92f2-28ae-4441-8fd9-1bf68c4dfc1d",
       "name": "Nelson Drain Services Inc",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/647208088806894",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-1537a0a1-662e-492e-a7dd-2c2674f86f41",
       "name": "Lars Plumbing",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-fd05d848-eb0e-4161-aeb9-5f2282572941",
       "name": "Freed Plumbing & Electrical",
       "niche": "plumbing",
@@ -495,35 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/423468334437668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-d199e4b0-110a-46b6-9dda-b024f32247f1",
-      "name": "Total Sewer & Drain",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "754 Southrock Dr Unit B, Rockford, IL, 61102",
-      "phone": "(815) 516-5659",
-      "email": "service@totalph.net",
-      "website": "https://www.totalseweranddrain.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.95,
-      "openingHours": null,
-      "lat": 42.22471,
-      "lon": -89.11507,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/813135108559260",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-ee35e5fe-0b6a-4e6a-8439-d46f7379ec03",
       "name": "ProTech Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -543,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/130295207364955",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-d33b8c50-b7ff-4c56-98fb-6b308840b5f6",
       "name": "Barker Plumbing",
       "niche": "plumbing",
@@ -568,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-224eba49-2a7e-44f6-a957-a363bd484cc7",
-      "name": "Roto-Rooter Rockford, IL",
-      "niche": "plumbing",
-      "citySlug": "rockford",
-      "stateCode": "IL",
-      "address": "5291 28th Ave, Rockford, IL, 61109",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/rockfordil/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.79,
-      "openingHours": null,
-      "lat": 42.26772,
-      "lon": -89.08777,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-e9694443-89dc-4770-823b-a84cd3bc87d6",
       "name": "Roger Carlson Plumbing",
       "niche": "plumbing",
@@ -616,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-738c76e6-a3fe-4167-a78c-db54861f2b2c",
       "name": "Pearson Plumbing & Heating Co",
       "niche": "plumbing",
@@ -640,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

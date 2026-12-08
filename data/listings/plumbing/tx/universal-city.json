@@ -14,9 +14,9 @@
     "lon": -98.3074,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-9d27cfac-3c31-45d3-9df8-716e3622ba73",
-      "name": "Jt3 Plumbing And Maintenance",
-      "niche": "plumbing",
-      "citySlug": "universal-city",
-      "stateCode": "TX",
-      "address": "902 Kitty Hawk Rd Ste 170430, Universal City, TX, 78148-3825",
-      "phone": "(210) 931-5355",
-      "email": null,
-      "website": "https://jt3maintenance.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.43,
-      "openingHours": null,
-      "lat": 29.54727,
-      "lon": -98.31232,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-70e5b310-de53-4793-a04b-913e89ce31bc",
       "name": "Bnt Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

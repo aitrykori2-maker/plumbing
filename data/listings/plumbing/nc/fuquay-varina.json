@@ -14,12 +14,36 @@
     "lon": -78.7794,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-429eb97b-6ce1-4b54-a52d-e16acd684f42",
+      "name": "ARC Plumbing",
+      "niche": "plumbing",
+      "citySlug": "fuquay-varina",
+      "stateCode": "NC",
+      "address": "2406 Waco Commercial Ct, Fuquay-Varina, NC, 27526",
+      "phone": "(919) 888-3500",
+      "email": "customercare@arc.plumbing",
+      "website": "https://arcplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.17,
+      "openingHours": null,
+      "lat": 35.62464,
+      "lon": -78.71632,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-ff671f53-925f-4df1-8e77-c08f2d071187",
       "name": "Nugent Plumbing and Pumps",
       "niche": "plumbing",
@@ -39,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101876351420470",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-429eb97b-6ce1-4b54-a52d-e16acd684f42",
-      "name": "ARC Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fuquay-varina",
-      "stateCode": "NC",
-      "address": "2406 Waco Commercial Ct, Fuquay-Varina, NC, 27526",
-      "phone": "(919) 888-3500",
-      "email": "customercare@arc.plumbing",
-      "website": "https://arcplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.19,
-      "openingHours": null,
-      "lat": 35.62464,
-      "lon": -78.71632,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204832880005066",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-08fa90e9-b1da-4042-9fbd-b533e66abcd0",
-      "name": "ARC Electric",
-      "niche": "plumbing",
-      "citySlug": "fuquay-varina",
-      "stateCode": "NC",
-      "address": "2406 Waco Commercial Ct., Fuquay-Varina, NC, 27526",
-      "phone": "(919) 888-3500",
-      "email": null,
-      "website": "http://www.arcelectric.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.17,
-      "openingHours": null,
-      "lat": 35.62472,
-      "lon": -78.7167,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-261046e6-5c17-4b09-800d-3bd08f42a852",
       "name": "Abel Septic Tank Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-fcb161f6-3bad-43ed-83d7-499fd597c907",
       "name": "Blanchard's Plumbing, Llc",
       "niche": "plumbing",
@@ -136,34 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-19397fe6-6963-4d6f-8419-5ba6b18da533",
-      "name": "Main Street Plumbing",
+      "rank": 5,
+      "id": "ov-740ba948-5fa5-480f-8350-559d9527e8cc",
+      "name": "Capps Construction & Plumbing, Inc",
       "niche": "plumbing",
       "citySlug": "fuquay-varina",
       "stateCode": "NC",
-      "address": "1202 S MAIN St, FUQUAY-VARINA, NC, 27526",
-      "phone": "(919) 355-6745",
+      "address": "1202 S Main St, Fuquay Varina, NC, 27526-9757",
+      "phone": "(919) 567-0919",
       "email": null,
-      "website": "https://mainstplumbingnc.com/",
+      "website": "https://www.cappsplumbing.org/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.21,
       "openingHours": null,
-      "lat": 35.56635,
-      "lon": -78.8028,
+      "lat": 35.56687,
+      "lon": -78.80408,
       "categories": [
-        "plumbing"
+        "building_or_construction_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-b729998a-fc91-4493-b347-9044b847d7e3",
       "name": "All-Boro Plumbing & Sewer Inc",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-5049353d-92d7-44bb-a431-f1fa7603ea80",
       "name": "Daniel Drechsler Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-30223506-a67e-4985-94cf-c82564405e0f",
       "name": "Fuquay Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-e1a08ac0-df39-4f4d-bc26-f5f914cae0a8",
       "name": "Plumbing Solutions of North Carolina Inc.",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-5e432fe4-6f09-4bef-ac68-1f6c5bfa5432",
       "name": "Aqua Plumbing",
       "niche": "plumbing",
@@ -279,35 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/282785675186063",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-740ba948-5fa5-480f-8350-559d9527e8cc",
-      "name": "Capps Construction & Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "fuquay-varina",
-      "stateCode": "NC",
-      "address": "1202 S Main St, Fuquay Varina, NC, 27526-9757",
-      "phone": "(919) 567-0919",
-      "email": null,
-      "website": "https://www.cappsplumbing.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.11,
-      "openingHours": null,
-      "lat": 35.56687,
-      "lon": -78.80408,
-      "categories": [
-        "building_or_construction_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-e1407514-d9d1-4f84-bd22-d4ef58703f4e",
       "name": "Metro Rooter Plumbing",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/563864940396097",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-b3ad4289-890f-4cdb-93f0-2d53470dd70a",
       "name": "Cain Plumbing Inc",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-7e0ddff9-8886-4647-9659-6778f183e2c7",
       "name": "Mac-vann Plumbing Inc",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-32ec0003-5c50-4171-89a4-14d74dcdaf43",
       "name": "Camden Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-f7731bcc-4022-40b6-b80e-dd6d1a92e374",
       "name": "Epac",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-c5e6e8ea-ad14-4872-b39c-506d24d7cab5",
       "name": "Ultimate Plumbing",
       "niche": "plumbing",
@@ -447,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/497263994141391",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

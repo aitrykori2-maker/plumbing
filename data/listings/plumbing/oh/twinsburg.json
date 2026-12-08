@@ -14,12 +14,36 @@
     "lon": -81.4451,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-7c5e4b44-8fbf-4dd4-81e2-58ea7bb8221e",
+      "name": "Eastern Plumbing Mechanical Contractors Inc",
+      "niche": "plumbing",
+      "citySlug": "twinsburg",
+      "stateCode": "OH",
+      "address": "9337 Ravenna Rd, Twinsburg, OH, 44087",
+      "phone": "(216) 400-9261",
+      "email": null,
+      "website": "http://www.easternplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.29,
+      "openingHours": null,
+      "lat": 41.3083,
+      "lon": -81.4272,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-8f35f182-b68e-4e05-989c-bc2e8b7a60d1",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-7c5e4b44-8fbf-4dd4-81e2-58ea7bb8221e",
-      "name": "Eastern Plumbing Mechanical Contractors Inc",
-      "niche": "plumbing",
-      "citySlug": "twinsburg",
-      "stateCode": "OH",
-      "address": "9337 Ravenna Rd, Twinsburg, OH, 44087",
-      "phone": "(216) 400-9261",
-      "email": null,
-      "website": "http://www.easternplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.38,
-      "openingHours": null,
-      "lat": 41.3083,
-      "lon": -81.4272,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-ebd1cede-7012-44e0-a759-d07718362f86",
-      "name": "Roto-Rooter Twinsburg, OH",
-      "niche": "plumbing",
-      "citySlug": "twinsburg",
-      "stateCode": "OH",
-      "address": "10574 Ravenna Rd, Ste 2A, Twinsburg, OH, 44087",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/twinsburgoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.89,
-      "openingHours": null,
-      "lat": 41.31256,
-      "lon": -81.44012,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterTwinsburgOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-7ec592c3-5163-495f-ac2d-1b24e21879a4",
       "name": "Ohio Master Plumbing Inc",
       "niche": "plumbing",
@@ -136,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-4323f68a-be8d-4a54-8f08-760848eb1017",
-      "name": "M G Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "twinsburg",
-      "stateCode": "OH",
-      "address": "9337 Ravenna Rd, Twinsburg, OH, 44087-2464",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.28,
-      "openingHours": null,
-      "lat": 41.30798,
-      "lon": -81.42661,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-a4723bca-ff7b-4f1a-8307-174e11452f40",
       "name": "Dixon Valve & Coupling",
       "niche": "plumbing",
@@ -184,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

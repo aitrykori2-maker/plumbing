@@ -14,9 +14,9 @@
     "lon": -95.3062,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 39,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 33,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183224941709168",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/314265842073676",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102033751730263",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-a010ec82-2c2f-4d31-9091-fd92dc268a94",
-      "name": "Harvey Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "701 Hampton Hill Dr, Tyler, TX, 75703",
-      "phone": "(903) 534-5600",
-      "email": "service@plumbingtyler.com",
-      "website": "https://www.plumbingtyler.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.17,
-      "openingHours": null,
-      "lat": 32.28037,
-      "lon": -95.29729,
-      "categories": [
-        "shopping_mall"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-f7373fb3-0f3e-4897-996a-2f9077fcf0ba",
       "name": "Moore Supply Tyler",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/379461222659938",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-5800bb8f-bdda-4f4f-b2be-f9a0e8483dcb",
       "name": "Blue Star Plumbers",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/176679976174978",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-0d41a969-77ec-42b5-a405-0a7598d70940",
       "name": "Lex ETX - Air Conditioning, Heating, Plumbing, Electrical",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104687012905700",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-6a1cc46d-2777-4f69-bb51-f13c7cdbf3bc",
       "name": "Allen Steele Plumbing Co",
       "niche": "plumbing",
@@ -231,8 +207,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/419110098200590",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-ee091ed5-0a35-448d-80c3-e355050332f3",
+      "name": "Hester Plumbing",
+      "niche": "plumbing",
+      "citySlug": "tyler",
+      "stateCode": "TX",
+      "address": "17490 US-69, Tyler, TX, 75703",
+      "phone": "(903) 721-4242",
+      "email": "hesterplumbing@hotmail.com",
+      "website": "http://hesterplumbing.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.37,
+      "openingHours": "24/7",
+      "lat": 32.22588,
+      "lon": -95.31448,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159707284059895",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,31 +280,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-ee091ed5-0a35-448d-80c3-e355050332f3",
-      "name": "Hester Plumbing",
+      "id": "ov-7faa0430-4cc8-4e0c-9186-a31ca5ddae58",
+      "name": "Glasscock Plumbing Services",
       "niche": "plumbing",
       "citySlug": "tyler",
       "stateCode": "TX",
-      "address": "17490 US-69, Tyler, TX, 75703",
-      "phone": "(903) 721-4242",
-      "email": "hesterplumbing@hotmail.com",
-      "website": "http://hesterplumbing.org/",
+      "address": "10810 County Road 246 S, Tyler, TX, 75705",
+      "phone": "(903) 752-1773",
+      "email": "glasscockplumbing@gmail.com",
+      "website": "http://www.glasscockplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.47,
-      "openingHours": "24/7",
-      "lat": 32.22588,
-      "lon": -95.31448,
+      "score": 62.13,
+      "openingHours": null,
+      "lat": 32.31883,
+      "lon": -95.05381,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/478901891974754",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -444,38 +444,14 @@
       "lat": 32.34056,
       "lon": -95.25896,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/the-original-evans-air-conditioning-&-heating/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-1d8b1f9f-8e09-4738-989f-ae9d81bb3774",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "1001 W Elm St, Tyler, TX, 75702",
-      "phone": "(903) 595-4133",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 32.34955,
-      "lon": -95.31129,
-      "categories": [
-        "home_decor_store"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-a9c04d09-9fa2-445b-afb7-84000aa8bd0e",
       "name": "McIntyre Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-1331496e-deb2-4676-a6dc-ccca2a568130",
       "name": "Rudd Plumbing",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-23abafb5-0482-4b02-be82-5c1d3a2220d3",
       "name": "Super Plumbers",
       "niche": "plumbing",
@@ -544,7 +520,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 22,
+      "id": "osm-node-14385930715",
+      "name": "Pro Plumbers Tyler",
+      "niche": "plumbing",
+      "citySlug": "tyler",
+      "stateCode": "TX",
+      "address": "316 S Bonner Ave, Tyler, TX 75702",
+      "phone": "(903) 707-8889",
+      "email": null,
+      "website": "https://proplumberstylertx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.08,
+      "openingHours": "24/7",
+      "lat": 32.34742,
+      "lon": -95.30536,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14385930715",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -639,59 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110837925647140",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
-      "id": "ov-5dbf04e4-589b-4f03-96d7-bc8d95279c3f",
-      "name": "Rub A Dub Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "13213 State Highway 155 S Ste A, Tyler, TX, 75703",
-      "phone": "(903) 871-5297",
-      "email": null,
-      "website": "https://rubadubplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.35,
-      "openingHours": null,
-      "lat": 32.32537,
-      "lon": -95.29218,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "osm-node-14385930715",
-      "name": "Pro Plumbers Tyler",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "316 S Bonner Ave, Tyler, TX 75702",
-      "phone": "(903) 707-8889",
-      "email": null,
-      "website": "https://proplumberstylertx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.18,
-      "openingHours": "24/7",
-      "lat": 32.34742,
-      "lon": -95.30536,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14385930715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
       "id": "ov-438f570d-2c7a-4d35-a4ee-60ffa83e84c2",
       "name": "Benjamin Franklin Plumbing Tyler",
       "niche": "plumbing",
@@ -712,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "ov-4a5b1a54-290c-4ecd-b83d-1674ba1977c6",
-      "name": "Glasscock Plumbing Sevices",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "10810 County Road 246 S, Tyler, TX, 75705",
-      "phone": "(903) 752-1773",
-      "email": null,
-      "website": "http://www.glasscockplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.12,
-      "openingHours": null,
-      "lat": 32.32191,
-      "lon": -95.05325,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-b076698f-191c-4600-af15-5b0fcca7b923",
       "name": "Accurate Leak and Line of East Texas",
       "niche": "plumbing",
@@ -760,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-cac1ba55-d3ef-4360-849d-819242fa4d5d",
-      "name": "Flow Rite Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "1910 E Southeast Loop 323, Tyler, TX, 75701",
-      "phone": "(903) 343-0379",
-      "email": null,
-      "website": "http://www.flowritetexas.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.5,
-      "openingHours": null,
-      "lat": 32.43713,
-      "lon": -95.71968,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-1033a43a-6021-4f47-8d81-728b8e59fc31",
       "name": "Shepherd Plumbing",
       "niche": "plumbing",
@@ -807,35 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/972547002612417",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "ov-b48edee8-1867-4322-a964-f215db338ab7",
-      "name": "Plumbing Inspector",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "423 W Ferguson St, Tyler, TX, 75702-5632",
-      "phone": "(903) 531-1157",
-      "email": null,
-      "website": "https://keyplumbinginspection.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.12,
-      "openingHours": null,
-      "lat": 32.35228,
-      "lon": -95.30529,
-      "categories": [
-        "government_office"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-a0c2fdbc-ba91-45d4-9476-403bd7181767",
       "name": "Deeply Rooted Plumbing",
       "niche": "plumbing",
@@ -855,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/938662545991024",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-38581ec0-c426-41c6-b11e-946e4b1187e4",
       "name": "American Leak Detection",
       "niche": "plumbing",
@@ -880,10 +760,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
+      "id": "ov-f22539a5-4007-41a2-8c87-f55b811bec02",
+      "name": "Flow Rite Plumbing",
+      "niche": "plumbing",
+      "citySlug": "tyler",
+      "stateCode": "TX",
+      "address": "1910 E Southeast Loop 323 PMB 109, Tyler, TX, 75701-8337",
+      "phone": "(903) 343-0379",
+      "email": null,
+      "website": "https://www.plumber-milwaukee.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.22,
+      "openingHours": null,
+      "lat": 32.31104,
+      "lon": -95.27821,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 33,
       "id": "ov-daa02504-3048-4872-8a31-62e6a1d53a04",
       "name": "Bannister Plumbing & Air",
       "niche": "plumbing",
@@ -903,56 +807,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/719570141401517",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
-      "id": "ov-08f596e6-afec-45bb-9b35-79f14bdef605",
-      "name": "Roto-Rooter Tyler, TX",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": "12319 County Rd 1114, Tyler, TX, 75709",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/tyler/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.63,
-      "openingHours": null,
-      "lat": 32.35126,
-      "lon": -95.30106,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterTylerTX/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-7faa0430-4cc8-4e0c-9186-a31ca5ddae58",
-      "name": "Glasscock Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "tyler",
-      "stateCode": "TX",
-      "address": null,
-      "phone": "(903) 752-1773",
-      "email": "glasscockplumbing@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 25.97,
-      "openingHours": null,
-      "lat": 32.31883,
-      "lon": -95.05381,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110542303869556",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,33 +14,33 @@
     "lon": -96.7093,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 53,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 44,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-7c6b417c-c82a-4e0d-8fdd-d6b702f2a97c",
-      "name": "D & T Plumbing",
+      "id": "ov-3f954bf3-77d2-45bf-8dc7-756c29e8e7c2",
+      "name": "Dallas Plumbing Masters",
       "niche": "plumbing",
       "citySlug": "richardson",
       "stateCode": "TX",
-      "address": "1604 Versailles Dr, Richardson, TX, 75081",
-      "phone": "(214) 289-6017",
-      "email": "ldmedina05@att.net",
-      "website": "http://www.dtplumbing-richardson.com/",
+      "address": "1201 Executive Dr E, Richardson, TX, 75081",
+      "phone": "(214) 227-1313",
+      "email": "service@plumbbrosllc.com",
+      "website": "http://www.dallasplumbingmasters.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.48,
+      "score": 66.49,
       "openingHours": null,
-      "lat": 32.96856,
-      "lon": -96.69685,
+      "lat": 32.96247,
+      "lon": -96.71047,
       "categories": [
-        "bathroom_remodeling"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/417916788074582",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122530334469972",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/997131703630479",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1826301070919620",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/413834745735385",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104051565440795",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,11 +207,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/997818696917737",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
+      "id": "ov-295f4bdc-4236-4fdd-b53f-1f2c48866ff1",
+      "name": "Dean’s Plumbing",
+      "niche": "plumbing",
+      "citySlug": "richardson",
+      "stateCode": "TX",
+      "address": "610 Presidential Dr Ste 110, Richardson, TX, 75081",
+      "phone": "(972) 449-5274",
+      "email": null,
+      "website": "https://www.deansplumbingtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.41,
+      "openingHours": "Mo-Fr 08:00-18:00",
+      "lat": 32.95621,
+      "lon": -96.70282,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-1c6bd492-4bdb-45e5-b0b4-988b9f383e86",
       "name": "Plumbing Service Richardson",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-aa46bf83-8d14-43aa-b990-c40d77338fc3",
       "name": "Plumbing Repair Richardson TX",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-4fc66eb3-ad9d-44eb-bb49-e003919d676e",
       "name": "Water Heater Richardson Texas",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-e4c9e27c-f6aa-4915-b2bd-84fcad0f48e9",
       "name": "Plumbing Richardson TX Pro",
       "niche": "plumbing",
@@ -304,10 +328,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "id": "ov-1b42a4d0-a2f7-46c5-b988-ec22ed42dcf9",
+      "name": "Texas Plumbing Solutions Llc",
+      "niche": "plumbing",
+      "citySlug": "richardson",
+      "stateCode": "TX",
+      "address": "500 E Arapaho Rd Ste 603, Richardson, TX, 75081-2766",
+      "phone": "(214) 418-4964",
+      "email": null,
+      "website": "https://www.21stcenturyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.31,
+      "openingHours": null,
+      "lat": 32.95685,
+      "lon": -96.71832,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
       "id": "ov-a2efc47c-c130-4acc-a5fd-1002fc59fa33",
       "name": "Hutzel Plumbing & Heating Company",
       "niche": "plumbing",
@@ -328,34 +376,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-fc475d21-b703-43cd-a5ff-a7a2200346e6",
+      "rank": 16,
+      "id": "ov-fcc0049e-9a30-40e8-99a5-40c5495418c1",
       "name": "The Plumbing Pros",
       "niche": "plumbing",
       "citySlug": "richardson",
       "stateCode": "TX",
       "address": "1819 Firman Dr Ste 123, Richardson, TX, 75081",
-      "phone": "(972) 846-0010",
+      "phone": "(833) 772-9729",
       "email": null,
       "website": "https://theplumbingpros.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.55,
+      "score": 56.59,
       "openingHours": null,
-      "lat": 32.96798,
-      "lon": -96.7119,
+      "lat": 32.97232,
+      "lon": -96.70971,
       "categories": [
-        "professional_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-a94dd565-afd0-4306-9b9c-443627172b05",
       "name": "Quick Fix Garbage Disposal",
       "niche": "plumbing",
@@ -376,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-3f954bf3-77d2-45bf-8dc7-756c29e8e7c2",
-      "name": "Dallas Plumbing Masters",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "1201 Executive Dr E, Richardson, TX, 75081",
-      "phone": "(214) 227-1313",
-      "email": null,
-      "website": "http://www.dallasplumbingmasters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 32.96247,
-      "lon": -96.71047,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-2d433f4d-7c15-435f-8944-c94b36d4ab98",
       "name": "Texas Green Plumbing",
       "niche": "plumbing",
@@ -424,31 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-295f4bdc-4236-4fdd-b53f-1f2c48866ff1",
-      "name": "Dean’s Plumbing",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "610 Presidential Dr Ste 110, Richardson, TX, 75081",
-      "phone": "(972) 449-5274",
-      "email": null,
-      "website": "https://www.deansplumbingtx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 32.95621,
-      "lon": -96.70282,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -660,11 +660,11 @@
       "lat": 32.93602,
       "lon": -96.73101,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,7 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -735,35 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/263163037036939",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
-      "id": "ov-cbfc06b2-1208-4d0f-a2ef-367c4eebd749",
-      "name": "Stop Leaking - Clogged",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "101 S Coit Rd, Richardson, TX, 75080",
-      "phone": "(972) 677-8126",
-      "email": null,
-      "website": "http://waterheaterrichardson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56,
-      "openingHours": null,
-      "lat": 32.94917,
-      "lon": -96.76748,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
       "id": "ov-01366522-05f2-41fd-a702-88059940fef0",
       "name": "Plumbing Richardson TX",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-ad246b25-f60f-402c-8796-c7b931d41e9d",
       "name": "CMH Plumbing Solutions",
       "niche": "plumbing",
@@ -804,38 +780,14 @@
       "lat": 32.93814,
       "lon": -96.73408,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "osm-node-13050170186",
-      "name": "Dean's Plumbing, Drain Cleaning, Sewer & Water Heater Repair",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "610 Presidential Drive, Richardson, TX 75081",
-      "phone": "(972) 449-5274",
-      "email": null,
-      "website": "https://www.deansplumbingtx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.31,
-      "openingHours": "Mo-Fr 08:00-18:00",
-      "lat": 32.95588,
-      "lon": -96.70285,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13050170186",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-2faf48b0-cc5d-4744-ac86-bea998572877",
       "name": "Z Plumberz of North Dallas",
       "niche": "plumbing",
@@ -855,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107873458825255",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-342d4651-babb-434c-b495-d927d8176f46",
       "name": "Canyon State Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-c2eebdf5-5891-4718-b051-e244459250b2",
       "name": "Deans' Plumbing Solutions",
       "niche": "plumbing",
@@ -900,14 +852,14 @@
       "lat": 32.94345,
       "lon": -96.73679,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-38edefbf-783a-4b9a-b87a-50ecb73784fc",
       "name": "Bostick Plumbing Co. Inc.",
       "niche": "plumbing",
@@ -927,35 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/357467497596991",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-1b42a4d0-a2f7-46c5-b988-ec22ed42dcf9",
-      "name": "Texas Plumbing Solutions Llc",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "500 E Arapaho Rd Ste 603, Richardson, TX, 75081-2766",
-      "phone": "(214) 418-4964",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.31,
-      "openingHours": null,
-      "lat": 32.95685,
-      "lon": -96.71832,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 37,
       "id": "ov-4627f980-16e5-410f-8302-c410622affa7",
       "name": "Plumbing Richardson Texas",
       "niche": "plumbing",
@@ -975,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/329361330915279",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 38,
       "id": "ov-ce19e243-19d4-46a3-a91e-4b43f6abcf7b",
       "name": "Total Plumbing Service",
       "niche": "plumbing",
@@ -1000,58 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-a19a7b0d-3a35-43f6-9890-e60dc309d5f7",
-      "name": "21st Century Plumbing",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "500 E Arapaho Rd Ste 210, Richardson, TX, 75081-2763",
-      "phone": "(972) 644-8145",
-      "email": null,
-      "website": "https://www.21stcenturyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.31,
-      "openingHours": null,
-      "lat": 32.95685,
-      "lon": -96.71832,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
-      "id": "ov-20be0488-d671-404c-8eda-61e4d8b54878",
-      "name": "Green Light Plumbing",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "500 E Arapaho Rd, Richardson, TX, 75081-2778",
-      "phone": null,
-      "email": null,
-      "website": "https://greenlightdepot.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.31,
-      "openingHours": null,
-      "lat": 32.95685,
-      "lon": -96.71832,
-      "categories": [
-        "real_estate_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 39,
       "id": "ov-0cdae192-638b-47ee-8389-95e886b575fb",
       "name": "Ntx Plumbing",
       "niche": "plumbing",
@@ -1072,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 40,
       "id": "ov-dadc7cba-d40f-4804-9fd0-56e46ee46ae9",
       "name": "Earthwise Home Services",
       "niche": "plumbing",
@@ -1096,34 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-3bc8a6fd-dbb2-406e-9310-43fd7ce64788",
-      "name": "Richardson Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "746 Lingco Dr Ste 200, Richardson, TX, 75081-4001",
-      "phone": "(972) 235-6701",
-      "email": null,
-      "website": "http://www.richardsonplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.07,
-      "openingHours": null,
-      "lat": 32.94179,
-      "lon": -96.7382,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 41,
       "id": "ov-c74a3fb6-3c42-493b-9dd6-291b0ac1f862",
       "name": "Casto Leak Detection",
       "niche": "plumbing",
@@ -1143,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115550987242244",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 42,
       "id": "ov-5b8fc16c-a6b5-4d87-bc04-7c0e1428f412",
       "name": "sos-waterheater1-richardson.",
       "niche": "plumbing",
@@ -1167,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/370086642863019",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 43,
       "id": "ov-0d7e39a3-2684-4916-983d-888872762fbf",
       "name": "Select Backflow Services, Llc",
       "niche": "plumbing",
@@ -1192,58 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-725526e4-96f6-4cda-b38a-76538a767614",
-      "name": "Plumb Bros LLC",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "1201 Executive Dr E, Richardson, TX, 75081",
-      "phone": "(940) 299-3805",
-      "email": "service@plumbbrosllc.com",
-      "website": "https://www.plumbbrosllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.26,
-      "openingHours": null,
-      "lat": 32.96234,
-      "lon": -96.7109,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107093055494176",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-0e79d512-46f5-4253-b9e9-349208c5e0b2",
-      "name": "Chambers Plumbing",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "500 E Arapaho Rd Ste 111, Richardson, TX, 75081-2763",
-      "phone": "(972) 235-7458",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.31,
-      "openingHours": null,
-      "lat": 32.95685,
-      "lon": -96.71832,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
+      "rank": 44,
       "id": "ov-b5cda854-396f-48f8-98af-d8143a06c2ab",
       "name": "Preston Road Plumbing",
       "niche": "plumbing",
@@ -1264,31 +1072,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
-      "id": "ov-fb801b67-636f-44c4-bba0-288bf0ec1e3e",
-      "name": "Stephens & Sons",
-      "niche": "plumbing",
-      "citySlug": "richardson",
-      "stateCode": "TX",
-      "address": "746 Lingco Dr Ste 202, Richardson, TX, 75081-4001",
-      "phone": "(972) 200-4507",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.07,
-      "openingHours": null,
-      "lat": 32.94179,
-      "lon": -96.7382,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

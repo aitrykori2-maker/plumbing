@@ -14,9 +14,9 @@
     "lon": -84.4037,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.aspenplumbingservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.09,
+      "score": 62.09,
       "openingHours": "Mo-Fr 09:00-18:00",
       "lat": 42.25471,
       "lon": -84.47031,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-daa7264d-42d3-470a-8cfa-16dc485b83f1",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "jackson",
-      "stateCode": "MI",
-      "address": "730 E Mansion St, Jackson, MI, 49203",
-      "phone": "(517) 788-4510",
-      "email": null,
-      "website": "http://www.ferguson.com/branch/jackson-mi-plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.77,
-      "openingHours": null,
-      "lat": 42.22888,
-      "lon": -84.38914,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-85c620a7-b1cf-4e79-96b3-c15fbf1ae693",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-7f72ee5d-914c-46cf-a9f0-2b4370d75b41",
       "name": "Jim Coffey & Son Plumbing And Heating",
       "niche": "plumbing",
@@ -160,34 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-faf7506b-8e6b-4ec2-a925-70de2024f96f",
-      "name": "M & K Jetting & Televising Inc.",
+      "rank": 6,
+      "id": "ov-626b466a-0e81-4b7b-b3c7-c47b6f6bfefc",
+      "name": "Minuteman Sewer And Drain",
       "niche": "plumbing",
       "citySlug": "jackson",
       "stateCode": "MI",
-      "address": "3201 W Michigan Ave, Jackson, MI, 49202-1833",
-      "phone": "(517) 206-8289",
+      "address": "3201 W Michigan Ave, Jackson, MI, 49202",
+      "phone": "(517) 314-0241",
       "email": null,
-      "website": "https://www.mkjetting.com/",
+      "website": "http://www.minutemansewer.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.05,
+      "score": 57.06,
       "openingHours": null,
-      "lat": 42.25238,
-      "lon": -84.45713,
+      "lat": 42.25288,
+      "lon": -84.45601,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-5ac44a52-4e17-4b8a-b580-a205078fef29",
       "name": "Minuteman Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-4c47afd1-ca1d-415d-aa16-6616af719dbb",
       "name": "Jeff 's Sewer And Drain Cleaning",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-626b466a-0e81-4b7b-b3c7-c47b6f6bfefc",
-      "name": "Minuteman Sewer And Drain",
-      "niche": "plumbing",
-      "citySlug": "jackson",
-      "stateCode": "MI",
-      "address": "3201 W Michigan Ave, Jackson, MI, 49202",
-      "phone": "(517) 314-0241",
-      "email": null,
-      "website": "http://www.minutemansewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.15,
-      "openingHours": null,
-      "lat": 42.25288,
-      "lon": -84.45601,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-08f6d169-ea80-4cce-9e0f-7e2de53a076a",
       "name": "Devine Plumbing",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-12739d2f-f159-4936-a00f-32e27fcf51b9",
       "name": "Liberty Plumbing",
       "niche": "plumbing",
@@ -304,58 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-c75bab80-16d2-4ea0-9a55-8b0e6399525f",
-      "name": "Rooney's Sewer & Drain Cleaning",
+      "rank": 11,
+      "id": "ov-3d0f3f35-3a1e-485e-b0cf-2ac506028e2c",
+      "name": "Rooney's Drain Cleaning Service",
       "niche": "plumbing",
       "citySlug": "jackson",
       "stateCode": "MI",
-      "address": "3201 W Michigan Ave, Jackson, MI, 49202-1833",
+      "address": "3216 Francis St, Jackson, MI, 49203-5049",
       "phone": "(517) 788-6371",
       "email": null,
       "website": "http://www.rooneyservice.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 53.81,
+      "score": 53.93,
       "openingHours": null,
-      "lat": 42.25238,
-      "lon": -84.45713,
+      "lat": 42.21303,
+      "lon": -84.40103,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-85952153-985f-4def-8122-caee2660667e",
-      "name": "Plumbers & Pipefitters Local 333",
-      "niche": "plumbing",
-      "citySlug": "jackson",
-      "stateCode": "MI",
-      "address": "3101 Allied Industrial Dr #A, Jackson, MI, 49201",
-      "phone": "(517) 784-1106",
-      "email": null,
-      "website": "http://www.ua.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.28,
-      "openingHours": null,
-      "lat": 42.1758,
-      "lon": -84.36337,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-79be0b76-f04c-44b5-a061-50f1c5d93be5",
       "name": "Will-pan Plumbing Co",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-9b51ca8b-3142-4970-888a-ce9f630b2f80",
       "name": "Mr Rooter Plumbing of Irish Hills",
       "niche": "plumbing",
@@ -399,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/235579783163881",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-85fe5466-04f2-44b3-9d75-a8a6568df14f",
       "name": "Roto-rooter Sewer-drain Service",
       "niche": "plumbing",
@@ -424,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-3d0f3f35-3a1e-485e-b0cf-2ac506028e2c",
-      "name": "Rooney's Drain Cleaning Service",
-      "niche": "plumbing",
-      "citySlug": "jackson",
-      "stateCode": "MI",
-      "address": "3216 Francis St, Jackson, MI, 49203-5049",
-      "phone": "(517) 788-6371",
-      "email": null,
-      "website": "http://www.rooneyservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.16,
-      "openingHours": null,
-      "lat": 42.21303,
-      "lon": -84.40103,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-0ecb8d20-db2f-4d61-aa99-a4ef22337cde",
       "name": "Roto-Rooter Jackson, MI",
       "niche": "plumbing",
@@ -471,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLansingMI/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

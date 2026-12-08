@@ -14,12 +14,36 @@
     "lon": -116.2312,
     "timezone": "America/Boise"
   },
-  "totalBusinesses": 64,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 56,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-3bef9623-b528-4280-b2f4-1a37651b6bed",
+      "name": "Wickstrom Service Co.",
+      "niche": "plumbing",
+      "citySlug": "boise",
+      "stateCode": "ID",
+      "address": "4090 W State St #214, Boise, ID, 83703",
+      "phone": "(208) 214-4269",
+      "email": "contactus@wickstromphc.com",
+      "website": "https://www.wickstromphc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.35,
+      "openingHours": null,
+      "lat": 43.64339,
+      "lon": -116.23948,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-0b6baf90-9bb6-4cf2-8525-cddb6e8a5d6a",
       "name": "Bluestone Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120616674474792",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-4d08a87f-ca23-45e9-b9e3-4706a134e28d",
       "name": "Dave's Drain Service",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1675253439353364",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-46f1788f-55b4-4c07-9dfd-e6b6b917ce59",
       "name": "Boise Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/334745213240853",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-b927a510-77de-4aae-9143-b9bb9f43b52d",
       "name": "All Star Plumbing and Restoration",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/176660605691074",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-4d860f03-3d4d-4f54-9dd3-94687cee01e4",
       "name": "2 Thumbs Up Plumbers & Remodelers",
       "niche": "plumbing",
@@ -135,56 +159,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/323544903922",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-04752102-01ff-4964-bbe1-4f3575000ec4",
-      "name": "Maxwell Plumbing Services",
+      "rank": 7,
+      "id": "ov-0e4e99f4-b0d1-42d6-991a-a5f4e9bd319c",
+      "name": "Einstein Plumbing Boise",
       "niche": "plumbing",
       "citySlug": "boise",
       "stateCode": "ID",
-      "address": "13601 W McMillan Rd, Boise, ID, 83713",
-      "phone": "(208) 429-1996",
-      "email": "maxwellplumbing1@gmail.com",
-      "website": "http://www.maxwellplumbingservices.com/",
+      "address": "13601 W McMillan Rd, Boise, ID, 83713-2025",
+      "phone": "(208) 877-2180",
+      "email": "einsteinplumbingboise@gmail.com",
+      "website": "http://einsteinplumbingboise.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.49,
       "openingHours": null,
-      "lat": 43.64758,
-      "lon": -116.35212,
+      "lat": 43.64787,
+      "lon": -116.35219,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/126724877381482",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-51134536-ca65-4cb3-9ab9-50bd79ab0d95",
-      "name": "Boise Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "1533 N Milwaukee St Ste 202, Boise, ID, 83704",
-      "phone": "(208) 717-3911",
-      "email": "boiseplumbinganddrain@gmail.com",
-      "website": "http://www.boiseplumbinganddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.62,
-      "openingHours": null,
-      "lat": 43.61844,
-      "lon": -116.28529,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147925098559290",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161191630729286",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,35 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-b507aee1-453e-48e3-8b92-4704dbf7455f",
-      "name": "Wickstrom Plumbing Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "4090 W State St #214, Boise, ID, 83703",
-      "phone": "(208) 505-9352",
-      "email": null,
-      "website": "https://www.wickstromphc.com/?utm_source=GMB&utm_medium=organic&utm_campaign=boise",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.36,
-      "openingHours": null,
-      "lat": 43.64306,
-      "lon": -116.23985,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-55f5be27-4ffd-4bb0-b386-0f37de4dd8c8",
       "name": "Christensen Well Pump Service",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122099278628001768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-a258444f-98d6-48a8-9f62-86690023f870",
       "name": "Viking Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-bcc76739-6c54-45d6-8d41-2c6cef6b21bd",
       "name": "Apple Plumbing & Bath",
       "niche": "plumbing",
@@ -348,14 +324,14 @@
       "lat": 43.60347,
       "lon": -116.25632,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-81ad1a76-492e-42fd-87ae-84025faec8b6",
       "name": "Hyde Park Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-fab74aaa-1d64-48e6-9612-5b92ebc2996e",
       "name": "Knight Plumbing And Environmental",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-e954f7ac-b2d8-410e-9dc1-f9bf6e7c7a5b",
       "name": "Veterans Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-adb75030-582b-4413-9af8-ed730878d59a",
       "name": "Double A Plumbing",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-846b0a32-a5cf-41ec-ab86-97981fe65f46",
       "name": "Boise Valley Plumbing",
       "niche": "plumbing",
@@ -472,58 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-9434aaf6-1af3-442a-8dfa-b8e2e328222b",
-      "name": "Plumbing Parts Supply LLC",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "6127 W Franklin Rd, Boise, ID, 83709",
-      "phone": "(208) 343-9057",
-      "email": null,
-      "website": "https://www.facebook.com/Plumbing-Parts-Supply-LLC-102943839014454/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.38,
-      "openingHours": null,
-      "lat": 43.60359,
-      "lon": -116.25834,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-19cc621c-9176-48eb-842a-b88339fc3ad9",
-      "name": "Boise Plumbing & Drain Clean Co",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "2323 S Vista Ave #250, Boise, ID, 83705",
-      "phone": "(986) 252-2384",
-      "email": null,
-      "website": "http://boiseplumbingdrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 43.58128,
-      "lon": -116.21438,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-3b0f36fb-02c8-4716-8ebe-b367f9beaaa9",
       "name": "Smile Plumbing",
       "niche": "plumbing",
@@ -540,14 +468,14 @@
       "lat": 43.62338,
       "lon": -116.22393,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-3b452214-2054-48b2-b072-848904daa54f",
       "name": "Five Star Service Pros Plumbing",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-3560faf9-6cde-44e4-a45a-4090193d8687",
       "name": "Express Plumbing Heating & Air",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-bc1d1fbb-2189-4551-8331-f109de660537",
       "name": "Drake Mechanical | Hvac & Plumbing Services",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-c9d14fa3-1aec-4234-9572-2a232e577300",
       "name": "Superior Water and Air-Idaho",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-ee8cf3fe-f22f-4fa2-8777-1a1ebcf2ccfb",
       "name": "JC Plumbing",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-2247df2e-7e96-4fb3-afcd-378b13cf936d",
       "name": "Master Plumbing",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-f16fbff2-12d1-47d5-acb1-602299bc7c89",
       "name": "Everson Plumbing",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-b436817b-54d9-42d4-919a-272a6f4ff614",
       "name": "Franklin Plumbing",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-abe4c5af-b67d-4e58-ac79-233ab2e740a5",
       "name": "Shamrock Construction & Excavating, LLC",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-1460e69c-9e70-4f72-a596-cd957f42ff2d",
       "name": "Flatt Plumbing",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-dbb0c74c-85ac-4dcc-9a00-99e632a55148",
       "name": "Debest, Inc.",
       "niche": "plumbing",
@@ -808,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-37044e91-a21a-43e4-80c3-7a6d3eb6cdb3",
       "name": "Cloverdale Plumbing",
       "niche": "plumbing",
@@ -832,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-bb28b93c-bb4f-479b-90d2-11f1c428f226",
       "name": "Flow Right Plumbing LLC",
       "niche": "plumbing",
@@ -852,14 +780,14 @@
       "lat": 43.54129,
       "lon": -116.31046,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-211fdcc5-41d9-4281-9348-cd1c6782f0df",
       "name": "Gary The Plumber LLC.",
       "niche": "plumbing",
@@ -880,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-4618ed7f-265e-44bb-a3d6-d36e99ef1552",
       "name": "American Leak Detection of Boise",
       "niche": "plumbing",
@@ -904,34 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-15e224a6-c973-492c-8356-d84a3ee6dd29",
-      "name": "McDaniel Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "13601 W Mcmillan Rd, Boise, ID, 83713",
-      "phone": "(208) 297-5833",
-      "email": null,
-      "website": "http://www.mcdanielplumbing.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.49,
-      "openingHours": null,
-      "lat": 43.64783,
-      "lon": -116.35212,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-f04422b6-0c91-486d-bfbf-ec1152bab715",
       "name": "Beacon Plumbing, Heating, Electrical & Mechanical Inc",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-3763d624-e7e0-4310-ad30-a099854bdf43",
       "name": "Big Dawg Plumbing",
       "niche": "plumbing",
@@ -972,38 +876,14 @@
       "lat": 43.6193,
       "lon": -116.21557,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-20992a6a-8b06-49a2-b587-d4db06f837c0",
-      "name": "MAGIC Electric + Plumbing",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "256 S Cole Rd, Boise, ID, 83709",
-      "phone": "(208) 367-9070",
-      "email": null,
-      "website": "https://www.themagicteam.com/boise/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.15,
-      "openingHours": null,
-      "lat": 43.60238,
-      "lon": -116.27415,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 37,
       "id": "ov-3a266126-0887-4eab-b053-a36bfa0a6e7a",
       "name": "Budget Rooter & Plumbing",
       "niche": "plumbing",
@@ -1024,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-0e4e99f4-b0d1-42d6-991a-a5f4e9bd319c",
-      "name": "Einstein Plumbing Boise",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "13601 W McMillan Rd, Boise, ID, 83713-2025",
-      "phone": "(208) 877-2180",
-      "email": "einsteinplumbingboise@gmail.com",
-      "website": "http://einsteinplumbingboise.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.01,
-      "openingHours": null,
-      "lat": 43.64787,
-      "lon": -116.35219,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1485510085016426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-b60f45e7-8dc2-42ba-b4f1-c236524e5673",
       "name": "TP Plumbing LLC",
       "niche": "plumbing",
@@ -1072,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-a2520949-8b46-4a19-b67d-26d35dcfb34c",
       "name": "Goodson Plumbing Services",
       "niche": "plumbing",
@@ -1096,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 40,
       "id": "ov-5816f899-08cd-420e-aaff-c3edf65829eb",
       "name": "Rite-A-Way Plumbing",
       "niche": "plumbing",
@@ -1119,35 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/209968122355634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-3bef9623-b528-4280-b2f4-1a37651b6bed",
-      "name": "Wickstrom Service Co.",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "4090 W State St #214, Boise, ID, 83703",
-      "phone": "(208) 214-4269",
-      "email": "contactus@wickstromphc.com",
-      "website": "https://www.wickstromphc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.1,
-      "openingHours": null,
-      "lat": 43.64339,
-      "lon": -116.23948,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312676129519344",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
+      "rank": 41,
       "id": "ov-87c6bf07-c72e-4ea7-882e-e7fb9d258c9e",
       "name": "Boise Plumbing Experts",
       "niche": "plumbing",
@@ -1168,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 42,
       "id": "ov-4ea48d6f-c332-47b4-994d-68f53528d917",
       "name": "Coelho Plumbing Service Inc",
       "niche": "plumbing",
@@ -1192,34 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-edb2c512-7bf2-49d7-9b48-9519348b11ad",
-      "name": "Boise Plumbing Inspection",
-      "niche": "plumbing",
-      "citySlug": "boise",
-      "stateCode": "ID",
-      "address": "150 N Capitol Blvd, Boise, ID, 83702-5920",
-      "phone": "(208) 384-3802",
-      "email": null,
-      "website": "https://cityofboise.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.21,
-      "openingHours": null,
-      "lat": 43.61507,
-      "lon": -116.20161,
-      "categories": [
-        "government_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 43,
       "id": "ov-9f55c634-c18d-4e99-9054-ceac5dfeff83",
       "name": "Buss Mechanical Services Inc",
       "niche": "plumbing",
@@ -1240,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 44,
       "id": "ov-16a9c821-f733-4aae-a117-b3747ae7b8a7",
       "name": "Phipps Pumps And Drilling",
       "niche": "plumbing",
@@ -1264,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 45,
       "id": "ov-fd737b3e-e1eb-4de7-a5f0-f88b1e427b62",
       "name": "208 Plumbing Solutions",
       "niche": "plumbing",
@@ -1288,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 46,
       "id": "ov-cc831eb4-a399-4f34-b035-bf7d412b93ac",
       "name": "Penstar Plumbing, Inc.",
       "niche": "plumbing",
@@ -1312,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 47,
       "id": "ov-2ce7c05a-2e5a-4b20-822b-472f5d7e3c8f",
       "name": "Norman Plumbing",
       "niche": "plumbing",
@@ -1336,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 48,
       "id": "ov-73ec5499-4ded-4863-8e4d-2355b761fae6",
       "name": "Anderson Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 49,
       "id": "ov-791b23ab-45c6-4965-8d71-be39ff104b44",
       "name": "Upfront Plumbing Drains Heating and Air - Idaho",
       "niche": "plumbing",
@@ -1383,11 +1191,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1018232074705349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 50,
       "id": "ov-4b5335b7-55f0-4aab-af6e-aad8b36811e9",
       "name": "The Plumbing Company",
       "niche": "plumbing",
@@ -1408,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 51,
       "id": "ov-794c35b6-e232-49c0-939b-8c4723f53087",
       "name": "Proactive Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 52,
       "id": "ov-fbb508ef-6fbe-4ec3-96bb-47997f003425",
       "name": "Mr. Rooter Plumbing of Boise",
       "niche": "plumbing",
@@ -1455,11 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/206806049806187",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 53,
       "id": "ov-0a097aed-6852-445a-9723-342398c3fcd8",
       "name": "Idaho Backflow Testing",
       "niche": "plumbing",
@@ -1479,11 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/615392118327397",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 54,
       "id": "ov-6391c0b8-932e-4b8a-83df-1f65405e9434",
       "name": "Titan Plumbing And Drain",
       "niche": "plumbing",
@@ -1504,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 55,
       "id": "ov-a420d374-eb8c-495e-8bbc-46af7fe86cb0",
       "name": "Roto-Rooter Boise, ID",
       "niche": "plumbing",
@@ -1527,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterBoiseID/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 56,
       "id": "ov-0477cee8-69e7-4249-b167-d917a2b1f3b0",
       "name": "Tankless Plumber",
       "niche": "plumbing",
@@ -1551,8 +1359,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/241063406754652",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

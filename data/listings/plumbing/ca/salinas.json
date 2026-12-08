@@ -14,9 +14,9 @@
     "lon": -121.6317,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 29,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 23,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/968207973230082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-be251b59-0754-4c52-ba84-10e4c5ba7a3d",
+      "name": "Michael Casas Plumbing",
+      "niche": "plumbing",
+      "citySlug": "salinas",
+      "stateCode": "CA",
+      "address": "1328 Burton Ave Ste a3, Salinas, CA, 93901",
+      "phone": "(831) 442-5750",
+      "email": "michaelcasasplumbing@gmail.com",
+      "website": "http://www.charliesplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.16,
+      "openingHours": null,
+      "lat": 36.64902,
+      "lon": -121.62881,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-ff0b3a35-e03f-4f14-b417-e11a258b2b8b",
       "name": "Classic Drains & Plumbing",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/368264103970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-be251b59-0754-4c52-ba84-10e4c5ba7a3d",
-      "name": "Michael Casas Plumbing",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "1328 Burton Ave Ste a3, Salinas, CA, 93901",
-      "phone": "(831) 442-5750",
-      "email": "michaelcasasplumbing@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.16,
-      "openingHours": null,
-      "lat": 36.64902,
-      "lon": -121.62881,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103150472804648",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/307107889750068",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-24dd8191-9c7b-4e8c-90c7-f9f65dce758d",
-      "name": "At Your Service Plumbing",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "1051 Harding St, Salinas, CA, 93906",
-      "phone": "(831) 210-0752",
-      "email": null,
-      "website": "https://atyourserviceplumbingca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 36.6954,
-      "lon": -121.65957,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-98f62e59-1e20-468d-8850-169244a365fd",
       "name": "Quality Plumbing Associates Inc",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-660101a5-a60f-49ab-bfe4-932433b6ccc4",
       "name": "Alvarez Plumbing",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-ebad7157-41c2-463d-b9d9-3bd4a4627650",
-      "name": "Charlie's Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "21168 Valle San Juan Dr, Salinas, CA, 93907",
-      "phone": "(831) 442-5750",
-      "email": null,
-      "website": "http://www.charliesplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.77,
-      "openingHours": null,
-      "lat": 36.76061,
-      "lon": -121.60829,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-582b01ed-cee4-4b62-834d-6cebe49bab41",
       "name": "Coastal Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-b77c556d-cc84-47be-bbed-7294f3244f16",
       "name": "Acme Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-5281ec3b-dc6b-4d29-ba02-aaae0d875596",
       "name": "Precision Plumb Contractors",
       "niche": "plumbing",
@@ -348,14 +300,14 @@
       "lat": 36.77393,
       "lon": -121.72617,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-32ba1f29-d53d-4164-8a1e-10af00b0d167",
       "name": "My Plumber Inc.",
       "niche": "plumbing",
@@ -375,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/919018811631632",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-71c138e2-203d-4931-b22d-99a9e60db1be",
       "name": "Apex Plumbing And Heating",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-1bab0dd0-cd4c-4c63-98a6-c6b77a9350a2",
       "name": "Scott Grider Plumbing",
       "niche": "plumbing",
@@ -423,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/396890193674804",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-a278646a-a84c-4357-a6cf-a90f3b907c6d",
       "name": "Della-mora Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-f4065812-7787-4182-8c90-68c8d01563a5",
       "name": "Hutch's Plumbing",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-9a93ebb2-021e-4ba5-8c89-c09fa7f80418",
       "name": "Brownfield, Paul Plumbing",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-9716453e-1d3e-4f4d-b619-6c78d143153a",
       "name": "Pink Plunger Plumbing",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1285610394634668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-e2b742cd-30ab-4274-a050-7193452d53b6",
       "name": "Aleman Plumbing",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-931ed756-d8a9-4fb8-839e-3e7f32b4fb91",
       "name": "MZ plumbing",
       "niche": "plumbing",
@@ -567,59 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104063795878248",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "osm-way-328488885",
-      "name": "Iconix Waterworks",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "1359 Dayton Street, Salinas, CA 93901",
-      "phone": "(831) 757-7776",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.05,
-      "openingHours": null,
-      "lat": 36.64794,
-      "lon": -121.62755,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/328488885",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-9a5436b0-1b5d-46ec-b7d2-14f404bc2a59",
-      "name": "Roto-Rooter Salinas, CA",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "1130 Madison Lane, Salinas, CA, 93907",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/salinasca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.76,
-      "openingHours": null,
-      "lat": 36.67774,
-      "lon": -121.65549,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-ce34944a-1655-452b-b573-098d6cdd5d2d",
       "name": "Mr. Rooter Plumbing of Salinas",
       "niche": "plumbing",
@@ -639,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1151966421327349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-b3c48dfa-1f64-4459-bae7-0729733ae002",
       "name": "Schriver Plumbing",
       "niche": "plumbing",
@@ -664,55 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "osm-way-743130630",
-      "name": "PACE Supply Corp.",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "355 East Market Street, Salinas, CA 93901",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.35,
-      "openingHours": null,
-      "lat": 36.67899,
-      "lon": -121.64371,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/743130630",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-6fe4c65a-8228-4a61-a3eb-3649f13e2c28",
-      "name": "Bigbear plumbing",
-      "niche": "plumbing",
-      "citySlug": "salinas",
-      "stateCode": "CA",
-      "address": "Monterey street, Salinas, CA, 95020",
-      "phone": "(408) 722-5398",
-      "email": null,
-      "website": "http://bigbear-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.59,
-      "openingHours": null,
-      "lat": 36.67419,
-      "lon": -121.61469,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102565125420033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -100.4506,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 23,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105137312284932",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-244cb2ed-9ffc-465d-b972-eaefedc9c32a",
-      "name": "Plumbing By Rick",
-      "niche": "plumbing",
-      "citySlug": "san-angelo",
-      "stateCode": "TX",
-      "address": "5117 Saddle Ridge Trl, San Angelo, TX, 76904",
-      "phone": "(325) 315-0314",
-      "email": "rickbarron@plumbingbyrick.com",
-      "website": "http://www.plumbingbyrick.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.05,
-      "openingHours": null,
-      "lat": 31.41217,
-      "lon": -100.49578,
-      "categories": [
-        "coworking_space"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-12679642-887e-4102-8446-b140ca42332a",
       "name": "3 D's Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183479725025227",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-d468f492-22a5-4c81-8cdd-b0b4b7abab32",
       "name": "Dirty Deeds Plumbing",
       "niche": "plumbing",
@@ -112,34 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-bb34de5d-8d68-44bc-9565-e6986abd6cd5",
-      "name": "Black Plumbing",
+      "rank": 4,
+      "id": "ov-a2b3b7bf-68a9-4727-9fb6-8aea3bffcf0a",
+      "name": "Black Plumbing Heating & Air",
       "niche": "plumbing",
       "citySlug": "san-angelo",
       "stateCode": "TX",
-      "address": "630 Rust St, San Angelo, TX, 76903",
+      "address": "3201 N Chadbourne St, San Angelo, TX, 76903",
       "phone": "(325) 659-3747",
       "email": null,
-      "website": "http://www.blackplumbing.com/",
+      "website": "https://blackplumbing.com/san-angelo/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.7,
+      "score": 57.4,
       "openingHours": null,
-      "lat": 31.45531,
-      "lon": -100.4265,
+      "lat": 31.49297,
+      "lon": -100.4565,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-af05633e-d544-4157-a3f9-1036246334f9",
       "name": "Kolster Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-10a90724-5b5e-4f04-959c-2c11b34840a5",
       "name": "Onyx Solutions",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b7b5b531-c971-48ae-9733-a8d05734876b",
       "name": "Barron Plumbing Inc",
       "niche": "plumbing",
@@ -208,7 +184,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-e1283f89-e869-422a-9e27-8f0d68fe7838",
+      "name": "Plumbing By Rick, Llc",
+      "niche": "plumbing",
+      "citySlug": "san-angelo",
+      "stateCode": "TX",
+      "address": "918 Turner St, San Angelo, TX, 76903-9327",
+      "phone": "(325) 315-0314",
+      "email": null,
+      "website": "http://plumbingbyrick.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.43,
+      "openingHours": null,
+      "lat": 31.42784,
+      "lon": -100.44987,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -228,11 +228,11 @@
       "lat": 31.45512,
       "lon": -100.46163,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,58 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-c939d52d-e514-40ac-8496-b43945a23c44",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-angelo",
-      "stateCode": "TX",
-      "address": "421 N Main St, San Angelo, TX, 76903",
-      "phone": "(325) 658-3000",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 31.47121,
-      "lon": -100.43259,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-a2b3b7bf-68a9-4727-9fb6-8aea3bffcf0a",
-      "name": "Black Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "san-angelo",
-      "stateCode": "TX",
-      "address": "3201 N Chadbourne St, San Angelo, TX, 76903",
-      "phone": "(325) 659-3747",
-      "email": null,
-      "website": "https://blackplumbing.com/san-angelo/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.03,
-      "openingHours": null,
-      "lat": 31.49297,
-      "lon": -100.4565,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-424eec7e-b9cf-40f3-ad0b-70c50370565a",
       "name": "Knockout Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-1c6ce322-e6c8-4620-acce-e3e42a399ebe",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -376,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-4937f495-271a-469d-a864-4fefa36fb4ce",
-      "name": "Spencer's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-angelo",
-      "stateCode": "TX",
-      "address": "5556 N US HWY 87, San Angelo, TX, 76901",
-      "phone": "(325) 656-8284",
-      "email": null,
-      "website": "https://www.facebook.com/SpencersPlumbingTX",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.65,
-      "openingHours": null,
-      "lat": 31.5229,
-      "lon": -100.48225,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-86830e79-3eaf-487d-b954-a09a6352803c",
       "name": "Rock'n G Plumbing",
       "niche": "plumbing",
@@ -420,14 +348,14 @@
       "lat": 31.44882,
       "lon": -100.45483,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-824ba1b3-322e-4b6f-9d60-41d41aeba645",
       "name": "Coppera Plumbing & Commercial Services",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-170d14e6-53a5-4d2f-9a89-099051949184",
       "name": "Cross Texas Plumbing",
       "niche": "plumbing",
@@ -471,11 +399,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/837828616260440",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
+      "id": "ov-4937f495-271a-469d-a864-4fefa36fb4ce",
+      "name": "Spencer's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-angelo",
+      "stateCode": "TX",
+      "address": "5556 N US HWY 87, San Angelo, TX, 76901",
+      "phone": "(325) 656-8284",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.65,
+      "openingHours": null,
+      "lat": 31.5229,
+      "lon": -100.48225,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 18,
       "id": "ov-34f08b84-0466-48d0-90f3-44b534986f71",
       "name": "Pro Plumbing",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-6187ee69-e075-45c2-9df7-be431f5362a2",
       "name": "Roto-Rooter San Angelo, TX",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "osm-way-761999940",
       "name": "Superior Services",
       "niche": "plumbing",
@@ -535,19 +487,19 @@
       "website": "https://www.superiorservicestx.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 38.56,
+      "score": 39.46,
       "openingHours": null,
       "lat": 31.52253,
       "lon": -100.48261,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/761999940",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "osm-way-761080061",
       "name": "3D's Plumbing",
       "niche": "plumbing",
@@ -559,19 +511,19 @@
       "website": "https://www.3dsplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 38.35,
+      "score": 39.25,
       "openingHours": null,
       "lat": 31.53921,
       "lon": -100.49251,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/761080061",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-f0dcc108-5cf0-4ee6-b74f-fd616d0e6559",
       "name": "Westbrook Plumbing LLC",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/501951413010368",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-320153fc-cbe8-454f-9315-f527fe648b6b",
       "name": "Angelo Day & Night Plumbing & Heating",
       "niche": "plumbing",
@@ -616,31 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
-      "id": "osm-way-762182474",
-      "name": "Austin Pump & Supply",
-      "niche": "plumbing",
-      "citySlug": "san-angelo",
-      "stateCode": "TX",
-      "address": "3698 North Bryant Boulevard, San Angelo, TX 76903",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.85,
-      "openingHours": null,
-      "lat": 31.49692,
-      "lon": -100.47591,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/762182474",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

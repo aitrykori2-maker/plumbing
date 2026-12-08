@@ -14,9 +14,9 @@
     "lon": -85.891,
     "timezone": "America/Indiana/Indianapolis"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151600161560148",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-a4f01aef-0fd9-4c22-b6e6-0dab30d3636b",
+      "name": "Schneider Plumbing",
+      "niche": "plumbing",
+      "citySlug": "seymour",
+      "stateCode": "IN",
+      "address": "989 C Ave E, Seymour, IN, 47274",
+      "phone": "(812) 522-2070",
+      "email": "office@schneiderhvac.net",
+      "website": "https://www.schneiderplumbingandhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.53,
+      "openingHours": null,
+      "lat": 38.95371,
+      "lon": -85.88953,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-9d2dfb5e-334c-4086-b38d-56f6e14ada02",
       "name": "Matlock Plumbing",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-a10035f2-1c07-4332-a929-4ad381fa69bb",
-      "name": "Schneider Plumbing, Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "seymour",
-      "stateCode": "IN",
-      "address": "989 C Ave E, Seymour, IN, 47274",
-      "phone": "(812) 522-2070",
-      "email": null,
-      "website": "https://schneiderplumbingandhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 38.92826,
-      "lon": -85.90605,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,64 +103,16 @@
       "website": "https://www.mdplumbingin.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.23,
+      "score": 52.13,
       "openingHours": null,
       "lat": 38.97202,
       "lon": -85.88672,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/5971656822",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-a4f01aef-0fd9-4c22-b6e6-0dab30d3636b",
-      "name": "Schneider Plumbing",
-      "niche": "plumbing",
-      "citySlug": "seymour",
-      "stateCode": "IN",
-      "address": "989 C Ave E, Seymour, IN, 47274",
-      "phone": "(812) 522-2070",
-      "email": "office@schneiderhvac.net",
-      "website": "https://www.schneiderplumbingandhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.03,
-      "openingHours": null,
-      "lat": 38.95371,
-      "lon": -85.88953,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111947042200768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-a6429c5a-9a48-403f-81e2-cbadaf5916a0",
-      "name": "Burris Electric Plumbing Sup",
-      "niche": "plumbing",
-      "citySlug": "seymour",
-      "stateCode": "IN",
-      "address": "110 N Obrien St, Seymour, IN, 47274-3912",
-      "phone": "(812) 522-7401",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.1,
-      "openingHours": null,
-      "lat": 38.96093,
-      "lon": -85.88094,
-      "categories": [
-        "industrial_equipment_manufacturer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167788986564696",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

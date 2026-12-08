@@ -14,9 +14,9 @@
     "lon": -116.8992,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/126255397430099",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-f10733c3-133e-48cc-b601-12eaea6409af",
-      "name": "Flow-Pro Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "banning",
-      "stateCode": "CA",
-      "address": "855 APRIL Lane, BANNING, CA, 92220",
-      "phone": "(951) 386-2345",
-      "email": null,
-      "website": "https://www.flow-proplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.64,
-      "openingHours": null,
-      "lat": 33.91749,
-      "lon": -116.89107,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-628af4f2-554a-4836-b55a-35bd1e3b3ea8",
       "name": "SB Plumbing",
       "niche": "plumbing",
@@ -84,14 +60,14 @@
       "lat": 33.92465,
       "lon": -116.94637,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-330ab50e-5214-4fb2-8632-04e94771eb4b",
       "name": "Easy Rooter Plumbing And Drain Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-da257b79-4093-4b3f-8132-c3620e3b13b6",
       "name": "Right Solution Plumbing",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1497550073869674",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -118.3366,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-3296df35-3839-4cff-8807-52467a8fe3de",
-      "name": "Plumb Cellars",
-      "niche": "plumbing",
-      "citySlug": "walla-walla",
-      "stateCode": "WA",
-      "address": "39 E Main St, Walla Walla, WA, 99362",
-      "phone": "(509) 529-9463",
-      "email": "info@plumbcellars.com",
-      "website": "http://www.plumbcellars.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.69,
-      "openingHours": null,
-      "lat": 46.06759,
-      "lon": -118.33807,
-      "categories": [
-        "winery"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114437811923805",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-1db605fa-e06a-456c-8165-fdf95bb43470",
       "name": "Tim's Plumbing",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/291540277619826",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-42aca65a-d435-452a-8159-1ef94311f472",
       "name": "Bulz-I Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/bulziplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-7c0f8fed-2d0a-450f-a92b-13c961dd0f38",
       "name": "Ken Adams Plumbing Inc.",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-e1c11091-1dba-43aa-889d-03a60d744a61",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-71a32d6b-4ef7-47c3-b96b-b4350312bd52",
       "name": "A-1 Plumbing & Emergency Rooter",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-f85f83a4-3e3f-452a-bd56-0c46ce600148",
       "name": "Mike Harvey's Plumbing Services Inc",
       "niche": "plumbing",
@@ -184,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-de8dbe8f-085f-49a2-a0ce-431bc422bed1",
-      "name": "Cutting Edge Plumbing & Mechanical",
-      "niche": "plumbing",
-      "citySlug": "walla-walla",
-      "stateCode": "WA",
-      "address": "1104 N 12th Ave, Walla Walla, WA, 99362-1011",
-      "phone": "(509) 525-0557",
-      "email": null,
-      "website": "https://www.cepm.biz/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.34,
-      "openingHours": null,
-      "lat": 46.07389,
-      "lon": -118.35407,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-3033c210-9a8e-431e-9e7f-834836d037b9",
-      "name": "Roto-Rooter Walla Walla, WA",
-      "niche": "plumbing",
-      "citySlug": "walla-walla",
-      "stateCode": "WA",
-      "address": "1104 N 12th Avenue, Walla Walla, WA, 99362",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/wallawallawa/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.94,
-      "openingHours": null,
-      "lat": 46.06458,
-      "lon": -118.34303,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-0c1fd56c-2e7b-46ed-a726-414e4fc2296b",
       "name": "Aichele Plumbing",
       "niche": "plumbing",
@@ -256,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

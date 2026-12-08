@@ -14,9 +14,9 @@
     "lon": -94.5541,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 51,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 43,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/152558831455293",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-7b28b144-ee69-4d48-9efd-5b036446d385",
+      "name": "Plumbers 911",
+      "niche": "plumbing",
+      "citySlug": "kansas-city",
+      "stateCode": "MO",
+      "address": "8600 Hillcrest Rd, Kansas City, MO, 64138-2781",
+      "phone": "(816) 326-8643",
+      "email": "plumbers911missouri@gmail.com",
+      "website": "http://www.plumbers911.com/missouri",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.22,
+      "openingHours": null,
+      "lat": 38.96886,
+      "lon": -94.52216,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-60f466fd-7154-4ed3-8d45-73ff9e93596f",
+      "name": "Better Service Inc - Metal-ductwork, Heating-Cooling and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "kansas-city",
+      "stateCode": "MO",
+      "address": "10027 N Lawn Ave, Kansas City, MO, 64156",
+      "phone": "(816) 756-4244",
+      "email": "betterservice@live.com",
+      "website": "https://betterserviceinckc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.25,
+      "openingHours": null,
+      "lat": 39.09929,
+      "lon": -94.57902,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-60266e23-a0a0-42a0-a055-4b8aaff4d3a6",
       "name": "Reeves-Wiedeman Company",
       "niche": "plumbing",
@@ -87,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166758770063759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-2d2f4cc1-25ee-44ff-a17b-5d8735f2fd1b",
-      "name": "Plumbers & Gasfitters Training Center",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "5950 Manchester Trfy, Kansas City, MO, 64130-4720",
-      "phone": "(816) 895-8888",
-      "email": "contactus@plumbers8tc.com",
-      "website": "http://www.plumberslocal8trainingcenter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.42,
-      "openingHours": null,
-      "lat": 39.01689,
-      "lon": -94.52658,
-      "categories": [
-        "school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1375050402770066",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-616b495d-6aef-41f1-8cf6-6a2707595676",
       "name": "Drains N More LLC",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/508006409065203",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-bf32faf6-f40f-4c2d-8b76-2d5689053269",
-      "name": "Better Service Heating, Cooling, and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "10027 N Lawn Ave, Kansas City, MO, 64156",
-      "phone": "(816) 756-4244",
-      "email": "betterservice@live.com",
-      "website": "https://betterserviceinckc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.88,
-      "openingHours": null,
-      "lat": 39.27616,
-      "lon": -94.52431,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/386839394670874",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/511074945412531",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-a35ecfb3-b45a-4bc2-ae4a-ca0192ffd2aa",
-      "name": "Plumbers 911 Kansas City",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "5950 Manchester Trafficway, Kansas City, MO, 64130",
-      "phone": "(816) 326-8643",
-      "email": null,
-      "website": "https://plumbers911.com/find-a-local-plumber/kansas-city-missouri-plumbers/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.76,
-      "openingHours": null,
-      "lat": 39.01709,
-      "lon": -94.52662,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186938091354",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-ac1015ae-a49a-4af1-98e8-bac9f7af9f9e",
       "name": "Lexington Plumbing & Heating Co Inc",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-38d1039d-182b-451c-b45c-09e7f7bf755e",
-      "name": "Plumbers Local 8",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "5950 Manchester Trfy, Kansas City, MO, 64130-4720",
-      "phone": "(816) 363-8888",
-      "email": null,
-      "website": "http://www.plumberslocal8.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.55,
-      "openingHours": null,
-      "lat": 39.01694,
-      "lon": -94.52654,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186938091354",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-48752125-7936-4933-a080-2caac0a5b904",
       "name": "LBA Air Conditioning, Heating, Plumbing & Electrical",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.youtube.com/user/LBAheroes",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-e245a0de-8942-4e24-9453-ca927a84dc56",
       "name": "True Blue Plumbing LLC",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-301b7136-6598-400b-9853-4fa8b9613f05",
       "name": "Ridgeway Plumbing, Llc",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-c77a4e23-953a-4120-8101-27ff0c250f08",
       "name": "Anthony Plumbing, Heating, Cooling & Electric",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-65e117cc-393b-4c84-b3ac-a74abd7ac4e2",
       "name": "Midwest Heating Cooling & Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-36c8ad1a-efd5-4758-853e-803982da7979",
       "name": "R-mech Heating Plumbing Cooling",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-24b7a41f-3f77-4a29-8adb-d20e203221cf",
       "name": "Razor Rooter",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-d48d853a-9e92-4c3d-8428-f85c414e72b6",
       "name": "US Plumbers Home Service Kansas City",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-5c2e97e4-fe99-4ca0-aec0-22c61a6452aa",
       "name": "Buckner's Heating, Cooling, And Plumbing",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-cfdaad8f-1201-4fb8-a15e-b733297d796c",
       "name": "Poor John's Plumbing",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-b89b3873-6b97-4f67-902b-fa60b90fada7",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-674ac739-e459-4712-890d-99f53644c9e4",
       "name": "Affordable Plumbing & Sewer Llc",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-abb9c445-f570-4ff2-b5d0-f39455be38ba",
       "name": "John The Plumber",
       "niche": "plumbing",
@@ -640,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-08cd3c50-3b79-41d2-9539-2861e21f48d1",
-      "name": "Mike Sampson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "9816 E 51st Ter, Kansas City, MO, 64133",
-      "phone": "(816) 588-8667",
-      "email": null,
-      "website": "http://www.mikesampsonplumbing.com/file.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.3,
-      "openingHours": null,
-      "lat": 39.03022,
-      "lon": -94.46376,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-aaaf60c3-6d43-4891-b7c1-12d59d932c2f",
       "name": "Benjamin Franklin Plumbing Of Kansas City",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-77b74a97-d64e-4244-8353-b536ea3dd3d9",
       "name": "Inception Plumbing",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-0dc9f9f3-e907-4ba6-b927-51d8c440d7af",
       "name": "Ideal Comfort Service",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-f158f45e-6750-49da-9319-c13f2d026f1a",
       "name": "Always Plumbing",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-d13e40b7-ee9a-4caa-bced-c53f451330ff",
       "name": "H J Hodes & Co.",
       "niche": "plumbing",
@@ -783,83 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122484391142115",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-eef80c70-0591-4e99-ac2d-0f3e300f9556",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "1840 Cherry St, Kansas City, MO, 64108-1713",
-      "phone": "(816) 842-1008",
-      "email": "kurt.kuenning@ferguson.com",
-      "website": "http://www.ferguson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.95,
-      "openingHours": null,
-      "lat": 39.09049,
-      "lon": -94.57694,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1006054636099572",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "ov-60f466fd-7154-4ed3-8d45-73ff9e93596f",
-      "name": "Better Service Inc - Metal-ductwork, Heating-Cooling and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "10027 N Lawn Ave, Kansas City, MO, 64156",
-      "phone": "(816) 756-4244",
-      "email": null,
-      "website": "https://betterserviceinckc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.75,
-      "openingHours": null,
-      "lat": 39.09929,
-      "lon": -94.57902,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-7b28b144-ee69-4d48-9efd-5b036446d385",
-      "name": "Plumbers 911",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "8600 Hillcrest Rd, Kansas City, MO, 64138-2781",
-      "phone": "(816) 326-8643",
-      "email": "plumbers911missouri@gmail.com",
-      "website": "http://www.plumbers911.com/missouri",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.17,
-      "openingHours": null,
-      "lat": 38.96886,
-      "lon": -94.52216,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197763007809991",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-d9711885-faae-44ec-ba66-90afc32cc558",
       "name": "Northside Plumbing",
       "niche": "plumbing",
@@ -880,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 31,
       "id": "ov-bc0d9303-832d-461d-91d5-323e5008e730",
       "name": "Kansas City Backflow",
       "niche": "plumbing",
@@ -904,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 32,
       "id": "ov-dd33e4fb-624a-4f99-81c2-7a1018a2baa6",
       "name": "ABC Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -928,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 33,
       "id": "ov-23fbba16-d097-451c-9d70-679bff4cc4ee",
       "name": "Mr. Rooter Plumbing",
       "niche": "plumbing",
@@ -951,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158662248166496",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 34,
       "id": "ov-25923cec-a8e8-4d4d-8504-e3c7d12bda20",
       "name": "Pg Plumbing & Backhoe Service",
       "niche": "plumbing",
@@ -976,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 35,
       "id": "ov-f50e8e2e-f7d0-40aa-b04b-b37ebd5e5720",
       "name": "LBA Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -996,14 +852,14 @@
       "lat": 39.01312,
       "lon": -94.59093,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 36,
       "id": "ov-b143d3db-9f85-4eba-808b-0acfa2f53044",
       "name": "Regency Plumbing",
       "niche": "plumbing",
@@ -1024,34 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-21b5eb4c-1341-4c97-91dd-239681dd8424",
-      "name": "Old School Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "616 E Meyer Blvd, Kansas City, MO, 64131-1112",
-      "phone": "(816) 627-9249",
-      "email": "oldschoolplumbingkc@gmail.com",
-      "website": "http://oldschoolplumbingkc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.91,
-      "openingHours": null,
-      "lat": 39.01211,
-      "lon": -94.5808,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1129866746879966",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 37,
       "id": "ov-5af6e0bc-452e-42f4-ba9b-21c1b201ec6f",
       "name": "Kansas City Plumbing",
       "niche": "plumbing",
@@ -1072,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "ov-2042fd61-c05a-4f64-9c68-060d12a7bcb4",
-      "name": "Roto-Rooter Kansas City, MO",
-      "niche": "plumbing",
-      "citySlug": "kansas-city",
-      "stateCode": "MO",
-      "address": "1414 Wyoming St Ste 10, Kansas City, MO, 64102",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/kansascitymo/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.66,
-      "openingHours": null,
-      "lat": 39.09972,
-      "lon": -94.57856,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterKansasCity/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
+      "rank": 38,
       "id": "ov-92d1551e-878d-46b1-8890-44dd270d2af0",
       "name": "Alex's Plumbing",
       "niche": "plumbing",
@@ -1120,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 39,
       "id": "ov-bc5190d7-01fc-41d4-96c1-b5fd430e3591",
       "name": "America On The Go Plumbing Llc",
       "niche": "plumbing",
@@ -1144,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 40,
       "id": "ov-20fee3c4-2fd9-42cd-8d96-174d7a2cf731",
       "name": "Big Jon's Plumbing",
       "niche": "plumbing",
@@ -1168,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 41,
       "id": "ov-9b4ab587-eacd-4e51-ba2d-31c1d6ecfd4a",
       "name": "Patriot Plumbing",
       "niche": "plumbing",
@@ -1192,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 42,
       "id": "ov-37b7553f-ba7a-44d4-8557-1431509ecf5e",
       "name": "Handyman Bunjy",
       "niche": "plumbing",
@@ -1216,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 43,
       "id": "ov-ee44bafb-48e1-41cd-90ba-e61344b78a8c",
       "name": "Full Service Plumbing Solutions",
       "niche": "plumbing",
@@ -1239,8 +1047,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107495954935551",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

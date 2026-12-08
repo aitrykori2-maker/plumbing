@@ -14,12 +14,36 @@
     "lon": -82.0132,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-e6fa65bd-d7bc-492f-87f4-1731fb40c177",
+      "name": "Steve Kelso's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "zanesville",
+      "stateCode": "OH",
+      "address": "1240 Linden Ave, Zanesville, OH, 43701",
+      "phone": "(740) 454-8875",
+      "email": "skelsoplumbing@sbcglobal.net",
+      "website": "http://www.skelsoplumbingoh.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.53,
+      "openingHours": "Mo-Fr 08:00-16:30, Sa-Su off",
+      "lat": 39.95377,
+      "lon": -82.00571,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-f72f5eec-e8a2-44e0-8acc-8735d9f09cf9",
       "name": "Todd Plumbing Co.",
       "niche": "plumbing",
@@ -31,7 +55,7 @@
       "website": "https://www.toddplumbingco.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.51,
+      "score": 70.51,
       "openingHours": "Mo-Fr 07:00-16:00, Sa-Su off",
       "lat": 39.96367,
       "lon": -82.01763,
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-9f75d654-a5ff-4e39-a067-0ea1c248763a",
       "name": "Seward Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -63,11 +87,59 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154674464570287",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-53a794ac-0a99-49d6-a784-2b6d4482eff1",
+      "name": "Thorne Plumbing Heating & Ac Inc.",
+      "niche": "plumbing",
+      "citySlug": "zanesville",
+      "stateCode": "OH",
+      "address": "212 Van Horn Ave, Zanesville, OH, 43701-2558",
+      "phone": "(740) 452-8217",
+      "email": "info@thorneplumbing.com",
+      "website": "https://thorneplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.49,
+      "openingHours": null,
+      "lat": 39.95759,
+      "lon": -82.00085,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-7f04f177-8a8d-4f55-817a-4769942d7e11",
+      "name": "Roto-Rooter Zanesville, OH",
+      "niche": "plumbing",
+      "citySlug": "zanesville",
+      "stateCode": "OH",
+      "address": "4830 Northpointe Drive, Zanesville, OH, 43701",
+      "phone": "(740) 453-9935",
+      "email": "info@flow-liner.com",
+      "website": "https://www.rotorooter.com/zanesvilleoh/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.42,
+      "openingHours": null,
+      "lat": 39.94034,
+      "lon": -82.0132,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-de483ea9-013c-481b-800d-f487132596fd",
       "name": "Professional Plumbing Services Inc.",
       "niche": "plumbing",
@@ -88,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "osm-way-1033175227",
-      "name": "Steve Kelso Plumbing",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "1240 Linden Avenue, Zanesville, OH 43701",
-      "phone": "(740) 454-8875",
-      "email": "skelsoplumbing@sbcglobal.net",
-      "website": "https://www.skelsoplumbingoh.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.43,
-      "openingHours": "Mo-Fr 08:00-16:30, Sa-Su off",
-      "lat": 39.95368,
-      "lon": -82.00549,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1033175227",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "osm-way-1037216527",
-      "name": "Winsupply of Zanesville",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "4420 Northpointe Drive, Zanesville, OH 43701",
-      "phone": "(740) 450-2972",
-      "email": "cgjohnston@winsupplyinc.com",
-      "website": "https://www.winsupplyinc.com/Location/Zanesville-OH/43701/Plumbing-Pumps",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.94,
-      "openingHours": "Mo-Fr 07:30-16:00, Sa-Su off",
-      "lat": 40.00674,
-      "lon": -82.02159,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1037216527",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-d50086f3-144b-4f7e-8c59-40cd3a331c44",
       "name": "Stewart Plumbing",
       "niche": "plumbing",
@@ -151,7 +175,7 @@
       "website": "https://www.stewartplumbingzanesville.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.42,
+      "score": 62.32,
       "openingHours": null,
       "lat": 39.96322,
       "lon": -82.01037,
@@ -160,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "osm-way-1098658395",
-      "name": "Thorne Plumbing, Heating, and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "212 Van Horn Avenue, Zanesville, OH 43701",
-      "phone": "(740) 452-8217",
-      "email": "info@thorneplumbing.com",
-      "website": "https://thorneplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.39,
-      "openingHours": null,
-      "lat": 39.95758,
-      "lon": -82.00094,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1098658395",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "osm-way-1093520733",
-      "name": "Flow-Liner Systems",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "4830 Northpointe Drive, Zanesville, OH 43701",
-      "phone": "(740) 453-9387",
-      "email": "info@flow-liner.com",
-      "website": "https://flow-liner.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.88,
-      "openingHours": null,
-      "lat": 40.01218,
-      "lon": -82.02121,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1093520733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-d3435103-8c3b-4119-a264-660b290270fb",
       "name": "The Bates Plumbing Company",
       "niche": "plumbing",
@@ -228,38 +204,14 @@
       "lat": 39.93984,
       "lon": -81.99027,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-e6fa65bd-d7bc-492f-87f4-1731fb40c177",
-      "name": "Steve Kelso's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "1240 Linden Ave, Zanesville, OH, 43701",
-      "phone": "(740) 454-8875",
-      "email": null,
-      "website": "http://www.skelsoplumbingoh.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 39.95377,
-      "lon": -82.00571,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-b9971ffe-37de-48da-b486-4d48d6d3f8ec",
       "name": "G-Tech Plumbing",
       "niche": "plumbing",
@@ -280,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-30dd9baf-11ef-41ca-b661-b1dd81bdeace",
-      "name": "Roto-rooter",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "4830 Northpointe Dr, Zanesville, OH, 43701-7273",
-      "phone": "(740) 453-9935",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.98,
-      "openingHours": null,
-      "lat": 40.01162,
-      "lon": -82.02128,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-4c76685a-10a1-45bd-93af-1a6fa0d067fa",
       "name": "Stewart's Plumbing Heating",
       "niche": "plumbing",
@@ -328,106 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "osm-way-924665687",
-      "name": "Robertson Heating Supply Company",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "701 Underwood Street, Zanesville, OH 43701",
-      "phone": "(740) 452-9417",
-      "email": null,
-      "website": "https://www.rhs1.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.36,
-      "openingHours": "Mo-Fr 07:30-16:30, Sa-Su off || Sa 08:00-11:00 \"Fall + Winter Only\"",
-      "lat": 39.94727,
-      "lon": -82.0015,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/924665687",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-95ab3c19-7162-45af-a516-2e39d6da238c",
-      "name": "Dor-Mar Zanesville Heating Cooling Plumbing Electric Appliances Radon",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "766 Linden Ave, Zanesville, OH, 43701",
-      "phone": "(740) 454-2420",
-      "email": null,
-      "website": "https://www.dormarhvac.com/locations/muskingum-county/zanesville/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.13,
-      "openingHours": null,
-      "lat": 39.98762,
-      "lon": -82.02709,
-      "categories": [
-        "appliance_repair_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "osm-way-1030629967",
-      "name": "Westwater Supply",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "1007 Lee Street, Zanesville, OH 43701",
-      "phone": "(740) 588-4783",
-      "email": null,
-      "website": "https://www.westwatersupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.37,
-      "openingHours": null,
-      "lat": 39.94566,
-      "lon": -82.01902,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1030629967",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-53a794ac-0a99-49d6-a784-2b6d4482eff1",
-      "name": "Thorne Plumbing Heating & Ac Inc.",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "212 Van Horn Ave, Zanesville, OH, 43701-2558",
-      "phone": "(740) 452-8217",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.49,
-      "openingHours": null,
-      "lat": 39.95759,
-      "lon": -82.00085,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 11,
       "id": "ov-29d05dfb-52f3-40dc-b833-34c38b534bd5",
       "name": "Pat Durant Plumbing",
       "niche": "plumbing",
@@ -448,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 12,
       "id": "ov-3556fc15-db94-4ed9-8743-2abfbbec2cb8",
       "name": "Sharrer's Plumbing N Drain Cleaning Construction",
       "niche": "plumbing",
@@ -468,14 +300,14 @@
       "lat": 39.986,
       "lon": -81.90356,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 13,
       "id": "ov-32f041fa-98fe-4992-ad7d-5d59912df03a",
       "name": "Allen Plumbing and Maintenance",
       "niche": "plumbing",
@@ -495,59 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/326653097527159",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-7f04f177-8a8d-4f55-817a-4769942d7e11",
-      "name": "Roto-Rooter Zanesville, OH",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "4830 Northpointe Drive, Zanesville, OH, 43701",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/zanesvilleoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.82,
-      "openingHours": null,
-      "lat": 39.94034,
-      "lon": -82.0132,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-1ece16ed-44b4-48f2-825d-4e14ea3aae21",
-      "name": "Weiser Plumbing and Construction LLC",
-      "niche": "plumbing",
-      "citySlug": "zanesville",
-      "stateCode": "OH",
-      "address": "Long Road, Zanesville, OH, 43701",
-      "phone": "(740) 819-2494",
-      "email": "mattweiser1972@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.15,
-      "openingHours": null,
-      "lat": 39.94506,
-      "lon": -81.84512,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1322783040907747",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 14,
       "id": "ov-a2daefb8-88ed-416e-a33a-b285a31ea7af",
       "name": "A-1 Heating Cooling And Plumbing",
       "niche": "plumbing",
@@ -568,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -92.4694,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102633167986980",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-b438ac66-8921-442e-9e9a-408fdb2736b2",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-62685f8e-39f3-447e-8ac1-1556050d32e7",
+      "name": "Roto-Rooter Conway, AR",
       "niche": "plumbing",
       "citySlug": "conway",
       "stateCode": "AR",
-      "address": "707 Robins Street, Conway, AR, 72034",
+      "address": "707 Robins St, Ste 800, Conway, AR, 72034",
       "phone": "(501) 327-2332",
       "email": null,
-      "website": "https://www.rotorooter.com/conwayar/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/conwayar/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.29,
+      "score": 56.25,
       "openingHours": null,
-      "lat": 35.07531,
-      "lon": -92.43517,
+      "lat": 35.09175,
+      "lon": -92.43665,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "osm-node-5153001568",
+      "name": "Winsupply Of Conway",
+      "niche": "plumbing",
+      "citySlug": "conway",
+      "stateCode": "AR",
+      "address": "555 Commerce Road, Conway, AR 72032",
+      "phone": "(501) 329-7172",
+      "email": null,
+      "website": "http://www.winsupplyofconway.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.97,
+      "openingHours": "Mo-Fr 07:30-16:30",
+      "lat": 35.0709,
+      "lon": -92.42209,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/5153001568",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-ab1b7fc4-610c-4a86-b8d8-7ed68cb4bb84",
       "name": "Assure Fix Plumbing",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "osm-node-5153001568",
-      "name": "Winsupply Of Conway",
-      "niche": "plumbing",
-      "citySlug": "conway",
-      "stateCode": "AR",
-      "address": "555 Commerce Road, Conway, AR 72032",
-      "phone": "(501) 329-7172",
-      "email": null,
-      "website": "http://www.winsupplyofconway.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.07,
-      "openingHours": "Mo-Fr 07:30-16:30",
-      "lat": 35.0709,
-      "lon": -92.42209,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/5153001568",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/385844284940041",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -204,11 +204,11 @@
       "lat": 35.10278,
       "lon": -92.44933,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-62685f8e-39f3-447e-8ac1-1556050d32e7",
-      "name": "Roto-Rooter Conway, AR",
-      "niche": "plumbing",
-      "citySlug": "conway",
-      "stateCode": "AR",
-      "address": "707 Robins St, Ste 800, Conway, AR, 72034",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/conwayar/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.65,
-      "openingHours": null,
-      "lat": 35.09175,
-      "lon": -92.43665,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterConwayAR/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
-import { Database, MapPin, PhoneCall, ShieldCheck, Star } from "lucide-react";
+import Link from "next/link";
+import { Database, Filter, MapPin, PhoneCall, ShieldCheck, Star } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "How We Rank Local Pros",
-  description:
-    "The public data sources, strict city-verification rule, and ranking signals behind every city list.",
+  title: "Ranking Methodology & Data Verification",
+  description: `How ${SITE.fullName} filters non-plumbers, removes duplicate phone/address records, and orders local plumbing companies.`,
   alternates: { canonical: "/methodology/" },
   openGraph: {
-    title: `How We Rank Local Pros | ${SITE.name}`,
-    description:
-      "The public data sources, strict city-verification rule, and ranking signals behind every city list.",
+    title: `Ranking Methodology | ${SITE.fullName}`,
+    description: `Transparent data filtering and ordering criteria used on ${SITE.fullName}.`,
     url: `${SITE.url}/methodology/`,
   },
 };
@@ -19,45 +18,53 @@ export const metadata: Metadata = {
 const FACTORS = [
   {
     icon: MapPin,
-    title: "Strict city verification (required)",
+    title: "1. Strict city & state verification (required)",
     weight: "Prerequisite",
-    body: "A company is only eligible for a city page when its verified public address belongs to that exact city and state. We never pad city pages with out-of-area businesses just to fill space.",
+    body: "A company only appears on a city page when its public street address belongs to that exact city and state and falls within city bounds. We never pad small-city pages with out-of-area plumbers.",
   },
   {
-    icon: Star,
-    title: "Published reviews & ratings",
-    weight: "Strongest signal",
-    body: "When a company publishes review data (for example through structured data on its website), review volume and average rating carry the most weight. More reviews at a high rating means a higher rank.",
+    icon: Filter,
+    title: "2. Plumbing-only whitelist & deduplication",
+    weight: "Quality Gate",
+    body: "We filter out non-plumbing businesses (hardware/supply stores, schools, law offices, pools, and unrelated trades), strip government or directory aggregator URLs, and merge duplicates sharing the same phone number, name, or street address.",
   },
   {
     icon: ShieldCheck,
-    title: "Listing confidence",
-    weight: "High",
-    body: "Businesses that appear consistently across multiple public map and business datasets are more likely to be active and accurate.",
+    title: "3. Multi-source listing confidence",
+    weight: "Primary Signal",
+    body: "Listings corroborated across open business and mapping datasets (Overture Maps Foundation & OpenStreetMap) receive higher confidence weighting.",
   },
   {
     icon: PhoneCall,
-    title: "Contact completeness",
-    weight: "Medium",
-    body: "A working phone number, email, website, street address and opening hours each add to a listing’s score — because they make it easier for you to hire.",
+    title: "4. Public contact completeness",
+    weight: "Primary Signal",
+    body: "Companies publishing a direct phone number, official website, contact email, full street address, and operating hours rank higher because homeowners can reach and vet them immediately.",
+  },
+  {
+    icon: Star,
+    title: "5. Published reviews & ratings (when available)",
+    weight: "Bonus Signal",
+    body: "When a company publishes verifiable structured review data on its website, rating and review volume boost its rank. We never fabricate star ratings or display empty stars when review counts are unavailable.",
   },
 ];
 
 export default function MethodologyPage() {
   return (
     <>
-      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "How We Rank" }]} />
+      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
       <article className="shell max-w-3xl py-14 sm:py-20">
         <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">Methodology</p>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-          How we rank local pros
+          How {SITE.fullName} filters &amp; ranks plumbing companies
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-600">
-          Every city list on {SITE.name} only includes businesses verified to operate in that city,
-          ordered from best to least using the same transparent, data-driven formula.
+          Every city directory on {SITE.fullName} uses the same deterministic, transparent ruleset.
+          No company can pay to alter its organic directory order.
         </p>
 
-        <h2 className="mt-14 text-2xl font-semibold text-slate-900">Ranking signals</h2>
+        <h2 className="mt-12 text-2xl font-semibold text-slate-900">
+          Quality gates &amp; ranking signals
+        </h2>
         <div className="mt-6 space-y-4">
           {FACTORS.map(({ icon: Icon, title, weight, body }) => (
             <div key={title} className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-6">
@@ -77,22 +84,25 @@ export default function MethodologyPage() {
           ))}
         </div>
 
-        <h2 className="mt-14 text-2xl font-semibold text-slate-900">Where the data comes from</h2>
+        <h2 className="mt-14 text-2xl font-semibold text-slate-900">Data sources</h2>
         <div className="mt-6 flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-6">
           <Database className="h-5 w-5 shrink-0 text-slate-500" aria-hidden />
           <p className="text-[15px] leading-relaxed text-slate-600">
-            Listings are compiled from open public datasets — OpenStreetMap (© OpenStreetMap
-            contributors, ODbL) and the Overture Maps Foundation places dataset — plus details
-            businesses publish on their own websites. We don&rsquo;t invent ratings: if a company
-            hasn&rsquo;t published reviews, we show it as a Verified Public Listing instead.
+            Directory records are compiled from open public geospatial datasets — the Overture Maps
+            Foundation Places release and OpenStreetMap (© OpenStreetMap contributors, ODbL). We
+            clearly label whether a listing includes a direct phone, website, or 24/7 hours rather
+            than using vague marketing badges.
           </p>
         </div>
 
-        <h2 className="mt-14 text-2xl font-semibold text-slate-900">Corrections</h2>
+        <h2 className="mt-14 text-2xl font-semibold text-slate-900">Corrections &amp; updates</h2>
         <p className="mt-4 text-[15px] leading-relaxed text-slate-600">
-          Public data can go out of date. Always confirm licensing, insurance and pricing directly
-          with a company before hiring. If your business details are wrong, contact us and
-          we&rsquo;ll update them in the next refresh.
+          Always confirm active state plumbing licensure, liability insurance, and a written
+          estimate before hiring. To correct or remove a listing, use our{" "}
+          <Link href="/contact/" className="font-semibold text-blue-600 hover:underline">
+            listing correction form
+          </Link>
+          .
         </p>
       </article>
     </>

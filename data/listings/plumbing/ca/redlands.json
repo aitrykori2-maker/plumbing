@@ -14,9 +14,9 @@
     "lon": -117.1712,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.burgesons.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.69,
+      "score": 72.69,
       "openingHours": "Mo-Sa 07:00-21:00",
       "lat": 34.06181,
       "lon": -117.19957,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://www.plumbingandair.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.54,
+      "score": 72.54,
       "openingHours": "24/7",
       "lat": 34.08304,
       "lon": -117.14365,
@@ -64,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-a6c81f02-9764-48f2-b22e-cb7c8c69043b",
+      "name": "Plumbtastic Plumbing Redlands  and Loma Linda Plumber",
+      "niche": "plumbing",
+      "citySlug": "redlands",
+      "stateCode": "CA",
+      "address": "301 9th St, Redlands, CA, 92374-4313",
+      "phone": "(909) 793-5515",
+      "email": "www.plumbtastic001@aol.com",
+      "website": "http://plumbtastic.com/contact/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 34.05792,
+      "lon": -117.18024,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-98e964d7-09f0-4a08-a770-57693e7ea42c",
       "name": "Exact Rooter & Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-7e98af71-cbe6-486a-b5fb-7a2789d37542",
       "name": "Goodman Distribution",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163627573667012",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-61ff38b4-30fc-4e88-b57c-b7c7a87505ca",
       "name": "Precision Plumbing & Leak Detection INC",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/people/Precision-Plumbing/61556786292846/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-a6c81f02-9764-48f2-b22e-cb7c8c69043b",
-      "name": "Plumbtastic Plumbing Redlands  and Loma Linda Plumber",
-      "niche": "plumbing",
-      "citySlug": "redlands",
-      "stateCode": "CA",
-      "address": "301 9th St, Redlands, CA, 92374-4313",
-      "phone": "(909) 793-5515",
-      "email": "www.plumbtastic001@aol.com",
-      "website": "http://plumbtastic.com/contact/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.08,
-      "openingHours": null,
-      "lat": 34.05792,
-      "lon": -117.18024,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/188814854494883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/391310560920187",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-e1583092-66ef-4b12-89b1-9c1858a3a66d",
-      "name": "Nir Plumbing & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "redlands",
-      "stateCode": "CA",
-      "address": "301 9th St Ste 119, Redlands, CA, 92374-4497",
-      "phone": "(951) 300-6681",
-      "email": null,
-      "website": "https://nirplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 34.05825,
-      "lon": -117.17773,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-574a811c-6db6-4599-ac4f-78a58dcabc6c",
       "name": "All Purpose Plumbing",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "osm-node-14369053538",
       "name": "The Backflow Testers of Redlands",
       "niche": "plumbing",
@@ -295,19 +271,19 @@
       "website": "https://www.backflowtestersredlands.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.01,
+      "score": 55.91,
       "openingHours": "Mo-Su 06:00-24:00",
       "lat": 34.05886,
       "lon": -117.22326,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/14369053538",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "osm-node-4556606470",
       "name": "Performance Plumbing & Rooter",
       "niche": "plumbing",
@@ -319,19 +295,19 @@
       "website": "http://performanceplumbingca.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.22,
+      "score": 52.12,
       "openingHours": null,
       "lat": 34.06833,
       "lon": -117.14925,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/4556606470",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-cdd7794d-75ab-438e-ac8c-7e292bd62e03",
       "name": "Pride Plumbing Services",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-69d2d617-a692-4f03-af8c-95af050692f5",
       "name": "Absolute Plumbing",
       "niche": "plumbing",
@@ -376,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-8512032e-3fff-4c2b-b3ac-5165fe4f65d3",
-      "name": "Service Flow Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redlands",
-      "stateCode": "CA",
-      "address": "19 E Citrus Ave, Redlands, CA, 92373-4742",
-      "phone": "(951) 329-9902",
-      "email": "serviceflowplumbing@gmail.com",
-      "website": "https://www.cslb.ca.gov/onlineservices/checklicenseII/LicenseDetail.aspx?LicNum=1124870",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.41,
-      "openingHours": null,
-      "lat": 34.05581,
-      "lon": -117.18195,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/200876443113174",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-f324884f-dd11-43ce-8ede-bd45b145e24e",
       "name": "Plumbing Systems West",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-fad4884a-b2a6-454f-a19e-aecc3cca4e5b",
       "name": "Brooks Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-7a0a0c1a-9e87-42ab-8361-5de8ae51c92e",
       "name": "Henry Bush Plumbing, Heating And Air Conditioning",
       "niche": "plumbing",
@@ -472,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

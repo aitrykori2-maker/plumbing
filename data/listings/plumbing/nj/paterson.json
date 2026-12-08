@@ -14,9 +14,9 @@
     "lon": -74.1624,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100492566092869",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-2f0764d9-8c2d-4db2-acf8-01857d54c98c",
+      "name": "All Year Plumbing",
+      "niche": "plumbing",
+      "citySlug": "paterson",
+      "stateCode": "NJ",
+      "address": "86 Alabama Ave, Paterson, NJ, 07503",
+      "phone": "(973) 985-3707",
+      "email": "allyearplumbing.com@gmail.com",
+      "website": "http://www.allyearplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.31,
+      "openingHours": null,
+      "lat": 40.89932,
+      "lon": -74.15267,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-298543da-a904-47bd-96e9-751d4dcd3012",
       "name": "US Plumbers Home Service Paterson",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-3f721a3b-a4d5-40db-a783-1543760760a1",
       "name": "City Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105076692348307",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-068e9718-083c-45bf-a7f9-632e0113f67f",
       "name": "Advanced Professional Home Services",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-958ad8e7-e400-4d2b-8ead-7d2b381d40fa",
       "name": "American Way Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-c2a15a7c-d880-4068-acb7-78f374aa86d6",
       "name": "All Pro Master Plumbing & Heating, Inc",
       "niche": "plumbing",
@@ -159,32 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/448225108616489",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-2f0764d9-8c2d-4db2-acf8-01857d54c98c",
-      "name": "All Year Plumbing",
-      "niche": "plumbing",
-      "citySlug": "paterson",
-      "stateCode": "NJ",
-      "address": "86 Alabama Ave, Paterson, NJ, 07503",
-      "phone": "(973) 985-3707",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.31,
-      "openingHours": null,
-      "lat": 40.89932,
-      "lon": -74.15267,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -204,11 +204,11 @@
       "lat": 40.89288,
       "lon": -74.1589,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-af5a93be-f3ba-486d-9c25-3f8a926a9823",
-      "name": "Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "paterson",
-      "stateCode": "NJ",
-      "address": "86 Alabama Ave, Paterson, NJ, 07503",
-      "phone": "(973) 985-3707",
-      "email": "allyearplumbing.com@gmail.com",
-      "website": "http://www.allyearplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.06,
-      "openingHours": null,
-      "lat": 40.89929,
-      "lon": -74.15255,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1677631902449511",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-da17410f-ae5a-4172-8966-14e51f0c3c6b",
       "name": "M&N Plumbing Heating & Air Conditioning Services",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1456899697739019",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-17b1c6e2-74af-492b-a694-9f16c647c68b",
       "name": "Able Tex Sewer Rooter",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-73b60d8b-59f7-4457-a959-eddc20a4c786",
       "name": "Super Fuel Plumbing & Heating",
       "niche": "plumbing",
@@ -352,31 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-5c26c187-5cd8-48c5-ba8e-22c14eff4259",
-      "name": "Advanced Professional Plumbing Heating Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "paterson",
-      "stateCode": "NJ",
-      "address": "151 Linwood Ave, Paterson, NJ, 07502-1816",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.33,
-      "openingHours": null,
-      "lat": 40.91683,
-      "lon": -74.19383,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

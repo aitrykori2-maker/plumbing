@@ -14,9 +14,9 @@
     "lon": -121.7958,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.nancysplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.41,
+      "score": 70.41,
       "openingHours": "24/7",
       "lat": 37.98732,
       "lon": -121.77757,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/152563408442662",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/indemandplumb",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-7a497525-1073-4011-b753-3f2200c11243",
+      "name": "Quality Plumbing & Rooter.",
+      "niche": "plumbing",
+      "citySlug": "antioch",
+      "stateCode": "CA",
+      "address": "2857 Seville Cir, Antioch, CA, 94509",
+      "phone": "(925) 584-1951",
+      "email": "qualityplumbingca@yahoo.com",
+      "website": "https://www.qualityplumbingrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.2,
+      "openingHours": null,
+      "lat": 37.99504,
+      "lon": -121.8368,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-3e36436d-8546-4fdd-a9ed-fbdb5aa0d26e",
       "name": "Almighty Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-7f1a49bf-ef45-4c1e-9795-b0e222a0f127",
       "name": "General Plumbing And Rooter",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-a84e65de-e07b-43ed-a32f-59dec2a220b2",
-      "name": "Rooter Hero Plumbing & Air",
-      "niche": "plumbing",
-      "citySlug": "antioch",
-      "stateCode": "CA",
-      "address": "2205 A St, Antioch, CA, 94509-3717",
-      "phone": "(510) 768-7140",
-      "email": null,
-      "website": "https://www.rooterhero.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.33,
-      "openingHours": null,
-      "lat": 38.00127,
-      "lon": -121.80531,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-7a497525-1073-4011-b753-3f2200c11243",
-      "name": "Quality Plumbing & Rooter.",
-      "niche": "plumbing",
-      "citySlug": "antioch",
-      "stateCode": "CA",
-      "address": "2857 Seville Cir, Antioch, CA, 94509",
-      "phone": "(925) 584-1951",
-      "email": null,
-      "website": "https://www.qualityplumbingrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.2,
-      "openingHours": null,
-      "lat": 37.99504,
-      "lon": -121.8368,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-623ad540-e487-4f2b-90f1-682f9b028f36",
       "name": "American Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-c3bf46a1-ca06-49ca-ab3a-9758426a90dc",
       "name": "U.s. Plumbing And Rooter Inc.",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-925efe93-4ee0-41c5-8453-2987ad39cf44",
       "name": "Precision Leak Detection, Inc.",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-87b6d506-8cbf-4b91-b900-4e76f8c545b4",
       "name": "CalTek Plumbing and Rooter Inc",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102090068187981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-4e73406c-3f56-47ac-be95-92ad494f3955",
       "name": "Service Pros Plumbers, Inc.",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-c8139df4-5896-4974-a39e-b40a79a48018",
       "name": "Delta Plumbing and Rooter",
       "niche": "plumbing",
@@ -327,35 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/995132170357568",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-e285a499-bd7d-435e-8538-3f2b903060b0",
-      "name": "Quality Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "antioch",
-      "stateCode": "CA",
-      "address": "328 Granite Cir, Antioch, CA, 94509",
-      "phone": "(925) 584-1951",
-      "email": "qualityplumbingca@yahoo.com",
-      "website": "https://www.qualityplumbingrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.49,
-      "openingHours": null,
-      "lat": 37.98021,
-      "lon": -121.79913,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/995132170357568",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-b483d259-1cda-485b-ae29-7ad4fe309796",
       "name": "Mr Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -376,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

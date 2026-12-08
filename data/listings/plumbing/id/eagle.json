@@ -14,9 +14,9 @@
     "lon": -116.3862,
     "timezone": "America/Boise"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -52,10 +52,10 @@
       "address": "372 S Eagle Rd, Eagle, ID, 83616",
       "phone": "(208) 752-2139",
       "email": "goodrichplumbingidaho@gmail.com",
-      "website": null,
+      "website": "https://affordabledrain.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.16,
+      "score": 66.16,
       "openingHours": null,
       "lat": 43.69177,
       "lon": -116.35211,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1522213677990237",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,38 +156,14 @@
       "lat": 43.66846,
       "lon": -116.40763,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-09e995bd-ba69-48fb-a356-e0c8fcabe770",
-      "name": "Affordable Drain Service Inc.",
-      "niche": "plumbing",
-      "citySlug": "eagle",
-      "stateCode": "ID",
-      "address": "372 S Eagle Rd, Eagle, ID, 83616-5908",
-      "phone": "(208) 867-9700",
-      "email": null,
-      "website": "https://affordabledrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.06,
-      "openingHours": null,
-      "lat": 43.69173,
-      "lon": -116.35159,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6e2eddec-8fd1-43eb-b290-dee338a20910",
       "name": "Heritage Plumbing Llc",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-fa6bab75-155a-491c-be7b-13fec25f1214",
       "name": "Okel's Plumbing Pros",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-c2d0351a-130c-4128-a668-9d6ea2669047",
       "name": "IdaPros Plumbing & Drains",
       "niche": "plumbing",
@@ -255,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/279073841959482",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-b3f335ba-5e5d-4abf-bb95-c0e45af25c01",
-      "name": "Priority Plumbing Now",
-      "niche": "plumbing",
-      "citySlug": "eagle",
-      "stateCode": "ID",
-      "address": null,
-      "phone": "(208) 985-4140",
-      "email": "priorityplumbing208@gmail.com",
-      "website": "http://www.priorityplumbingnow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.57,
-      "openingHours": null,
-      "lat": 43.69277,
-      "lon": -116.34693,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111540308262634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

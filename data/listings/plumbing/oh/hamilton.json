@@ -14,9 +14,9 @@
     "lon": -84.5653,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,59 +39,35 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110146592381755",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-aa9eb87d-8eb4-409b-8de8-88bd1f5b57e2",
-      "name": "JG Plumbing Services",
+      "id": "ov-3e59780d-27ff-4f70-9dad-97609765941e",
+      "name": "Roto-Rooter Hamilton, OH",
       "niche": "plumbing",
       "citySlug": "hamilton",
       "stateCode": "OH",
-      "address": "3462 Cincinnati Brookville Rd, Hamilton, OH, 45013",
-      "phone": "(513) 600-8658",
-      "email": "john-99@hotmail.com",
-      "website": "http://www.homeadvisor.com/rated.JGPlumbingServicesLLC.31394801.html?m=facebookpages",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.27,
-      "openingHours": null,
-      "lat": 39.3109,
-      "lon": -84.67677,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/620338814803760",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-9008e3ca-194c-43d9-bd5d-daa36c649a6b",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "hamilton",
-      "stateCode": "OH",
-      "address": "6 S 2nd St Ste 513, Hamilton, OH, 45011-2866",
+      "address": "6 S 2nd St, #513, Hamilton, OH, 45011",
       "phone": "(513) 591-0091",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/hamiltonoh/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.93,
+      "score": 58.92,
       "openingHours": null,
-      "lat": 39.39942,
-      "lon": -84.56178,
+      "lat": 39.39887,
+      "lon": -84.55878,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-0d85e4e3-c294-4b13-ba1d-ae48893532aa",
       "name": "Lipscomb Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/650217285012901",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-cd96c8a7-6868-4696-9d30-190baef1764e",
       "name": "L & S Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-aa9eb87d-8eb4-409b-8de8-88bd1f5b57e2",
+      "name": "JG Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "hamilton",
+      "stateCode": "OH",
+      "address": "3462 Cincinnati Brookville Rd, Hamilton, OH, 45013",
+      "phone": "(513) 600-8658",
+      "email": "john-99@hotmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.27,
+      "openingHours": null,
+      "lat": 39.3109,
+      "lon": -84.67677,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 39.39007,
       "lon": -84.55865,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-4f0040ed-2971-44a9-aee7-6efa94fab5e6",
-      "name": "Sump Pump Repair Hamilton OH",
-      "niche": "plumbing",
-      "citySlug": "hamilton",
-      "stateCode": "OH",
-      "address": "6 S 2nd St, Hamilton, OH, 45011",
-      "phone": "(618) 555-1991",
-      "email": null,
-      "website": "https://sumppumprepairhamiltonoh.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.03,
-      "openingHours": null,
-      "lat": 39.39949,
-      "lon": -84.56181,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-fd675cb7-fbd4-4425-a29f-c7cf248c9d74",
       "name": "US Plumbers Home Service Hamilton",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-274f5875-fed1-457e-b852-9f6b2505a1ab",
       "name": "Jacobs Plumbing And Excavating, Inc.",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-76bf2cba-3b1e-4a77-8029-4cde109d9afc",
       "name": "Expert Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-fc30e4b5-d767-488b-a77f-e20eeef7e69e",
       "name": "Lh Plumbing Services",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-c08cfbb6-0567-4b9d-b2d5-e3116481d908",
       "name": "Brown & Sons",
       "niche": "plumbing",
@@ -423,35 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110888422307008",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-3e59780d-27ff-4f70-9dad-97609765941e",
-      "name": "Roto-Rooter Hamilton, OH",
-      "niche": "plumbing",
-      "citySlug": "hamilton",
-      "stateCode": "OH",
-      "address": "6 S 2nd St, #513, Hamilton, OH, 45011",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/hamiltonoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.92,
-      "openingHours": null,
-      "lat": 39.39887,
-      "lon": -84.55878,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterHamiltonOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-6ccf4953-7943-4e30-b553-5772542fed31",
       "name": "Advanced Underground",
       "niche": "plumbing",
@@ -472,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,60 @@
     "lon": -121.7706,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-98e34511-6597-4d73-b4d6-449444409735",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-1da081a4-5143-409a-a1de-318e65fe0b4c",
+      "name": "Mr. Rooter Plumbing of Santa Cruz",
       "niche": "plumbing",
       "citySlug": "watsonville",
       "stateCode": "CA",
-      "address": "40 Penny Lane, Watsonville, CA, 95076",
-      "phone": "(831) 777-6908",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/watsonvilleca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "address": "444 Airport Blvd, Watsonville, CA, 95076-2061",
+      "phone": "(831) 217-3034",
+      "email": "frank.aliotti@mail.mrrooter.com",
+      "website": "http://www.mrrooter.com/santa-cruz",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.47,
+      "score": 68.56,
       "openingHours": null,
-      "lat": 36.93021,
-      "lon": -121.77763,
+      "lat": 36.90881,
+      "lon": -121.76292,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-9409cd80-bc5c-43ef-a441-7e65231c4d6d",
+      "name": "Roto-Rooter Watsonville, CA",
+      "niche": "plumbing",
+      "citySlug": "watsonville",
+      "stateCode": "CA",
+      "address": "40 Penny Way, Ste 207D, Watsonville, CA, 95076",
+      "phone": "(831) 777-6908",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/watsonvilleca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.43,
+      "openingHours": null,
+      "lat": 36.91023,
+      "lon": -121.75689,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-ba219031-08f2-4b60-a34a-007361fe9c61",
       "name": "Preston's Plumbing and Heating",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2041423145889151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-a48d6879-ff3f-4c0b-bf7f-f4965fe70b0f",
       "name": "Maverick Plumbing Technicians Inc.",
       "niche": "plumbing",
@@ -87,83 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113876078378098",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-2ddda74d-c093-4649-9ae3-b3fabba291b4",
-      "name": "JPlumbing",
-      "niche": "plumbing",
-      "citySlug": "watsonville",
-      "stateCode": "CA",
-      "address": "559 Lakeview Rd, Watsonville, CA, 95076-2231",
-      "phone": "(831) 706-8836",
-      "email": "jimenezcompany@yahoo.com",
-      "website": "https://calljplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.42,
-      "openingHours": null,
-      "lat": 36.93943,
-      "lon": -121.72588,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106330144292330",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-1da081a4-5143-409a-a1de-318e65fe0b4c",
-      "name": "Mr. Rooter Plumbing of Santa Cruz",
-      "niche": "plumbing",
-      "citySlug": "watsonville",
-      "stateCode": "CA",
-      "address": "444 Airport Blvd, Watsonville, CA, 95076-2061",
-      "phone": "(831) 217-3034",
-      "email": "frank.aliotti@mail.mrrooter.com",
-      "website": "http://www.mrrooter.com/santa-cruz",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.08,
-      "openingHours": null,
-      "lat": 36.90881,
-      "lon": -121.76292,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134441976584398",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-88316c7a-8681-440d-a681-7f890240e639",
-      "name": "Mr Rooter Plumbing of Santa Cruz County",
-      "niche": "plumbing",
-      "citySlug": "watsonville",
-      "stateCode": "CA",
-      "address": "444 Airport Blvd #117, Watsonville, CA, 95076",
-      "phone": "(831) 217-3034",
-      "email": null,
-      "website": "http://mrrooter.com/santa-cruz",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.5,
-      "openingHours": null,
-      "lat": 36.93249,
-      "lon": -121.78748,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-ef9dd46b-2744-45e4-9d23-3122d5b6e22b",
       "name": "Tino's Plumbing And Drain Service",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-0374e841-5860-4339-992a-a07a79f0a834",
       "name": "Preferred Plumbing",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-35d560ab-21d0-4ebf-a7bc-2f64cf9c7566",
       "name": "The Plumbing Company",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-cbf39604-947d-45a9-8a7a-b1e9f4532abb",
       "name": "Sal's Plumbing",
       "niche": "plumbing",
@@ -252,38 +204,38 @@
       "lat": 36.91045,
       "lon": -121.74898,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-3eb7cab5-6d7c-4224-b5e3-e62191fc79ad",
-      "name": "Danny's Plumbing and Drain Specialist",
+      "rank": 9,
+      "id": "ov-2663dc2e-6fd0-42ef-9073-544dc6eeac08",
+      "name": "Danny's Plumbing & Drain Specialist Inc",
       "niche": "plumbing",
       "citySlug": "watsonville",
       "stateCode": "CA",
-      "address": "311 Main St, Watsonville, CA, 95076",
+      "address": "629 Main St, Watsonville, CA, 95076",
       "phone": "(831) 750-2460",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 50.47,
+      "score": 50.54,
       "openingHours": null,
-      "lat": 36.9092,
-      "lon": -121.75622,
+      "lat": 36.91355,
+      "lon": -121.76051,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-c9baca96-3278-4a12-8d8e-37c66f526de6",
       "name": "Ultimate Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-17e42111-def3-4e62-afc2-1d19d8ad72cb",
       "name": "Tony's Plumbing & Drain",
       "niche": "plumbing",
@@ -328,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-2663dc2e-6fd0-42ef-9073-544dc6eeac08",
-      "name": "Danny's Plumbing & Drain Specialist Inc",
-      "niche": "plumbing",
-      "citySlug": "watsonville",
-      "stateCode": "CA",
-      "address": "629 Main St, Watsonville, CA, 95076",
-      "phone": "(831) 750-2460",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.48,
-      "openingHours": null,
-      "lat": 36.91355,
-      "lon": -121.76051,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-11150f6d-bc33-4b44-bb9c-cefcf1f9e205",
       "name": "Repipe Masters",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-5762118f-ca4f-4213-91e0-778e58d5282f",
       "name": "5 Star Plumbing Heating and AC LLC",
       "niche": "plumbing",
@@ -399,11 +327,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104786564905229",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "osm-node-12651662044",
       "name": "Mario Bros Plumbing",
       "niche": "plumbing",
@@ -415,43 +343,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.28,
+      "score": 44.18,
       "openingHours": null,
       "lat": 36.922,
       "lon": -121.74573,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12651662044",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-9409cd80-bc5c-43ef-a441-7e65231c4d6d",
-      "name": "Roto-Rooter Watsonville, CA",
-      "niche": "plumbing",
-      "citySlug": "watsonville",
-      "stateCode": "CA",
-      "address": "40 Penny Way, Ste 207D, Watsonville, CA, 95076",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/watsonvilleca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.83,
-      "openingHours": null,
-      "lat": 36.91023,
-      "lon": -121.75689,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterWatsonvilleCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-0a74fa18-1ac6-4813-9679-cba6a2ccb322",
       "name": "Don Lazo Plumbing- new constr/remodels",
       "niche": "plumbing",
@@ -471,11 +375,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1378603519031116",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-ddd2ed87-90c1-44f6-8a14-46d3c40c6a2f",
       "name": "Mr. Drain Plumbing Of  Watsonville",
       "niche": "plumbing",
@@ -496,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -88.017,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 21,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-d76c7a4e-c712-451f-a6b3-6f8113d0daff",
+      "name": "Jay's Plumbing Sewer & Electric",
+      "niche": "plumbing",
+      "citySlug": "downers-grove",
+      "stateCode": "IL",
+      "address": "2425 Wisconsin Ave, Downers Grove, IL, 60515",
+      "phone": "(630) 434-9200",
+      "email": "office@247services.com",
+      "website": "https://jaysplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.75,
+      "openingHours": null,
+      "lat": 41.78918,
+      "lon": -88.04312,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-c512a234-0347-448d-b9de-9254c211abe5",
       "name": "Good Work Plumbing & Electrical",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-5c0f1ae1-b0da-4a59-a0ae-f118434cebd1",
       "name": "2 Sisters Plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102736529596747",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-95c58c89-b6af-4e7b-a5ea-b533ad5acb70",
       "name": "Plumbing Pros",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1389555861257981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-511d3305-6213-4300-b821-b04d0266b090",
-      "name": "Jay's Plumbing & Sewer",
-      "niche": "plumbing",
-      "citySlug": "downers-grove",
-      "stateCode": "IL",
-      "address": "1509 Ogden Ave, Downers Grove, IL, 60515-2737",
-      "phone": "(630) 434-9200",
-      "email": null,
-      "website": "https://jaysplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.83,
-      "openingHours": null,
-      "lat": 41.80778,
-      "lon": -88.02242,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -327,8 +327,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/266569393372933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -348,11 +348,11 @@
       "lat": 41.7388,
       "lon": -87.99193,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,58 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "ov-59aa63b7-ef9e-4253-b242-7b5ee17cf659",
-      "name": "24/7 Plumbing Sewer and Water",
-      "niche": "plumbing",
-      "citySlug": "downers-grove",
-      "stateCode": "IL",
-      "address": "2425 Wisconsin Ave, Downers Grove, IL, 60515-4018",
-      "phone": "(630) 206-9012",
-      "email": "office@247services.com",
-      "website": "https://247services.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.42,
-      "openingHours": null,
-      "lat": 41.7892,
-      "lon": -88.04311,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/588157621058409",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-d76c7a4e-c712-451f-a6b3-6f8113d0daff",
-      "name": "Jay's Plumbing Sewer & Electric",
-      "niche": "plumbing",
-      "citySlug": "downers-grove",
-      "stateCode": "IL",
-      "address": "2425 Wisconsin Ave, Downers Grove, IL, 60515",
-      "phone": "(630) 434-9200",
-      "email": null,
-      "website": "https://jaysplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.22,
-      "openingHours": null,
-      "lat": 41.78918,
-      "lon": -88.04312,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/911811838672345",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
       "id": "ov-09e4b54f-649b-4814-8c00-6696fd258caa",
       "name": "Uno Construction",
       "niche": "plumbing",
@@ -519,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104156158620822",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

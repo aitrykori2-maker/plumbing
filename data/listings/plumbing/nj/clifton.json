@@ -14,9 +14,9 @@
     "lon": -74.1575,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-ef7c9e02-0bc9-464e-a579-a1459dd04eb0",
-      "name": "Atlantic Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "clifton",
-      "stateCode": "NJ",
-      "address": "251 Piaget Ave, Clifton, NJ, 07011-2510",
-      "phone": "(973) 453-5698",
-      "email": "info@atlantic-heatingcooling.com",
-      "website": "https://www.linkedin.com/company/atlantic-mechanical-contractors-of-north-jersey/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 62.43,
-      "openingHours": null,
-      "lat": 40.88026,
-      "lon": -74.14559,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106957427596253",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-d0214480-08e1-4cde-8b80-5cfebbfd7c16",
       "name": "Master Group Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-288c9798-62e4-4b01-9540-95ce3e9bdac5",
       "name": "Blue Sky Plumbing and Drain Cleaning",
       "niche": "plumbing",
@@ -111,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101365402557737",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-19afd755-c7dd-44d0-a087-07bb512a0434",
-      "name": "Express Plumbing Heating & Air Conditioning Service",
-      "niche": "plumbing",
-      "citySlug": "clifton",
-      "stateCode": "NJ",
-      "address": "19 Grace Ave, Clifton, NJ, 07011",
-      "phone": "(973) 202-5929",
-      "email": null,
-      "website": "http://www.expressphvac.com/contact-us.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 40.8731,
-      "lon": -74.13614,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-6808ef6c-9740-4981-85ed-ef160e133361",
       "name": "Motion Plumbing Heating Air Conditioning LLC",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-d17b14cd-21cb-4a23-8e2d-9772a868fe83",
       "name": "Able Tex Sewer Rooter",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-e3b5e77e-3a94-4e28-ba7a-7431b9efe929",
       "name": "Drain Unclogger",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-827d323f-4fc8-4ca3-a04d-53bb504d3f7d",
       "name": "Blueray Plumbing , Heating And Cooling",
       "niche": "plumbing",
@@ -228,14 +180,38 @@
       "lat": 40.87926,
       "lon": -74.13025,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "id": "ov-ef7c9e02-0bc9-464e-a579-a1459dd04eb0",
+      "name": "Atlantic Plumbing, Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "clifton",
+      "stateCode": "NJ",
+      "address": "251 Piaget Ave, Clifton, NJ, 07011-2510",
+      "phone": "(973) 453-5698",
+      "email": "info@atlantic-heatingcooling.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.43,
+      "openingHours": null,
+      "lat": 40.88026,
+      "lon": -74.14559,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-eb0c7b4a-414b-49a2-977a-ceea9ecf37b3",
       "name": "Bridan Plumbing - Clifton",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-6bedfebc-d3f8-46c3-8876-8a7f973df138",
       "name": "M&S Technicians",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1758039471122638",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-bcf54bed-773b-44dd-8782-3204ee458281",
       "name": "Drainbusters",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-72e3f946-49e2-4015-a174-bc71d81bcbdf",
       "name": "Ez Flow Plumbing & Heating LLC",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-74668943-44ad-475e-9f5c-2949b4c966f9",
       "name": "Maximo Heating Cooling and Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-139e0573-3e1f-4d3b-9fca-ba9074a78a58",
       "name": "American Way Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-9360111a-0f90-47f3-a7d2-b2b1e052c51e",
       "name": "Certified Sewer and Drain",
       "niche": "plumbing",
@@ -400,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-eb772315-b704-4e1e-b149-95245f79f2af",
-      "name": "Ferguson Enterprises",
-      "niche": "plumbing",
-      "citySlug": "clifton",
-      "stateCode": "NJ",
-      "address": "400 Allwood Rd, Clifton, NJ, 07012-1702",
-      "phone": "(973) 778-9304",
-      "email": null,
-      "website": "https://fergusonenterprises.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.25,
-      "openingHours": null,
-      "lat": 40.84076,
-      "lon": -74.15508,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-3b7bc86c-7413-43ab-9204-cfb24ff9d5cf",
       "name": "Holzec Inc",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-96531d45-0bc8-4be8-a173-e33771d859cc",
       "name": "Perfect Seal Plumbing & Heating",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1084455194741870",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-59233124-7e69-48ba-ac30-b0876f0fb473",
       "name": "Acqua Pure Plumbing & Heating",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167229759993016",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-ec16004f-e470-4b27-9d31-eb4d5f6bc80b",
       "name": "Oath Plumbing and Heating",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111583353935222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-06fb01c2-5d00-4386-a8fc-e5b7f5b7c967",
       "name": "Clear Drainz Plumbing and Heating Inc",
       "niche": "plumbing",
@@ -543,8 +495,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/832198146991481",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

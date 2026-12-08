@@ -14,9 +14,9 @@
     "lon": -85.6562,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 37,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 32,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146210415747356",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106010757553403",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163980616998544",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/63256402324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,59 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/136709143032933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-14814d87-ab72-47ec-ace6-3aed323bd901",
-      "name": "Rockford Plumbing",
+      "id": "ov-12c2fc17-e30d-4f03-bf20-a091b6830fb5",
+      "name": "Affordable Plumbing",
       "niche": "plumbing",
       "citySlug": "grand-rapids",
       "stateCode": "MI",
       "address": "2215 Bristol Ave NW, Grand Rapids, MI, 49544",
-      "phone": "(616) 866-5103",
+      "phone": "(616) 242-0200",
       "email": "affordableplum@gmail.com",
-      "website": "http://rockfordplumbing.net/",
+      "website": "http://youraffordableplumbing1.intuitwebsites.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.46,
+      "score": 63.87,
       "openingHours": null,
-      "lat": 43.00452,
-      "lon": -85.7085,
+      "lat": 43.00451,
+      "lon": -85.70812,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-0c193a32-4528-4bba-9d34-5ec02f233721",
-      "name": "Edward Jones - Financial Advisor: Mark B Grooters",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "1739 44th St S E, Grand Rapids, MI, 49508",
-      "phone": "(616) 281-9026",
-      "email": "mark.grooters@edwardjones.com",
-      "website": "http://www.edwardjones.com/mark-grooters",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.19,
-      "openingHours": null,
-      "lat": 42.88394,
-      "lon": -85.62286,
-      "categories": [
-        "financial_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/edwardjones",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-bbb96885-bb3d-4b31-b901-d38e864fd9e8",
       "name": "Lake Michigan Heating, Cooling, Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-f3f3903c-725e-4f50-82f0-117cb7e4d562",
       "name": "Grand Rapids Plumbing",
       "niche": "plumbing",
@@ -232,31 +208,55 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-b0604b5c-b30c-4f30-9098-9432accf864f",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "rank": 9,
+      "id": "ov-7b23055d-cba0-41c4-a7ee-c6535bd7f0b6",
+      "name": "Roto-Rooter Grand Rapids, MI",
       "niche": "plumbing",
       "citySlug": "grand-rapids",
       "stateCode": "MI",
-      "address": "1345 Monroe Ave Nw Ste 301, Grand Rapids, MI, 49505-4693",
+      "address": "1345 Monroe Ave NW, UNIT 301, Grand Rapids, MI, 49505",
       "phone": "(616) 226-1017",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/grandrapids/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.29,
+      "score": 56.44,
       "openingHours": null,
-      "lat": 42.98749,
-      "lon": -85.67133,
+      "lat": 42.97042,
+      "lon": -85.67219,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
+      "id": "ov-6d1ec89d-f3f9-4fdb-a375-7c330e5624b2",
+      "name": "Mr. Rooter Plumbing of Grand Rapids",
+      "niche": "plumbing",
+      "citySlug": "grand-rapids",
+      "stateCode": "MI",
+      "address": "1345 Monroe Ave Ste 216, Grand Rapids, MI, 49505",
+      "phone": "(616) 263-1289",
+      "email": null,
+      "website": "https://www.mrrooter.com/kent-county/?cid=LSTL_MRR000219",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.29,
+      "openingHours": null,
+      "lat": 42.98745,
+      "lon": -85.67068,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,31 +328,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
-      "id": "ov-c03a709d-e48a-4bf2-bdf5-94417a39bb18",
-      "name": "Mr. Rooter Plumbing of Grand Rapids",
+      "id": "ov-0513bb1d-bab5-45ff-93b0-6c2b9f505bc4",
+      "name": "Budget Plumbing",
       "niche": "plumbing",
       "citySlug": "grand-rapids",
       "stateCode": "MI",
-      "address": "950 28th St SE Ste 200B, Grand Rapids, MI, 49508",
-      "phone": "(616) 263-1289",
+      "address": "950 28th St Se Ste 200b, Grand Rapids, MI, 49508-8247",
+      "phone": "(616) 988-5514",
       "email": null,
-      "website": "https://www.mrrooter.com/kent-county/",
+      "website": "http://www.budgetplumbinggrandrapids.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.03,
       "openingHours": null,
-      "lat": 42.91224,
-      "lon": -85.64233,
+      "lat": 42.91231,
+      "lon": -85.64251,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156110717760541",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,10 +424,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
+      "id": "ov-d638481b-28a6-42cd-ae7b-cfbaa1077fa4",
+      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "grand-rapids",
+      "stateCode": "MI",
+      "address": "4393 Clay Ave SW, Grand Rapids, MI, 49548-3022",
+      "phone": "(616) 600-6326",
+      "email": null,
+      "website": "https://www.rotorooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.72,
+      "openingHours": null,
+      "lat": 42.8846,
+      "lon": -85.67847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 19,
       "id": "ov-71c5be98-834b-4453-8bbb-9797ac15ac13",
       "name": "Abc Discount Plumbing-Drain",
       "niche": "plumbing",
@@ -448,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-54f3e367-c8f0-46dd-b4c5-535720f03b53",
       "name": "Peter Somerdyke Plumbing Inc",
       "niche": "plumbing",
@@ -472,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-de57e13f-3452-4742-a525-fce110a51826",
       "name": "Mountaineer Plumbing, Drains, & Water Heater Services",
       "niche": "plumbing",
@@ -496,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-6000f9e0-9be5-4ae9-8f9b-061eb4758b1c",
       "name": "Benjamin Franklin Plumbing of Grand Rapids",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-f14c9005-31fd-482d-8229-af12f1f9ea45",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -544,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-067e422a-38fd-4989-95f4-d9fdf49582d7",
       "name": "Hoffman Plumbing",
       "niche": "plumbing",
@@ -568,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-e99103e0-ab3e-4b92-9f1e-328c4a24591f",
       "name": "McDonald Plumbing",
       "niche": "plumbing",
@@ -591,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191863290852151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-966f8971-5fe5-4bd4-b6bf-685b4edb0b08",
       "name": "Sommerdyke Plumbing",
       "niche": "plumbing",
@@ -616,31 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
-      "id": "ov-12c2fc17-e30d-4f03-bf20-a091b6830fb5",
-      "name": "Affordable Plumbing",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "2215 Bristol Ave NW, Grand Rapids, MI, 49544",
-      "phone": "(616) 242-0200",
-      "email": null,
-      "website": "http://youraffordableplumbing1.intuitwebsites.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.87,
-      "openingHours": null,
-      "lat": 43.00451,
-      "lon": -85.70812,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
-      "id": "ov-657532db-077b-4617-bd78-7b9523ef6245",
-      "name": "Buck Creek Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "32 Jonquil St SW, Grand Rapids, MI, 49548-6742",
-      "phone": "(616) 878-1212",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.39,
-      "openingHours": null,
-      "lat": 42.85387,
-      "lon": -85.6646,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
       "id": "ov-4ab55c5f-f517-4e10-a58b-2711092c86fc",
       "name": "Cascade Plumbing",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-2e1738b9-a535-455b-97f5-aa30659c8eae",
       "name": "B & V Mechanical",
       "niche": "plumbing",
@@ -760,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-0513bb1d-bab5-45ff-93b0-6c2b9f505bc4",
-      "name": "Budget Plumbing",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "950 28th St Se Ste 200b, Grand Rapids, MI, 49508-8247",
-      "phone": "(616) 988-5514",
-      "email": null,
-      "website": "http://www.budgetplumbinggrandrapids.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.94,
-      "openingHours": null,
-      "lat": 42.91231,
-      "lon": -85.64251,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-b09f129c-8c84-40f8-9ed7-9a7a1a1126e3",
       "name": "Kalsbeek Plumbing Co",
       "niche": "plumbing",
@@ -808,58 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-98078e9e-d568-401e-b425-eeb67c991312",
-      "name": "Robert Grooters Development Company",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "4460 44th St Se Ste C, Grand Rapids, MI, 49512-4096",
-      "phone": null,
-      "email": null,
-      "website": "https://rgdc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.37,
-      "openingHours": null,
-      "lat": 42.88024,
-      "lon": -85.5544,
-      "categories": [
-        "real_estate_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-7b23055d-cba0-41c4-a7ee-c6535bd7f0b6",
-      "name": "Roto-Rooter Grand Rapids, MI",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": "1345 Monroe Ave NW, UNIT 301, Grand Rapids, MI, 49505",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/grandrapids/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 42.97042,
-      "lon": -85.67219,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGrandRapidsMI/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-90feb785-350c-4e7f-88f3-efa4d90735a2",
       "name": "Mph Contracting Inc",
       "niche": "plumbing",
@@ -880,31 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
-      "id": "ov-e2e37086-87d3-461e-b7d6-0e2dca6baab0",
-      "name": "PlumbLine",
-      "niche": "plumbing",
-      "citySlug": "grand-rapids",
-      "stateCode": "MI",
-      "address": null,
-      "phone": null,
-      "email": "office@plumblinepro.org",
-      "website": "http://www.plumblineanswers.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 24.28,
-      "openingHours": null,
-      "lat": 42.95077,
-      "lon": -85.66668,
-      "categories": [
-        "telecommunications_company"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103749692045643",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

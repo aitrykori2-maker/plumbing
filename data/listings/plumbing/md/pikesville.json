@@ -14,9 +14,9 @@
     "lon": -76.702,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105715951777241",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-28263047-0858-401e-ac51-a19e4324e34b",
-      "name": "Bibb Henry Albert",
+      "id": "ov-ad4a08f2-94b4-4b03-836d-4b9fe631f1a3",
+      "name": "Plumbing & Heating Center Inc",
       "niche": "plumbing",
       "citySlug": "pikesville",
       "stateCode": "MD",
-      "address": "6 Church Ln, Pikesville, MD, 21208",
-      "phone": "(410) 486-7171",
+      "address": "6 Church Ln, Pikesville, MD, 21208-3708",
+      "phone": "(410) 486-3535",
       "email": "info@bibbha.com",
       "website": "http://www.bibbha.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.35,
+      "score": 66.34,
       "openingHours": null,
-      "lat": 39.37519,
-      "lon": -76.72491,
+      "lat": 39.37527,
+      "lon": -76.72505,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138182739606656",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/344783709266578",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-ad4a08f2-94b4-4b03-836d-4b9fe631f1a3",
-      "name": "Plumbing & Heating Center Inc",
-      "niche": "plumbing",
-      "citySlug": "pikesville",
-      "stateCode": "MD",
-      "address": "6 Church Ln, Pikesville, MD, 21208-3708",
-      "phone": "(410) 486-3535",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.25,
-      "openingHours": null,
-      "lat": 39.37527,
-      "lon": -76.72505,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

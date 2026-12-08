@@ -14,9 +14,9 @@
     "lon": -118.1573,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1074720135977853",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-53505ada-4b2f-43da-8a8a-ccc64b600ace",
-      "name": "Roy's Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "south-pasadena",
-      "stateCode": "CA",
-      "address": "835 El Centro St, South Pasadena, CA, 91030-3101",
-      "phone": "(626) 799-9546",
-      "email": null,
-      "website": "https://roysplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.55,
-      "openingHours": null,
-      "lat": 34.11426,
-      "lon": -118.15971,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-769901d6-f298-44b0-9568-9c3d00a79853",
       "name": "Thistle Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/335477908624",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-4f303a0c-1b97-4bbd-9768-9994d2ef6df9",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -112,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

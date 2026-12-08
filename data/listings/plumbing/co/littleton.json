@@ -14,9 +14,9 @@
     "lon": -105.0188,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 55,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 49,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/874359479313439",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/203706156811814",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-aa9a32ef-343b-47fb-8878-c25952c139c7",
-      "name": "Summit Heating A/c Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "8091 Shaffer Pkwy Ste C, Littleton, CO, 80127-3716",
-      "phone": "(720) 881-6998",
-      "email": null,
-      "website": "https://summitheatingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.74,
-      "openingHours": null,
-      "lat": 39.56968,
-      "lon": -105.12819,
-      "categories": [
-        "architectural_designer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-5da25388-6855-4ece-96b6-76a3db7c8820",
       "name": "Adams Plumbing LLC",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-e83aef07-a514-43b2-ac64-cbcdb6266d87",
       "name": "Efficient Plumbing Services",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-35e981b4-c377-42e5-8a9e-d6a526587da0",
       "name": "Jim Needham Heating Cooling Plumbing and Drain",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-82cbcfea-1e44-4be7-8283-938d31827b07",
       "name": "Rock Plumbing, Heating, Air & Electrical",
       "niche": "plumbing",
@@ -231,11 +207,59 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/rock-plumbing-heating-air",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-cc737dda-47ec-41fe-b07d-4f4cd9065659",
+      "name": "Roto-Rooter Littleton, CO",
+      "niche": "plumbing",
+      "citySlug": "littleton",
+      "stateCode": "CO",
+      "address": "1150 W Littleton Blvd, Ste 105, Littleton, CO, 80120",
+      "phone": "(303) 551-0342",
+      "email": null,
+      "website": "https://www.rotorooter.com/littletonco/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.35,
+      "openingHours": null,
+      "lat": 39.61332,
+      "lon": -105.01665,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
+      "id": "ov-c2086499-b213-46a8-9b15-b33f2dc61a0a",
+      "name": "Drain Wizard",
+      "niche": "plumbing",
+      "citySlug": "littleton",
+      "stateCode": "CO",
+      "address": "5856 S Lowell Blvd # 32-225, Littleton, CO, 80123-7915",
+      "phone": "(303) 933-7246",
+      "email": null,
+      "website": "https://priorityplumbingandheating.com/?utm_source=bing-places&utm_medium=organic",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.34,
+      "openingHours": null,
+      "lat": 39.61012,
+      "lon": -105.03666,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-906586dd-81ba-4b8d-9e53-977910c45f89",
       "name": "Joe's Plumbing Heating & Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-f185f95b-32a8-477c-817b-35528d092ecd",
       "name": "High 5 Plumbing, Heating, Cooling & Electric",
       "niche": "plumbing",
@@ -280,31 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-74c8eaa8-be76-490a-9e7c-e037d3029477",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "1150 W Littleton Blvd Ste 105, Littleton, CO, 80120-2373",
-      "phone": "(303) 551-0342",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 39.61291,
-      "lon": -105.0014,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-01878165-6e3f-4d69-ae82-b90ebc3f6137",
-      "name": "Priority Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "2270 W. Chenango Ave, 400, Littleton, CO, 80120",
-      "phone": "(303) 933-7246",
-      "email": null,
-      "website": "https://priorityplumbingandheating.com/?utm_source=bing-places&utm_medium=organic",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.19,
-      "openingHours": null,
-      "lat": 39.62755,
-      "lon": -105.01449,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-ab41bada-3add-4b0d-96e7-4898eecaaf7b",
       "name": "Drain Pros Plumbing Denver",
       "niche": "plumbing",
@@ -420,38 +396,14 @@
       "lat": 39.60389,
       "lon": -105.06639,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-911ebc21-7115-420f-9678-ba248f94cd39",
-      "name": "Biotech Solutions, Inc.",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "3706 Norwood Dr Unit 10, Littleton, CO, 80125-9726",
-      "phone": "(303) 791-9717",
-      "email": null,
-      "website": "https://biotechsolutionsinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.16,
-      "openingHours": null,
-      "lat": 39.55491,
-      "lon": -105.03722,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-42aa154b-e5c8-467c-8eca-f4bec96f5617",
       "name": "Southside Plumbing",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236917239736391",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-1a792846-ec01-4edf-8060-d21dc6c99528",
       "name": "BullsEye Plumbing Heating & Air of Denver",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-17997089-9904-41ff-bbee-e732cfa34eeb",
       "name": "Bravo Plumbing Littleton",
       "niche": "plumbing",
@@ -520,10 +472,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
+      "id": "osm-node-12756841287",
+      "name": "Littleton Hot Water Heaters LLC",
+      "niche": "plumbing",
+      "citySlug": "littleton",
+      "stateCode": "CO",
+      "address": "5282 S Newton St., Littleton, CO 80123",
+      "phone": "(720) 403-3696",
+      "email": null,
+      "website": "https://littletonhotwaterheater.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.02,
+      "openingHours": "Mo-Fr 07:00-18:00",
+      "lat": 39.62144,
+      "lon": -105.03978,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/12756841287",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 21,
       "id": "ov-7ba2acb7-84ee-4a9b-b147-c2298fd4aee3",
       "name": "Drain Terrier",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-4c2a8852-3d2c-460c-8176-af79bb2d2cee",
       "name": "Simply Sewers",
       "niche": "plumbing",
@@ -568,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-aceb357a-a971-40ca-b20f-2a6295714849",
       "name": "X-Pipe Industries",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-c9076669-76d8-4b13-b901-f46d6afb99b3",
       "name": "Alpha Omega Plumbing",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-3afcef46-f45a-4df3-a5cd-564048c2ddbd",
       "name": "Plumbing Unlimited",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-abfb950b-cf51-4f3d-ab64-cadcdab8f107",
       "name": "Master Drains & Plumbing, Inc.",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-f2720ecd-aefa-412d-898b-1dc925ab53c3",
       "name": "A1 Colorado Plumbing",
       "niche": "plumbing",
@@ -688,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-f3af0ba0-c42c-43c1-b24e-c09127f7f97d",
       "name": "Insituform Technologies Inc",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-b38ae7d0-beea-4a6f-a9c4-8cb95a2a9d91",
       "name": "An Affordable Plumber",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-2d6c99c0-2c03-44de-b70b-54188b24802e",
       "name": "Warm Welcome Heating, Cooling, & Plumbing",
       "niche": "plumbing",
@@ -756,38 +732,14 @@
       "lat": 39.61373,
       "lon": -105.01955,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "osm-node-12756841287",
-      "name": "Littleton Hot Water Heaters LLC",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "5282 S Newton St., Littleton, CO 80123",
-      "phone": "(720) 403-3696",
-      "email": null,
-      "website": "https://littletonhotwaterheater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.12,
-      "openingHours": "Mo-Fr 07:00-18:00",
-      "lat": 39.62144,
-      "lon": -105.03978,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12756841287",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-50d56ce7-d330-4778-bff3-02e475cb90f1",
       "name": "Iron Plumbing & Construction",
       "niche": "plumbing",
@@ -804,14 +756,14 @@
       "lat": 39.599,
       "lon": -105.10264,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-c2b1b5e6-f9d6-4985-b464-f160d77e3b77",
       "name": "AE Plumbing Services",
       "niche": "plumbing",
@@ -828,14 +780,14 @@
       "lat": 39.61369,
       "lon": -105.10851,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-0d3cd2fb-e5a2-459e-b25a-39823ecdd120",
       "name": "Progressive Plumbing And Heating, Inc.",
       "niche": "plumbing",
@@ -847,7 +799,7 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 52.19,
+      "score": 53.19,
       "openingHours": "Mo-Fr 07:30-17:00",
       "lat": 39.57994,
       "lon": -104.98537,
@@ -856,17 +808,41 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-c62995cc-d1ac-4bb3-8b2e-3a46de95a479",
-      "name": "Performance Plumbing & Heating Inc",
+      "rank": 34,
+      "id": "osm-node-14308626447",
+      "name": "Littleton Septic Pros",
       "niche": "plumbing",
       "citySlug": "littleton",
       "stateCode": "CO",
-      "address": "8200 Southpark Cir Unit 100, Littleton, CO, 80120-5711",
-      "phone": "(303) 431-7920",
+      "address": "6481 South Queen Court, Littleton, CO 80127",
+      "phone": "(303) 632-0124",
+      "email": null,
+      "website": "https://septictankpumpinglittletonco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.48,
+      "openingHours": null,
+      "lat": 39.5989,
+      "lon": -105.1256,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14308626447",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 35,
+      "id": "ov-657b2721-e87c-44b7-aaab-96d4ef83ed4e",
+      "name": "Mpr Builders",
+      "niche": "plumbing",
+      "citySlug": "littleton",
+      "stateCode": "CO",
+      "address": "8200 Southpark Cir Unit 500, Littleton, CO, 80120-5712",
+      "phone": "(720) 314-8219",
       "email": null,
       "website": "https://www.pphsince1979.com/",
       "rating": null,
@@ -880,34 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "osm-node-14308626447",
-      "name": "Littleton Septic Pros",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "6481 South Queen Court, Littleton, CO 80127",
-      "phone": "(303) 632-0124",
-      "email": null,
-      "website": "https://septictankpumpinglittletonco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.58,
-      "openingHours": null,
-      "lat": 39.5989,
-      "lon": -105.1256,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14308626447",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-51ecf65f-62d8-46b2-be52-2f7b030f43d0",
       "name": "Hart Plumbing",
       "niche": "plumbing",
@@ -927,18 +879,18 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/879627365474780",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-0195beaa-0140-4b7b-9711-5f7b56c20cf3",
-      "name": "Save Your Plumbing, Llc",
+      "rank": 37,
+      "id": "ov-7946f16d-89a5-4464-b289-aa91e74bb818",
+      "name": "Pro Master Mechanical",
       "niche": "plumbing",
       "citySlug": "littleton",
       "stateCode": "CO",
-      "address": "9956 W Remington Pl, Littleton, CO, 80128-6732",
-      "phone": "(720) 545-6430",
+      "address": "9956 W Remington Pl Unit A10, Littleton, CO, 80128-6733",
+      "phone": "(720) 656-4637",
       "email": null,
       "website": null,
       "rating": null,
@@ -952,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-878a8032-06ff-4e6e-b998-110312dc0abb",
       "name": "Derek's Plumbing & Remodeling",
       "niche": "plumbing",
@@ -975,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/397268053791247",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-5721e5e6-c8e3-4cf4-af8e-17af2e26fefe",
       "name": "J & K Pipeline",
       "niche": "plumbing",
@@ -1000,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-e2d42c9c-e942-42b2-9ca5-8cf7ebd0b86b",
       "name": "United HVAC and Plumbing",
       "niche": "plumbing",
@@ -1023,35 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2226114650970127",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-1a11efa1-efb3-422c-ab8e-2d119dd69481",
-      "name": "Littleton Sewer Pros",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "6550 S Allison St, Littleton, CO, 80123-3503",
-      "phone": "(877) 728-0430",
-      "email": "contact@littletonsewerpros.site",
-      "website": "https://www.linkedin.com/company/littleton-sewer-pros/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.38,
-      "openingHours": null,
-      "lat": 39.59846,
-      "lon": -105.08553,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1218453068028072",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-fd66242f-1584-4501-886c-bc7c70c8e598",
       "name": "Affordable Rooter and More, LLC",
       "niche": "plumbing",
@@ -1068,14 +996,14 @@
       "lat": 39.57698,
       "lon": -105.0645,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-94f95036-2ddc-47dd-b930-4d2ca367da94",
       "name": "Certified Plumbing Company Inc",
       "niche": "plumbing",
@@ -1092,14 +1020,14 @@
       "lat": 39.60572,
       "lon": -105.06981,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "ov-5c8f5f1c-3223-4bd9-bfcf-8b4625e2549b",
       "name": "AfterHours Plumbing & Drainage Services",
       "niche": "plumbing",
@@ -1119,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1590466704321925",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 44,
       "id": "ov-a30ee877-4e03-4b72-87af-3658ae8b97ec",
       "name": "Balkan Plumbing Littleton",
       "niche": "plumbing",
@@ -1143,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/927802127090949",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "ov-2399c49c-1c98-4b1d-a99e-42afd17f557c",
       "name": "Coriano & Sons Plumbing & Heating",
       "niche": "plumbing",
@@ -1168,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "ov-dd3739a8-db80-4bb9-9642-224dfda70d68",
       "name": "Speedy Drains",
       "niche": "plumbing",
@@ -1192,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "ov-9db58f87-2cf0-431f-a3bf-9e1082eedab7",
       "name": "BlackWater Plumbing",
       "niche": "plumbing",
@@ -1215,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109062454950733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-b3070d47-656b-4b65-8938-83977f343c11",
       "name": "Walk on Water Plumbing LLC",
       "niche": "plumbing",
@@ -1239,104 +1167,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114700411531522",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-cc737dda-47ec-41fe-b07d-4f4cd9065659",
-      "name": "Roto-Rooter Littleton, CO",
+      "rank": 49,
+      "id": "ov-1a11efa1-efb3-422c-ab8e-2d119dd69481",
+      "name": "Littleton Sewer Pros",
       "niche": "plumbing",
       "citySlug": "littleton",
       "stateCode": "CO",
-      "address": "1150 W Littleton Blvd, Ste 105, Littleton, CO, 80120",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/littletonco/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.76,
-      "openingHours": null,
-      "lat": 39.61332,
-      "lon": -105.01665,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLittletonCO/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
-      "id": "ov-c2086499-b213-46a8-9b15-b33f2dc61a0a",
-      "name": "Drain Wizard",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "5856 S Lowell Blvd # 32-225, Littleton, CO, 80123-7915",
-      "phone": "(303) 933-7246",
-      "email": null,
+      "address": "6550 S Allison St, Littleton, CO, 80123-3503",
+      "phone": "(877) 728-0430",
+      "email": "contact@littletonsewerpros.site",
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 37.24,
+      "score": 38.38,
       "openingHours": null,
-      "lat": 39.61012,
-      "lon": -105.03666,
+      "lat": 39.59846,
+      "lon": -105.08553,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 54,
-      "id": "ov-657b2721-e87c-44b7-aaab-96d4ef83ed4e",
-      "name": "Mpr Builders",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "8200 Southpark Cir Unit 500, Littleton, CO, 80120-5712",
-      "phone": "(720) 314-8219",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.24,
-      "openingHours": null,
-      "lat": 39.56893,
-      "lon": -105.0272,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 55,
-      "id": "ov-7946f16d-89a5-4464-b289-aa91e74bb818",
-      "name": "Pro Master Mechanical",
-      "niche": "plumbing",
-      "citySlug": "littleton",
-      "stateCode": "CO",
-      "address": "9956 W Remington Pl Unit A10, Littleton, CO, 80128-6733",
-      "phone": "(720) 656-4637",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.68,
-      "openingHours": null,
-      "lat": 39.5645,
-      "lon": -105.10816,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

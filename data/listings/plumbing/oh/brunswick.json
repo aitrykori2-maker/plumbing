@@ -14,9 +14,9 @@
     "lon": -81.8198,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/hesscoplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1512479432406052",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-e321a2ae-6c5f-4878-b388-8e8b4a181b8f",
-      "name": "Ber's HVAC, Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "brunswick",
-      "stateCode": "OH",
-      "address": "1988 Pearl Rd, Brunswick, OH, 44212",
-      "phone": "(330) 764-1011",
-      "email": null,
-      "website": "http://www.bershvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 41.22117,
-      "lon": -81.84162,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-f9f597b4-ab84-4bd3-87cd-5fe9a2fe0de5",
       "name": "Heart of Ohio",
       "niche": "plumbing",
@@ -159,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/481715691702273",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-c3b66849-440a-42cd-aa94-9b57a765e859",
-      "name": "Roto-Rooter Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "brunswick",
-      "stateCode": "OH",
-      "address": "1480 Pearl Rd Ste 18, Brunswick, OH, 44136",
-      "phone": "(330) 708-5557",
-      "email": null,
-      "website": "http://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.32,
-      "openingHours": null,
-      "lat": 41.31595,
-      "lon": -81.83586,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

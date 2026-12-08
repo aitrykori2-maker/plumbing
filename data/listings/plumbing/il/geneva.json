@@ -14,33 +14,33 @@
     "lon": -88.3242,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b1e4a019-e67e-42bc-a753-7e55b121d4e0",
-      "name": "Thompson's Plumbing & Heating",
+      "id": "ov-84ee7c27-c8bb-4b37-a77b-2eed1fea84d1",
+      "name": "Thompson's Plumbing and Heating",
       "niche": "plumbing",
       "citySlug": "geneva",
       "stateCode": "IL",
-      "address": "33W859 Reed Rd, Geneva, IL, 60134",
+      "address": "261 N Cambridge Dr, Geneva, IL, 60134",
       "phone": "(630) 232-2948",
       "email": "info@thompsonsplumbing.com",
-      "website": "http://www.thompsonsplumbing.com/",
+      "website": "http://thompsonsplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.22,
+      "score": 66.44,
       "openingHours": null,
-      "lat": 41.88298,
-      "lon": -88.27881,
+      "lat": 41.89206,
+      "lon": -88.339,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1049007695164122",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-84ee7c27-c8bb-4b37-a77b-2eed1fea84d1",
-      "name": "Thompson's Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "geneva",
-      "stateCode": "IL",
-      "address": "261 N Cambridge Dr, Geneva, IL, 60134",
-      "phone": "(630) 232-2948",
-      "email": null,
-      "website": "http://thompsonsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 41.89206,
-      "lon": -88.339,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-22f7acec-2243-49b7-b88c-319bfaa3141e",
       "name": "SOS Plumbing",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 41.88707,
       "lon": -88.28856,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-0c459409-f9a9-4847-9f09-6facc61a012a",
       "name": "J&R Herra Heating, Cooling, & Plumbing",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

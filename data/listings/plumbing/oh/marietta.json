@@ -14,36 +14,12 @@
     "lon": -81.4465,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-e3158923-3b73-4d4b-a946-42d7a9bab504",
-      "name": "Plumbers & Pipefitters Local 168 JATC",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "OH",
-      "address": "119 Wood St, Marietta, OH, 45750-2774",
-      "phone": "(740) 373-9274",
-      "email": "jsmith6@uanet.org",
-      "website": "https://ualocal168.org/looking-to-apply/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.43,
-      "openingHours": null,
-      "lat": 39.41636,
-      "lon": -81.46251,
-      "categories": [
-        "school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100697979294896",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-090962ed-91fa-4f38-bfc6-5c684161643e",
       "name": "Action drain & sewer unlimited services",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/989896181096874",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-95196115-0ebd-445a-96c7-5b2cfd7e148f",
       "name": "Carver's Electric Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-0c1b0a63-3098-4a82-9a42-3d1e49355b4b",
-      "name": "Mark Plumby",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "OH",
-      "address": "611 2nd St, Marietta, OH, 45750-2167",
-      "phone": "(740) 373-8756",
-      "email": "kaylee.hurst@first-settlement.com",
-      "website": "http://www.plumbysportsmedicine.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.58,
-      "openingHours": null,
-      "lat": 39.42211,
-      "lon": -81.46193,
-      "categories": [
-        "orthopedics"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1154064557795776",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-18542d62-cbd9-4d7e-90be-4cdde3a059c9",
       "name": "Plumbers & Pipe Fitters 168",
       "niche": "plumbing",
@@ -135,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125122417541263",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

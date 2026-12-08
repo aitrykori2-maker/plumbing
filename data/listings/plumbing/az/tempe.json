@@ -14,9 +14,9 @@
     "lon": -111.9318,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 57,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 52,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterTempeAZ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110388498456419",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/189792891052866",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/173779536001252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/collinscomfort",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -199,7 +199,7 @@
       "website": "https://zippitysplitplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.09,
+      "score": 60.09,
       "openingHours": "Mo-Fr 07:30-17:00",
       "lat": 33.41591,
       "lon": -111.97524,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
+      "id": "ov-68893b9c-c64b-46c4-b94d-fdbc659b8ccc",
+      "name": "Totaltech Arizona",
+      "niche": "plumbing",
+      "citySlug": "tempe",
+      "stateCode": "AZ",
+      "address": "402 W Gemini Dr, Tempe, AZ, 85283-1709",
+      "phone": "(480) 326-4507",
+      "email": null,
+      "website": "https://www.plumbingexpressaz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.4,
+      "openingHours": null,
+      "lat": 33.36717,
+      "lon": -111.94396,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-b6967bcc-8efe-49de-95ed-3d6bcfe868ed",
       "name": "Wolfgangs Cooling, Heating & Plumbing",
       "niche": "plumbing",
@@ -256,31 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-1bacdd1a-0e1e-46af-9d5d-a8320c274f79",
-      "name": "ASAP Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "1221 W Warner Rd 103, Tempe, AZ, 85284",
-      "phone": "(480) 800-7611",
-      "email": null,
-      "website": "https://asapplumbingaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.06,
-      "openingHours": null,
-      "lat": 33.33456,
-      "lon": -111.95947,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -399,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/544736296004984",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -423,8 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/258064817388229",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "ov-39b8dc14-11de-4c06-914e-03679d9021ef",
-      "name": "TotalTech Express",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "402 W Gemini Dr, Tempe, AZ, 85283",
-      "phone": "(480) 719-1141",
-      "email": null,
-      "website": "https://www.plumbingexpressaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.24,
-      "openingHours": null,
-      "lat": 33.36717,
-      "lon": -111.944,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-7943fd06-0a3b-4ed3-b9ab-23a2fb80cdb7",
       "name": "Gold Star Plumbing & Drain of Tempe",
       "niche": "plumbing",
@@ -612,14 +588,14 @@
       "lat": 33.39608,
       "lon": -111.97233,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-15006efe-9899-4b55-b29d-5bf2f85ff1fe",
       "name": "AC and Refrigeration (AC, Heating, Refrigeration, Electrical and Plumbing)",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-3146d274-4286-44fa-872c-724fc52f7823",
       "name": "Zippity Rooter",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-3f2e583d-56c3-4ba3-ad78-9cd30582e00a",
       "name": "Above All Plumbing Services",
       "niche": "plumbing",
@@ -688,58 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-325b1bad-3933-436e-b012-57f138f1c316",
-      "name": "City Wide Backflow Prevention Co",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "401 W Orion St, Tempe, AZ, 85283-1716",
-      "phone": "(480) 755-0120",
-      "email": null,
-      "website": "https://arizonabackflowprevention.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.22,
-      "openingHours": null,
-      "lat": 33.36499,
-      "lon": -111.94396,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-b5873b5b-b99b-4aa5-bdac-39d0083d8161",
-      "name": "Plumb Line Designs",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "132 E 6th St, Tempe, AZ, 85281-3706",
-      "phone": "(480) 999-6130",
-      "email": null,
-      "website": "https://www.plumblinedesigns.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.09,
-      "openingHours": null,
-      "lat": 33.42467,
-      "lon": -111.93704,
-      "categories": [
-        "b2b_marketing_consultant"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-fd9824ba-9d89-4ffb-a889-fc24b655b24b",
       "name": "Cactus Plumbing And Air",
       "niche": "plumbing",
@@ -760,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "osm-node-4085362489",
-      "name": "The Sunny Plumber",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "1845 West 1st Street, Tempe, AZ 85281",
-      "phone": "(602) 734-5106",
-      "email": null,
-      "website": "http://www.thesunnyplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.94,
-      "openingHours": null,
-      "lat": 33.42891,
-      "lon": -111.96746,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4085362489",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-da214f2d-78b9-4858-bded-d45f62647d59",
       "name": "Api Plumbing, Inc.",
       "niche": "plumbing",
@@ -808,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-68893b9c-c64b-46c4-b94d-fdbc659b8ccc",
-      "name": "Totaltech Arizona",
-      "niche": "plumbing",
-      "citySlug": "tempe",
-      "stateCode": "AZ",
-      "address": "402 W Gemini Dr, Tempe, AZ, 85283-1709",
-      "phone": "(480) 326-4507",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.4,
-      "openingHours": null,
-      "lat": 33.36717,
-      "lon": -111.94396,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-a8a4227c-bda5-4a2f-b1f4-96107c3128e8",
       "name": "Speedy Water Heater",
       "niche": "plumbing",
@@ -856,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-6ad69be1-c391-47a6-b1e7-c515acb34f3e",
       "name": "Arties Master Plumbing LLC",
       "niche": "plumbing",
@@ -879,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109519042464565",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-a6768cf3-2d29-44ce-99b6-d63948ee57b5",
       "name": "Graystone Plumbing Llc",
       "niche": "plumbing",
@@ -904,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-fa375aac-94b6-4223-bef8-c60789900e1c",
       "name": "Ancla Plumbing, LLC",
       "niche": "plumbing",
@@ -927,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/636172219586042",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-e581d346-4421-4477-84af-49f38dde47cf",
       "name": "Action Plumbing Heating Air & Electric",
       "niche": "plumbing",
@@ -951,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1319311764588925",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 35,
       "id": "ov-78073b56-2024-43b6-9af0-1aa15a7bf719",
       "name": "Super Drain Rooter & Plumbers",
       "niche": "plumbing",
@@ -976,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 36,
       "id": "ov-00f5ee0c-bdd8-4980-ad91-9151794c109d",
       "name": "A Plus Services",
       "niche": "plumbing",
@@ -1000,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 37,
       "id": "ov-aa11eb29-64e3-472b-94f6-ab0763ea4e9d",
       "name": "Alaskan Quality Services",
       "niche": "plumbing",
@@ -1024,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 38,
       "id": "ov-087435bb-6c1f-412d-93c2-9c9f1229e202",
       "name": "Ahwatukee Plumbing",
       "niche": "plumbing",
@@ -1048,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 39,
       "id": "ov-bdb56c2d-8268-4ea6-93b6-2e2a0ecbf66f",
       "name": "Starrick Plumbing",
       "niche": "plumbing",
@@ -1072,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 40,
       "id": "ov-1f42fe6e-165d-4f0c-903a-1658d78a45b7",
       "name": "Shark Plumbing, Inc.",
       "niche": "plumbing",
@@ -1095,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/359094864537186",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 41,
       "id": "ov-a535a9cc-b5e1-4e43-9c4b-99a33778bc30",
       "name": "Asap Repipe Pros",
       "niche": "plumbing",
@@ -1120,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 42,
       "id": "ov-863e3e18-bfa3-4c8c-b3c9-b0b8abda47be",
       "name": "American Leak Detection",
       "niche": "plumbing",
@@ -1143,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/329889960760519",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-2c606f25-8d91-4384-99d5-eb6d155877f2",
       "name": "Roto-Rooter Tempe, AZ",
       "niche": "plumbing",
@@ -1167,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-c05c77f3-4b53-478d-a3b8-f7e4e40bcf00",
       "name": "Service Pros Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -1192,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-6d8495a9-118b-4257-809c-235fe52263d2",
       "name": "A&N Plumbing Arizona",
       "niche": "plumbing",
@@ -1215,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/874649962409276",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-a7f6349c-f046-4dbb-808f-fb1cf7d01b1b",
       "name": "Penguin Air & Plumbing",
       "niche": "plumbing",
@@ -1240,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-a1bcdc43-4f48-4f74-9703-f3fb3d3f4e98",
       "name": "American Jetting Services",
       "niche": "plumbing",
@@ -1264,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-b0a1d5eb-ffe7-444c-8563-84d5fc1c13a9",
       "name": "Rooter 2000",
       "niche": "plumbing",
@@ -1288,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "osm-way-1545920540",
       "name": "Gold Star Plumbing & Drain",
       "niche": "plumbing",
@@ -1303,19 +1183,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.11,
+      "score": 32.01,
       "openingHours": null,
       "lat": 33.39602,
       "lon": -111.97275,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1545920540",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "osm-way-224001647",
       "name": "Phoenix Winsupply",
       "niche": "plumbing",
@@ -1327,19 +1207,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.04,
+      "score": 31.94,
       "openingHours": null,
       "lat": 33.41796,
       "lon": -111.96556,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/224001647",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "osm-way-561086968",
       "name": "Tucker Hill Air, Plumbing & Electric",
       "niche": "plumbing",
@@ -1351,19 +1231,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.04,
+      "score": 31.94,
       "openingHours": null,
       "lat": 33.41954,
       "lon": -111.96374,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/561086968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-21597f12-9ee1-48a5-9f9e-b24a134ed077",
       "name": "Iron Horse Plumbing & Air",
       "niche": "plumbing",
@@ -1383,8 +1263,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/668735739661213",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

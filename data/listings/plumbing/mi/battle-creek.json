@@ -14,12 +14,36 @@
     "lon": -85.2296,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-14a370cd-6064-4cca-89dc-2f624f5b0c83",
+      "name": "The Construction Trades Company",
+      "niche": "plumbing",
+      "citySlug": "battle-creek",
+      "stateCode": "MI",
+      "address": "7 Grand Blvd, Battle Creek, MI, 49015-5011",
+      "phone": "(269) 962-5441",
+      "email": "tctc@mitctc.com",
+      "website": "https://tctcinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.68,
+      "openingHours": null,
+      "lat": 42.30243,
+      "lon": -85.20323,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-efa06bae-1286-4846-8285-a691cfce370d",
       "name": "Quality Plumbing & Drain",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-72c31f3a-f7f1-43d8-9e30-b43093c6b834",
       "name": "Wilbur's Plumbing",
       "niche": "plumbing",
@@ -63,35 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1425264421108746",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-215fe1a8-a61a-4983-80f1-db2e96d6022b",
-      "name": "Aw Crooks Plumbing, Heating & Cooling",
+      "rank": 4,
+      "id": "ov-fff42e91-7fd7-438e-850a-59c6fd6c7020",
+      "name": "Roto-rooter Plumbing & Drain Cleaning",
       "niche": "plumbing",
       "citySlug": "battle-creek",
       "stateCode": "MI",
-      "address": "7 Grand Blvd, Battle Creek, MI, 49015-5011",
-      "phone": "(269) 962-5441",
+      "address": "7275 Tower Rd, Battle Creek, MI, 49014-7529",
+      "phone": "(269) 224-2204",
       "email": null,
-      "website": "https://crooksplumbing.com/",
+      "website": "https://www.rotorooter.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.61,
-      "openingHours": null,
-      "lat": 42.30402,
-      "lon": -85.1952,
+      "score": 59.96,
+      "openingHours": "Mo-Su 09:00-09:00",
+      "lat": 42.28672,
+      "lon": -85.15399,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-0d57282d-534d-4924-8755-0ed6ec9011c7",
       "name": "Walters Plumbing & Heating Supplies",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-a0dc7061-91cc-4cf7-9a24-431b10dfc31f",
       "name": "Rooter-Man",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-58b2e5a3-419a-41a6-9dfd-270a1b1e4db6",
       "name": "Drain Monkeys",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-c9ab8996-8daa-4eb2-bc18-b659e34e1fbb",
       "name": "Rhino's Plumbing & Hvac",
       "niche": "plumbing",
@@ -184,82 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "osm-node-6696670397",
-      "name": "Roto-Rooter Plumbers",
-      "niche": "plumbing",
-      "citySlug": "battle-creek",
-      "stateCode": "MI",
-      "address": "7275 Tower Rd, Battle Creek, MI 49014",
-      "phone": "(269) 962-1070",
-      "email": null,
-      "website": "https://www.rotorooterbck.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.88,
-      "openingHours": "Mo-Su 09:00-09:00",
-      "lat": 42.2864,
-      "lon": -85.15614,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/6696670397",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-99a4a5c9-9082-4dd1-9385-a01f11167626",
-      "name": "Roto-Rooter Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "battle-creek",
-      "stateCode": "MI",
-      "address": "7275 Tower Rd, Battle-Creek, MI, 49014",
-      "phone": "(269) 962-1070",
-      "email": null,
-      "website": "https://www.rotorooterbck.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.01,
-      "openingHours": null,
-      "lat": 42.01411,
-      "lon": -85.02361,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-16e6011e-d466-4a31-bb83-13eb9c1342a3",
-      "name": "Rhino's Rooter And Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "battle-creek",
-      "stateCode": "MI",
-      "address": "21304 Capital Ave Ne Ste A, Battle Creek, MI, 49017-8617",
-      "phone": "(269) 361-7693",
-      "email": null,
-      "website": "https://rhinosrooteranddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.33,
-      "openingHours": null,
-      "lat": 42.38073,
-      "lon": -85.13656,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-68bfce5d-f445-4bda-9322-6b811f043798",
       "name": "Clyde Hanger Plumbing & Heating",
       "niche": "plumbing",
@@ -280,55 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-0f3cd613-697a-4818-a686-d15555b7c0a4",
-      "name": "Ua Local 333 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "battle-creek",
-      "stateCode": "MI",
-      "address": "5906 Morgan Rd E, Battle Creek, MI, 49037-2646",
-      "phone": "(269) 968-0993",
-      "email": null,
-      "website": "https://www.ua333.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.76,
-      "openingHours": null,
-      "lat": 42.35524,
-      "lon": -85.18211,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-14a370cd-6064-4cca-89dc-2f624f5b0c83",
-      "name": "The Construction Trades Company",
-      "niche": "plumbing",
-      "citySlug": "battle-creek",
-      "stateCode": "MI",
-      "address": null,
-      "phone": "(269) 962-5441",
-      "email": "tctc@mitctc.com",
-      "website": "https://tctcinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.52,
-      "openingHours": null,
-      "lat": 42.30243,
-      "lon": -85.20323,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122094747098019570",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

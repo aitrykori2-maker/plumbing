@@ -14,12 +14,36 @@
     "lon": -82.5739,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 49,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 42,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-3b91457e-0955-463e-947f-274ae9e80083",
+      "name": "Richard’s Plumbing Repair Inc.",
+      "niche": "plumbing",
+      "citySlug": "bradenton",
+      "stateCode": "FL",
+      "address": "4608 26th St W, Bradenton, FL, 34207",
+      "phone": "(941) 748-2275",
+      "email": "rich@richardsplumbingrepair.com",
+      "website": "http://richardsplumbingrepair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.5,
+      "openingHours": null,
+      "lat": 27.45864,
+      "lon": -82.58796,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/rprplumbers",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-63fe4d0f-cb46-4765-b42e-d8743a20da38",
       "name": "AC Warehouse",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113891798666594",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-28e90a33-3edf-41c6-9cfb-cb00868efdaf",
       "name": "Smith Construction & Plumbing",
       "niche": "plumbing",
@@ -63,35 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110716043914394",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-d24be195-d07b-4500-acbc-28afffb6663c",
-      "name": "The Surfin' Plumbers",
+      "rank": 4,
+      "id": "ov-6700466b-510c-43d1-a38e-2be37f28d368",
+      "name": "Bullseye Home Services",
       "niche": "plumbing",
       "citySlug": "bradenton",
       "stateCode": "FL",
-      "address": "5224 17th St Ct E, Bradenton, FL, 34203-4211",
-      "phone": "(941) 757-8282",
+      "address": "5224 17th Street Ct E, Bradenton, FL, 34203-4211",
+      "phone": "(941) 877-5575",
       "email": "customerservice@thesurfinplumbers.com",
-      "website": "https://www.surfinplumbersfl.com/",
+      "website": "https://callbullseye.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.04,
       "openingHours": null,
-      "lat": 27.44786,
-      "lon": -82.5433,
+      "lat": 27.4479,
+      "lon": -82.54325,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/414694735537457",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-ffdff3c8-f638-4c3c-9afe-f4650a59c2a3",
       "name": "Picard & Sons Plumbing",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1551532035151541",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-dcfd5565-d13e-458f-bf35-bc98632c404f",
       "name": "Flex Drain Solutions",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-714914c9-f519-44fb-a4ce-6eb84436ecb3",
       "name": "Air & Energy",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/89717983556",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-d062ceb9-b2c4-4dcc-9c29-eb4bb809c0eb",
       "name": "Bravado Plumbing, LLC",
       "niche": "plumbing",
@@ -183,32 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/394874370619433",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-3b91457e-0955-463e-947f-274ae9e80083",
-      "name": "Richard’s Plumbing Repair Inc.",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "4608 26th St W, Bradenton, FL, 34207",
-      "phone": "(941) 748-2275",
-      "email": "rich@richardsplumbingrepair.com",
-      "website": "http://richardsplumbingrepair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.72,
-      "openingHours": null,
-      "lat": 27.45864,
-      "lon": -82.58796,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/rprplumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -223,7 +223,7 @@
       "website": "https://wyman-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.25,
+      "score": 60.25,
       "openingHours": "Mo-Fr 08:30-15:30",
       "lat": 27.4628,
       "lon": -82.59199,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-def96cd5-e661-4a13-b3f0-ce41187a6d5f",
-      "name": "Richard's Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "4608 26th St W, Bradenton, FL, 34207-1701",
-      "phone": "(941) 326-4742",
-      "email": null,
-      "website": "https://richardsplumbingrepair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.5,
-      "openingHours": null,
-      "lat": 27.45864,
-      "lon": -82.58789,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-c0b9d884-67eb-48a8-bbdc-4676333f10f8",
       "name": "Sleuth Leak Detection",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-1ea37208-f4c6-4b2d-9644-c91b27e9cb28",
       "name": "Benjamin Franklin Plumbing®",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-095b23d5-ced1-4379-8023-20d4f5942b7b",
       "name": "Plumbing Connection",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-9b3e2bb5-a612-4bc7-9088-7026af036bfb",
       "name": "Complete Access Plumbing, Llc",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-e94e12e4-c845-45b5-835d-ab49dc10e589",
       "name": "Griggs Plumbing Co",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-9b17fb3f-c7c0-4e9c-86e9-13b28787be12",
       "name": "Best Home Services",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-cb5fada8-00a1-494f-a259-d6dd1e316b99",
       "name": "Trenchless Information Center",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-d86ef9dc-306c-413b-9106-23e6f8ac079e",
       "name": "Waterworks Well Drilling & Pump Service",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122009484521878",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-84daa874-65fc-4e40-9836-5ca32b28790b",
       "name": "Redemption Plumbing",
       "niche": "plumbing",
@@ -468,14 +444,14 @@
       "lat": 27.48541,
       "lon": -82.5928,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-e7684ad3-0089-4618-88ee-ac0baf21b1c6",
       "name": "Accurate Backflow & Plumbing",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-618d0ac1-4ee2-49f9-823a-0275786ecde0",
       "name": "1st Usa Plumbing Inc.",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-04779bce-0a0a-4ed4-b646-386c9f258ed9",
       "name": "Mr. Rooter Plumbing of Bradenton",
       "niche": "plumbing",
@@ -544,7 +520,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 22,
+      "id": "ov-d2ad6afa-18b8-46fb-8ed6-44c71984825d",
+      "name": "Bradenton Plumbing",
+      "niche": "plumbing",
+      "citySlug": "bradenton",
+      "stateCode": "FL",
+      "address": "518 27th St E, Bradenton, FL, 34208-1842",
+      "phone": "(941) 362-3344",
+      "email": null,
+      "website": "http://www.bradentonplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.17,
+      "openingHours": null,
+      "lat": 27.49531,
+      "lon": -82.5307,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -567,35 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/968671576537913",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "ov-6700466b-510c-43d1-a38e-2be37f28d368",
-      "name": "Bullseye Home Services",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "5224 17th Street Ct E, Bradenton, FL, 34203-4211",
-      "phone": "(941) 877-5575",
-      "email": null,
-      "website": "https://callbullseye.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 27.4479,
-      "lon": -82.54325,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-e6220aed-dc94-4080-af8b-d3f9c4b06340",
       "name": "Oneco Plumbing, Inc",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-9ee48bb4-7042-4a5a-8182-18ed9d8e0dcc",
       "name": "American Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-8866f9ca-5ae6-469b-af62-aca69b002bc7",
       "name": "Flow Masters Plumbing Solutions, Inc.",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-8376553f-15f4-46a7-9d3d-99a64c587d02",
       "name": "Master Plumbers & Septic",
       "niche": "plumbing",
@@ -688,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-98514093-41fc-4b50-9744-0e2b17f3a996",
       "name": "Bradenton Plumber And Drain Cleaning",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-9ec71dda-820e-4487-a6ee-7a211edf14bf",
       "name": "Divine Plumbing Inc",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-5be57853-dd8f-4084-9b9c-2db1dbc316c4",
       "name": "Electro Rooter Sewer Service",
       "niche": "plumbing",
@@ -760,58 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-b401aab8-4e1f-4382-8da5-c1f5dc5492d6",
-      "name": "Pritchard Plumbing & Air",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "5224 17th Street Ct E, Bradenton, FL, 34203-4211",
-      "phone": "(941) 753-2318",
-      "email": null,
-      "website": "http://pritchardservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.94,
-      "openingHours": null,
-      "lat": 27.4479,
-      "lon": -82.54325,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-ede59213-b1f1-43b5-8d63-6ec1cea1466e",
-      "name": "Plumbing Warehouse Llc",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "710 60th Street Ct E, Bradenton, FL, 34208-6261",
-      "phone": "(941) 362-3344",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.72,
-      "openingHours": null,
-      "lat": 27.49275,
-      "lon": -82.48529,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-0f470dea-0a3d-4679-be78-66ea2b180067",
       "name": "Gulf Shore Cooling, LLC",
       "niche": "plumbing",
@@ -831,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1059953083876617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-ad57a312-9c4e-46da-a19d-fa72e8d73d1a",
       "name": "Flow Stop Leak Detection",
       "niche": "plumbing",
@@ -855,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/477220462138785",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-868e69e9-2d68-44ae-8b00-994e12700d89",
       "name": "Urban Plumbing Service",
       "niche": "plumbing",
@@ -880,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-90c1ceea-5b47-4f68-b4f4-d36f4a06c740",
       "name": "Campbell Plumbing",
       "niche": "plumbing",
@@ -904,58 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-d2ad6afa-18b8-46fb-8ed6-44c71984825d",
-      "name": "Bradenton Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "518 27th St E, Bradenton, FL, 34208-1842",
-      "phone": "(941) 362-3344",
-      "email": null,
-      "website": "http://www.bradentonplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.07,
-      "openingHours": null,
-      "lat": 27.49531,
-      "lon": -82.5307,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-ee998bf0-893d-4cd3-ad74-699cae08e084",
-      "name": "Comfort Experts Air Conditioning, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "4705 Lena Rd, Bradenton, FL, 34211-9510",
-      "phone": "(941) 549-7775",
-      "email": "info@comfortexpertsac.com",
-      "website": "https://www.comfortexpertsac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.73,
-      "openingHours": null,
-      "lat": 27.45527,
-      "lon": -82.45589,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106702848955981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 35,
       "id": "ov-ff7e6cba-5ca8-4cfe-8dcc-c9c45060a05d",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -975,35 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/459565763899989",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-32836ddd-6487-4c53-a915-ff9f78969384",
-      "name": "Backflow Testers Of Florida",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "3612 40th Ave W, Bradenton, FL, 34205",
-      "phone": "(941) 290-9572",
-      "email": "dylan@backflowtestersfl.com",
-      "website": "https://www.instagram.com/backflowtestersfl?igsh=ZGJiYjVuaHEwNGZj",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.64,
-      "openingHours": null,
-      "lat": 27.46638,
-      "lon": -82.5976,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1146225798580706",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
+      "rank": 36,
       "id": "ov-82ac166a-4206-4959-ab0a-b55919123735",
       "name": "Plumbco Plumbing Solutions",
       "niche": "plumbing",
@@ -1023,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/502828143255434",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 37,
       "id": "ov-6f405651-3f9a-479e-bbac-72130e44891d",
       "name": "Pipeflow Plumbing",
       "niche": "plumbing",
@@ -1047,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199556877342783",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-b2de5a45-0b02-44bb-b0bc-cb53e46eb418",
       "name": "Logan Plumbing",
       "niche": "plumbing",
@@ -1072,34 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "ov-5c83aff9-aaad-4888-9324-83a8374ee8f0",
-      "name": "Mr. Rooter Plumbing Of The Suncoast",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": "4693 19th Street Ct E, Bradenton, FL, 34203-3769",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37,
-      "openingHours": null,
-      "lat": 27.45778,
-      "lon": -82.53901,
-      "categories": [
-        "business_consulting"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
+      "rank": 39,
       "id": "ov-674b9233-b3ea-4d42-a0c9-0545bdb760cb",
       "name": "Ultra Plumbinig And Drain",
       "niche": "plumbing",
@@ -1120,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 40,
       "id": "ov-cd6fce08-2ced-477c-960a-73fb9a2d177b",
       "name": "Gulf Flow Plumbing",
       "niche": "plumbing",
@@ -1143,11 +975,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/481056431754640",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 41,
+      "id": "ov-32836ddd-6487-4c53-a915-ff9f78969384",
+      "name": "Backflow Testers Of Florida",
+      "niche": "plumbing",
+      "citySlug": "bradenton",
+      "stateCode": "FL",
+      "address": "3612 40th Ave W, Bradenton, FL, 34205",
+      "phone": "(941) 290-9572",
+      "email": "dylan@backflowtestersfl.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 33.64,
+      "openingHours": null,
+      "lat": 27.46638,
+      "lon": -82.5976,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 42,
       "id": "ov-868a19f9-087f-4a64-87eb-43518acca10f",
       "name": "Jason's Plumbing Inc",
       "niche": "plumbing",
@@ -1167,32 +1023,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/306505786386576",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
-      "id": "ov-08a06b01-ce5f-4ba9-bdae-dc4c16202c51",
-      "name": "Wizards and Plumbers Supply Co.",
-      "niche": "plumbing",
-      "citySlug": "bradenton",
-      "stateCode": "FL",
-      "address": null,
-      "phone": null,
-      "email": "wizardsandplumbers@gmail.com",
-      "website": "https://www.wizardsandplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 23.19,
-      "openingHours": null,
-      "lat": 27.50886,
-      "lon": -82.47327,
-      "categories": [
-        "rental_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/406731625845891",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

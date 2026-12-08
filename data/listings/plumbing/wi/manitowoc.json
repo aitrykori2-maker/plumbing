@@ -14,36 +14,12 @@
     "lon": -87.6811,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-ad682fb9-18bc-4b52-9e49-b75f72fbe32d",
-      "name": "Maritime Plumbing & Mechanical LLC",
-      "niche": "plumbing",
-      "citySlug": "manitowoc",
-      "stateCode": "WI",
-      "address": "2214 Franklin St, Manitowoc, WI, 54220",
-      "phone": "(920) 682-8794",
-      "email": "info@maritimepm.com",
-      "website": "http://www.maritimepm.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.5,
-      "openingHours": null,
-      "lat": 44.09089,
-      "lon": -87.67678,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/378534668869616",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-09b9f854-19cf-4c38-b057-3c327fb4aab2",
       "name": "Maritime Plumbing",
       "niche": "plumbing",
@@ -51,11 +27,11 @@
       "stateCode": "WI",
       "address": "2901 Calumet Ave, Manitowoc, WI, 54220-5550",
       "phone": "(920) 682-8794",
-      "email": null,
+      "email": "info@maritimepm.com",
       "website": "http://www.maritimepm.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.45,
+      "score": 66.45,
       "openingHours": null,
       "lat": 44.08564,
       "lon": -87.68393,
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-3ba987bd-b26a-42ab-ae05-2dd821a2115e",
       "name": "TimNate Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-c862fbdc-e729-44f0-8aeb-8a55970b7875",
       "name": "Roto-Rooter Sewer And Drain Cleaning Service",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-d1628162-1c83-4cf0-b191-fb93c460d1d6",
       "name": "Luisier Plumbing Inc",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d103f4f1-33e2-4642-a66a-07c3fc78e9ce",
       "name": "Manitowoc Plumbing Service",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/966642236684434",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-d4cce48b-32d6-457c-824a-3d9f0ab10fce",
       "name": "Meyer Plumbing And Heating LLC",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-091c1b7c-20da-4481-94da-a72535548224",
       "name": "Bayshore Plumbing",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/949399891586393",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

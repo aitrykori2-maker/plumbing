@@ -14,9 +14,9 @@
     "lon": -80.4028,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/658721044490958",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,32 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/179530605510412",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-980707d4-f152-4050-8570-43f807585179",
-      "name": "McGhee Plumbing Electrical & Hvac",
+      "id": "ov-49c49599-aa28-4792-ad43-c44e30ed6f73",
+      "name": "Roto-Rooter Christiansburg, VA",
       "niche": "plumbing",
       "citySlug": "christiansburg",
       "stateCode": "VA",
-      "address": "245 Epperly Dr SE, Christiansburg, VA, 24073",
-      "phone": "(540) 382-0960",
+      "address": "130 Corning Drive, Christiansburg, VA, 24073",
+      "phone": "(540) 579-2705",
       "email": null,
-      "website": "http://www.angieslist.com/companylist/us/va/christiansburg/mc-ghee-plumbing-heating-reviews-6041203.htm",
+      "website": "https://www.rotorooter.com/christiansburgva/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.41,
+      "score": 58.13,
       "openingHours": null,
-      "lat": 37.12467,
-      "lon": -80.39886,
+      "lat": 37.12985,
+      "lon": -80.40894,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,55 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-df7b6a71-e374-4d50-af09-f231af31f8a6",
-      "name": "Roto-Rooter Plumbing and Drain Cleaning Services in Blacksburg",
-      "niche": "plumbing",
-      "citySlug": "christiansburg",
-      "stateCode": "VA",
-      "address": "130 Corning Dr, Christiansburg, VA, 24073",
-      "phone": "(540) 579-2705",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.85,
-      "openingHours": null,
-      "lat": 37.17591,
-      "lon": -80.42135,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-49c49599-aa28-4792-ad43-c44e30ed6f73",
-      "name": "Roto-Rooter Christiansburg, VA",
-      "niche": "plumbing",
-      "citySlug": "christiansburg",
-      "stateCode": "VA",
-      "address": "130 Corning Drive, Christiansburg, VA, 24073",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/christiansburgva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 37.12985,
-      "lon": -80.40894,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

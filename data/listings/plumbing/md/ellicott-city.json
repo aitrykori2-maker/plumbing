@@ -14,9 +14,9 @@
     "lon": -76.8344,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,40 +31,40 @@
       "website": "https://www.supremeservicetoday.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.27,
+      "score": 66.17,
       "openingHours": "Mo-Su 08:00-20:00",
       "lat": 39.2828,
       "lon": -76.80918,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12977450220",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-cbc84115-05e9-404a-8677-8a323291778d",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-523a15b7-1b67-4276-8d56-0cd41b80b5df",
+      "name": "Roto-Rooter Ellicott City, MD",
       "niche": "plumbing",
       "citySlug": "ellicott-city",
       "stateCode": "MD",
-      "address": "3545 Ellicott Mills Dr Ste 102, Ellicott City, MD, 21043-4503",
+      "address": "3545 Ellicott Mills Dr, Ste 102, Ellicott City, MD, 21043",
       "phone": "(410) 701-9045",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/ellicottcitymd/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.73,
+      "score": 58.67,
       "openingHours": null,
-      "lat": 39.27362,
-      "lon": -76.80312,
+      "lat": 39.26733,
+      "lon": -76.7983,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,31 +136,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-8106b60b-3fdf-44de-893b-33ebde4a1bc3",
-      "name": "EverPresent Ellicott City, MD",
+      "id": "ov-fc0eb71c-6e7c-4da6-ac60-54b7ca79de82",
+      "name": "Maryland Plumbing, Heating & Cooling Contractors",
       "niche": "plumbing",
       "citySlug": "ellicott-city",
       "stateCode": "MD",
-      "address": "10176 Baltimore National Pike, Ellicott City, MD, 21042",
-      "phone": "(443) 222-1358",
+      "address": "10176 Baltimore National Pike Ste 205, Ellicott City, MD, 21042-3652",
+      "phone": "(410) 461-5977",
       "email": null,
       "website": "https://everpresent.com/our-locations/ellicott-city-md/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.35,
       "openingHours": null,
-      "lat": 39.28036,
+      "lat": 39.28038,
       "lon": -76.86324,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,62 +180,14 @@
       "lat": 39.26321,
       "lon": -76.8055,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-523a15b7-1b67-4276-8d56-0cd41b80b5df",
-      "name": "Roto-Rooter Ellicott City, MD",
-      "niche": "plumbing",
-      "citySlug": "ellicott-city",
-      "stateCode": "MD",
-      "address": "3545 Ellicott Mills Dr, Ste 102, Ellicott City, MD, 21043",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/ellicottcitymd/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.67,
-      "openingHours": null,
-      "lat": 39.26733,
-      "lon": -76.7983,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterEllicottCityMD/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-fc0eb71c-6e7c-4da6-ac60-54b7ca79de82",
-      "name": "Maryland Plumbing, Heating & Cooling Contractors",
-      "niche": "plumbing",
-      "citySlug": "ellicott-city",
-      "stateCode": "MD",
-      "address": "10176 Baltimore National Pike Ste 205, Ellicott City, MD, 21042-3652",
-      "phone": "(410) 461-5977",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.25,
-      "openingHours": null,
-      "lat": 39.28038,
-      "lon": -76.86324,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-1ade6ee4-0904-45d2-85e1-aed7ce604c52",
       "name": "Cashman Plumbing and Heating",
       "niche": "plumbing",
@@ -255,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160323980655044",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

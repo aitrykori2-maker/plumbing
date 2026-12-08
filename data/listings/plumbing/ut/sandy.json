@@ -14,9 +14,9 @@
     "lon": -111.8505,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 31,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/165048516856178",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-a87444fa-762f-418e-9634-6c0204c77ca5",
+      "name": "Rare Breed Plumbing",
+      "niche": "plumbing",
+      "citySlug": "sandy",
+      "stateCode": "UT",
+      "address": "533 W 9460 S, Sandy, UT, 84070",
+      "phone": "(801) 252-5921",
+      "email": "office@callrarebreed.com",
+      "website": "https://www.callrarebreed.com/plumbing-service-in-sandy-utah/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.12,
+      "openingHours": null,
+      "lat": 40.57917,
+      "lon": -111.90651,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-473415a5-b3c2-4670-9518-788fa4a99a4d",
       "name": "Neon Plumbing And Air",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-4f7e2069-5a5a-456a-81a4-1337f554b534",
       "name": "Bumble Bee Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-4367114f-6d1c-44d2-af03-98a845027c83",
       "name": "YES! Air Conditioning, Heating, Plumbing and Electric",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-9237ee7a-10cf-4342-9e04-26efad97ac81",
       "name": "Plumbing Utah",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-8056b078-e152-4bec-93de-0d595f4d453b",
       "name": "Connect Heating, Air, Plumbing, Electrical & Refrigeration",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-d5e3ff53-2f9b-45bc-a4fb-1ede1fa54f61",
       "name": "Valley Plumbing and Drain Cleaning",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110659350501043",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-29fd1edc-15a9-40d0-9f06-416886f3468f",
       "name": "All Hours Plumbing and Drain",
       "niche": "plumbing",
@@ -208,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-e2d9427c-7e66-4722-b3d2-5546705be975",
-      "name": "Plumber Sandy",
-      "niche": "plumbing",
-      "citySlug": "sandy",
-      "stateCode": "UT",
-      "address": "215 W Sego Lily Dr, Sandy, UT, 84070",
-      "phone": "(801) 876-1182",
-      "email": null,
-      "website": "http://www.plumbersandy.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 40.5695,
-      "lon": -111.89642,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,10 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
+      "id": "osm-node-3485135088",
+      "name": "Captain Plumbing",
+      "niche": "plumbing",
+      "citySlug": "sandy",
+      "stateCode": "UT",
+      "address": "741 East 9000 South Suite 201, Sandy, UT 84094",
+      "phone": "(801) 352-7257",
+      "email": null,
+      "website": "http://www.captainplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.14,
+      "openingHours": "Mo-Fr 07:30-16:30",
+      "lat": 40.58843,
+      "lon": -111.87103,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/3485135088",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-11514975-1b8c-4e02-842c-6fb2b90713c5",
       "name": "CPI Chaparral Plumbing, Inc",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-ee2ab88a-9d1a-475e-b1cd-6ff20b5e4879",
       "name": "Pando Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-34d22f3e-d17d-4120-8e4b-1007611dfbce",
       "name": "Western Heating, Air & Plumbing",
       "niche": "plumbing",
@@ -352,31 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-a87444fa-762f-418e-9634-6c0204c77ca5",
-      "name": "Rare Breed Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sandy",
-      "stateCode": "UT",
-      "address": "533 W 9460 S, Sandy, UT, 84070",
-      "phone": "(801) 252-5921",
-      "email": null,
-      "website": "https://www.callrarebreed.com/plumbing-service-in-sandy-utah/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.12,
-      "openingHours": null,
-      "lat": 40.57917,
-      "lon": -111.90651,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,10 +400,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
+      "id": "osm-node-4993281955",
+      "name": "Connectionz Plumbing Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "sandy",
+      "stateCode": "UT",
+      "address": "9192 South 300 West, Sandy, UT 84070",
+      "phone": "(801) 896-7876",
+      "email": null,
+      "website": "https://www.utahsplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.95,
+      "openingHours": "24/7",
+      "lat": 40.58394,
+      "lon": -111.90128,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/4993281955",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 18,
       "id": "ov-fc6cadb7-e0eb-411f-94c7-373f14ce0f5c",
       "name": "Great Basin Plumbing and Drain Cleaning",
       "niche": "plumbing",
@@ -420,62 +444,14 @@
       "lat": 40.60056,
       "lon": -111.88759,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "osm-node-3485135088",
-      "name": "Captain Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sandy",
-      "stateCode": "UT",
-      "address": "741 East 9000 South Suite 201, Sandy, UT 84094",
-      "phone": "(801) 352-7257",
-      "email": null,
-      "website": "http://www.captainplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.24,
-      "openingHours": "Mo-Fr 07:30-16:30",
-      "lat": 40.58843,
-      "lon": -111.87103,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/3485135088",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "osm-node-4993281955",
-      "name": "Connectionz Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "sandy",
-      "stateCode": "UT",
-      "address": "9192 South 300 West, Sandy, UT 84070",
-      "phone": "(801) 896-7876",
-      "email": null,
-      "website": "https://www.utahsplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.05,
-      "openingHours": "24/7",
-      "lat": 40.58394,
-      "lon": -111.90128,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4993281955",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
       "id": "ov-e1f4e498-4774-43e8-9f19-74f20500d47b",
       "name": "Dash Heating, Air, Plumbing & Electric Llc",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-ba89bb3f-55e6-4b50-bd4c-8ec6d3383064",
       "name": "Beehive Plumbing Sandy",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-8c50ca12-de6f-4847-a9d5-a4b909523e28",
       "name": "All Utah Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-26973868-7adf-4dc2-a9a9-30b9312102e4",
       "name": "AAA Cool Heat Plumb",
       "niche": "plumbing",
@@ -567,35 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/837374163030468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-1bec898b-c1af-43e0-8676-2ea543db8b6f",
-      "name": "Rare Breed Plumbing, Heating, and Air",
-      "niche": "plumbing",
-      "citySlug": "sandy",
-      "stateCode": "UT",
-      "address": "8763 Sandy Pkwy, Sandy, UT, 84070",
-      "phone": "(801) 252-5921",
-      "email": "office@callrarebreed.com",
-      "website": "https://x.com/courtneylundbe3",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.13,
-      "openingHours": null,
-      "lat": 40.59229,
-      "lon": -111.90411,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101097372601611",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-8db3950f-d0fc-4901-9888-43fcb37ad3bc",
       "name": "Best Choice Plumbing LLC",
       "niche": "plumbing",
@@ -612,14 +564,14 @@
       "lat": 40.59502,
       "lon": -111.85401,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-ad93c9b2-9da7-4bfd-9476-870a923ba38b",
       "name": "Word of Mouth Plumbing",
       "niche": "plumbing",
@@ -639,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157598440922545",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-168a9ded-7c65-448c-923a-775e2a4ef7b0",
       "name": "Neighborly Plumbing & Services",
       "niche": "plumbing",
@@ -664,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-41098357-5cdf-48fb-98aa-3058518cde2d",
       "name": "Irepair Plumbing",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-718556fa-f055-48e1-93c6-ff6a9acd1eb2",
       "name": "Sprinkler World Sandy",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-093717df-5c3b-4f26-894c-27dfc124e748",
       "name": "A Broke Girl Plumbing LLC",
       "niche": "plumbing",
@@ -735,11 +687,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/702883806233319",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-d8663bb3-e073-4dd5-99d7-890d5c133416",
       "name": "Drain Kingz Plumbing, LLC",
       "niche": "plumbing",
@@ -759,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104065062362356",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-2c479458-4359-4999-ba32-ff2dacd0db69",
       "name": "Scott Nelson Plumbing",
       "niche": "plumbing",
@@ -784,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-d8eebce0-b65b-4663-a516-a0a366520049",
       "name": "Uni-west",
       "niche": "plumbing",
@@ -808,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -94.0815,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-80806a13-c5a7-4a16-981c-e63921f997f0",
-      "name": "Central Air Conditioning and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "texarkana",
-      "stateCode": "TX",
-      "address": "450 S Kings Hwy, Texarkana, TX, 75501",
-      "phone": "(903) 832-1212",
-      "email": "bstockmann@central-air.com",
-      "website": "http://www.central-air.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.33,
-      "openingHours": null,
-      "lat": 33.41008,
-      "lon": -94.11993,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146928188712462",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-50980e45-68d8-4451-86ac-4e3a5448e246",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -51,11 +27,11 @@
       "stateCode": "TX",
       "address": "450 S Kings Hwy, Texarkana, TX, 75501",
       "phone": "(903) 792-1964",
-      "email": null,
+      "email": "bstockmann@central-air.com",
       "website": "https://www.rotorooter.com/texarkanatx/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.43,
+      "score": 68.43,
       "openingHours": null,
       "lat": 33.41778,
       "lon": -94.12286,
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-414dd45b-b2f9-4c5c-9768-cba90cabdc56",
       "name": "Goff Heating Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-feb1b661-afd0-43d7-af0e-01584222dd74",
-      "name": "Mr. Rooter Plumbing of Texarkana",
-      "niche": "plumbing",
-      "citySlug": "texarkana",
-      "stateCode": "TX",
-      "address": "3024 W 7th St, Texarkana, TX, 75501",
-      "phone": "(430) 200-0324",
-      "email": null,
-      "website": "https://www.mrrooter.com/texarkana/?cid=LSTL_MRR000219",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 33.42084,
-      "lon": -94.08009,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-c02332e0-43ba-4acd-9e19-a3c4be695c7c",
       "name": "Shur-flow Services",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-2dc9a1e1-caec-4ebf-9b7a-83a1bb22593e",
       "name": "William's Plumbing",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-c9ae5d8b-cbfe-4d4f-86da-b8833c69d217",
       "name": "Leak Doc",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-4ca4c450-1568-41f8-b71e-e32e20d304ba",
       "name": "Randy's Plumbing & Heating",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-be51285c-efb5-4fec-a9d0-141bd62c3573",
       "name": "Roto-Rooter Texarkana, TX",
       "niche": "plumbing",
@@ -231,32 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "osm-way-1054065503",
-      "name": "Winston Water Cooler",
-      "niche": "plumbing",
-      "citySlug": "texarkana",
-      "stateCode": "TX",
-      "address": "721 Texas Boulevard, Texarkana, TX 75501",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.1,
-      "openingHours": null,
-      "lat": 33.42553,
-      "lon": -94.04894,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1054065503",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

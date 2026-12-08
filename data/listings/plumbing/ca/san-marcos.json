@@ -14,12 +14,36 @@
     "lon": -117.1744,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 32,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 28,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-78892ac6-a150-4969-af2a-e4b9fe5cd88a",
+      "name": "We Care - San Marcos",
+      "niche": "plumbing",
+      "citySlug": "san-marcos",
+      "stateCode": "CA",
+      "address": "445 Ryan Dr, San Marcos, CA, 92078-4072",
+      "phone": "(951) 268-2781",
+      "email": "wecareleads@wecareteam.com",
+      "website": "https://wecareteam.com/san-marcos/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.33,
+      "openingHours": null,
+      "lat": 33.13608,
+      "lon": -117.19215,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-e7bfcfb7-212c-4f33-8c54-9087ed048b1e",
       "name": "Buddy Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/400937536440632",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-38da6389-1397-441e-9026-33d4c734bf0b",
       "name": "Plumb365",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/325066470688723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-0080958c-ff47-432d-b7aa-3a1ec5024b41",
       "name": "J A Michaels Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-cf2e0fed-5075-4990-b1f4-1da6323f89aa",
       "name": "Proactive Plumbing, Inc.",
       "niche": "plumbing",
@@ -103,7 +127,7 @@
       "website": "http://proactiveplumbinginc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.69,
+      "score": 62.69,
       "openingHours": "Mo-Fr 08:00-20:00; Sa 09:00-17:00",
       "lat": 33.14438,
       "lon": -117.16972,
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-63e64ef3-8d33-4bea-9aa7-b3ce51c5d80e",
       "name": "Right Choice Plumbing",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108621810680000",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-193c2d27-5d1a-4001-9438-a283b58d93eb",
-      "name": "We Care Plumbing Heating And Air",
-      "niche": "plumbing",
-      "citySlug": "san-marcos",
-      "stateCode": "CA",
-      "address": "445 Ryan Dr Ste 101, San Marcos, CA, 92078-4072",
-      "phone": "(760) 858-3830",
-      "email": null,
-      "website": "https://oakislandac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.34,
-      "openingHours": null,
-      "lat": 33.13614,
-      "lon": -117.19195,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,31 +328,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
-      "id": "ov-c45c2dce-aeed-4d14-b4e3-f34021be2230",
-      "name": "Plotke Plumbing & Heating",
+      "id": "ov-5f44bb1c-5a69-4006-834e-b571662af162",
+      "name": "United Plumbing Heating Air & Electric",
       "niche": "plumbing",
       "citySlug": "san-marcos",
       "stateCode": "CA",
-      "address": "120 N Pacific St Ste D3, San Marcos, CA, 92069",
-      "phone": "(760) 307-4196",
+      "address": "120 N Pacific St, San Marcos, CA, 92069-1258",
+      "phone": "(760) 205-1682",
       "email": null,
-      "website": "https://www.plotkeplumbing.com/",
+      "website": "https://localunitedservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.36,
+      "score": 56.35,
       "openingHours": null,
-      "lat": 33.14833,
-      "lon": -117.19408,
+      "lat": 33.14867,
+      "lon": -117.19502,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-ba22c3d8-f0b5-4ffb-8dc9-fa9d61796fbe",
-      "name": "Fonseca Plumbing & Construction",
-      "niche": "plumbing",
-      "citySlug": "san-marcos",
-      "stateCode": "CA",
-      "address": "1379 Corte Bagalso, San Marcos, CA, 92069",
-      "phone": "(760) 458-2078",
-      "email": null,
-      "website": "http://www.fonsecaplumconst.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 33.16617,
-      "lon": -117.18564,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-0e7f7311-c7d5-4ddf-895d-6c36c578d384",
       "name": "Anderson Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-773858d6-29c4-4c3c-ad86-1e9e1df6c305",
       "name": "Asap Drain Guys & Plumbing",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-5a47b418-5bfa-45a4-a3b0-6028fcbe2679",
       "name": "Irritech Sprinkler Repair",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-514268a7-fe9d-480f-9cdf-106ea9ceab6a",
       "name": "North County Water Heater Services",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-a510ae6a-57a6-42cc-91b9-67bb06adbf4f",
       "name": "Oasis Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-14a187e0-ac2b-445b-8fec-0c871a0cac0b",
       "name": "DC Plumbing",
       "niche": "plumbing",
@@ -543,35 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/150860044941886",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-78892ac6-a150-4969-af2a-e4b9fe5cd88a",
-      "name": "We Care - San Marcos",
-      "niche": "plumbing",
-      "citySlug": "san-marcos",
-      "stateCode": "CA",
-      "address": "445 Ryan Dr, San Marcos, CA, 92078-4072",
-      "phone": "(951) 268-2781",
-      "email": "wecareleads@wecareteam.com",
-      "website": "https://wecareteam.com/san-marcos/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.44,
-      "openingHours": null,
-      "lat": 33.13608,
-      "lon": -117.19215,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120159908018008",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-20427ab6-45e0-4b0a-b710-b4e7be609e1b",
       "name": "San marcos plumbing & drain clean",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-0f938aa5-6286-47fb-9bcb-66aed1aa69d9",
       "name": "20/20 Plumbing & Heating, Inc (ca-sd)",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-1f0e41b4-85e5-4fce-a8f0-947f90673c73",
       "name": "Express Water Heaters",
       "niche": "plumbing",
@@ -639,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1061539637036450",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-450f5979-8414-4308-b5ca-7ea03da34b42",
       "name": "911 Plumbing & Drain Rescue",
       "niche": "plumbing",
@@ -663,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1280253165173826",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-07242822-1a2f-4f8b-ae09-6575ae5be604",
       "name": "Greenyard Works",
       "niche": "plumbing",
@@ -688,58 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-44fc2d2b-f163-4a78-9042-7eec9d18d6ba",
-      "name": "Paschall Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "san-marcos",
-      "stateCode": "CA",
-      "address": "288 Distribution St, San Marcos, CA, 92078-4358",
-      "phone": null,
-      "email": null,
-      "website": "https://www.paschallplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.29,
-      "openingHours": null,
-      "lat": 33.13628,
-      "lon": -117.15192,
-      "categories": [
-        "accountant"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-5f44bb1c-5a69-4006-834e-b571662af162",
-      "name": "United Plumbing Heating Air & Electric",
-      "niche": "plumbing",
-      "citySlug": "san-marcos",
-      "stateCode": "CA",
-      "address": "120 N Pacific St, San Marcos, CA, 92069-1258",
-      "phone": "(760) 205-1682",
-      "email": null,
-      "website": "https://localunitedservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.26,
-      "openingHours": null,
-      "lat": 33.14867,
-      "lon": -117.19502,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-112a5c74-20c7-41cd-ae4f-f510f9a175c2",
       "name": "Mr. Drain Plumbing",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-dfe7b541-ca1a-42c5-8ce8-28be1b90cc7a",
       "name": "Packard Plumbing",
       "niche": "plumbing",
@@ -783,8 +687,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113698353727771",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

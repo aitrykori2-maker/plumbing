@@ -15,8 +15,8 @@
     "timezone": "America/New_York"
   },
   "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108152517417563",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,38 +132,14 @@
       "lat": 35.2942,
       "lon": -81.54011,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-e38422a6-702f-48b0-b64d-3352c160d079",
-      "name": "Piedmont HVAC Plumbing Chimney",
-      "niche": "plumbing",
-      "citySlug": "shelby",
-      "stateCode": "NC",
-      "address": "501 N Washington St, Shelby, NC, 28150-4409",
-      "phone": "(704) 741-6407",
-      "email": "office@piedmonthvacpc.com",
-      "website": "https://www.piedmonthvacpc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.41,
-      "openingHours": null,
-      "lat": 35.29685,
-      "lon": -81.53868,
-      "categories": [
-        "chimney_sweep"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104219418656696",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-d6b7af93-3ebc-43ad-b95a-c88e527eae69",
       "name": "Shelby Plumbing Co.",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-bb7d3f19-d8f2-4853-a24d-fb1949d822a8",
       "name": "Phil Champion",
       "niche": "plumbing",
@@ -207,8 +183,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260548280640358",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-fc88d1b9-1bf9-4e09-aa16-c14c4604aa1e",
+      "name": "Piedmont Hvac Plumbing Chimney Llc",
+      "niche": "plumbing",
+      "citySlug": "shelby",
+      "stateCode": "NC",
+      "address": "1607 E Marion St, Shelby, NC, 28150-4938",
+      "phone": "(704) 419-0985",
+      "email": null,
+      "website": "http://www.piedmontchimneyhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.03,
+      "openingHours": null,
+      "lat": 35.28765,
+      "lon": -81.4938,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

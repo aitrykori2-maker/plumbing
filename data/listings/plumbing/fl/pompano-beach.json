@@ -14,12 +14,36 @@
     "lon": -80.1312,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 68,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 55,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-391255fc-0576-4c4b-afb3-e6201269237f",
+      "name": "Roto-Rooter Pompano Beach, FL",
+      "niche": "plumbing",
+      "citySlug": "pompano-beach",
+      "stateCode": "FL",
+      "address": "1901 Green Rd, Ste H, Pompano Beach, FL, 33064",
+      "phone": "(954) 974-1355",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/pompanobeachfl/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.56,
+      "openingHours": null,
+      "lat": 26.23059,
+      "lon": -80.12511,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-03128459-bdea-4a4d-8df3-5a6191243fec",
       "name": "Pride Air Conditioning and Appliance",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/210304908988315",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-a586cd7f-9b62-421c-ae38-36c25d8ae62f",
       "name": "Lindstrom Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213305602043543",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-a8055982-a76a-4f80-9d9b-eb67e988ac35",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1901 Green Road, Pompano Beach, FL, 33064",
-      "phone": "(954) 974-1355",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/pompanobeachfl/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.13,
-      "openingHours": null,
-      "lat": 26.29166,
-      "lon": -80.14975,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,11 +111,83 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/690167901043567",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-3869100b-9243-400d-bcc3-07ce780ece66",
+      "name": "Ringemann Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pompano-beach",
+      "stateCode": "FL",
+      "address": "1480 SW 3rd St Ste C7, Pompano Beach, FL, 33069",
+      "phone": "(305) 635-4516",
+      "email": "ana.c.lacayo@ringemann.com",
+      "website": "https://www.ringemannplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.36,
+      "openingHours": null,
+      "lat": 26.22477,
+      "lon": -80.14365,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-d1d96ac9-6a8e-4aa5-9703-c4e59136a075",
+      "name": "Beneath Your Feet Plumbing",
+      "niche": "plumbing",
+      "citySlug": "pompano-beach",
+      "stateCode": "FL",
+      "address": "551 NE 28th Ct, Pompano Beach, FL, 33064",
+      "phone": "(954) 618-3554",
+      "email": "byfplumbing@gmail.com",
+      "website": "http://byfplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.29,
+      "openingHours": null,
+      "lat": 26.26642,
+      "lon": -80.11472,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
+      "id": "ov-732ef5fc-c59f-4f77-9d3a-8bb8b5acefe0",
+      "name": "Priscilla's Plumbing - The Family Owned Plumber Company",
+      "niche": "plumbing",
+      "citySlug": "pompano-beach",
+      "stateCode": "FL",
+      "address": "3001 SW 10th St, Pompano Beach, FL, 33069",
+      "phone": "(954) 325-4831",
+      "email": "support@priscillasplumbing.com",
+      "website": "http://www.priscillasplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.15,
+      "openingHours": null,
+      "lat": 26.21588,
+      "lon": -80.16417,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-f02ede63-0639-47da-a2c7-3cce23fe3500",
       "name": "RainSoft",
       "niche": "plumbing",
@@ -136,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "id": "ov-88bf6b99-672f-41a4-afc5-045003f634d2",
       "name": "Trust Rooter",
       "niche": "plumbing",
@@ -151,7 +223,7 @@
       "website": "https://trustrooter.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.32,
+      "score": 65.82,
       "openingHours": null,
       "lat": 26.23094,
       "lon": -80.20803,
@@ -160,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/trustrooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "id": "ov-dd641ae8-6c01-4b87-a57b-64bc36f64dc0",
       "name": "Victory Plumbing Inc",
       "niche": "plumbing",
@@ -184,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "id": "ov-fe942b8d-0a7d-441d-8680-367995c298f3",
       "name": "Jenco Plumbing Services",
       "niche": "plumbing",
@@ -208,19 +280,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-131fd478-e369-4c3a-8bd5-b5c9affc385f",
-      "name": "John The Plumber",
+      "rank": 12,
+      "id": "ov-ad20c367-9299-42ac-9854-c6221303c9c0",
+      "name": "Water Heaters Only",
       "niche": "plumbing",
       "citySlug": "pompano-beach",
       "stateCode": "FL",
       "address": "1571 SW 3rd St, Pompano Beach, FL, 33069-3245",
-      "phone": "(954) 807-2394",
+      "phone": "(954) 507-4328",
       "email": null,
-      "website": "https://johntheplumberfl.com/",
+      "website": "http://waterheatersonlyfl.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.49,
@@ -232,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "id": "ov-22cc05f6-067f-4fad-b083-beb70ca29133",
       "name": "Rapid-Rooter Plumbing & Drain Service",
       "niche": "plumbing",
@@ -256,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "id": "ov-1860fae5-3903-4b18-ac9d-b311349d25f8",
       "name": "Sam Jolley's Plumbing",
       "niche": "plumbing",
@@ -280,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 15,
       "id": "ov-9aa645ea-1168-4ea1-b08b-29a03c267fab",
       "name": "Mike Douglass Plumbing",
       "niche": "plumbing",
@@ -304,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 16,
       "id": "ov-1691f4f4-cd2e-40ae-8e80-50fd0270fa85",
       "name": "Air America Air Conditioning & Plumbing, Llc",
       "niche": "plumbing",
@@ -328,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "id": "ov-283069fd-d0db-46e1-bfcf-4cc4b6829248",
       "name": "A-1 Quality Plumbing",
       "niche": "plumbing",
@@ -352,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 18,
       "id": "ov-141a58ac-afec-4051-97c8-7dcfebb8f8be",
       "name": "Mainline Plumbing Service Inc.",
       "niche": "plumbing",
@@ -376,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 19,
       "id": "ov-7d67a159-f2e7-4a22-af1e-06ae5ebc3ce6",
       "name": "Televac South Inc",
       "niche": "plumbing",
@@ -400,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 20,
       "id": "ov-b63c7da1-1db5-492d-b309-c675069c22ae",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -424,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 21,
       "id": "ov-1b72ac71-59b6-4489-a538-07e3468c2a74",
       "name": "Bradshaw Plumbing Inc.",
       "niche": "plumbing",
@@ -448,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 22,
       "id": "ov-a7272b33-b7ee-4fa8-9d2a-6eeeeeef4d59",
       "name": "Dixie Plumbing Service Inc.",
       "niche": "plumbing",
@@ -472,19 +544,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-3b66c0d1-8873-45fb-bfb3-e99399eb2956",
-      "name": "Greenteam | Building Services",
+      "rank": 23,
+      "id": "ov-b96f3066-0fb3-454d-ad7f-345fcfbb94be",
+      "name": "Green Team Plumbing & Backflow",
       "niche": "plumbing",
       "citySlug": "pompano-beach",
       "stateCode": "FL",
       "address": "2100 N Andrews Ave, Pompano Beach, FL, 33069-1417",
-      "phone": "(954) 210-4100",
+      "phone": "(877) 614-7336",
       "email": null,
-      "website": "https://www.getgreenteam.com/",
+      "website": "https://www.greenteamplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.42,
@@ -496,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 24,
       "id": "ov-046b9682-1aae-402a-9057-94600377e839",
       "name": "Blount Plumbing",
       "niche": "plumbing",
@@ -519,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121195134632002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-ad20c367-9299-42ac-9854-c6221303c9c0",
-      "name": "Water Heaters Only",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1571 SW 3rd St, Pompano Beach, FL, 33069-3245",
-      "phone": "(954) 507-4328",
-      "email": null,
-      "website": "http://waterheatersonlyfl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.38,
-      "openingHours": null,
-      "lat": 26.22682,
-      "lon": -80.1437,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 25,
       "id": "ov-2b9bd0f5-df10-49b5-bc2b-8d111ed41c25",
       "name": "Conner Plumbing",
       "niche": "plumbing",
@@ -568,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-2a42a580-bc63-4bf5-a527-800a5298dfb8",
-      "name": "South Shore Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1480 Sw 3rd St Ste C7, Pompano Beach, FL, 33069-3225",
-      "phone": "(954) 421-1373",
-      "email": null,
-      "website": "http://www.southshoreplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 26.22479,
-      "lon": -80.14359,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-6d559514-4459-481d-b902-445883f09525",
       "name": "Dascor Plumbing",
       "niche": "plumbing",
@@ -616,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-ad81e35e-1491-48b5-aeac-3020756f08a2",
       "name": "Neighbhood Plumber",
       "niche": "plumbing",
@@ -640,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "ov-cfb54484-16d1-4393-922b-26bde2880a00",
       "name": "Cast Iron Specialists",
       "niche": "plumbing",
@@ -664,58 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "ov-7d6e07da-ab29-409b-ae16-a61904178d99",
-      "name": "Cape Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "551 NE 28th Ct, Pompano Beach, FL, 33064",
-      "phone": "(954) 260-5352",
-      "email": null,
-      "website": "https://www.capeplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 26.26631,
-      "lon": -80.11471,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
-      "id": "ov-ec02cbac-784f-4482-907b-2a5ece92169b",
-      "name": "Priscilla's Plumbing - Cast Iron Plumbing Specialist",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1321 S Dixie Highway E, Pompano Beach, FL, 33060",
-      "phone": "(954) 325-4831",
-      "email": null,
-      "website": "https://priscillasplumbing.com/cast-iron-plumbing/?utm_medium=cast+iron",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 26.21264,
-      "lon": -80.13188,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
       "id": "ov-1127f1e1-1751-4211-821a-0acf55cd30c2",
       "name": "Plumbing Troopers",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-9409774c-907a-43cc-b803-792aa109c509",
       "name": "Champagne Plumbing",
       "niche": "plumbing",
@@ -760,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-161fc3ba-0493-4198-99a5-60ffa1e11faf",
-      "name": "Trust Rooter Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1771 Blount Rd Ste 215, Pompano Beach, FL, 33069-5123",
-      "phone": "(954) 707-6556",
-      "email": null,
-      "website": "https://www.trustrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 26.25162,
-      "lon": -80.16542,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-b619a256-5508-4be4-8e8d-126cb299f28f",
       "name": "Pumping Station Service Center",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-c14ce033-9c1d-44b5-8916-8f870a1cc770",
       "name": "Total Comfort Plumbing",
       "niche": "plumbing",
@@ -832,82 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-0add1c09-abe4-48b6-871c-1c17998378d4",
-      "name": "Rapid-Rooter Plumbing of Pompano Beach",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "3200 W Copans Rd, Pompano Beach, FL, 33069",
-      "phone": "(954) 271-0547",
-      "email": null,
-      "website": "http://www.rapidrooter.com/pompano-beach-fl-plumber/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 26.25959,
-      "lon": -80.16523,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/plumberflorida",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-a0a8f6e0-77e8-4539-a912-c6d7ccd3ce12",
-      "name": "Plumbing World Inc.",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1777 NE 33rd St, Pompano Beach, FL, 33064",
-      "phone": "(954) 781-2255",
-      "email": null,
-      "website": "http://plumbingstorepompanobeach.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.13,
-      "openingHours": null,
-      "lat": 26.27222,
-      "lon": -80.09839,
-      "categories": [
-        "kitchen_and_bath_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
-      "id": "ov-617ab40a-0b34-48cb-9277-f9b714984def",
-      "name": "Elite Plumbing Team",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "4100 N Powerline Rd Ste F-5, Pompano Beach, FL, 33064",
-      "phone": "(954) 766-1313",
-      "email": null,
-      "website": "https://eliteplumbingteam.com/plumbers-pompano-beach",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.12,
-      "openingHours": null,
-      "lat": 26.28112,
-      "lon": -80.15224,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-e76d3079-1f61-4d65-aa45-704746c9a7fa",
       "name": "A Better Plumbing & Remodeling",
       "niche": "plumbing",
@@ -927,35 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1475844456057832",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
-      "id": "ov-28f58df8-4ec6-4cff-8d57-9592eac26d5f",
-      "name": "ESO Decorative Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1771 N Powerline Rd, Pompano Beach, FL, 33069",
-      "phone": "(954) 973-0020",
-      "email": null,
-      "website": "http://www.europeansinkoutlet.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.26,
-      "openingHours": null,
-      "lat": 26.25255,
-      "lon": -80.15237,
-      "categories": [
-        "kitchen_and_bath_store"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 34,
       "id": "ov-89659416-9717-4535-832a-88d163db9a68",
       "name": "Dr. Fin AC & Plumbing",
       "niche": "plumbing",
@@ -976,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 35,
       "id": "ov-cdb3c5bb-e208-48d5-8dd5-611bfc6a74c0",
       "name": "All Plumbing Pompano Beach Pros",
       "niche": "plumbing",
@@ -1000,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 36,
       "id": "ov-a7a2147b-6164-4b52-86e4-e1ad41ce0ec6",
       "name": "Expert Plumbing",
       "niche": "plumbing",
@@ -1024,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 37,
       "id": "ov-ba7a7ced-3f83-4b80-af3e-4afca44a578f",
       "name": "1-800-plumber +air",
       "niche": "plumbing",
@@ -1048,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-73e12ff7-5f5f-499a-9c9a-b2fe5eff44ac",
       "name": "Doctor Plumber",
       "niche": "plumbing",
@@ -1072,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-b46548a5-3391-4ae4-a96f-1ca86c240ff3",
       "name": "Pompano Beach Noland",
       "niche": "plumbing",
@@ -1095,35 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108008368543868",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-b96f3066-0fb3-454d-ad7f-345fcfbb94be",
-      "name": "Green Team Plumbing & Backflow",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "2100 N Andrews Ave, Pompano Beach, FL, 33069-1417",
-      "phone": "(877) 614-7336",
-      "email": null,
-      "website": "https://www.greenteamplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.32,
-      "openingHours": null,
-      "lat": 26.25649,
-      "lon": -80.14,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 40,
       "id": "ov-2563320f-1c14-4da4-b246-f551d9865833",
       "name": "Pompano Plumbing, Inc.",
       "niche": "plumbing",
@@ -1144,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 41,
       "id": "ov-a0afa975-81f1-4019-afbf-05a6f2e2fe49",
       "name": "Bob's Plumbing",
       "niche": "plumbing",
@@ -1168,34 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
-      "id": "ov-d74d6c1f-2e9b-4a27-839f-732102ee3415",
-      "name": "John Dowling-Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "6220 NW 2nd St, Pompano Beach, FL, 33063",
-      "phone": "(954) 478-1148",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.82,
-      "openingHours": null,
-      "lat": 26.23219,
-      "lon": -80.20791,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 50,
+      "rank": 42,
       "id": "ov-3f2a5237-bdd1-4613-940b-53e54be65cfb",
       "name": "Fusion Plumbing",
       "niche": "plumbing",
@@ -1215,35 +1023,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/965595003313053",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
-      "id": "ov-732ef5fc-c59f-4f77-9d3a-8bb8b5acefe0",
-      "name": "Priscilla's Plumbing - The Family Owned Plumber Company",
+      "rank": 43,
+      "id": "ov-d5b0bbba-bbf9-4ed7-a25d-c82d5c3e621c",
+      "name": "Best Plumbing",
       "niche": "plumbing",
       "citySlug": "pompano-beach",
       "stateCode": "FL",
-      "address": "3001 SW 10th St, Pompano Beach, FL, 33069",
-      "phone": "(954) 325-4831",
-      "email": "support@priscillasplumbing.com",
-      "website": "http://www.priscillasplumbing.com/",
+      "address": "49 N Federal Hwy, Pompano Beach, FL, 33062-4304",
+      "phone": "(954) 732-4965",
+      "email": "ruweplumbing@hotmail.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 46.17,
+      "score": 47.2,
       "openingHours": null,
-      "lat": 26.21588,
-      "lon": -80.16417,
+      "lat": 26.23228,
+      "lon": -80.10305,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186866717851543",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 44,
       "id": "ov-91fe9bac-b697-4923-9ea7-cd72c8946a26",
       "name": "Mckee Marketing Group",
       "niche": "plumbing",
@@ -1264,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 45,
       "id": "ov-bcfdef82-e4f7-4a89-adfe-c8c612a71e54",
       "name": "B&d Environmental Group",
       "niche": "plumbing",
@@ -1288,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 46,
       "id": "ov-6164914d-a261-4fe4-a091-3f1c0675db39",
       "name": "Culligan Water Treatment",
       "niche": "plumbing",
@@ -1312,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 47,
       "id": "ov-57511ded-3521-4ae6-84b4-4b9c1d98de2f",
       "name": "True Plumbing Solutions",
       "niche": "plumbing",
@@ -1336,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 48,
       "id": "ov-bed8fe9e-bf2c-41fa-ad86-b1dff0759b82",
       "name": "Hartzell Plumbing",
       "niche": "plumbing",
@@ -1360,34 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-3869100b-9243-400d-bcc3-07ce780ece66",
-      "name": "Ringemann Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1480 SW 3rd St Ste C7, Pompano Beach, FL, 33069",
-      "phone": "(305) 635-4516",
-      "email": "ana.c.lacayo@ringemann.com",
-      "website": "https://www.ringemannplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.24,
-      "openingHours": null,
-      "lat": 26.22477,
-      "lon": -80.14365,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102669142135923",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 49,
       "id": "ov-4a03bd14-cad0-410e-8fa3-d58a871239ce",
       "name": "Sherman Plumbing Inc",
       "niche": "plumbing",
@@ -1408,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 50,
       "id": "ov-f14b62d7-f408-46ff-b477-40df6ea352f5",
       "name": "South Florida Plumbing And Backflow LLC",
       "niche": "plumbing",
@@ -1431,83 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/264956554198825",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
-      "id": "ov-391255fc-0576-4c4b-afb3-e6201269237f",
-      "name": "Roto-Rooter Pompano Beach, FL",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "1901 Green Rd, Ste H, Pompano Beach, FL, 33064",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/pompanobeachfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.85,
-      "openingHours": null,
-      "lat": 26.23059,
-      "lon": -80.12511,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterPompanoBeachFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
-      "id": "ov-d1d96ac9-6a8e-4aa5-9703-c4e59136a075",
-      "name": "Beneath Your Feet Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "551 NE 28th Ct, Pompano Beach, FL, 33064",
-      "phone": "(954) 618-3554",
-      "email": "byfplumbing@gmail.com",
-      "website": "http://byfplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.47,
-      "openingHours": null,
-      "lat": 26.26642,
-      "lon": -80.11472,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/441444702960396",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
-      "id": "ov-980562f0-e67b-4bda-b9ff-7c8e4b1319b6",
-      "name": "Ruwe Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "49 N Federal Hwy, Pompano Beach, FL, 33062-4304",
-      "phone": "(954) 790-9376",
-      "email": "ruweplumbing@hotmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.64,
-      "openingHours": null,
-      "lat": 26.23221,
-      "lon": -80.10321,
-      "categories": [
-        "building_or_construction_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112691282132585",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
+      "rank": 51,
       "id": "ov-ca18d512-118b-418f-9b98-a3e247dec3d7",
       "name": "Drain Enforcement Agency",
       "niche": "plumbing",
@@ -1527,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/877628638763609",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 52,
       "id": "ov-6d2f8d71-53c1-4e1f-8ab5-2a72333385e9",
       "name": "Broward Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 53,
       "id": "ov-940714fb-58bb-4001-8ba8-65c316f55851",
       "name": "Leak Detective",
       "niche": "plumbing",
@@ -1576,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
-      "id": "ov-d5b0bbba-bbf9-4ed7-a25d-c82d5c3e621c",
-      "name": "Best Plumbing",
-      "niche": "plumbing",
-      "citySlug": "pompano-beach",
-      "stateCode": "FL",
-      "address": "49 N Federal Hwy, Pompano Beach, FL, 33062-4304",
-      "phone": "(954) 732-4965",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.2,
-      "openingHours": null,
-      "lat": 26.23228,
-      "lon": -80.10305,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 67,
+      "rank": 54,
       "id": "ov-da0668e9-fb3e-4ce4-9113-2cc2e60dd364",
       "name": "911 Home Experts",
       "niche": "plumbing",
@@ -1624,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 55,
       "id": "ov-ab49c8d0-f0e1-4557-a564-d15698985d1b",
       "name": "Florida Tropical Plumbing , Inc.",
       "niche": "plumbing",
@@ -1648,7 +1336,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

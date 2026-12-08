@@ -14,33 +14,33 @@
     "lon": -94.924,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-80a93411-9a78-4f6b-904e-d958c070fec9",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-9fa2bab8-33a9-4894-a243-2155045b1d67",
+      "name": "Roto-Rooter Leavenworth, KS",
       "niche": "plumbing",
       "citySlug": "leavenworth",
       "stateCode": "KS",
-      "address": "324 Santa Fe St, Leavenworth, KS, 66048-4537",
+      "address": "324 Santa Fe St, Leavenworth, KS, 66048",
       "phone": "(913) 828-5855",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/leavenworthks/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.62,
+      "score": 58.84,
       "openingHours": null,
-      "lat": 39.29276,
-      "lon": -94.90753,
+      "lat": 39.31035,
+      "lon": -94.92793,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-9fa2bab8-33a9-4894-a243-2155045b1d67",
-      "name": "Roto-Rooter Leavenworth, KS",
-      "niche": "plumbing",
-      "citySlug": "leavenworth",
-      "stateCode": "KS",
-      "address": "324 Santa Fe St, Leavenworth, KS, 66048",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/leavenworthks/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.85,
-      "openingHours": null,
-      "lat": 39.31035,
-      "lon": -94.92793,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLeavenworthKS/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

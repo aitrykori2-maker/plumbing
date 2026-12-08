@@ -14,9 +14,9 @@
     "lon": -95.2641,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 28,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 27,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120692316318",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -151,43 +151,19 @@
       "website": "https://www.johnsonplumbinglawrence.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.16,
+      "score": 62.06,
       "openingHours": null,
       "lat": 38.92893,
       "lon": -95.2638,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/8840318635",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "osm-node-8840558547",
-      "name": "Reeves-Wiedeman",
-      "niche": "plumbing",
-      "citySlug": "lawrence",
-      "stateCode": "KS",
-      "address": "2420 West 31st Street, Lawrence, KS 66047",
-      "phone": "(785) 841-5815",
-      "email": "lawrence@rwco.com",
-      "website": "https://rwco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.16,
-      "openingHours": null,
-      "lat": 38.9288,
-      "lon": -95.26531,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8840558547",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "osm-node-11733082144",
       "name": "Uncle Huck Rooter and Septic",
       "niche": "plumbing",
@@ -199,19 +175,19 @@
       "website": "https://unclehuck.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.07,
+      "score": 61.97,
       "openingHours": null,
       "lat": 38.94118,
       "lon": -95.22069,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/11733082144",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-9d399049-7385-4266-be5f-92b55a663217",
       "name": "Pronto Rooter",
       "niche": "plumbing",
@@ -223,7 +199,7 @@
       "website": "https://www.lawrencekansasplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.26,
+      "score": 60.26,
       "openingHours": "Mo-Th 07:30-19:00; Fr 07:30-17:00; Sa 09:00-15:00",
       "lat": 38.93176,
       "lon": -95.24801,
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-4a86111a-3b85-469e-9fa8-ee4b66af4abb",
       "name": "Kastl Plumbing",
       "niche": "plumbing",
@@ -247,7 +223,7 @@
       "website": "http://kastlplumbing.wix.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.21,
+      "score": 60.21,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 38.96348,
       "lon": -95.30893,
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-816788c2-9d25-4396-9dd4-74447e901fb6",
       "name": "TKO Plumbing and Drain Cleaning Lawrence",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-1bffcb64-0000-4ce0-8a2b-53f95f6e6791",
       "name": "Action Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-dd9312ce-58d1-429b-ae15-ce8a69449bd9",
       "name": "Kansas Plumbing Solutions LLC",
       "niche": "plumbing",
@@ -324,14 +300,14 @@
       "lat": 38.98536,
       "lon": -95.25259,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-c77cb09c-0b6e-4a7d-aca6-6038ef9c7629",
       "name": "Blue Duck Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-f7340f01-2da2-4cd6-8041-7f0306275751",
       "name": "Dunco Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-44515e44-1578-4272-a96b-d46408cd62bb",
       "name": "KB Complete Plumbing, Heating, Cooling & Electrical Inc.",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-e42eb5ee-0ea8-41bd-b310-99ea89174073",
       "name": "Mr. Rooter Plumbing Of Lawrence",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-5faeb333-df92-4f70-818b-73e538459751",
       "name": "Floyd's Drain Cleaning",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-dd21e1d3-bfc6-4dc1-8efc-33045b102654",
       "name": "Avantel Plumbing Drain Cleaning and Water Heater Services of Lawrence KS",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-f75bce0b-6a99-4454-8353-aea7f2a0aae0",
       "name": "Chaney Services Llc.",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-432a8edf-2b8a-4d1b-b668-a99c074b36dc",
       "name": "Honey-Bee Septic Service",
       "niche": "plumbing",
@@ -519,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/397473140449672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-84d8878e-776a-4856-8bd9-d7201985b000",
       "name": "Snake 'n' Rooter Plumbing Company",
       "niche": "plumbing",
@@ -543,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236822213329475",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "osm-node-8840637855",
       "name": "Stuart Plumbing",
       "niche": "plumbing",
@@ -559,19 +535,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.16,
+      "score": 44.06,
       "openingHours": null,
       "lat": 38.92896,
       "lon": -95.26605,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/8840637855",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-c52d362c-1c3c-497d-b428-cac46ba5870f",
       "name": "Sneegas Plumbing",
       "niche": "plumbing",
@@ -591,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1736940649872500",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-f8ee2419-ea8e-4c09-9b53-7f01da6d693e",
       "name": "Regnier Plumbing Llc",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-9c59a73f-fc44-4618-a396-1fbd1ff8afb1",
       "name": "Pipe Pro's Plumbing Mechanical HVAC",
       "niche": "plumbing",
@@ -639,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/959875823868567",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-0f6f61d4-885a-4f92-a20d-b1b871dfd927",
       "name": "Vito's Plumbing",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-0bff34f2-ac59-46de-975e-6539a0dd81be",
       "name": "United Heating Cooling & Plumbing",
       "niche": "plumbing",
@@ -688,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

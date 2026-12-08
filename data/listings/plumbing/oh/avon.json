@@ -14,108 +14,36 @@
     "lon": -82.0187,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-fb62fd23-ca5f-42e6-a8a0-784a2e7a0e00",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-19248c96-af09-48f3-a750-4230035c4442",
+      "name": "Roto-Rooter Avon, OH",
       "niche": "plumbing",
       "citySlug": "avon",
       "stateCode": "OH",
-      "address": "1353 Lear Industrial Pkwy, Avon, OH, 44011-1360",
+      "address": "1353 Lear Industrial Pkwy, Avon, OH, 44011",
       "phone": "(440) 945-7002",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/avonoh/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.64,
+      "score": 58.83,
       "openingHours": null,
-      "lat": 41.47008,
-      "lon": -81.9921,
+      "lat": 41.45171,
+      "lon": -82.03542,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-0b56811b-ae76-4963-9111-0c0e19ef0127",
-      "name": "Pompeii's Plumbing, Sewer & Drain",
-      "niche": "plumbing",
-      "citySlug": "avon",
-      "stateCode": "OH",
-      "address": "33751 Lear Industrial Pkwy, Avon, OH, 44011-1301",
-      "phone": "(440) 586-7525",
-      "email": null,
-      "website": "https://www.pompeiis.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.29,
-      "openingHours": null,
-      "lat": 41.47328,
-      "lon": -81.99055,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-f585e145-3cbb-4f4f-aae8-f881408c4c3f",
-      "name": "Stack Heating Cooling Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "avon",
-      "stateCode": "OH",
-      "address": "37520 Colorado Ave, Avon, OH, 44011",
-      "phone": "(440) 294-8979",
-      "email": null,
-      "website": "https://stackheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 41.45719,
-      "lon": -82.03769,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-e8ebac7b-fbf3-4ae6-8785-877bd4e91cef",
-      "name": "Jd's Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "avon",
-      "stateCode": "OH",
-      "address": "1351 Lear Industrial Pkwy, Avon, OH, 44011-1360",
-      "phone": "(440) 455-9625",
-      "email": null,
-      "website": "https://jdsplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 41.47029,
-      "lon": -81.99174,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-53bfe270-9457-4344-bbe8-d4fb347e4d19",
       "name": "Speedy Drain Pros",
       "niche": "plumbing",
@@ -127,7 +55,7 @@
       "website": "https://speedydrainpros.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.24,
+      "score": 58.29,
       "openingHours": null,
       "lat": 41.47328,
       "lon": -81.99055,
@@ -136,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "id": "ov-e4f8e537-4cdd-4d08-ba82-d6579cc3e2d7",
+      "name": "Leonard's Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "avon",
+      "stateCode": "OH",
+      "address": "1351 Lear Industrial Pkwy, Avon, OH, 44011-1360",
+      "phone": "(440) 937-1822",
+      "email": null,
+      "website": "https://jdsplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.17,
+      "openingHours": null,
+      "lat": 41.47029,
+      "lon": -81.99174,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-5094be6a-8a3b-49bd-9dfa-8f3da44ace76",
       "name": "ASAP Plumbing",
       "niche": "plumbing",
@@ -159,59 +111,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111056867348825",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-e4f8e537-4cdd-4d08-ba82-d6579cc3e2d7",
-      "name": "Leonard's Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "avon",
-      "stateCode": "OH",
-      "address": "1351 Lear Industrial Pkwy, Avon, OH, 44011-1360",
-      "phone": "(440) 937-1822",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.17,
-      "openingHours": null,
-      "lat": 41.47029,
-      "lon": -81.99174,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-19248c96-af09-48f3-a750-4230035c4442",
-      "name": "Roto-Rooter Avon, OH",
-      "niche": "plumbing",
-      "citySlug": "avon",
-      "stateCode": "OH",
-      "address": "1353 Lear Industrial Pkwy, Avon, OH, 44011",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/avonoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 41.45171,
-      "lon": -82.03542,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAvonOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 5,
       "id": "ov-a40ab70d-1846-49b3-b841-0875741632ef",
       "name": "Avon Plumbing",
       "niche": "plumbing",
@@ -232,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -92.6248,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-cf7f0e38-f40b-435f-92c6-f60ce9c96520",
-      "name": "Steiner Plumbing, Electric & Heating",
-      "niche": "plumbing",
-      "citySlug": "river-falls",
-      "stateCode": "WI",
-      "address": "N8230 945th St, River Falls, WI, 54022",
-      "phone": "(715) 425-5544",
-      "email": null,
-      "website": "http://www.steinerinc.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.48,
-      "openingHours": null,
-      "lat": 44.8388,
-      "lon": -92.60446,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-6afc2349-8099-4c66-95b2-cd081600c308",
       "name": "Hurlburt Heating & Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-ff270071-d1dd-4abb-808b-d828ee8dcbd3",
       "name": "Darrell's Septic Service",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178133384898",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-244fc054-0cdc-4b43-bf88-5ba00e51b382",
       "name": "Joe Nance Plumbing & Water Conditioning Systems",
       "niche": "plumbing",
@@ -112,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

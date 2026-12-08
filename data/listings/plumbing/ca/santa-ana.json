@@ -14,12 +14,60 @@
     "lon": -117.8819,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 72,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 65,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c804820a-ac3d-44ce-847c-fdc1ec1f71a5",
+      "name": "Epipe - Pipe Restoration Inc.",
+      "niche": "plumbing",
+      "citySlug": "santa-ana",
+      "stateCode": "CA",
+      "address": "2926 W Pendleton Ave, Santa Ana, CA, 92704-4939",
+      "phone": "(800) 359-6369",
+      "email": "info@whyrepipe.com",
+      "website": "https://whyrepipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.43,
+      "openingHours": null,
+      "lat": 33.71627,
+      "lon": -117.9097,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-19eb3dfa-b03c-4883-a208-e9e8224261f2",
+      "name": "Propel Plumbing",
+      "niche": "plumbing",
+      "citySlug": "santa-ana",
+      "stateCode": "CA",
+      "address": "17822 Whitney Dr, Santa Ana, CA, 92705",
+      "phone": "(714) 600-7042",
+      "email": "bearcreekplumbingservices@gmail.com",
+      "website": "https://propelplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.29,
+      "openingHours": null,
+      "lat": 33.77116,
+      "lon": -117.82159,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-7c719de1-47f9-4828-a135-7d19153e353f",
       "name": "NL PLUMBING",
       "niche": "plumbing",
@@ -40,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
-      "id": "ov-e4526ed0-aba9-407c-9f9d-35a647d30348",
-      "name": "Overtime Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "226 S Spruce St, Santa Ana, CA, 92703",
-      "phone": "(714) 679-7303",
-      "email": "overtimeplumbingservices@gmail.com",
-      "website": "https://yelp.to/qTKq/XLATGaoQ96",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.49,
-      "openingHours": null,
-      "lat": 33.74376,
-      "lon": -117.88958,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109021667453537",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-1b2c41aa-927d-4945-8e91-fea1ddf07454",
       "name": "Rudy's Plumbing Services",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-7576b2f5-74d2-4f67-8999-91b7310842ce",
       "name": "Irvine Pipe and Supply",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107384379319971",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-08a91ac3-9432-4c0c-9095-115844b8fb62",
       "name": "Torres Plumbing",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1378607115535942",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-e0aa10b7-ea8d-44e4-b779-a879e019084d",
       "name": "MM Plumbing Maintenance & Repair",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159862924035648",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-1abbb561-d505-4e4a-838c-ea906b110bf2",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSantaAnaCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-5955c702-faaf-4b9f-a997-ad0730a2fdc9",
       "name": "Nova Plumbing",
       "niche": "plumbing",
@@ -207,11 +231,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106405098578729",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "id": "ov-0aedd25c-fccd-41b7-9540-d9de8beba48f",
+      "name": "EPIPE by Mike G",
+      "niche": "plumbing",
+      "citySlug": "santa-ana",
+      "stateCode": "CA",
+      "address": "3122 W Alpine St, Santa Ana, CA, 92704-6912",
+      "phone": "(714) 454-1157",
+      "email": "mikeg@pri-corp.com",
+      "website": "http://restoremypipes.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.12,
+      "openingHours": null,
+      "lat": 33.70114,
+      "lon": -117.911,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "osm-node-14454508601",
       "name": "Leak Detection Santa Ana",
       "niche": "plumbing",
@@ -223,19 +271,19 @@
       "website": "https://leakdetectionsantaana.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.11,
+      "score": 66.01,
       "openingHours": "24/7",
       "lat": 33.70381,
       "lon": -117.86629,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/14454508601",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-67571d6a-1647-4519-af27-2deca451e38e",
       "name": "Pacific Plumbing Of Southern California",
       "niche": "plumbing",
@@ -256,10 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 13,
+      "id": "ov-e4526ed0-aba9-407c-9f9d-35a647d30348",
+      "name": "Overtime Plumbing",
+      "niche": "plumbing",
+      "citySlug": "santa-ana",
+      "stateCode": "CA",
+      "address": "226 S Spruce St, Santa Ana, CA, 92703",
+      "phone": "(714) 679-7303",
+      "email": "overtimeplumbingservices@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.49,
+      "openingHours": null,
+      "lat": 33.74376,
+      "lon": -117.88958,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
       "id": "ov-ae6f0e66-4041-4f54-a165-b4edf139e17c",
       "name": "American Leak Detection of South Bay and Long Beach",
       "niche": "plumbing",
@@ -280,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-c804820a-ac3d-44ce-847c-fdc1ec1f71a5",
-      "name": "Epipe - Pipe Restoration Inc.",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "2926 W Pendleton Ave, Santa Ana, CA, 92704-4939",
-      "phone": "(800) 359-6369",
-      "email": null,
-      "website": "https://whyrepipe.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.43,
-      "openingHours": null,
-      "lat": 33.71627,
-      "lon": -117.9097,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 15,
       "id": "ov-c1ce65d9-9fb0-43f4-a439-30b113e7791a",
       "name": "Dial One Sonshine Heating, Air & Plumbing",
       "niche": "plumbing",
@@ -328,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "ov-99131ed7-bb7f-4bd0-a17a-f71b60660f63",
       "name": "Orange Coast Plumbing",
       "niche": "plumbing",
@@ -352,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-55f8224a-241a-4fe0-a555-a359653dbebb",
       "name": "Sterling Plumbing",
       "niche": "plumbing",
@@ -376,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "id": "ov-7ef17e50-d103-4da1-b7fb-465ca0c80c86",
       "name": "Plumbing Santa Ana & Drain Pros",
       "niche": "plumbing",
@@ -400,55 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-c1e3dd69-5ccf-40c5-b658-f7e193b9af2a",
-      "name": "ePIPE",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "2926 W Pendleton Ave, Santa Ana, CA, 92704",
-      "phone": "(888) 369-6413",
-      "email": "info@whyrepipe.com",
-      "website": "http://www.whyrepipe.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.17,
-      "openingHours": null,
-      "lat": 33.71625,
-      "lon": -117.90955,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/172045092881341",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-19eb3dfa-b03c-4883-a208-e9e8224261f2",
-      "name": "Propel Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "17822 Whitney Dr, Santa Ana, CA, 92705",
-      "phone": "(714) 600-7042",
-      "email": null,
-      "website": "https://propelplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.29,
-      "openingHours": null,
-      "lat": 33.77116,
-      "lon": -117.82159,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
-      "id": "ov-637786b2-d470-46f9-aa88-16da45602d08",
-      "name": "ePlumbing Products",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "300 N Clara St Ste A, Santa Ana, CA, 92703",
-      "phone": "(714) 558-8838",
-      "email": null,
-      "website": "http://eplumbingproducts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 33.74717,
-      "lon": -117.90047,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
       "id": "ov-8111dc76-6afb-41db-bf77-5b2e28ab44c7",
       "name": "Pro Plumber Santa Ana & Sewer Services",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-8c2f010c-e11c-45d1-8278-d4e0ee857b57",
       "name": "Ray's Plumbing",
       "niche": "plumbing",
@@ -616,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-a72cf949-be82-4325-a040-8c7147394b8a",
-      "name": "Ferguson Waterworks",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "1313 E Hunter Ave, Santa Ana, CA, 92705-4133",
-      "phone": "(714) 542-0711",
-      "email": null,
-      "website": "https://www.ferguson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 33.73897,
-      "lon": -117.85098,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-0b68a690-62dd-4ab9-b432-9d1550fcdb51",
       "name": "Santa Ana Plumber",
       "niche": "plumbing",
@@ -664,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-9642a0e2-ece9-4213-a84f-da78d0b1a41f",
       "name": "THE Water Heater Company",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-682bcf74-ded1-4445-946e-63ebf7b5c9c2",
       "name": "H & D Plumbing Inc",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-11e0f3c0-63a7-4af8-a620-9f82b0722808",
       "name": "Pipeline Restoration Plumbing",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-671704b9-9839-4b7f-96f0-3d01410039a4",
       "name": "Night Owl Plumbing & Rooter",
       "niche": "plumbing",
@@ -760,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-54452061-aedd-4cf0-b57b-6c83df66be5c",
-      "name": "Ace Duraflo Systems",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "2926 W Pendleton Ave, Santa Ana, CA, 92704-4939",
-      "phone": "(888) 775-0220",
-      "email": null,
-      "website": "https://www.aceduraflo.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 33.71627,
-      "lon": -117.9097,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-e67cbb81-b829-4eec-9881-5a4da619c253",
       "name": "Optimum Plumbing Services",
       "niche": "plumbing",
@@ -808,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-abab083b-ce84-4a69-97aa-f22d3ae20c4b",
       "name": "Russell & Son Plumbing Contractors",
       "niche": "plumbing",
@@ -828,14 +756,14 @@
       "lat": 33.71807,
       "lon": -117.84731,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 32,
       "id": "ov-2a6970be-e1f3-4d04-b095-98b422e9b671",
       "name": "Everlasting Plumbing Inc.",
       "niche": "plumbing",
@@ -855,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1880975755479346",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-73b7d3a9-b33c-4a04-bb90-bfbd4965fef0",
       "name": "J & M Plumbers",
       "niche": "plumbing",
@@ -880,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-abaee4a3-7c21-4e78-88f9-07ac97fca760",
       "name": "California Rooter And Plumbing Inc.",
       "niche": "plumbing",
@@ -904,34 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-8a6da33d-9c2f-4dab-b6a8-c3503854372e",
-      "name": "Pinson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "13001 Wheeler Pl, Santa Ana, CA, 92705",
-      "phone": "(714) 702-6458",
-      "email": null,
-      "website": "https://www.pinsonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.93,
-      "openingHours": null,
-      "lat": 33.77299,
-      "lon": -117.82416,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-31456ed1-c491-4104-bdeb-124dd698b155",
       "name": "Sewer and Drain Doctor",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-6b099df0-3cea-47a4-a9db-9f0af0209901",
       "name": "Orange County Plumbing Service",
       "niche": "plumbing",
@@ -976,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-91d64d8f-4604-4451-961a-f88f64f76601",
       "name": "Peak West Plumbing",
       "niche": "plumbing",
@@ -996,14 +900,14 @@
       "lat": 33.70574,
       "lon": -117.86705,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-87f55da0-39df-4d50-9c5e-ae021ccc443c",
       "name": "Midnight Plumbing",
       "niche": "plumbing",
@@ -1024,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 39,
       "id": "ov-af6c3bea-a22b-46e0-80c4-28a1dba14079",
       "name": "Meier Plumbing",
       "niche": "plumbing",
@@ -1047,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123006941089917",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 40,
       "id": "ov-bd4902d9-00e4-41aa-b152-4c636f580848",
       "name": "OC Master Mechanical Maintenance",
       "niche": "plumbing",
@@ -1072,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-467e3ecb-5005-4f08-9b66-63dbf08af351",
       "name": "Rjo Plumbing Services",
       "niche": "plumbing",
@@ -1096,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-79b49f9a-7a20-4ce2-8357-3a8425b2af0b",
       "name": "A&a Plumbing Solutions",
       "niche": "plumbing",
@@ -1120,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-811f4220-b262-4cdd-b927-4e24c3af4f10",
       "name": "Mr Discount Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-3acea777-4aa9-4e00-a93c-f3ac29aceb36",
       "name": "Elite Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-eb0866cb-7d22-44b6-acf2-7eb397732e7d",
       "name": "Mr. Rooter - San Gabriel",
       "niche": "plumbing",
@@ -1188,14 +1092,14 @@
       "lat": 33.71073,
       "lon": -117.8455,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 46,
       "id": "ov-93a9a186-9432-49a6-a7dc-5ecec5a5020b",
       "name": "La Loma Plumbing",
       "niche": "plumbing",
@@ -1215,83 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/873117382543878",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
-      "id": "ov-0aedd25c-fccd-41b7-9540-d9de8beba48f",
-      "name": "EPIPE by Mike G",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "3122 W Alpine St, Santa Ana, CA, 92704-6912",
-      "phone": "(714) 454-1157",
-      "email": "mikeg@pri-corp.com",
-      "website": "http://restoremypipes.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.72,
-      "openingHours": null,
-      "lat": 33.70114,
-      "lon": -117.911,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107441390596059",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
-      "id": "ov-e7beb34f-aa86-498e-9ef2-cbe3cb879730",
-      "name": "Ace Envirotech Inc",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "3122 W Alpine St, Santa Ana, CA, 92704",
-      "phone": "(714) 564-7600",
-      "email": "info@aceduraflo.com",
-      "website": "https://www.aceduraflo.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.63,
-      "openingHours": null,
-      "lat": 33.70225,
-      "lon": -117.91137,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/87905983865",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
-      "id": "ov-db00fddc-9de8-4a0f-9a74-ace4973f9d5a",
-      "name": "Bear Creek Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-ana",
-      "stateCode": "CA",
-      "address": "17822 Whitney Dr, Santa Ana, CA, 92705-1852",
-      "phone": "(657) 966-7021",
-      "email": "bearcreekplumbingservices@gmail.com",
-      "website": "https://bearcreekplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.54,
-      "openingHours": null,
-      "lat": 33.77091,
-      "lon": -117.82153,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1085850594612134",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 54,
+      "rank": 47,
       "id": "ov-62d47a42-65be-417b-a23e-7cecc92e86ca",
       "name": "Revival Plumbing",
       "niche": "plumbing",
@@ -1311,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/825538297654423",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 48,
       "id": "ov-35d7e9cf-628d-49c7-bc91-49236a632b3f",
       "name": "Action Rooter & Plumbing",
       "niche": "plumbing",
@@ -1336,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 49,
       "id": "ov-75563683-ecc9-422b-a4a7-ca6da2227996",
       "name": "911 Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 50,
       "id": "ov-a6c1a16a-0fc4-41af-91b5-9d64672a5dd9",
       "name": "Bank + Sons Plumbing & HVAC",
       "niche": "plumbing",
@@ -1383,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1294148040438883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 51,
       "id": "ov-99e39950-bfd9-4013-a7c5-3fec2db59ae0",
       "name": "Mr Speedy Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 52,
       "id": "ov-3cd1bcda-cd47-4c25-bf00-4c008dec8864",
       "name": "Bennett's Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 53,
       "id": "ov-8fff8ac4-5496-4bdf-9ef6-72aeb6e00248",
       "name": "Ralph Lerman Plumbing",
       "niche": "plumbing",
@@ -1456,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 54,
       "id": "ov-f61008e5-e1c8-467b-ac37-1524288054f2",
       "name": "Cal Pro Plumbing Inc.",
       "niche": "plumbing",
@@ -1479,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/785813928253033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 55,
       "id": "ov-11ba62fe-e43a-4f75-a575-bb03bc40a491",
       "name": "Roto-Rooter Santa Ana, CA",
       "niche": "plumbing",
@@ -1503,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSantaAnaCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 56,
       "id": "ov-46c04c25-33e1-4bcc-a5c8-dd18569be276",
       "name": "Tankless Company",
       "niche": "plumbing",
@@ -1528,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 57,
       "id": "ov-4b7dc08a-c502-48a5-827a-51c90f2f4497",
       "name": "Richlin Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 58,
       "id": "ov-72e1b992-96a7-4c41-aa05-779326a768a3",
       "name": "E R Plumbing",
       "niche": "plumbing",
@@ -1576,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 59,
       "id": "ov-80d129bf-915f-4f42-baa8-4bfd40904dd4",
       "name": "Isaacs Plumbing",
       "niche": "plumbing",
@@ -1600,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 60,
       "id": "ov-30f7e5f8-7c56-4628-ad12-f9dd98454d98",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 61,
       "id": "ov-fc5464eb-ca26-4a84-b788-2f9cc695aaa6",
       "name": "The Handy Man Oc",
       "niche": "plumbing",
@@ -1647,11 +1479,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/512892998582988",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 62,
       "id": "ov-adb91e6a-6ea8-45fc-affc-540c687648b0",
       "name": "Santa Ana Plumbing",
       "niche": "plumbing",
@@ -1671,11 +1503,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/259294628288087",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 63,
       "id": "ov-6150e16f-8b50-47e3-bdcc-6496baded1fc",
       "name": "Winston Water Cooler of Santa Ana",
       "niche": "plumbing",
@@ -1695,11 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1303461816180708",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 64,
       "id": "ov-5c339f20-3385-4725-9817-3e598d4abb8c",
       "name": "Santa Ana Plumbers",
       "niche": "plumbing",
@@ -1719,11 +1551,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1018445911346923",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 65,
       "id": "ov-fd1e8ec4-89ab-401e-b05e-c20402586c74",
       "name": "Five stars plumbing",
       "niche": "plumbing",
@@ -1743,8 +1575,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103015597990212",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

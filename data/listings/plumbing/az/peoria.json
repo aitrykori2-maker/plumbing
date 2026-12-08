@@ -14,9 +14,9 @@
     "lon": -112.2989,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 43,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 37,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1047790671758456",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-9948cbad-e8d9-45e4-934d-a1a79d462576",
+      "name": "Brothers Plumbing and Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "peoria",
+      "stateCode": "AZ",
+      "address": "9299 W Olive Ave, Peoria, AZ, 85345-8379",
+      "phone": "(623) 201-4539",
+      "email": "info@brothersaz.com",
+      "website": "http://www.citysearch.com/profile/771892600/peoria_az/brothers_plumbing_air_conditioning.html",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.52,
+      "openingHours": null,
+      "lat": 33.56573,
+      "lon": -112.25864,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-5fa3145b-a3b9-42bf-9d62-83831b05977a",
       "name": "Tolifson Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/232417770234733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-af3ce01c-2f0e-4540-a4a6-3960d65e1933",
       "name": "Four Points Plumbing",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101062046227129",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-9948cbad-e8d9-45e4-934d-a1a79d462576",
-      "name": "Brothers Plumbing and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "9299 W Olive Ave, Peoria, AZ, 85345-8379",
-      "phone": "(623) 201-4539",
-      "email": "info@brothersaz.com",
-      "website": "http://www.brothersaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.14,
-      "openingHours": null,
-      "lat": 33.56573,
-      "lon": -112.25864,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1570460413220969",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-6c7d6fc3-8547-4800-a142-13c2fc825916",
-      "name": "Trident Plumbing & Drain",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "26134 N 121st Ave, Peoria, AZ, 85383",
-      "phone": "(623) 879-2020",
-      "email": null,
-      "website": "https://www.tridentplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.86,
-      "openingHours": null,
-      "lat": 33.72113,
-      "lon": -112.32102,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-96921ea4-9cb2-443f-9b4a-2759a4ccb7c6",
       "name": "The Plumber Guy",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-45db6893-6669-43a0-962a-367721acf66b",
       "name": "Beebe Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-580037cf-7f4a-4504-8e9a-7ece6e79ec90",
       "name": "Peoria Plumbing Pros",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-774b37fd-9897-4677-949e-5bcba29640f8",
-      "name": "Brothers Plumbing & A/C",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "9299 W Olive Ave, Peoria, AZ, 85345",
-      "phone": "(623) 469-0145",
-      "email": null,
-      "website": "http://www.citysearch.com/profile/771892600/peoria_az/brothers_plumbing_air_conditioning.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.52,
-      "openingHours": null,
-      "lat": 33.56603,
-      "lon": -112.25923,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-81c24277-76b3-488a-b94c-93abd66331d5",
       "name": "Alex & Bros Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-720acb0f-64da-4373-b6eb-731bf6503591",
       "name": "A-Peoria Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-e27c4f47-07d8-47a6-a059-a2ae310c06ba",
       "name": "Peoria Plumbing & Drain Clean Co.",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-d90c2781-538f-484b-ac2b-bb138e79afdf",
       "name": "Lee's Air, Plumbing, & Heating",
       "niche": "plumbing",
@@ -376,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-62d15254-58c1-45a0-a63b-6cd846eb4c50",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "8051 W Olive Ave, Peoria, AZ, 85345",
-      "phone": "(623) 412-2333",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.1,
-      "openingHours": null,
-      "lat": 33.56653,
-      "lon": -112.23219,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-fa773d15-4450-4990-b224-630a9113a2ce",
       "name": "Pinnacle Plumbing Contractors Inc",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-4647d3e2-52e6-4b18-bc56-6ab00344f1a2",
       "name": "Flow Tech Plumbing",
       "niche": "plumbing",
@@ -444,14 +372,14 @@
       "lat": 33.68403,
       "lon": -112.28639,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-e36bf0be-4b99-4ac9-ac0d-212fb8d9cd13",
       "name": "Aqualine Plumbing, Electrical & Air Conditioning",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/352238952280554",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-646c7fd4-38ce-483f-ba9a-56e910766352",
       "name": "Pipes Plus LLC AZ, Plumbing & Drain",
       "niche": "plumbing",
@@ -492,14 +420,14 @@
       "lat": 33.65194,
       "lon": -112.25314,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-ab3732ef-6da8-470b-aed3-4dee7a5630da",
       "name": "Standard Plumbing - Peoria",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-882ba8fb-3c21-49bd-a52e-0c0c348c58d0",
       "name": "Jan Ashford Plumbing",
       "niche": "plumbing",
@@ -543,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/543253309137082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-f4e54846-bf4d-4a17-9cd0-ddaa41afb6ca",
       "name": "Wesline Services Sewer Video Inspection Llc",
       "niche": "plumbing",
@@ -568,34 +496,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-64c7b951-54ab-4eda-9d45-c2cf904e603e",
-      "name": "One Shot Installation Electrical, Plumbing & Appliance Repair-electrician & Plumber Phoenix, Az.",
+      "rank": 21,
+      "id": "osm-way-940562652",
+      "name": "The Trusted Plumber",
       "niche": "plumbing",
       "citySlug": "peoria",
       "stateCode": "AZ",
-      "address": "12370 N 83rd Ave, Peoria, AZ, 85381-4161",
-      "phone": "(602) 791-5659",
+      "address": "8759 North 77th Drive, Peoria, AZ 85345",
+      "phone": "(623) 878-2125",
       "email": null,
-      "website": "https://oneshotinstallation.com/",
+      "website": "https://www.thetrustedplumber.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 49.34,
+      "score": 49.85,
       "openingHours": null,
-      "lat": 33.59703,
-      "lon": -112.23847,
+      "lat": 33.56332,
+      "lon": -112.22519,
       "categories": [
-        "electrician"
+        "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/940562652",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-4a2b2e7f-aa19-4f4b-a6cb-76d2432ee361",
       "name": "Big G Plumbing, Llc",
       "niche": "plumbing",
@@ -616,58 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "osm-way-940562652",
-      "name": "The Trusted Plumber",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "8759 North 77th Drive, Peoria, AZ 85345",
-      "phone": "(623) 878-2125",
-      "email": null,
-      "website": "https://www.thetrustedplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.95,
-      "openingHours": null,
-      "lat": 33.56332,
-      "lon": -112.22519,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/940562652",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-a12491c2-3e73-444c-884b-57014054c4be",
-      "name": "Mic's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "24654 N Lake Pleasant Pkwy Ste 103, Peoria, AZ, 85383-1359",
-      "phone": "(602) 396-5751",
-      "email": null,
-      "website": "https://www.micsplumbingaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.61,
-      "openingHours": null,
-      "lat": 33.70763,
-      "lon": -112.27328,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-c4bde0fb-5721-475c-b6d4-3623c1ab7808",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -688,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-c3379b05-3d5d-4b20-9fe4-bdd5e773bb88",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -712,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-2b1ae6fb-1d38-417b-bda6-d35242c3a5ff",
       "name": "Nova Plumbing AZ",
       "niche": "plumbing",
@@ -735,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/720321054487863",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-b2170bd5-50f7-4a5b-a864-934cf548f7ab",
       "name": "Pacifica Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -759,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151105754944762",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-83e25cf7-08c5-4b88-b2a9-9424bab1cc11",
       "name": "Leak Detector",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-1f975b85-6f7e-4657-af56-e5980fb47d63",
       "name": "Sound Plumbing",
       "niche": "plumbing",
@@ -808,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-5f18a564-086c-40c6-b5eb-1da1c84ce716",
       "name": "Plumber-24hour",
       "niche": "plumbing",
@@ -832,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-5fe6b3ba-1fe1-4937-b276-b9c179f1cd5d",
       "name": "Polar Bear Plumbing LLC",
       "niche": "plumbing",
@@ -855,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/524886460699987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-3f4130f9-1f39-47cd-acca-ee0698d3ef32",
       "name": "Set Apart Plumbing LLC",
       "niche": "plumbing",
@@ -879,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/411677812020321",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-cb6e2685-15fc-47da-a0d3-c8d92d68e391",
       "name": "Patriotic Plumbing And Rooter",
       "niche": "plumbing",
@@ -903,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100257176119102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-d58276af-5703-4183-8076-af74160f5026",
       "name": "Water Heater Proz",
       "niche": "plumbing",
@@ -927,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1245980815261545",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-0a240ce4-3257-4bfb-a4b5-d58804a5c07a",
       "name": "K & C Plumbing",
       "niche": "plumbing",
@@ -951,35 +831,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1100681266456536",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-d2e06440-ce91-46c2-acde-b6749761ce79",
-      "name": "Perfect Fit Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "peoria",
-      "stateCode": "AZ",
-      "address": "17423, Peoria, AZ, 85308",
-      "phone": "(928) 310-6982",
-      "email": "jeremy@perfectfitplumbingllc.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 32.43,
-      "openingHours": null,
-      "lat": 33.57725,
-      "lon": -112.24165,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1268264129978020",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 35,
       "id": "osm-way-309056533",
       "name": "Reddi Services",
       "niche": "plumbing",
@@ -991,19 +847,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 29.38,
+      "score": 30.28,
       "openingHours": null,
       "lat": 33.59657,
       "lon": -112.25734,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/309056533",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 36,
       "id": "osm-node-11296506615",
       "name": "Silva Family Plumbing",
       "niche": "plumbing",
@@ -1015,19 +871,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 28.91,
+      "score": 29.81,
       "openingHours": null,
       "lat": 33.55251,
       "lon": -112.26985,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/11296506615",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 37,
       "id": "ov-20215a0d-6060-4fdc-88b9-5c91d15ac4e1",
       "name": "Goodman plumbing",
       "niche": "plumbing",
@@ -1047,8 +903,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102309198864733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

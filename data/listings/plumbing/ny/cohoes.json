@@ -14,36 +14,12 @@
     "lon": -73.7077,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-d0332163-fba1-473f-a974-68a2eb583df4",
-      "name": "Neps Heating & Cooling Plumbing Repairs 24 Hour Emergency Service",
-      "niche": "plumbing",
-      "citySlug": "cohoes",
-      "stateCode": "NY",
-      "address": "31 Ontario St, Cohoes, NY, 12047",
-      "phone": "(518) 288-5627",
-      "email": null,
-      "website": "https://neps.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.31,
-      "openingHours": null,
-      "lat": 42.77257,
-      "lon": -73.68469,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-da787542-c84b-4b65-960f-9ab0b6e6e23f",
       "name": "NEPS Plumbing, Heating & Air conditioning Repairs 24Hr Emergency Service",
       "niche": "plumbing",
@@ -55,7 +31,7 @@
       "website": "https://neps.biz/",
       "rating": null,
       "reviewCount": 0,
-      "score": 46.59,
+      "score": 64.44,
       "openingHours": null,
       "lat": 42.77588,
       "lon": -73.70075,
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/825583757307727",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-f4ac6b01-9476-4e0e-80da-4f4f2b6d137b",
       "name": "Best Plumbing Heating & Cooling Contractor",
       "niche": "plumbing",
@@ -84,38 +60,14 @@
       "lat": 42.77474,
       "lon": -73.75033,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-151fc616-ee08-48c9-bedf-b7a53a79d2e6",
-      "name": "Best Plumbing Heating & Furnace Repair",
-      "niche": "plumbing",
-      "citySlug": "cohoes",
-      "stateCode": "NY",
-      "address": "1026 New Loudon Rd, Cohoes, NY, 12047",
-      "phone": "(518) 368-0849",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.14,
-      "openingHours": null,
-      "lat": 42.77529,
-      "lon": -73.75215,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-7ad6ccd7-56b0-4076-bb68-08102f11762a",
       "name": "Pete the Plumber Sewer & Drain",
       "niche": "plumbing",
@@ -135,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104833539029703",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

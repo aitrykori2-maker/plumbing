@@ -14,12 +14,36 @@
     "lon": -116.3695,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 39,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-add47e3c-b6a5-4906-b9b5-4d9b1c590bfd",
+      "name": "IQ Plumbing",
+      "niche": "plumbing",
+      "citySlug": "palm-desert",
+      "stateCode": "CA",
+      "address": "44489 Town Center Way, Palm Desert, CA, 92260-2723",
+      "phone": "(760) 699-4796",
+      "email": "iqplumbinginc@gmail.com",
+      "website": "https://iqplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.46,
+      "openingHours": null,
+      "lat": 33.72462,
+      "lon": -116.39932,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a9522ceb-bd6f-4010-9e50-35af6a5b626e",
       "name": "Strategic Plumbing",
       "niche": "plumbing",
@@ -39,35 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/446006918597759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
-      "id": "ov-37871b78-8a6c-420a-b387-d785730a1267",
-      "name": "Mr. Rooter Plumbing of Palm Desert",
+      "rank": 3,
+      "id": "ov-489f8468-ead4-4a5c-a800-ba6609c2ae4c",
+      "name": "Wes Clarke Plumbing",
       "niche": "plumbing",
       "citySlug": "palm-desert",
       "stateCode": "CA",
-      "address": "75101 Sego Ln, Palm Desert, CA",
-      "phone": "(760) 350-4022",
+      "address": "75101 Sego Ln Ste H, Palm Desert, CA, 92211-5194",
+      "phone": "(760) 345-6166",
       "email": "mrrooterpd@gmail.com",
-      "website": "https://www.mrrooter.com/palm-desert/",
+      "website": "https://wesclarkeplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.45,
       "openingHours": null,
-      "lat": 33.74093,
-      "lon": -116.35423,
+      "lat": 33.74077,
+      "lon": -116.3542,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-b00a41dc-544b-4c30-a02a-e990dfddf88b",
       "name": "S & G Pumping Service",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/209497882839794",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-add47e3c-b6a5-4906-b9b5-4d9b1c590bfd",
-      "name": "IQ Plumbing",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "44489 Town Center Way, Palm Desert, CA, 92260-2723",
-      "phone": "(760) 699-4796",
-      "email": "iqplumbinginc@gmail.com",
-      "website": "https://iqplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.28,
-      "openingHours": null,
-      "lat": 33.72462,
-      "lon": -116.39932,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/473544875838439",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1219619801404084",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221376434547379",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/nexgenair",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1769316573307529",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -324,38 +324,14 @@
       "lat": 33.74054,
       "lon": -116.35756,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-489f8468-ead4-4a5c-a800-ba6609c2ae4c",
-      "name": "Wes Clarke Plumbing",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "75101 Sego Ln Ste H, Palm Desert, CA, 92211-5194",
-      "phone": "(760) 345-6166",
-      "email": null,
-      "website": "https://wesclarkeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.45,
-      "openingHours": null,
-      "lat": 33.74077,
-      "lon": -116.3542,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-58085cdd-1fc3-4e6d-bb8d-1b086aa04ab8",
       "name": "Brightwater Services Inc",
       "niche": "plumbing",
@@ -376,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-efe354c6-75b7-493e-ad14-14d814809a8a",
-      "name": "Dave Williams Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "75140 Saint Charles Pl Ste C, Palm Desert, CA, 92211-9044",
-      "phone": "(760) 296-1397",
-      "email": null,
-      "website": "http://www.dwpeinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.42,
-      "openingHours": null,
-      "lat": 33.7451,
-      "lon": -116.35275,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-f2e9894c-3bbd-4b39-b830-a9d4b0b576c3",
       "name": "Super Rooter Plumbing & Leak Detection",
       "niche": "plumbing",
@@ -424,10 +376,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
+      "id": "ov-95fcf99a-a871-46ab-beb8-4601d4fb28a6",
+      "name": "Speedy Palm Desert Plumbers",
+      "niche": "plumbing",
+      "citySlug": "palm-desert",
+      "stateCode": "CA",
+      "address": "42215 Washington St Ste A549-4, Palm Desert, CA, 92211",
+      "phone": "(760) 276-4377",
+      "email": null,
+      "website": "https://garciaplumbing.business.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.99,
+      "openingHours": null,
+      "lat": 33.74163,
+      "lon": -116.30393,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 17,
       "id": "ov-0906d602-6be2-4831-a0db-5c5351a7376c",
       "name": "Apple J Plumbing Inc.",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1274821815713617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-b0445a65-d399-4536-813f-0cd89ebd3fa6",
       "name": "Accurate One Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -468,14 +444,14 @@
       "lat": 33.79622,
       "lon": -116.37395,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-a22ad959-f6d9-4a1f-8245-a010642db5c3",
       "name": "Valleys Best Plumbing, Heating, and Air",
       "niche": "plumbing",
@@ -492,14 +468,14 @@
       "lat": 33.74389,
       "lon": -116.36142,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-937c7b89-b55d-42c0-b969-4ab575039344",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -520,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-c2f11cbc-c176-40c8-a041-6e8dc32fc65c",
-      "name": "Rescue Rooter",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "74885 Jones Dr Ste 1, Palm Desert, CA, 92211",
-      "phone": "(951) 465-3009",
-      "email": null,
-      "website": "https://www.ars.com/rightime-home-services-rescue-rooter",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.24,
-      "openingHours": null,
-      "lat": 33.74419,
-      "lon": -116.34273,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-4561ce35-f405-44bb-8840-b854fea2393f",
       "name": "Quality Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-7a358c78-fbe5-4c12-a761-d73a86a606ba",
       "name": "Priority One Air Conditioning Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-ef37d0a8-a5ac-4508-a294-0750e1187e6b",
       "name": "Randal's Plumbing, Inc.",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-4470af6b-cbfb-44ee-8ea9-cd1e1a1e787b",
       "name": "Desert Oasis Air Conditioning Plumbing and Heating",
       "niche": "plumbing",
@@ -639,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1415221535463117",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-8ad7884c-104b-4153-ab69-a83d796f6e51",
-      "name": "Chris Wilson Plumbing & Heating Repairs Inc",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "73766 Highway 111, Palm Desert, CA, 92260",
-      "phone": "(760) 836-9321",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.4,
-      "openingHours": null,
-      "lat": 33.72154,
-      "lon": -116.37801,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-5a7c4247-91b2-4cc6-b398-1599f71f35ae",
       "name": "Desert United Plumbing",
       "niche": "plumbing",
@@ -688,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-d656f120-98d4-47b9-9f0a-d565fd8ff919",
       "name": "A Gene Phillips Plumbing",
       "niche": "plumbing",
@@ -712,58 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "ov-9a3cd59a-2f0e-44cd-97c1-2c1640b691ae",
-      "name": "Ncs Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "44489 Town Center Way, Palm Desert, CA, 92260-2723",
-      "phone": "(760) 699-1913",
-      "email": null,
-      "website": "https://ncs-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.19,
-      "openingHours": null,
-      "lat": 33.72486,
-      "lon": -116.3996,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
-      "id": "ov-95fcf99a-a871-46ab-beb8-4601d4fb28a6",
-      "name": "Speedy Palm Desert Plumbers",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "42215 Washington St Ste A549-4, Palm Desert, CA, 92211",
-      "phone": "(760) 276-4377",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.99,
-      "openingHours": null,
-      "lat": 33.74163,
-      "lon": -116.30393,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100287151468766",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-4704a2fd-ace2-4c0b-bc73-b62d3a5b721f",
       "name": "All Desert Plumbing, Heating & Air Conditioning, LLC",
       "niche": "plumbing",
@@ -783,35 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/587887601410259",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-de3ac16c-a517-4c3f-ac84-9f79e6e0a559",
-      "name": "Chris Hegarty Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "44489 Town Center Way Ste D499, Palm Desert, CA, 92260-2723",
-      "phone": null,
-      "email": null,
-      "website": "https://chrishegartyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.46,
-      "openingHours": null,
-      "lat": 33.72486,
-      "lon": -116.3996,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-81e72f84-2015-48b4-bad6-387c71d26d21",
       "name": "Esi Plumbing",
       "niche": "plumbing",
@@ -832,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-06871acc-264e-4cf2-ae8f-fd93e8c18862",
       "name": "Maple Leaf Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -856,82 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-a9b6660e-df25-4419-aeeb-21cc176265cc",
-      "name": "Roto-rooter Plumbing & Restoration Service",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "44489 Town Center Way Ste D, Palm Desert, CA, 92260-2789",
-      "phone": "(760) 346-1736",
-      "email": null,
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.19,
-      "openingHours": null,
-      "lat": 33.72486,
-      "lon": -116.3996,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
-      "id": "ov-95fcbcc8-a41a-4625-b6ff-a986e22cd3f6",
-      "name": "Garcia Plumbing",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "42215 Washington St Ste A149, Palm Desert, CA, 92211-8032",
-      "phone": "(760) 345-6300",
-      "email": null,
-      "website": "https://garciaplumbing.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.89,
-      "openingHours": null,
-      "lat": 33.74198,
-      "lon": -116.30413,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
-      "id": "ov-682f7c5e-c9d1-496a-a52b-f28a0d81be3d",
-      "name": "Tommy Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "palm-desert",
-      "stateCode": "CA",
-      "address": "42215 Washington St Ste A423, Palm Desert, CA, 92211-8032",
-      "phone": "(760) 574-4444",
-      "email": null,
-      "website": "https://tommyrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.89,
-      "openingHours": null,
-      "lat": 33.74198,
-      "lon": -116.30413,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 30,
       "id": "ov-594d5b3a-3d64-47ef-bff7-2be8c91d47e1",
       "name": "Comfort Heroes Air Conditioning and Heating",
       "niche": "plumbing",
@@ -951,8 +735,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/215399035001111",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

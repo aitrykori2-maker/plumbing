@@ -14,36 +14,12 @@
     "lon": -70.2715,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-22ca7a73-8e27-425b-b601-d8011b471533",
-      "name": "Murray Plumb & Murray",
-      "niche": "plumbing",
-      "citySlug": "portland",
-      "stateCode": "ME",
-      "address": "75 Pearl St, Portland, ME, 04101",
-      "phone": "(207) 773-5651",
-      "email": "info@mpmlaw.com",
-      "website": "http://www.mpmlaw.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.34,
-      "openingHours": null,
-      "lat": 43.65865,
-      "lon": -70.25362,
-      "categories": [
-        "attorney_or_law_firm"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/972741382791534",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-4888b34f-a065-4bb7-a1f7-284d847b3677",
       "name": "Richard P Waltz Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-513da2b1-8a24-43e6-982c-46ce44f66bd1",
       "name": "Rudi The Plumber Inc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-cdbb6bac-3057-4720-b3ca-0e30e87b198f",
       "name": "Maietta Titus Blaschke Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-49b4308a-5482-4df3-b1ca-efbbf54dcf67",
       "name": "Granite Group",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158486780850411",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-3672bf08-1ccf-46b2-931c-bbe106706cb8",
       "name": "Aces Highlands HVAC/Plumbing",
       "niche": "plumbing",
@@ -156,14 +132,14 @@
       "lat": 43.69328,
       "lon": -70.32589,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-454aaddd-38ac-4016-a416-d4c896e94db5",
       "name": "Coastline Plumbing Llc",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-c807c213-69cd-4054-b17a-597b7fc4f7bd",
       "name": "Darling Plumbing & Heating",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-fa44bb3e-58bd-493a-87c0-e72abdd1be18",
       "name": "Aaskov Dana B Plumbing & Heating",
       "niche": "plumbing",
@@ -231,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111705761769161",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -157.7904,
     "timezone": "Pacific/Honolulu"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116210095159194",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-e473e085-6675-4124-8645-a415ef9b033e",
-      "name": "Prestige Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kaneohe",
-      "stateCode": "HI",
-      "address": "45-558 Kamehameha Highway Ste B4, Kaneohe, HI, 96744",
-      "phone": "(808) 374-4298",
-      "email": null,
-      "website": "https://www.prestigeplumbinghawaii.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 21.39867,
-      "lon": -157.79858,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-086aa221-2445-41e1-a877-67d66adbb1ae",
       "name": "Brison's Plumbing Inc.",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101675272804185",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-67900d4d-444c-4ee8-9c2e-94e72030f879",
       "name": "Ryderz Plumbing",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 21.39808,
       "lon": -157.79391,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-e029394a-01b0-4fcb-bb63-26aed819c5be",
       "name": "Roto-rooter",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

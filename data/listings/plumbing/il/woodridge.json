@@ -14,9 +14,9 @@
     "lon": -88.0408,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116195398440233",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,55 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-39b976f9-9055-4f33-8110-894dcea486af",
-      "name": "Service 1 Plumbing, Heating & A/c, Inc.",
-      "niche": "plumbing",
-      "citySlug": "woodridge",
-      "stateCode": "IL",
-      "address": "6823 Hobson Valley Dr, Woodridge, IL, 60517-5408",
-      "phone": "(630) 852-4730",
-      "email": null,
-      "website": "https://service1heating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.15,
-      "openingHours": null,
-      "lat": 41.76153,
-      "lon": -88.06728,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-05d6c5a6-31e7-468b-a227-bd4942481bab",
-      "name": "B & M Plumbing & Heating Supply",
-      "niche": "plumbing",
-      "citySlug": "woodridge",
-      "stateCode": "IL",
-      "address": "6810 Route 53, Woodridge, IL, 60517-1415",
-      "phone": null,
-      "email": null,
-      "website": "http://bm-plumbing-heating-supply-in-woodridge-il.cityfos.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.25,
-      "openingHours": null,
-      "lat": 41.76168,
-      "lon": -88.06613,
-      "categories": [
-        "software_development"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

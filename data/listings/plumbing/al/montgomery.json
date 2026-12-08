@@ -14,9 +14,9 @@
     "lon": -86.2666,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 30,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 25,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/296207897073288",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-c10645f2-25a7-4fc2-a3a1-239b337cfa99",
+      "name": "Tierce Plumbing and Septic Tank Services",
+      "niche": "plumbing",
+      "citySlug": "montgomery",
+      "stateCode": "AL",
+      "address": "3340 Birmingham Hwy, Montgomery, AL, 36108-1404",
+      "phone": "(334) 285-5513",
+      "email": "kylie.tierce@tierceind.com",
+      "website": "https://www.tierceindustrialservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.91,
+      "openingHours": null,
+      "lat": 32.37526,
+      "lon": -86.37482,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-23f80416-4c74-4060-b17b-5f8bab9ea078",
       "name": "Alabama Walk In Tubs",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/633638319841877",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-72bd04c0-9224-4323-b9d2-1056ed70a6ac",
       "name": "The Tub Guyz",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1683624041908618",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-125e23aa-edaf-4d34-98af-0289b4e2fabe",
       "name": "Bradley Plumbing & Heating",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-b1d22cc3-fdd2-4533-83a8-64f76e62a7b4",
       "name": "Scanlon Plumbing Services, Inc.",
       "niche": "plumbing",
@@ -136,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-6c4964df-1cc3-4ab5-bfb7-b52a86711843",
-      "name": "Roto Rooter",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "3340 Birmingham Hwy, Montgomery, AL, 36108-1404",
-      "phone": "(334) 272-7130",
-      "email": null,
-      "website": "https://www.rotorooteralabama.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.91,
-      "openingHours": null,
-      "lat": 32.37543,
-      "lon": -86.3749,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151117348264065",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
+      "id": "ov-81523902-aba2-46ff-98ed-99db3c65b81a",
+      "name": "Sloan Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "montgomery",
+      "stateCode": "AL",
+      "address": "2029B Mount Meigs Rd, Montgomery, AL, 36107-2305",
+      "phone": "(334) 356-3860",
+      "email": null,
+      "website": "https://www.sloanplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.23,
+      "openingHours": null,
+      "lat": 32.37826,
+      "lon": -86.27865,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-f05a17bd-e02d-4560-ab4c-de19034a0c8f",
       "name": "Cole Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-b1b05842-7099-4597-a984-d2f5d8e2e8ad",
       "name": "Ben Franklin Plumbing",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-bbe710f3-52d4-46ad-9ec7-2da2f0e1126f",
       "name": "Clark Heating, Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -304,58 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-6351f912-9fcf-4ec1-86dc-788816dcf36a",
-      "name": "Dixie Electric, Plumbing & Air",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "580 Trade Center St, Montgomery, AL, 36108",
-      "phone": "(334) 328-3570",
-      "email": null,
-      "website": "https://calldixie.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.81,
-      "openingHours": null,
-      "lat": 32.37007,
-      "lon": -86.34575,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
-      "id": "ov-d8d7bb64-c2f6-4ac8-b18f-906c1c500381",
-      "name": "Sloan Plumbing & Heating, Llc.",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "870 Plantation Way, Montgomery, AL, 36117-2221",
-      "phone": "(334) 356-3860",
-      "email": null,
-      "website": "https://www.sloanplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.79,
-      "openingHours": null,
-      "lat": 32.40028,
-      "lon": -86.20861,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
       "id": "ov-22cd38e0-5ae6-4928-bbab-e08568cfeccf",
       "name": "Hank's Plumbing Repair",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-afab1e0e-dd38-4fc0-8956-e8dfe4b4823f",
       "name": "Wiggins",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197146507295554",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-a977d041-9de1-4a85-a1c1-f58da4707aeb",
       "name": "Alabama Septic & Plumbing Co.",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-bbc3b76e-7d60-4bf8-9a35-15a353235479",
       "name": "Penn Plumbing Co Inc",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-3f2389e3-f5d8-424a-a58a-b0492536c860",
-      "name": "Local 52 Plumbers and Steamfitters",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "5563 Wares Ferry Rd, Montgomery, AL, 36117-2121",
-      "phone": "(334) 272-9500",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.59,
-      "openingHours": null,
-      "lat": 32.39324,
-      "lon": -86.20661,
-      "categories": [
-        "industrial_equipment_manufacturer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/852112651485985",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-05f75043-2e4d-44a9-9b94-5ab51f676139",
       "name": "G F G Contractor Llc.",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-10546bbf-7e33-4411-98f3-b23aceccc63a",
       "name": "Jimmy Day Plumbing Inc.",
       "niche": "plumbing",
@@ -520,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-8db8ef9d-6883-44af-ba5e-ce12b2b9bb55",
-      "name": "A Plumber Llc",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "521 Oliver Rd Ste J, Montgomery, AL, 36117-2247",
-      "phone": "(334) 279-1040",
-      "email": null,
-      "website": "https://goplumbersllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.74,
-      "openingHours": null,
-      "lat": 32.39533,
-      "lon": -86.20872,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-c62d5a82-31da-48ce-83ed-cc5191fcd2ab",
       "name": "Burnette Plumbing",
       "niche": "plumbing",
@@ -568,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-c10645f2-25a7-4fc2-a3a1-239b337cfa99",
-      "name": "Tierce Plumbing and Septic Tank Services",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "3340 Birmingham Hwy, Montgomery, AL, 36108-1404",
-      "phone": "(334) 285-5513",
-      "email": "kylie.tierce@tierceind.com",
-      "website": "https://www.tierceindustrialservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.64,
-      "openingHours": null,
-      "lat": 32.37526,
-      "lon": -86.37482,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102198011985508",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-81523902-aba2-46ff-98ed-99db3c65b81a",
-      "name": "Sloan Plumbing And Heating",
-      "niche": "plumbing",
-      "citySlug": "montgomery",
-      "stateCode": "AL",
-      "address": "2029B Mount Meigs Rd, Montgomery, AL, 36107-2305",
-      "phone": "(334) 356-3860",
-      "email": null,
-      "website": "https://www.sloanplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.14,
-      "openingHours": null,
-      "lat": 32.37826,
-      "lon": -86.27865,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-764246b3-ef51-43e4-a02a-5408e21a17d4",
       "name": "Mustin Brothers",
       "niche": "plumbing",
@@ -640,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
       "id": "ov-dffe22f7-9580-408f-bf2a-832c7d9b3dea",
       "name": "John Burke Plumbing Inc",
       "niche": "plumbing",
@@ -660,14 +540,14 @@
       "lat": 32.36722,
       "lon": -86.06549,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-45a1aecc-ea7f-43ea-a2ff-7bfcc248848e",
       "name": "Roto-Rooter Montgomery, AL",
       "niche": "plumbing",
@@ -687,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-31046399-1f67-4fd2-80ee-4c3b96afca12",
       "name": "M & C Plumbing Co Inc",
       "niche": "plumbing",
@@ -712,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-fc99df01-c26b-404c-8d1e-024d9d24a2fa",
       "name": "Bowman Plumbing LLC",
       "niche": "plumbing",
@@ -735,8 +615,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/441472782388662",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

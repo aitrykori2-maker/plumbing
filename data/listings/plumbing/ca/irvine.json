@@ -14,12 +14,36 @@
     "lon": -117.7738,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 47,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 40,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-836075c1-53e0-4955-8dec-a4b1706b42d3",
+      "name": "Cali's Choice Plumbing & Restoration",
+      "niche": "plumbing",
+      "citySlug": "irvine",
+      "stateCode": "CA",
+      "address": "3943 Irvine Blvd, Irvine, CA, 92602-2400",
+      "phone": "(949) 674-3723",
+      "email": "info@calischoice.com",
+      "website": "https://www.calischoice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.08,
+      "openingHours": "00:00-24:00 open",
+      "lat": 33.72375,
+      "lon": -117.77171,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a7ef1881-bed3-4648-bc61-729e721af044",
       "name": "A Payless Water Heaters & Plumbing",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/paylessh2oheatr",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "osm-node-13617172882",
-      "name": "Cali's Choice Plumbing & Restoration - 24 Hour Emergency Plumber",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "3943 Irvine Blvd, Irvine, CA 92602",
-      "phone": "(949) 674-3723",
-      "email": "info@calischoice.com",
-      "website": "https://www.calischoice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.98,
-      "openingHours": "00:00-24:00 open",
-      "lat": 33.72358,
-      "lon": -117.77176,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13617172882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/bluefrogof",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,7 +103,7 @@
       "website": "http://www.xcelplumbingoc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.05,
+      "score": 61.05,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 33.69076,
       "lon": -117.86198,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-6879e61e-d379-41a1-acd9-b617b82da4ac",
-      "name": "Apex Plumbing Irvine",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "300 Spectrum Center Dr Ste 210, Irvine, CA, 92618",
-      "phone": "(949) 593-5796",
-      "email": null,
-      "website": "http://apexplumbingirvine.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 33.65412,
-      "lon": -117.74756,
-      "categories": [
-        "political_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-40f8faf1-3ef8-4024-996e-472a5dbcb0ba",
       "name": "Bill Metzger Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/billmetzgerplu1",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-48650782-6b7f-472c-8bd2-7ce3b3e1e99b",
       "name": "Patriot Plumbing & Rooter",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-f6b9cb74-9298-428c-97d3-cb9b1100542e",
       "name": "Pristine Plumbing Inc",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-46639b0d-68aa-48b9-817d-e0e00dcfe335",
       "name": "USA Water Heaters - Installation & Repair",
       "niche": "plumbing",
@@ -328,82 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-836075c1-53e0-4955-8dec-a4b1706b42d3",
-      "name": "Cali's Choice Plumbing & Restoration",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "3943 Irvine Blvd, Irvine, CA, 92602-2400",
-      "phone": "(949) 674-3723",
-      "email": null,
-      "website": "https://www.calischoice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 33.72375,
-      "lon": -117.77171,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-e0fcdd98-9477-4597-8d73-fd1697302d23",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "299 Goddard, Irvine, CA, 92618",
-      "phone": "(949) 679-8414",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.02,
-      "openingHours": null,
-      "lat": 33.63292,
-      "lon": -117.74129,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-2f31d39c-2560-48c9-a3b5-ed63c10c0b00",
-      "name": "Sage Plumbers",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "1 Atascadero, Irvine, CA, 92602",
-      "phone": "(949) 207-3199",
-      "email": null,
-      "website": "https://www.sageplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.01,
-      "openingHours": null,
-      "lat": 33.73,
-      "lon": -117.76875,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-6834e862-11df-42cf-b211-31a0b2e4c10b",
       "name": "At House",
       "niche": "plumbing",
@@ -424,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-2d717e0a-d9c5-4198-a07c-043717a71ef2",
       "name": "Severson Plumbing Inc.",
       "niche": "plumbing",
@@ -448,19 +352,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-9d3c3925-8828-4dd3-9298-cb317b0d8eed",
-      "name": "Kalka Plumbing Heating & Air",
+      "rank": 15,
+      "id": "ov-b2d56315-da55-4675-9003-162e7c17a67c",
+      "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
       "citySlug": "irvine",
       "stateCode": "CA",
-      "address": "15550 Rockfield Blvd Ste A110, Irvine, CA, 92618-2744",
-      "phone": "(949) 458-6600",
+      "address": "15550 Rockfield Blvd Ste 100, Irvine, CA, 92618-2720",
+      "phone": "(949) 837-1776",
       "email": null,
-      "website": "https://kalkaplumbingheatingandair.com/",
+      "website": "https://www.authoritybrands.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.96,
@@ -472,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-4bf26be3-ef62-4b19-b779-81a312944697",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -496,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-7bbec492-f12d-4a53-bc99-2c94a052fb99",
       "name": "Power Pro Plumbing Heating & Air",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-6c4ecb9a-d175-44e9-81b7-3121d733a5e9",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -544,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-b0e89b1e-958b-4c9e-a46a-55b8bacd83d0",
       "name": "Kastle Plumbing",
       "niche": "plumbing",
@@ -568,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-406ea5d1-3842-4c7f-849a-7f0ffdc1ad6b",
       "name": "OC Plumbers",
       "niche": "plumbing",
@@ -592,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-13f51663-907f-4ee3-b055-5dbe2d2d2f1a",
       "name": "Rooter Hero Plumbing & Air",
       "niche": "plumbing",
@@ -616,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-31a27927-e773-4322-b8ba-434541aa63fc",
-      "name": "OVC Plumbing & Drain",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "17165 Von Karman Ave Ste 106, Irvine, CA, 92614",
-      "phone": "(949) 775-4682",
-      "email": null,
-      "website": "https://callovc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": null,
-      "lat": 33.69195,
-      "lon": -117.84129,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 22,
       "id": "ov-51d936c6-3242-46a6-ac29-2b6f56097ebf",
       "name": "Irvine 24HR Plumbing, Drain and Rooter Pros",
       "niche": "plumbing",
@@ -664,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 23,
       "id": "osm-node-12946737041",
       "name": "Backflow Test Pros",
       "niche": "plumbing",
@@ -679,19 +559,19 @@
       "website": "https://www.backflowtestpros.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.75,
+      "score": 53.65,
       "openingHours": "Mo-Fr 07:00-20:00; Sa-Su 09:00-17:00",
       "lat": 33.67742,
       "lon": -117.85528,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12946737041",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-14ac293c-7cc4-4f05-b966-0fda9a56a7b4",
       "name": "Plumbing Emergency",
       "niche": "plumbing",
@@ -712,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-bd898736-7b6e-4518-8e21-beb5ad34fc32",
       "name": "Irvine Plumbers And Drain Cleaning",
       "niche": "plumbing",
@@ -736,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-7919eeed-938e-4aec-b173-d1a4ab3f7abb",
       "name": "So Cal Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -760,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-e918407c-14d3-4b0b-a2c0-1b93b683e5c4",
       "name": "Prime Leak Detection",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-3dd8e253-2d93-4859-9733-03017268004c",
       "name": "Orange County Plumber",
       "niche": "plumbing",
@@ -807,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/289144774606970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-fb72431e-a703-4ba2-a879-a432d57aa014",
       "name": "Green Earth Plumbing & Rooter",
       "niche": "plumbing",
@@ -831,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1313918405343595",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 30,
       "id": "ov-a401826c-3603-41ee-a968-4a53850b6e44",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -856,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-90656f2c-011b-4712-956a-69a66e514134",
       "name": "Superior Plumbing Contractor Inc",
       "niche": "plumbing",
@@ -880,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-92af5abf-fc47-422c-b19a-aebff93ebeed",
       "name": "Water Line Plumbing",
       "niche": "plumbing",
@@ -903,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112589110144977",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-6b06589f-5aaa-462a-9b22-eba8e2253499",
       "name": "NL Plumbing",
       "niche": "plumbing",
@@ -928,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-39db9510-cc6d-4684-bd0f-02c6f3e67dd9",
       "name": "Oc Plumbing Pros",
       "niche": "plumbing",
@@ -952,34 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-b2d56315-da55-4675-9003-162e7c17a67c",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "15550 Rockfield Blvd Ste 100, Irvine, CA, 92618-2720",
-      "phone": "(949) 837-1776",
-      "email": null,
-      "website": "https://www.authoritybrands.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.86,
-      "openingHours": null,
-      "lat": 33.63914,
-      "lon": -117.72261,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 35,
       "id": "ov-c9b44703-3f5d-49a8-bf23-84acbb7ca11b",
       "name": "Alltegra Plumbers Orange County",
       "niche": "plumbing",
@@ -1000,34 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-4ade10b6-7965-4baa-b5d8-49571bfebe28",
-      "name": "Socal Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "irvine",
-      "stateCode": "CA",
-      "address": "2372 Morse Ave #269, Irvine, CA, 92614",
-      "phone": "(562) 366-0303",
-      "email": "socaldiveservice@gmail.com",
-      "website": "http://www.socal-diveservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42,
-      "openingHours": null,
-      "lat": 33.68175,
-      "lon": -117.84933,
-      "categories": [
-        "boat_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102649998687391",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
+      "rank": 36,
       "id": "ov-6ab5261b-d3e2-4da3-8a80-efa9e6db83f1",
       "name": "Ameriserve Repiping Co. Inc",
       "niche": "plumbing",
@@ -1047,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/264697293880380",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 37,
       "id": "ov-1bf53833-ff50-4c1d-8e19-21fdfc87c1a8",
       "name": "Friendly Plumbers Irvine",
       "niche": "plumbing",
@@ -1071,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114817271527629",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 38,
       "id": "ov-bbfee581-0067-49cd-8b46-a94d262f8666",
       "name": "E & M Mechanical Inc",
       "niche": "plumbing",
@@ -1096,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 39,
       "id": "ov-0adc5d0c-8a6d-4d87-b328-77695cf6ae04",
       "name": "24/7 Plumbing Service",
       "niche": "plumbing",
@@ -1119,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1378903748633969",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 40,
       "id": "ov-71e9f97a-9bba-46d8-891f-abc4fec2ac1f",
       "name": "Kite Plus Plumbing, Inc.",
       "niche": "plumbing",
@@ -1144,7 +976,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -106.4309,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 72,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 67,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112270444463668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/243619938824195",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-24b66bae-b9e7-48df-8dd3-15837b4c3300",
+      "name": "City Wide Morales Plumbing",
+      "niche": "plumbing",
+      "citySlug": "el-paso",
+      "stateCode": "TX",
+      "address": "5780 Ethel Rd, El-Paso, TX, 79932",
+      "phone": "(915) 240-1119",
+      "email": "info@citywidemoralesplumbingllc.com",
+      "website": "https://citywidemoralesplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.48,
+      "openingHours": null,
+      "lat": 31.76003,
+      "lon": -106.48795,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-e41904ae-503a-47fa-960a-d979b24539ee",
       "name": "Rapid Rooter",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/463241520442108",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-533a1f16-7c07-4296-9b00-d7024b3d83d6",
       "name": "Plumbers Drain Cleaning, Inc.",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102497449366334",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-06188d6d-2cce-4e89-8ccb-401f77d5fea4",
       "name": "El Paso Capitol Plumbing Inc.",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/261783118040153",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-58274809-c677-42a2-bf58-b9d0eca19e40",
       "name": "Reliable Plumbing",
       "niche": "plumbing",
@@ -184,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-24b66bae-b9e7-48df-8dd3-15837b4c3300",
-      "name": "City Wide Morales Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "5780 Ethel Rd, El-Paso, TX, 79932",
-      "phone": "(915) 240-1119",
-      "email": "info@citywidemoralesplumbingllc.com",
-      "website": "https://citywidemoralesplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.38,
-      "openingHours": null,
-      "lat": 31.76003,
-      "lon": -106.48795,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/647564545588909",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/406390996055812",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/762185653947058",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-bd9050d6-f448-42fe-8c64-82d365b8ddb5",
-      "name": "A&P Plumbing Unlimited",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "1478 George Dieter Dr #B, El Paso, TX, 79936",
-      "phone": "(915) 219-0197",
-      "email": null,
-      "website": "http://applumbingunlimited.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.55,
-      "openingHours": null,
-      "lat": 31.74244,
-      "lon": -106.30045,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-3e86e690-4814-48e1-a88d-44c02424ff0e",
       "name": "Dunn Plumbing",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-b3a717f5-8981-4e85-a31c-3a2a774a9eba",
       "name": "New Age Plumbing Llc",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-479f138e-4aa9-4c56-beb7-55949a783ca9",
       "name": "Sun City Plumbers",
       "niche": "plumbing",
@@ -519,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1256196937579951",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-678120c8-3bdd-4eb0-b8d6-12ad0bf2ee4d",
       "name": "Plumbing Experts",
       "niche": "plumbing",
@@ -544,7 +520,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 22,
+      "id": "ov-34eb315e-fe67-4980-8086-bf0721c59a25",
+      "name": "A&P Plumbing Leak Detectors",
+      "niche": "plumbing",
+      "citySlug": "el-paso",
+      "stateCode": "TX",
+      "address": "9915 Isaac Dr, El Paso, TX, 79927-2910",
+      "phone": "(915) 219-0197",
+      "email": null,
+      "website": "http://applumbingunlimited.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.86,
+      "openingHours": null,
+      "lat": 31.6625,
+      "lon": -106.30468,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -591,8 +591,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1684858451751518",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -639,8 +639,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/140260229982242",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,7 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -736,7 +736,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
-      "id": "ov-74e371dd-5855-45ff-ad5d-79dd332d24b7",
-      "name": "Citywide Morales Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "5780 Ethel Rd, El Paso, TX, 79932",
-      "phone": "(915) 240-1119",
-      "email": null,
-      "website": "https://citywidemoralesplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.11,
-      "openingHours": null,
-      "lat": 31.86551,
-      "lon": -106.5872,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
       "id": "ov-81d56269-06fb-4716-ba8d-03bc14f3f72a",
       "name": "R.A.M. Plumbing Co.",
       "niche": "plumbing",
@@ -804,14 +780,14 @@
       "lat": 31.76523,
       "lon": -106.29316,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-613caa68-5c6a-4caf-9e41-bb3e182f1202",
       "name": "Innovative Trades",
       "niche": "plumbing",
@@ -832,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-e08f0281-d973-43eb-ade7-aaa63a9403e6",
       "name": "Oasis Plumbing Repair",
       "niche": "plumbing",
@@ -855,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169138319768950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-38e4ee04-4d8c-4b6d-ab1c-4a6828f70bef",
       "name": "U T Company, Llc",
       "niche": "plumbing",
@@ -880,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-64bc16f4-fbcd-42b3-b36e-c72d55bb8ae4",
       "name": "Plumbing Guys of El Paso",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-506d7adb-bb50-45c1-bbf6-f0ac4be2fe14",
       "name": "Fox Plumbing Inc",
       "niche": "plumbing",
@@ -924,14 +900,14 @@
       "lat": 31.80396,
       "lon": -106.27721,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "ov-6a06efa2-d7e5-4310-80ad-d0f43186d41e",
       "name": "Innovative Plumbing",
       "niche": "plumbing",
@@ -952,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "ov-325d726c-1100-484d-9c87-504b6ca6420e",
       "name": "Sharp Mechanical",
       "niche": "plumbing",
@@ -975,35 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/836405133092020",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
-      "id": "ov-244b5443-258b-4db4-97ae-6de96b3de55f",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "7189 Merchant Ave Ste A, El Paso, TX, 79915",
-      "phone": "(915) 206-3720",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.44,
-      "openingHours": null,
-      "lat": 31.76453,
-      "lon": -106.3755,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-d45e8606-13e9-4bd8-b342-8ada7488a90d",
       "name": "S.O.S Plumbing",
       "niche": "plumbing",
@@ -1024,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": "ov-bb528fb4-4bf2-4b8a-9650-316c58432632",
       "name": "C&S Plumbing",
       "niche": "plumbing",
@@ -1048,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-791cdba5-f5b7-4ff1-aa89-9a071a9d97f0",
       "name": "Ac Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -1071,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103418286390338",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "id": "ov-d8018b00-e5c6-4159-a2f7-50a5a09dbf2f",
       "name": "Honey Dew Done Plumbing",
       "niche": "plumbing",
@@ -1096,34 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-d5360fc3-550f-4f97-8f15-b4ea7a34b5df",
-      "name": "Perfect Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "1152 N Cotton St, El Paso, TX, 79902-3040",
-      "phone": "(915) 838-8618",
-      "email": "perfect_plumbing@hotmail.com",
-      "website": "http://www.yellowpages.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.06,
-      "openingHours": null,
-      "lat": 31.78038,
-      "lon": -106.4733,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162729187088757",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 44,
       "id": "ov-cb86590a-cc1b-4775-988e-acce75e80078",
       "name": "Five Points Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "ov-ca89c068-d307-463b-96d2-8319d1871dfa",
       "name": "Willco Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "ov-b41c673b-c1b1-4e59-ba78-c404700761ff",
       "name": "Smith-Johnston's Casa Plumbing",
       "niche": "plumbing",
@@ -1192,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "ov-1709d8f3-11c0-411e-9d8c-d4fba019478d",
       "name": "Bill's Texas Plumbing Inc.",
       "niche": "plumbing",
@@ -1216,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-bf458ba0-9ff0-4ed7-8994-8d97a8898b64",
       "name": "Duran Plumbing",
       "niche": "plumbing",
@@ -1240,34 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-17d4a5a3-9398-4f69-a54d-dd5ab0274052",
-      "name": "Torres Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "8363 Alameda Ave, El Paso, TX, 79907-6001",
-      "phone": "(915) 792-0902",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.9,
-      "openingHours": null,
-      "lat": 31.71265,
-      "lon": -106.34773,
-      "categories": [
-        "adult_entertainment_venue"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 49,
       "id": "ov-8ef8645f-8d10-4a99-b3cd-d1730cf230ef",
       "name": "A-One Plumbing and Drain Service",
       "niche": "plumbing",
@@ -1288,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 50,
       "id": "ov-e060d2df-a454-41d5-b3cc-d83b36c1e26c",
       "name": "Felix Construction and Plumbing",
       "niche": "plumbing",
@@ -1311,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101884328943550",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 51,
       "id": "ov-83822359-0982-44eb-83ba-0bd9a193c723",
       "name": "PLUR Plumbing",
       "niche": "plumbing",
@@ -1335,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/578667452262635",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 52,
       "id": "ov-c6ebb76e-4a9c-4c50-b14a-8b813272c28b",
       "name": "Sharp Plumbing",
       "niche": "plumbing",
@@ -1359,11 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/388338754361235",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 53,
       "id": "ov-330fe316-92b1-4f4c-8062-2dc3edbe2ffe",
       "name": "Gibby's Plumbing",
       "niche": "plumbing",
@@ -1384,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-999f79b4-4879-44d7-a18b-191858a8f29d",
-      "name": "Plumbing Depot",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "13441 Montana Ave, El Paso, TX, 79938-9616",
-      "phone": null,
-      "email": null,
-      "website": "https://plumbingdepot.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.48,
-      "openingHours": null,
-      "lat": 31.81377,
-      "lon": -106.22053,
-      "categories": [
-        "engineering_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-993c0296-4592-4be5-a9f4-4c10bd0be501",
       "name": "Keenan Supply Division",
       "niche": "plumbing",
@@ -1431,11 +1311,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/133360683381111",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
+      "id": "ov-d5360fc3-550f-4f97-8f15-b4ea7a34b5df",
+      "name": "Perfect Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "el-paso",
+      "stateCode": "TX",
+      "address": "1152 N Cotton St, El Paso, TX, 79902-3040",
+      "phone": "(915) 838-8618",
+      "email": "perfect_plumbing@hotmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.06,
+      "openingHours": null,
+      "lat": 31.78038,
+      "lon": -106.4733,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 56,
       "id": "ov-1f50f1dd-cdba-427d-95de-dbcb7463931b",
       "name": "Roto-Rooter El Paso, TX",
       "niche": "plumbing",
@@ -1455,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter.ElPasoTX/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 57,
       "id": "ov-0f6ef2f8-75c5-429c-b87a-a486d4548bf1",
       "name": "EP Backflows",
       "niche": "plumbing",
@@ -1479,11 +1383,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/469607206732190",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 58,
       "id": "ov-b749204d-974c-4429-91ba-6eca6f329639",
       "name": "Javier Jaramillo Plumbing Inc",
       "niche": "plumbing",
@@ -1504,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 59,
       "id": "ov-6cf86408-2c09-4e2a-9b8b-0786ed49fa6f",
       "name": "Responsible Plumbing",
       "niche": "plumbing",
@@ -1527,11 +1431,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/865443263315733",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 60,
       "id": "ov-680d0ef1-eb82-44f2-b0ae-53de651c18e7",
       "name": "Hurst Plumbing Llc",
       "niche": "plumbing",
@@ -1552,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 61,
       "id": "ov-1c15a36b-8c2e-4767-975d-7bc8aa8dfedf",
       "name": "M & S Plumbing Gc",
       "niche": "plumbing",
@@ -1576,34 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
-      "id": "ov-34eb315e-fe67-4980-8086-bf0721c59a25",
-      "name": "A&P Plumbing Leak Detectors",
-      "niche": "plumbing",
-      "citySlug": "el-paso",
-      "stateCode": "TX",
-      "address": "9915 Isaac Dr, El Paso, TX, 79927-2910",
-      "phone": "(915) 219-0197",
-      "email": null,
-      "website": "http://applumbingunlimited.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.7,
-      "openingHours": null,
-      "lat": 31.6625,
-      "lon": -106.30468,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156691334371826",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 67,
+      "rank": 62,
       "id": "ov-d7e1d536-5487-435d-8966-6553675e602e",
       "name": "Funk & Co Mechanical/ Electrical Contractors",
       "niche": "plumbing",
@@ -1624,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 63,
       "id": "ov-0c54d9b3-3342-41ea-91ad-1a03be45c8a9",
       "name": "Americo Plumbing Inc",
       "niche": "plumbing",
@@ -1648,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 64,
       "id": "ov-15ab2254-3f52-43be-8459-a740ad402d2c",
       "name": "AME Plumbing and Drains LLC",
       "niche": "plumbing",
@@ -1671,11 +1551,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/531534853382891",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 65,
       "id": "ov-a1306ca3-9fb6-4128-b2cb-3346c71b5b2e",
       "name": "Avante Plumbing",
       "niche": "plumbing",
@@ -1696,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 66,
       "id": "ov-b6b2f944-44ca-4e21-8e3e-4b5bb1b36eb5",
       "name": "HydroHeat",
       "niche": "plumbing",
@@ -1719,11 +1599,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1025460137321804",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 67,
       "id": "ov-27d064e3-16e0-4507-a14b-6d001f84ac7e",
       "name": "Utility Plumbing",
       "niche": "plumbing",
@@ -1744,7 +1624,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

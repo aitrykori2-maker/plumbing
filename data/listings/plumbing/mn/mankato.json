@@ -14,12 +14,36 @@
     "lon": -93.9773,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-5fee9e53-dae3-4f0c-aa24-56dd972e77a0",
+      "name": "K&c Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mankato",
+      "stateCode": "MN",
+      "address": "1072 S Victory Dr, Mankato, MN, 56001-5306",
+      "phone": "(507) 381-9855",
+      "email": "knc68plumbing@gmail.com",
+      "website": "https://kcplumbingandheating.business.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.26,
+      "openingHours": null,
+      "lat": 44.14252,
+      "lon": -93.96252,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-9a9af3ea-f914-4009-836a-ff5a3f685d0c",
       "name": "Plumb-Rite Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/631504223938305",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-0e51f940-ab59-4f1d-b62a-6b1db8b8f38e",
       "name": "SteelPoint Plumbing",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/741726022352930",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-e275b66e-61c6-4127-b4c0-3e0df5b800a6",
-      "name": "K & C Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "mankato",
-      "stateCode": "MN",
-      "address": "1072 South Victory Drive, Mankato, MN, 56001",
-      "phone": "(507) 381-9855",
-      "email": "knc68plumbing@gmail.com",
-      "website": "https://www.kcplumbingheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.7,
-      "openingHours": null,
-      "lat": 44.13685,
-      "lon": -93.96217,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/210152876236078",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-1a654eaa-ccb7-45e6-adf3-7c418eaab6c5",
-      "name": "General Rooter of Southern MN - Sewer & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "mankato",
-      "stateCode": "MN",
-      "address": "1415 1st Ave Ste 460, Mankato, MN, 56001",
-      "phone": "(507) 550-2564",
-      "email": null,
-      "website": "https://general-rooter.com/contact/southern-mn-sewer-drain-cleaning/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 44.17975,
-      "lon": -93.99259,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-38564329-142f-4dcd-b046-a941d90e808a",
       "name": "Connors Plumbing, Heating and Air",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c06ad7b9-d082-4f25-9530-90a5b69493cb",
       "name": "Mr. Rooter Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-16af01f1-deb4-46ad-a6d4-104548e33f83",
       "name": "Babe Plumbing, Drains, Water Heaters",
       "niche": "plumbing",
@@ -208,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-5fee9e53-dae3-4f0c-aa24-56dd972e77a0",
-      "name": "K&c Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mankato",
-      "stateCode": "MN",
-      "address": "1072 S Victory Dr, Mankato, MN, 56001-5306",
-      "phone": "(507) 381-9855",
-      "email": null,
-      "website": "https://kcplumbingandheating.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 44.14252,
-      "lon": -93.96252,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-96932a06-6d66-4437-abbe-711ce655805d",
       "name": "Northern Comfort Inc - Plumbing, Heating & Cooling Southern Mn",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-c4d3b148-b5fe-4c86-af42-c021e37490a2",
       "name": "Stuve Plumbing Co",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-c01d04ea-d39a-4c0b-a416-37d6e1aa9f0d",
       "name": "Malterer Mechanical",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/685124388198166",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-001a4449-d83c-4c10-ab92-271104c12722",
       "name": "Basement Solutions",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-376b1d83-d2fc-4546-8e89-e0f35d96969b",
       "name": "Armz Plumbing",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100350816176386",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-8644cd98-ac00-4e9e-8d23-0364f8469bc0",
       "name": "Kaduce Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-68b8b5ea-d735-49cf-b3ef-63b73d07c58b",
       "name": "Weber Plumbing & Heating",
       "niche": "plumbing",
@@ -400,31 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "osm-way-1116130919",
-      "name": "Zahl Equipment Service",
-      "niche": "plumbing",
-      "citySlug": "mankato",
-      "stateCode": "MN",
-      "address": "1832 North Riverfront Drive, Mankato, MN 56001",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 34.33,
-      "openingHours": "Mo-Fr 09:00-16:30",
-      "lat": 44.18527,
-      "lon": -93.986,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1116130919",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

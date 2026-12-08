@@ -14,9 +14,9 @@
     "lon": -96.4529,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/449567918573470",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146933135342619",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191974437336612",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1870104773201260",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/521166201714253",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103105201387403",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/822456607905286",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-5674f9e9-e6f4-45d9-83f6-b1aacd83619f",
-      "name": "Industrial CIPP",
-      "niche": "plumbing",
-      "citySlug": "forney",
-      "stateCode": "TX",
-      "address": "11870 FM 2932, Ste E, Forney, TX, 75126",
-      "phone": "(800) 468-7688",
-      "email": null,
-      "website": "http://www.industrialcipp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56,
-      "openingHours": null,
-      "lat": 32.69323,
-      "lon": -96.43125,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-83e02297-8e49-4d2c-a562-fdc1102e4a37",
       "name": "What Is CIPP",
       "niche": "plumbing",
@@ -280,58 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-b6db0ed9-e718-4d30-980f-9187839dbcf8",
-      "name": "Advanced Plumbing HVAC",
-      "niche": "plumbing",
-      "citySlug": "forney",
-      "stateCode": "TX",
-      "address": "11870 Fm 2932, Forney, TX, 75126",
-      "phone": "(214) 273-3703",
-      "email": null,
-      "website": "https://www.advancedplumbinghvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.9,
-      "openingHours": null,
-      "lat": 32.69323,
-      "lon": -96.43125,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-a38939c4-80bd-406e-b80f-d94454e93d4d",
-      "name": "Vertical Pipe Repair",
-      "niche": "plumbing",
-      "citySlug": "forney",
-      "stateCode": "TX",
-      "address": "11870 FM 2932, Ste F, Forney, TX, 75126",
-      "phone": "(847) 447-2766",
-      "email": null,
-      "website": "https://www.verticalcipp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.9,
-      "openingHours": null,
-      "lat": 32.69323,
-      "lon": -96.43125,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-d7379601-8da4-4bb4-91b0-5dafe90d6508",
       "name": "Easy Plumbing Service",
       "niche": "plumbing",
@@ -352,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

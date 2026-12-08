@@ -15,8 +15,8 @@
     "timezone": "America/Los_Angeles"
   },
   "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "osm-node-9819578065",
+      "name": "W H Plumbing Heating and Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "paramount",
+      "stateCode": "CA",
+      "address": "Atlantic Pl, Paramount, CA 90723",
+      "phone": "(562) 531-2610",
+      "email": null,
+      "website": "https://whplumbingheating-airconditioning.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.18,
+      "openingHours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
+      "lat": 33.88643,
+      "lon": -118.18544,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/9819578065",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-d2048dbd-e9e1-41a2-b3c7-9bf5dc744805",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -136,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "osm-node-9819578065",
-      "name": "W H Plumbing Heating and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "paramount",
-      "stateCode": "CA",
-      "address": "Atlantic Pl, Paramount, CA 90723",
-      "phone": "(562) 531-2610",
-      "email": null,
-      "website": "https://whplumbingheating-airconditioning.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
-      "lat": 33.88643,
-      "lon": -118.18544,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9819578065",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,11 +180,11 @@
       "lat": 33.915,
       "lon": -118.17135,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

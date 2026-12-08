@@ -14,9 +14,9 @@
     "lon": -85.8308,
     "timezone": "America/Indiana/Indianapolis"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/549984255208572",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-acb99668-a4e3-4975-9138-0d126d396c51",
-      "name": "Aj's Plumbing & Electric Llc",
+      "id": "ov-11779768-f0a6-46de-b503-f7521795eaf1",
+      "name": "AJ's Plumbing and Electric",
       "niche": "plumbing",
       "citySlug": "goshen",
       "stateCode": "IN",
-      "address": "2516 Industrial Park Dr, Goshen, IN, 46526-5372",
+      "address": "16538 Skyview Rd, Goshen, IN, 46526",
       "phone": "(574) 215-3046",
-      "email": null,
-      "website": "https://opencounter.com/",
+      "email": "aj@michianaservices.com",
+      "website": "http://draingo.pro/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.33,
+      "score": 66.06,
       "openingHours": null,
-      "lat": 41.5521,
-      "lon": -85.81983,
+      "lat": 41.5432,
+      "lon": -85.78098,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,82 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-fbe797f7-4693-4eda-8f43-43c0aebbcc9f",
-      "name": "Faubion Plumbing Heating & A/C",
-      "niche": "plumbing",
-      "citySlug": "goshen",
-      "stateCode": "IN",
-      "address": "1808 Reliance Rd, Goshen, IN, 46526",
-      "phone": "(574) 534-3112",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.98,
-      "openingHours": null,
-      "lat": 41.61032,
-      "lon": -85.88686,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-74e1ea93-f8f4-440c-84bf-ab721fb78f58",
-      "name": "Crist Plumbing Heating & Electrical",
-      "niche": "plumbing",
-      "citySlug": "goshen",
-      "stateCode": "IN",
-      "address": "24969 County Road 142, Goshen, IN, 46526",
-      "phone": "(574) 831-4630",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.45,
-      "openingHours": null,
-      "lat": 41.51573,
-      "lon": -85.94368,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-2c4e9251-faba-486f-a8ad-12c014989d7a",
-      "name": "DrainGo",
-      "niche": "plumbing",
-      "citySlug": "goshen",
-      "stateCode": "IN",
-      "address": "16538 Skyview Rd, Goshen, IN, 46526",
-      "phone": "(574) 533-9636",
-      "email": "1800draingo@gmail.com",
-      "website": "http://draingo.pro/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.23,
-      "openingHours": null,
-      "lat": 41.54319,
-      "lon": -85.78097,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1343796058811382",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-e2a2392a-3833-43c7-a03f-f5b524f92826",
       "name": "A Faubion Plumbing Heating And Ac",
       "niche": "plumbing",
@@ -199,7 +127,7 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 37.33,
+      "score": 48.43,
       "openingHours": null,
       "lat": 41.5886,
       "lon": -85.82385,
@@ -208,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-11779768-f0a6-46de-b503-f7521795eaf1",
-      "name": "AJ's Plumbing and Electric",
-      "niche": "plumbing",
-      "citySlug": "goshen",
-      "stateCode": "IN",
-      "address": "16538 Skyview Rd, Goshen, IN, 46526",
-      "phone": "(574) 215-3046",
-      "email": "aj@michianaservices.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.69,
-      "openingHours": null,
-      "lat": 41.5432,
-      "lon": -85.78098,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/993375394039574",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "id": "ov-49110887-2828-4d51-a2ee-2bc7323ad612",
       "name": "Plumbing Pro's LLC",
       "niche": "plumbing",
@@ -255,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151253368079509",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

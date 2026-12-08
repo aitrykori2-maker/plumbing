@@ -14,12 +14,36 @@
     "lon": -118.0625,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-8ba49100-2303-4a66-9840-2975c6b007c8",
+      "name": "One Way Rooter & Plumber Svce Inc",
+      "niche": "plumbing",
+      "citySlug": "santa-fe-springs",
+      "stateCode": "CA",
+      "address": "12103 Slauson Ave, Santa Fe Springs, CA, 90670",
+      "phone": "(562) 947-0110",
+      "email": "onewayrooter@yahoo.com",
+      "website": "http://www.onewayrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.26,
+      "openingHours": "24/7",
+      "lat": 33.96287,
+      "lon": -118.05788,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/leilaaa056",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-f286a001-0ff3-4c2f-b9af-b945d3621e19",
       "name": "Larsen Supply Co",
       "niche": "plumbing",
@@ -39,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162190497144400",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-8ba49100-2303-4a66-9840-2975c6b007c8",
-      "name": "One Way Rooter & Plumber Svce Inc",
-      "niche": "plumbing",
-      "citySlug": "santa-fe-springs",
-      "stateCode": "CA",
-      "address": "12103 Slauson Ave, Santa Fe Springs, CA, 90670",
-      "phone": "(562) 947-0110",
-      "email": "onewayrooter@yahoo.com",
-      "website": "http://www.onewayrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.26,
-      "openingHours": null,
-      "lat": 33.96287,
-      "lon": -118.05788,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/leilaaa056",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "osm-node-4905305709",
-      "name": "One Way Rooter & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-fe-springs",
-      "stateCode": "CA",
-      "address": "12103 Slauson Avenue, Santa Fe Springs, CA 90670",
-      "phone": "(800) 660-3935",
-      "email": "onewayrooter@yahoo.com",
-      "website": "https://www.onewayrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.17,
-      "openingHours": "24/7",
-      "lat": 33.96286,
-      "lon": -118.05795,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4905305709",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-18f517de-c700-4cfe-bb3c-711fdbb0f78b",
       "name": "California United Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-68b2fefe-b7a4-420a-94e8-5e12bda4ca8c",
       "name": "Comfort Time Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-2868cc91-0718-4073-8f46-bc9ba0cc9b08",
       "name": "First Call Plumbing And Rooter Service",
       "niche": "plumbing",
@@ -156,14 +132,14 @@
       "lat": 33.94293,
       "lon": -118.09406,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-f7d5c747-8b29-4d55-ac4e-df0c247d1bbd",
       "name": "Cinaton",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121850874895531",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6c01ddb0-48d8-4fbd-9855-70490ca7d6f8",
       "name": "Mr. Drain Plumbing Of Santa Fe Springs",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-c83c71b3-c605-49d4-86c0-141614b2c0bb",
       "name": "Drain and Sewer Pro",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1705491719779573",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-e8829708-0560-4e84-9021-defa5862c26d",
       "name": "Scott Plumbing, Inc",
       "niche": "plumbing",
@@ -256,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

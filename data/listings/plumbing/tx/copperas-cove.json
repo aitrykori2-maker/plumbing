@@ -14,9 +14,9 @@
     "lon": -97.914,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/697833267093992",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-d873e750-1484-4250-8542-473ae7c8921b",
-      "name": "Patriot Plumbing Service Inc.",
-      "niche": "plumbing",
-      "citySlug": "copperas-cove",
-      "stateCode": "TX",
-      "address": "202 Veterans Ave, Copperas Cove, TX, 76522",
-      "phone": "(254) 246-7913",
-      "email": null,
-      "website": "https://www.patriotplumbingsvc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 31.12014,
-      "lon": -97.90496,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-86dbe823-4dab-42a8-ae0f-22d25e003a46",
       "name": "Centex Rootdown Plumbing, LLC",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-1bedc1bc-07d6-431e-9b1a-fe16d9abd6f8",
       "name": "Coryell Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-13e308ef-9e54-417f-8df5-ceb9e52ca427",
       "name": "Centex Plumbing Services",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/661476444275374",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

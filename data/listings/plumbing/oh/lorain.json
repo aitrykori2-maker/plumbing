@@ -14,33 +14,33 @@
     "lon": -82.184,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-840400fa-a6dd-4cfb-bd1c-a21f567611c4",
-      "name": "Remi's Plumbing and Heating",
+      "id": "ov-8da61486-09c8-4ffc-af24-8dad5e94a75f",
+      "name": "Remi's Plumbing",
       "niche": "plumbing",
       "citySlug": "lorain",
       "stateCode": "OH",
-      "address": "3948 Reid Ave, Lorain, OH, 44052",
+      "address": "1250 Kay Ave, Lorain, OH, 44053",
       "phone": "(440) 233-5473",
       "email": "plumbing@gmail.com",
-      "website": "https://www.remisplumbing.com/",
+      "website": "http://www.remisplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.42,
+      "score": 66.23,
       "openingHours": null,
-      "lat": 41.43131,
-      "lon": -82.16693,
+      "lat": 41.40763,
+      "lon": -82.18347,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/580780885444051",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,17 +112,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-d0c7d3d4-ce4e-44b7-84b8-beca7b158d75",
-      "name": "Reliable Hydro Excavation",
+      "id": "ov-16284517-b82d-4b15-b44c-7ddcb5c99538",
+      "name": "Reliable Basement And Drain",
       "niche": "plumbing",
       "citySlug": "lorain",
       "stateCode": "OH",
       "address": "214 E 34th St, Lorain, OH, 44055-1218",
-      "phone": "(833) 723-3344",
+      "phone": "(440) 641-4824",
       "email": null,
       "website": "https://www.reliabledrain.com/",
       "rating": null,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-8da61486-09c8-4ffc-af24-8dad5e94a75f",
-      "name": "Remi's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lorain",
-      "stateCode": "OH",
-      "address": "1250 Kay Ave, Lorain, OH, 44053",
-      "phone": "(440) 233-5473",
-      "email": null,
-      "website": "http://www.remisplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.62,
-      "openingHours": null,
-      "lat": 41.40763,
-      "lon": -82.18347,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-16284517-b82d-4b15-b44c-7ddcb5c99538",
-      "name": "Reliable Basement And Drain",
-      "niche": "plumbing",
-      "citySlug": "lorain",
-      "stateCode": "OH",
-      "address": "214 E 34th St, Lorain, OH, 44055-1218",
-      "phone": "(440) 641-4824",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.41,
-      "openingHours": null,
-      "lat": 41.43939,
-      "lon": -82.1618,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-a4454df2-cc54-4ba1-af76-2fcbe8b6d2c9",
       "name": "Home Heating & Plumbing Service",
       "niche": "plumbing",
@@ -256,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

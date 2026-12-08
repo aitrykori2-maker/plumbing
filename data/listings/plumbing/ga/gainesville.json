@@ -14,36 +14,12 @@
     "lon": -83.8301,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 29,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 25,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c7cbb652-fc44-45bb-a7dc-658ee210165e",
-      "name": "City Plumbing and Electric Supply Co",
-      "niche": "plumbing",
-      "citySlug": "gainesville",
-      "stateCode": "GA",
-      "address": "730 E E Butler Pkwy, Gainesville, GA, 30501",
-      "phone": "(800) 260-2024",
-      "email": "customerservice@cpesupply.com",
-      "website": "http://www.cpesupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.88,
-      "openingHours": null,
-      "lat": 34.29461,
-      "lon": -83.81844,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/179459209536",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-7e623c46-f8ac-4d30-9b37-53ea4c280894",
       "name": "Conditioned Air Systems AC Repair & Plumbing",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156980537675383",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-407b1fd7-3c03-4b3d-ac9d-880b81ebcb97",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-564a1e70-a315-4f00-b23a-eaf80ad01dfc",
       "name": "Reds Plumbling",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/142088152332320",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-88b41696-a247-45db-b6f8-c2aacdf5dac9",
       "name": "Noble Plumbing Llc",
       "niche": "plumbing",
@@ -136,34 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-cca2bbd2-bf77-4962-b083-96b988dde4a8",
-      "name": "Lawson Air Conditioning & Plumbing",
+      "rank": 5,
+      "id": "ov-39d58d79-f400-46bb-beda-3cd68c77e4a9",
+      "name": "Whitmire Plumbing & Electrical",
       "niche": "plumbing",
       "citySlug": "gainesville",
       "stateCode": "GA",
-      "address": "865 Dorsey St, Gainesville, GA, 30501-6619",
-      "phone": "(770) 536-2301",
+      "address": "531 Jesse Jewell Pkwy SW, Gainesville, GA, 30501-4223",
+      "phone": "(770) 531-1010",
       "email": null,
-      "website": "https://www.lawsonac.com/",
+      "website": "https://www.callwhitmire.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.52,
+      "score": 56.55,
       "openingHours": null,
-      "lat": 34.28357,
-      "lon": -83.83163,
+      "lat": 34.29474,
+      "lon": -83.82875,
       "categories": [
-        "corporate_or_business_office"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c32a6c24-34ca-452d-a058-2f59cb8cc203",
       "name": "John Payne Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-a873334d-ca5b-4ea1-ad25-36ce080d85ad",
       "name": "S&W Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-8b57421b-9650-4afa-9270-193b0edfaf09",
       "name": "Roberts Plumbing, Inc.",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-88368577-3125-45f1-804c-39d69aecb277",
       "name": "Greenlee Plumbing",
       "niche": "plumbing",
@@ -252,14 +228,14 @@
       "lat": 34.29875,
       "lon": -83.73865,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-1c00863c-febe-45ed-bf36-423fdf30563c",
       "name": "Prime Plumbing Services",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-e1b4ec66-f658-4961-9c5a-3d67e61c1179",
-      "name": "Whitmire Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "gainesville",
-      "stateCode": "GA",
-      "address": "138 Clarks Bridge Rd, Gainesville, GA, 30501",
-      "phone": "(770) 531-1010",
-      "email": null,
-      "website": "http://callwhitmire.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.05,
-      "openingHours": null,
-      "lat": 34.33492,
-      "lon": -83.80466,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-f4eb607d-0176-4e86-8fc6-a3819003eaad",
       "name": "Septic Medics",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-1ff0ade6-7639-4051-951b-5d4dd77916f3",
       "name": "Braswell Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-96f82af3-2dc0-4ae0-8c09-1bb121f1d565",
       "name": "Billy Bell Plumbing",
       "niche": "plumbing",
@@ -376,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-73e36cd0-b068-4032-980f-237d00102f86",
-      "name": "Fortune Plumbing",
-      "niche": "plumbing",
-      "citySlug": "gainesville",
-      "stateCode": "GA",
-      "address": "3754 Leach Cir, Gainesville, GA, 30506",
-      "phone": "(770) 532-9489",
-      "email": null,
-      "website": "https://www.fortuneplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.42,
-      "openingHours": null,
-      "lat": 34.3519,
-      "lon": -83.93461,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-c531ebbc-2a55-437e-aa69-8a915f5ca01e",
       "name": "Mr. Rooter of Gainesville",
       "niche": "plumbing",
@@ -420,14 +348,14 @@
       "lat": 34.29173,
       "lon": -83.82084,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-064a6f89-49d9-4c7c-a370-1d9904292ca5",
       "name": "Riverstone Plumbing",
       "niche": "plumbing",
@@ -444,14 +372,14 @@
       "lat": 34.27628,
       "lon": -83.84272,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-99c58ea3-8bc1-4fcd-a4f8-22d0fe9048a1",
       "name": "Lawson Air Conditioning and Plumbing",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/280512205383547",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-e53d7830-4824-46e4-bf9c-c59bc7bd7d8f",
       "name": "Gainesville Plumbing",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-b8458e80-6828-4df7-814c-ab4f54622af0",
       "name": "Bill Worley Plumbing, Inc.",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-b1f885c3-3c85-4f73-8705-516c997b81f1",
       "name": "Grissoms Pro Services LLC",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-a3924322-016d-47cc-9fa1-2b7ac519fbda",
       "name": "Freedom Plumbing Pro Rooter",
       "niche": "plumbing",
@@ -567,35 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/894069997130947",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "ov-39d58d79-f400-46bb-beda-3cd68c77e4a9",
-      "name": "Whitmire Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "gainesville",
-      "stateCode": "GA",
-      "address": "531 Jesse Jewell Pkwy SW, Gainesville, GA, 30501-4223",
-      "phone": "(770) 531-1010",
-      "email": null,
-      "website": "https://www.callwhitmire.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.45,
-      "openingHours": null,
-      "lat": 34.29474,
-      "lon": -83.82875,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-76fe6c78-1fd6-495e-8a77-25c3adea565b",
       "name": "THE PLUMBING SHARK",
       "niche": "plumbing",
@@ -612,14 +516,14 @@
       "lat": 34.39225,
       "lon": -83.82681,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-3cdb95c7-2201-4b57-80fe-cca0486bf667",
       "name": "Lipscomb's Septic Plumbing Handyman Services",
       "niche": "plumbing",
@@ -640,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-f689fc68-e959-4675-81ea-812bfe147c3e",
-      "name": "Rivers Contracting LLC",
-      "niche": "plumbing",
-      "citySlug": "gainesville",
-      "stateCode": "GA",
-      "address": null,
-      "phone": "(678) 630-6072",
-      "email": "riverscontractingllc@gmail.com",
-      "website": "https://www.facebook.com/riverscontracting/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 34.45,
-      "openingHours": null,
-      "lat": 34.29204,
-      "lon": -83.85468,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111402127257654",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 23,
       "id": "ov-8dd81185-6fe5-48b0-a979-12520725478c",
       "name": "J & G Contractors",
       "niche": "plumbing",
@@ -688,10 +568,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
+      "id": "ov-f689fc68-e959-4675-81ea-812bfe147c3e",
+      "name": "Rivers Contracting LLC",
+      "niche": "plumbing",
+      "citySlug": "gainesville",
+      "stateCode": "GA",
+      "address": null,
+      "phone": "(678) 630-6072",
+      "email": "riverscontractingllc@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 26.45,
+      "openingHours": null,
+      "lat": 34.29204,
+      "lon": -83.85468,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 25,
       "id": "ov-5d56a3f3-65be-4961-ad3f-1844732d534b",
       "name": "Drip Free Plumbing",
       "niche": "plumbing",
@@ -712,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

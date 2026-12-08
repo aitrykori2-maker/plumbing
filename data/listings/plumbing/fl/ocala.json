@@ -14,12 +14,36 @@
     "lon": -82.1511,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 49,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 45,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-dcfba9b1-fafb-4094-8936-f40a5492071f",
+      "name": "Miller and Sons Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "ocala",
+      "stateCode": "FL",
+      "address": "3700 SW 7th St, Ocala, FL, 34474",
+      "phone": "(352) 433-6525",
+      "email": "info@mallardwater.com",
+      "website": "https://millerandsonsplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.97,
+      "openingHours": null,
+      "lat": 29.15066,
+      "lon": -82.24145,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-e177bb1c-b4ab-44f6-be6a-a3404eecd635",
       "name": "Mark's Miracle Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1349900408425349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-2b88fc2e-4ae9-481b-98d0-19b969f4c6d3",
       "name": "Service Plumbing Inc",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-bb63148c-d0f7-4436-b0c4-ba33d8d52eb3",
       "name": "Allen Curry Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-4220e4bb-5a40-48e6-9b84-548235ae8bc5",
       "name": "William Bil Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-216a1957-4f88-407f-98b6-61e90828bbc7",
       "name": "Grove Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-1fd590d0-4078-4633-9e5f-cbbd8175fb8a",
       "name": "Floyd's Plumbing",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110717101933147",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-9aab3d10-3e73-4c38-aae0-594e5e706fac",
       "name": "Morgan Brothers Supply",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167574963255492",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-42892bd1-8a68-4e96-a0e9-63496aad1a5c",
       "name": "Professional Choice Plumbing",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100147959571382",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-1b01866b-7f70-4231-aadc-997da9e16b72",
       "name": "Ocala Plumbing Pros",
       "niche": "plumbing",
@@ -231,11 +255,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/127323664754718",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "id": "ov-854aad46-6f29-4d2d-a84d-ef3a070ce969",
+      "name": "Root Scooter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "ocala",
+      "stateCode": "FL",
+      "address": "3940 SE 45th Ct, Ocala, FL, 34480",
+      "phone": "(352) 572-1051",
+      "email": "service@scooterplumbing.com",
+      "website": "http://www.rootscooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.66,
+      "openingHours": null,
+      "lat": 29.14738,
+      "lon": -82.07231,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-568502ed-aacc-4cd4-9880-2ac94c1a27ef",
       "name": "Brick City Plumbing",
       "niche": "plumbing",
@@ -256,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-dcfba9b1-fafb-4094-8936-f40a5492071f",
-      "name": "Miller and Sons Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "3700 SW 7th St, Ocala, FL, 34474",
-      "phone": "(352) 433-6525",
-      "email": null,
-      "website": "https://millerandsonsplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.97,
-      "openingHours": null,
-      "lat": 29.15066,
-      "lon": -82.24145,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-39661951-d840-41d1-ae61-b2053bec745a",
       "name": "Fletcher Plumbing Inc.",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-a50bee3f-8b5b-413c-9f87-a3c73b88fed3",
       "name": "Southern Plumbing of Ocala Inc",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-77f809a9-87d4-4a3d-852e-a240867647ed",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -351,32 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-281d3acc-7b18-4100-8428-a6d5187a28e1",
-      "name": "Johnson Brothers Plumbing",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "4380 SE 53rd Ave, Ocala, FL, 34480",
-      "phone": "(352) 622-3176",
-      "email": null,
-      "website": "https://johnsonbrothersplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.19,
-      "openingHours": null,
-      "lat": 29.14393,
-      "lon": -82.06145,
-      "categories": [
-        "home_cleaning"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-507e3368-c39d-42cd-803e-7dc760478087",
-      "name": "Plumber Mate Water Systems",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "2535 NE 36th Ave, Ocala, FL, 34470",
-      "phone": "(855) 999-7233",
-      "email": null,
-      "website": "http://www.plumbermatewater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.43,
-      "openingHours": null,
-      "lat": 29.18949,
-      "lon": -82.13979,
-      "categories": [
-        "b2b_water_treatment_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-1fc18af2-6a79-4b33-acb2-60055285f22b",
       "name": "Hefner Plumbing Company Inc.",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-70e7a338-30cb-49ca-8fc1-a0fe61b78a11",
       "name": "Balanced Mechanical & Plumbing Services, Llc",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-41613e21-ed8d-4251-9876-3058199a8acb",
       "name": "Harold Ellzey Plumbing Inc",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-f0b63596-b1a8-490b-88f3-f14a67eb3fbd",
       "name": "Am-pm Plumbing Inc",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-83bc2014-fa65-4029-8e00-51af18b25ffc",
       "name": "Dale Nix Pump Service, Inc.",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-2c718576-a86b-4862-a823-86651a38359f",
       "name": "Jim Thompson Plumbing",
       "niche": "plumbing",
@@ -568,7 +544,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 23,
+      "id": "ov-e3bd2773-db47-49f6-ab63-227b6d024cc1",
+      "name": "Plumber Mate Water Systems",
+      "niche": "plumbing",
+      "citySlug": "ocala",
+      "stateCode": "FL",
+      "address": "2535 NE 36th Ave, Ocala, FL, 34470",
+      "phone": "(855) 999-7233",
+      "email": null,
+      "website": "http://www.plumbermatewater.com/contact/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.86,
+      "openingHours": null,
+      "lat": 29.21348,
+      "lon": -82.08671,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -591,8 +591,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/119453828135806",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -612,11 +612,11 @@
       "lat": 29.20239,
       "lon": -82.12929,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -660,11 +660,11 @@
       "lat": 29.19366,
       "lon": -82.09502,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
-      "id": "ov-854aad46-6f29-4d2d-a84d-ef3a070ce969",
-      "name": "Root Scooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "3940 SE 45th Ct, Ocala, FL, 34480",
-      "phone": "(352) 572-1051",
-      "email": null,
-      "website": "http://www.rootscooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.66,
-      "openingHours": null,
-      "lat": 29.14738,
-      "lon": -82.07231,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
       "id": "ov-11ca5d14-b3b0-45f4-b6e7-f785439b3a2d",
       "name": "Workhorse Plumbing",
       "niche": "plumbing",
@@ -756,14 +732,14 @@
       "lat": 29.19224,
       "lon": -82.23881,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-36cef710-8c4d-4648-a364-7e37f9f1ed45",
       "name": "Blue Line Plumbing",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-45f952b7-a7ac-4f88-9640-5fba22c64af2",
       "name": "Strait Plumbing",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-d0e96154-ace1-49f1-901c-7ed07025a17b",
       "name": "Aces Drain",
       "niche": "plumbing",
@@ -832,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-11f998ae-fdd4-464a-8b70-cec499ac9a80",
-      "name": "LCI Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "4960 SW 45th Cir, Ocala, FL, 34474",
-      "phone": "(352) 426-5183",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.94,
-      "openingHours": null,
-      "lat": 29.14332,
-      "lon": -82.20624,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-e51314dd-8a24-4c05-a717-cec1e115f88d",
       "name": "Roger A. Pearce Installation, LLC",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-0f6f1f27-82d3-47b4-a5a1-1c78c63274f9",
       "name": "Ocala Plumbing Services",
       "niche": "plumbing",
@@ -903,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122849684236701",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-3b9b0d22-9626-49ed-b9d9-1640a99a73d7",
       "name": "RIGHT THIS SECOND PLUMBING",
       "niche": "plumbing",
@@ -927,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/747436905119335",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-916cb258-607c-4d0c-93da-b54a2aa20afa",
       "name": "Iron shield plumbing LLC",
       "niche": "plumbing",
@@ -951,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/394998170372892",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-0836b7ce-c703-457f-a027-41d3a6de42d6",
       "name": "Smoothscape Tractor Service",
       "niche": "plumbing",
@@ -976,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-848af703-79e3-474f-8a38-924cd799fe3f",
       "name": "Mechanical One",
       "niche": "plumbing",
@@ -999,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117594854611196",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-2790d4d8-d250-4099-967c-be69348c9030",
       "name": "Reputable Plumbing",
       "niche": "plumbing",
@@ -1023,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/896078470259724",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": "ov-c74fcf64-6022-44d7-a691-f3d52f317e77",
       "name": "Seek-A-Leak Leak Detection",
       "niche": "plumbing",
@@ -1047,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1358147810711152",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-425407a1-b1a1-498c-b8b1-a235b89989cf",
       "name": "Earl V. Keene Inc.",
       "niche": "plumbing",
@@ -1072,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "id": "ov-9a39160a-bf9a-4d60-87dc-aeb20cbcdb67",
       "name": "Roto-Rooter Ocala, FL",
       "niche": "plumbing",
@@ -1095,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGainesvilleFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 44,
       "id": "ov-0f119e7e-6a14-48a2-8263-e38e81438add",
       "name": "Clay's 24-Hour Plumbing Service Inc.",
       "niche": "plumbing",
@@ -1119,59 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1046860971843753",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-f6c4fe3a-917d-4fe2-a6f3-de276d08115e",
-      "name": "Scooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "5919 SE 68th St, Ocala, FL, 34472-9131",
-      "phone": "(352) 572-1051",
-      "email": "service@scooterplumbing.com",
-      "website": "https://scooterplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.75,
-      "openingHours": null,
-      "lat": 29.1191,
-      "lon": -82.05226,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100510174999761",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
-      "id": "ov-65958b73-d9a5-4e6e-bcd7-ca9cf5609ae3",
-      "name": "Mallard Backflow & Water Systems",
-      "niche": "plumbing",
-      "citySlug": "ocala",
-      "stateCode": "FL",
-      "address": "3700 SW 7th St Suite 101, Ocala, FL, 34474",
-      "phone": "(352) 304-9656",
-      "email": "info@mallardwater.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.53,
-      "openingHours": null,
-      "lat": 29.17966,
-      "lon": -82.18301,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/987160744490573",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-a186eb32-665e-4a71-935c-7f972c780243",
       "name": "Randy Rushing Plumbing",
       "niche": "plumbing",
@@ -1191,8 +1095,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/575130469015145",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

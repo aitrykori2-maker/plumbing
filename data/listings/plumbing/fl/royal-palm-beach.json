@@ -14,9 +14,9 @@
     "lon": -80.2241,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109080365258994",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1403228699952949",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 26.73326,
       "lon": -80.2222,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-61c28d0d-1072-49dd-b6bd-170c5310b42f",
-      "name": "Florida Association Of Plumbing-Gas-Mechanical Inspectors",
-      "niche": "plumbing",
-      "citySlug": "royal-palm-beach",
-      "stateCode": "FL",
-      "address": "117 Cortes Ave, Royal Palm Beach, FL, 33411-1301",
-      "phone": "(941) 256-6503",
-      "email": "info@fapgmi.com",
-      "website": "https://fapgmi.com/index.php",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.36,
-      "openingHours": null,
-      "lat": 26.71467,
-      "lon": -80.21597,
-      "categories": [
-        "community_and_government"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/715343191653634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-f76be766-8894-4309-9904-5000c78b6369",
-      "name": "Mark A. Plumb, O.d., P.a.",
-      "niche": "plumbing",
-      "citySlug": "royal-palm-beach",
-      "stateCode": "FL",
-      "address": "11388 Okeechobee Blvd, Royal Palm Beach, FL, 33411-8705",
-      "phone": "(561) 795-8833",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.47,
-      "openingHours": null,
-      "lat": 26.70588,
-      "lon": -80.22183,
-      "categories": [
-        "optometry"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-1ffd2c1a-d12b-4fba-a88e-439fd9bdd3df",
       "name": "911 Home Experts",
       "niche": "plumbing",
@@ -256,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

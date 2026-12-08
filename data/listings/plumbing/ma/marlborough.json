@@ -14,9 +14,9 @@
     "lon": -71.5468,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/535364646521924",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-e8a4e1d2-3882-4181-83cc-561269f3c3af",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-ea75ec31-1af1-43f1-9472-c758dba2a1d8",
+      "name": "Roto-Rooter Marlborough, MA",
       "niche": "plumbing",
       "citySlug": "marlborough",
       "stateCode": "MA",
-      "address": "630 Forest St, Marlborough, MA, 01752-3053",
+      "address": "630 Forest St, Marlborough, MA, 01752",
       "phone": "(508) 318-5693",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/marlboroughma/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.54,
+      "score": 58.94,
       "openingHours": null,
-      "lat": 42.32339,
-      "lon": -71.59013,
+      "lat": 42.34592,
+      "lon": -71.55229,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-ea75ec31-1af1-43f1-9472-c758dba2a1d8",
-      "name": "Roto-Rooter Marlborough, MA",
-      "niche": "plumbing",
-      "citySlug": "marlborough",
-      "stateCode": "MA",
-      "address": "630 Forest St, Marlborough, MA, 01752",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/marlboroughma/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.94,
-      "openingHours": null,
-      "lat": 42.34592,
-      "lon": -71.55229,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMarlboroughMA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

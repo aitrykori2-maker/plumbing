@@ -14,9 +14,9 @@
     "lon": -96.9892,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1526750064289637",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1837028949858712",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,11 +108,11 @@
       "lat": 32.485,
       "lon": -96.99155,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-3b081a42-2203-4a53-91f8-5837f37cc6e1",
-      "name": "Encore Plumbing",
-      "niche": "plumbing",
-      "citySlug": "midlothian",
-      "stateCode": "TX",
-      "address": "3231 Brads Way, Midlothian, TX, 76065",
-      "phone": "(214) 441-0040",
-      "email": null,
-      "website": "http://encoreplumbingdfw.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.02,
-      "openingHours": null,
-      "lat": 32.42398,
-      "lon": -96.95359,
-      "categories": [
-        "hvac_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-22cebe99-d152-4a72-ac4b-6c9584f8ebee",
       "name": "Benjamin Franklin Plumbing Midlothian",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-891f8c49-91d8-4f15-8e42-b540c7b641af",
       "name": "H.C. Edwards Plumbing Company",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-f14c79da-fc7a-4dc6-86f8-7be4afaaf675",
       "name": "Goad Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-eeaf9039-8504-42e2-aaa0-85b95124766a",
       "name": "Dellaco",
       "niche": "plumbing",
@@ -256,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-516e0dc6-ca49-4482-ab6a-137ef8be56f3",
-      "name": "Plumbing & HVAC Marketing Ninjas",
-      "niche": "plumbing",
-      "citySlug": "midlothian",
-      "stateCode": "TX",
-      "address": "3851 FM 663, Midlothian, TX, 76065",
-      "phone": "(855) 550-0772",
-      "email": "info@phmninjas.com",
-      "website": "https://plumbinghvacmarketingninjas.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.65,
-      "openingHours": null,
-      "lat": 32.44106,
-      "lon": -96.99807,
-      "categories": [
-        "marketing_agency"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100770255479427",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

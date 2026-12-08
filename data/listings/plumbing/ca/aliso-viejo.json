@@ -14,9 +14,9 @@
     "lon": -117.7289,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,31 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-f35c87bd-5ddc-470c-b0ed-20cb6b85d89e",
-      "name": "South County Plumber",
+      "id": "ov-21597495-4a14-42b3-aa24-39931bb1a71f",
+      "name": "I Got Plumbing",
       "niche": "plumbing",
       "citySlug": "aliso-viejo",
       "stateCode": "CA",
-      "address": "26895 Aliso Creek Rd Ste B-781, Aliso Viejo, CA, 92656",
-      "phone": "(949) 371-5993",
-      "email": null,
-      "website": "http://www.southcountyplumber.com/",
+      "address": "26895 Aliso Creek Rd, Aliso Viejo, CA, 92656",
+      "phone": "(949) 340-0617",
+      "email": "info@igotplumbing.com",
+      "website": "http://www.igotplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.51,
+      "score": 66.51,
       "openingHours": null,
-      "lat": 33.57233,
-      "lon": -117.72358,
+      "lat": 33.57165,
+      "lon": -117.72562,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100528479115016",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,38 +156,14 @@
       "lat": 33.56775,
       "lon": -117.72574,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-21597495-4a14-42b3-aa24-39931bb1a71f",
-      "name": "I Got Plumbing",
-      "niche": "plumbing",
-      "citySlug": "aliso-viejo",
-      "stateCode": "CA",
-      "address": "26895 Aliso Creek Rd, Aliso Viejo, CA, 92656",
-      "phone": "(949) 340-0617",
-      "email": "info@igotplumbing.com",
-      "website": "http://www.igotplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.76,
-      "openingHours": null,
-      "lat": 33.57165,
-      "lon": -117.72562,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/259607907466240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-c5e1ca3b-03bd-43c5-bb9b-ced3028ee41a",
       "name": "CH Plumbing",
       "niche": "plumbing",
@@ -204,38 +180,14 @@
       "lat": 33.5503,
       "lon": -117.72747,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-75bcd2cc-c1b8-46ae-9b3c-cd7a8a176ba7",
-      "name": "Roto-Rooter Aliso Viejo, CA",
-      "niche": "plumbing",
-      "citySlug": "aliso-viejo",
-      "stateCode": "CA",
-      "address": "85 Argonaut, Ste 203, Aliso Viejo, CA, 92656",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/alisoviejoca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.88,
-      "openingHours": null,
-      "lat": 33.56846,
-      "lon": -117.7263,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAlisoViejoCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-2a280703-c392-46e0-9184-0a12d4c8440d",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -256,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

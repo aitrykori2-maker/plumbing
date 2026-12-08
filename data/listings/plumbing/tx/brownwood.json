@@ -14,9 +14,9 @@
     "lon": -98.9767,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-99599fee-80c9-4056-a7cc-49e3e2d2c0fa",
-      "name": "Black Plumbing-Brownwood",
-      "niche": "plumbing",
-      "citySlug": "brownwood",
-      "stateCode": "TX",
-      "address": "302 2nd St, Brownwood, TX, 76801",
-      "phone": "(325) 643-5215",
-      "email": null,
-      "website": "http://blackplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 31.71292,
-      "lon": -98.98768,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-4b2ff661-22ce-41e7-8688-c2c9c5bdbbf8",
       "name": "Black Plumbing Heating & Air",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-eeeb26d5-ee8f-4079-b60a-76485911867a",
       "name": "Heart Of Texas Mechanical Contracting",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-333cb79e-b07f-4bdb-9826-fecce050da0d",
       "name": "Roberts and Petty Inc.",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-6be3a669-b6ef-4351-b09e-7c9ffcf7af16",
       "name": "B.R. Barnum Plumbing",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/264742813712618",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-4ee5b7a7-073a-4b1f-b798-8a6650f02c9b",
       "name": "Chambers Plumbing",
       "niche": "plumbing",
@@ -172,10 +148,10 @@
       "address": "3005 Avenue D, Brownwood, TX, 76801-5110",
       "phone": "(325) 203-3445",
       "email": null,
-      "website": "https://www.bbb.org/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 51.25,
+      "score": 43.25,
       "openingHours": null,
       "lat": 31.69716,
       "lon": -98.99581,
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

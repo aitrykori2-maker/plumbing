@@ -14,12 +14,36 @@
     "lon": -122.9361,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-a57b29f9-0a58-41f9-ac03-018b1f92be13",
+      "name": "Ben Franklin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "hillsboro",
+      "stateCode": "OR",
+      "address": "5976 SE Alexander St Ste C, Hillsboro, OR, 97123",
+      "phone": "(503) 356-8832",
+      "email": "info@westsidedrain.com",
+      "website": "http://www.westsidedrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.62,
+      "openingHours": null,
+      "lat": 45.49752,
+      "lon": -122.92149,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-63982f7e-5ce6-4f4e-a4d4-2d5cd409e0e4",
       "name": "Flowcheck LLC",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/384713295021633",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-0787599e-4bfa-454a-8f93-295e648643c1",
       "name": "Malmedal Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-920706b5-8637-4d1d-9aa6-2b203ed5c52a",
       "name": "All Pro Plumbing Services",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-a64da6dd-e56c-42cd-808e-83e0b91fcc61",
       "name": "Plumbing Materials Supply",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-d97410dd-a868-4aec-8f04-2deefa49c390",
       "name": "Hillsboro Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-c2b371d7-5249-45d2-bb19-a737fdf6f767",
       "name": "M T Dunn Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-c206cdba-1ee0-4731-bb47-ceca578638a4",
       "name": "Mr. Rooter Plumbing",
       "niche": "plumbing",
@@ -184,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-e8b6820e-48fe-4461-9060-014a5153e2c0",
-      "name": "Clog Busters Llc",
-      "niche": "plumbing",
-      "citySlug": "hillsboro",
-      "stateCode": "OR",
-      "address": "2900 Se Cornelius Pass Rd Ste 549, Hillsboro, OR, 97123-6712",
-      "phone": "(503) 680-8947",
-      "email": null,
-      "website": "https://www.clogbustersllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 45.49883,
-      "lon": -122.9019,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-a57b29f9-0a58-41f9-ac03-018b1f92be13",
-      "name": "Ben Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "hillsboro",
-      "stateCode": "OR",
-      "address": "5976 SE Alexander St Ste C, Hillsboro, OR, 97123",
-      "phone": "(503) 356-8832",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.62,
-      "openingHours": null,
-      "lat": 45.49752,
-      "lon": -122.92149,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-f942ae09-323d-4332-aab2-a289fd2cdf68",
       "name": "PEX Plumbing",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/739953895857773",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-7bfaf079-7f03-4b10-98da-bc9a07ad632a",
       "name": "Pink Flamingo Plumbing",
       "niche": "plumbing",
@@ -279,35 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/441494369041216",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-3078c2ae-9cab-4883-9edc-79f3ced047a8",
-      "name": "West Side Drain and Septic",
-      "niche": "plumbing",
-      "citySlug": "hillsboro",
-      "stateCode": "OR",
-      "address": "5976 SE Alexander St Ste C, Hillsboro, OR, 97123",
-      "phone": "(503) 334-2228",
-      "email": "info@westsidedrain.com",
-      "website": "http://www.westsidedrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.33,
-      "openingHours": null,
-      "lat": 45.49713,
-      "lon": -122.92143,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113116433672774",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-ca457013-a076-4461-9ece-a63239962635",
       "name": "AllScope Plumbing and Construction, Inc.",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/572747789477015",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-0d40624d-1523-4c46-9057-8a2225f0dfc3",
       "name": "Mendez Plumbing Repair Services",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/753566337847720",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-6013fa82-a028-4b42-84e9-4527889590c7",
       "name": "Kamakoa Plumbing Solutions",
       "niche": "plumbing",
@@ -375,8 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/633655936497989",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

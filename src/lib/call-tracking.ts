@@ -13,7 +13,7 @@ export interface CallTrackingConfig {
 
 export const CALL_TRACKING: CallTrackingConfig = {
   enabled: true,
-  defaultPhone: "(800) 555-0199", // TODO: Replace with your LeadSmart tracking number
+  defaultPhone: "(844) 312-9758",
   label: "24/7 Plumbing Dispatch Hotline",
   disclosure: "Free call · Connects you directly with an available licensed local plumber",
   byService: {

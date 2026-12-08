@@ -14,36 +14,12 @@
     "lon": -88.2723,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-3faeda32-0819-4a87-9de0-c60feeb38fc4",
-      "name": "Koenen's Water Works Plumbing Co. LLC",
-      "niche": "plumbing",
-      "citySlug": "burlington",
-      "stateCode": "WI",
-      "address": "1201 Milwaukee Ave Ste B, Burlington, WI, 53105",
-      "phone": "(262) 763-7385",
-      "email": null,
-      "website": "https://koenenswaterworksplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.26,
-      "openingHours": null,
-      "lat": 42.69537,
-      "lon": -88.26312,
-      "categories": [
-        "kitchen_and_bath_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-be80db2a-fa1a-4f0c-8cc8-2edaa1473f8d",
       "name": "Dassow & Sons Plumbing, Inc.",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-854418f5-4458-4089-900a-f66b1a9d3eb8",
       "name": "Thielmann Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -84,14 +60,14 @@
       "lat": 42.67432,
       "lon": -88.27234,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-561848a2-ba05-495e-91c6-b13efac03538",
       "name": "Fox Plumbing & Water Care",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1889608787957318",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

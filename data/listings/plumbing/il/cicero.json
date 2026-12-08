@@ -14,9 +14,9 @@
     "lon": -87.7593,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117743004952103",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-53bbb7bc-eecc-4637-ac34-2051bd2d2b72",
-      "name": "Mark Kolecke Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cicero",
-      "stateCode": "IL",
-      "address": "3806 S 57th Ct, Cicero, IL, 60804",
-      "phone": "(708) 743-8437",
-      "email": null,
-      "website": "http://koleckeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 41.82318,
-      "lon": -87.76678,
-      "categories": [
-        "hydro_jetting"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-10c69324-335b-4ffc-a8e1-8610ef9a1086",
       "name": "Emerald Plum﻿bing And Dr﻿ains",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-03b78055-1a84-454e-822c-64723e3d468c",
-      "name": "Thy Kingdom Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "cicero",
-      "stateCode": "IL",
-      "address": "3621 S Austin Blvd, Cicero, IL, 60804-4151",
-      "phone": "(312) 730-8475",
-      "email": "tkpia777@gmail.com",
-      "website": "http://thykingdomplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.98,
-      "openingHours": null,
-      "lat": 41.82638,
-      "lon": -87.77267,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115384352384425",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "osm-node-11110837109",
       "name": "Pumping Jetting & Rodding Co",
       "niche": "plumbing",
@@ -127,16 +79,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.38,
+      "score": 44.28,
       "openingHours": null,
       "lat": 41.85456,
       "lon": -87.754,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/11110837109",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

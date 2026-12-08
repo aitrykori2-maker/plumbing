@@ -15,35 +15,11 @@
     "timezone": "America/Los_Angeles"
   },
   "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-defe2aa7-5937-417b-861c-6615430dcc81",
-      "name": "ICR Plumbing & Home Repairs",
-      "niche": "plumbing",
-      "citySlug": "hollister",
-      "stateCode": "CA",
-      "address": "150 Dry Creek Rd, Hollister, CA, 95023",
-      "phone": "(408) 210-2168",
-      "email": null,
-      "website": "http://www.homeadvisor.com/rated.ICRPlumbing.44523062.html?m=facebookpages",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 36.84066,
-      "lon": -121.37229,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-475d38dd-8c8b-4321-8329-40e02df377da",
       "name": "Marquez Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-18e4f7b7-2bc6-4e6f-a2a0-389e9b37c0f1",
       "name": "Mario's Plumbing",
       "niche": "plumbing",
@@ -84,14 +60,14 @@
       "lat": 36.84739,
       "lon": -121.38102,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-424df2cc-2b35-45ac-bb2f-ca5b4e24683d",
       "name": "A & N Plumbing",
       "niche": "plumbing",
@@ -112,7 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-defe2aa7-5937-417b-861c-6615430dcc81",
+      "name": "ICR Plumbing & Home Repairs",
+      "niche": "plumbing",
+      "citySlug": "hollister",
+      "stateCode": "CA",
+      "address": "150 Dry Creek Rd, Hollister, CA, 95023",
+      "phone": "(408) 210-2168",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.31,
+      "openingHours": null,
+      "lat": 36.84066,
+      "lon": -121.37229,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/891862317339100",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1113243458535042",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -247,16 +247,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.22,
+      "score": 32.12,
       "openingHours": null,
       "lat": 36.88123,
       "lon": -121.39882,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12143762209",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

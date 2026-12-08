@@ -14,9 +14,9 @@
     "lon": -96.5889,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 62,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 53,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-f5e93538-5ac6-428c-a954-39efeafb1417",
+      "name": "American Backflow And Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesquite",
+      "stateCode": "TX",
+      "address": "1515 N Town East Blvd, Mesquite, TX, 75150-4101",
+      "phone": "(972) 463-7800",
+      "email": "info@americanbackflowandplumbing.com",
+      "website": "https://www.americanbackflowandplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.88,
+      "openingHours": null,
+      "lat": 32.81229,
+      "lon": -96.6189,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-96794af4-3e69-4ccc-8f86-a8d338476f46",
       "name": "Plumbing Mesquite",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-fc4d2902-1dfb-4bdd-830f-c85629dc18fc",
       "name": "Plumbing Repair Mesquite TX",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/repairmesquite",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-33a0322a-1552-4924-a73a-5bd0c7a030e3",
       "name": "Escobar & Sons Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "osm-node-12946642653",
       "name": "James Armstrong Plumbing Mesquite",
       "niche": "plumbing",
@@ -127,19 +151,19 @@
       "website": "https://www.jamesarmstrongplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.51,
+      "score": 65.41,
       "openingHours": "Mo-Sa 08:00-17:00",
       "lat": 32.84354,
       "lon": -96.63345,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12946642653",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-5ed4d29e-e9d3-4f4b-b2fd-a8539d86700f",
       "name": "Riddell Plumbing, Inc",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/206285589403922",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-73b4a17f-7e21-49dc-8b47-775f238860bd",
       "name": "Flow Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-bd9d8403-c534-4eb7-a4ad-abdc07f0fb4f",
       "name": "Baker Brothers Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-89a86e76-37b9-43fc-8a05-a1961e0ff17e",
       "name": "Reliable Plumbing Contractors",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-318441d6-011d-4965-be6e-d110f8de73ad",
       "name": "Paschal Air, Plumbing & Electric",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-a23d80ff-81c5-47b5-ac24-5cd251366266",
       "name": "Plumbing Mesquite Texas",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-41a775b4-4051-40e8-9444-d85d5462df88",
       "name": "Toilet Repair Mesquite TX",
       "niche": "plumbing",
@@ -303,32 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2063502833880278",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-e9c04aa5-ab68-485b-a4b1-aa8c21f8def7",
-      "name": "Saving Grace Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "3325 Interstate 30, Mesquite, TX, 75150",
-      "phone": "(214) 299-9223",
-      "email": null,
-      "website": "https://savinggraceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 32.74104,
-      "lon": -96.58831,
-      "categories": [
-        "funeral_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -340,7 +340,7 @@
       "address": "1228 W Scyene Rd Ste 231, Mesquite, TX, 75149",
       "phone": "(469) 372-0002",
       "email": null,
-      "website": "https://jamesarmstrongplumbing.com/",
+      "website": "http://jqplumbing.net/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.34,
@@ -352,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "ov-ac8bc76d-5be8-4965-b99e-4520d3b875e3",
-      "name": "Plumbing Mesquite TX Pro",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "1228 W Scyene Rd, Mesquite, TX, 75149",
-      "phone": "(469) 290-4530",
-      "email": null,
-      "website": "https://plumbingmesquitetx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 32.76837,
-      "lon": -96.6152,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
       "id": "ov-e2cabac4-61be-4d8a-a37c-3dcdc9923e52",
       "name": "Rooter Master Plumbing",
       "niche": "plumbing",
@@ -396,14 +372,14 @@
       "lat": 32.73377,
       "lon": -96.59334,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-1a28f3c9-e4c6-40c1-84e2-00a96c791b8a",
       "name": "Moore's Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-edada22b-92dc-4227-815f-c5d55ef83c57",
       "name": "Plumbing Mesquite TX",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-d7c7ac3b-ffae-4118-b1fa-d228b386e7dd",
       "name": "Plumbers Mesquite",
       "niche": "plumbing",
@@ -472,7 +448,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 19,
+      "id": "ov-8e4b969e-fd62-4337-afe2-da5c92ac8145",
+      "name": "Saving Grace Plumbing",
+      "niche": "plumbing",
+      "citySlug": "mesquite",
+      "stateCode": "TX",
+      "address": "3325 I 30, Mesquite, TX, 75150-2630",
+      "phone": "(214) 299-9223",
+      "email": null,
+      "website": "https://www.savinggraceplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.8,
+      "openingHours": null,
+      "lat": 32.81275,
+      "lon": -96.65003,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,31 +592,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbermesquite",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
-      "id": "ov-f6ebe55e-428a-4557-b2b0-0b27af5d1c0b",
-      "name": "Mesquite Plumbing Co",
+      "id": "ov-f32fa95b-df7f-4518-bf08-1a60f9dda1a2",
+      "name": "Pipe Connection Plumbing",
       "niche": "plumbing",
       "citySlug": "mesquite",
       "stateCode": "TX",
-      "address": "1515 N Town East Blvd, Mesquite, TX, 75150-4157",
-      "phone": "(972) 285-5938",
+      "address": "4811 Motley Dr, Mesquite, TX, 75150-1057",
+      "phone": "(972) 279-2709",
       "email": null,
-      "website": "https://mesquiteplumbing.com/",
+      "website": "http://www.pipeconnectiontx.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 52.7,
+      "score": 51.39,
       "openingHours": null,
-      "lat": 32.81239,
-      "lon": -96.61901,
+      "lat": 32.83119,
+      "lon": -96.65907,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/sosmesquite",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
-      "id": "ov-f32fa95b-df7f-4518-bf08-1a60f9dda1a2",
-      "name": "Pipe Connection Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "4811 Motley Dr, Mesquite, TX, 75150-1057",
-      "phone": "(972) 279-2709",
-      "email": null,
-      "website": "http://www.pipeconnectiontx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.49,
-      "openingHours": null,
-      "lat": 32.83119,
-      "lon": -96.65907,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
       "id": "ov-56dcfe25-41d7-47b9-96aa-15bec098e474",
       "name": "Xtreme Building Solutions",
       "niche": "plumbing",
@@ -711,35 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151120162360858",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-cda001ef-c147-4be5-bf98-27e6e6bc9f4e",
-      "name": "Jerry's Quality Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "1228 W Scyene Rd Ste 226, Mesquite, TX, 75149-3143",
-      "phone": "(972) 329-4020",
-      "email": null,
-      "website": "http://jqplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.01,
-      "openingHours": null,
-      "lat": 32.76837,
-      "lon": -96.61515,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-fda348e6-d0b2-483f-9aba-ca7b06710d04",
       "name": "Le Fevers Plumbing",
       "niche": "plumbing",
@@ -760,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-ef96ad13-d81b-42c4-ae7a-101afc249052",
       "name": "Steve King Plumbing",
       "niche": "plumbing",
@@ -784,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-40e112f0-22d8-4d7a-a5fc-3c49ec92e71e",
       "name": "Pearson Plumbing",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-79e2af25-e153-4dc5-9e18-0d14750d4ba2",
       "name": "R.Q. Plumbing Services",
       "niche": "plumbing",
@@ -832,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-eb9b5bae-3694-4e4f-9428-0bc00c4b8f93",
       "name": "Serenity's The Art of Plumbing",
       "niche": "plumbing",
@@ -855,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/219510992016485",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-27fd0882-fd67-4cd9-991d-f1ad323cf08d",
       "name": "Water Heater Mesquite Texas",
       "niche": "plumbing",
@@ -879,35 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/252445564620628",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-f5e93538-5ac6-428c-a954-39efeafb1417",
-      "name": "American Backflow And Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "1515 N Town East Blvd, Mesquite, TX, 75150-4101",
-      "phone": "(972) 463-7800",
-      "email": "info@americanbackflowandplumbing.com",
-      "website": "https://www.americanbackflowandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.08,
-      "openingHours": null,
-      "lat": 32.81229,
-      "lon": -96.6189,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/276533493005788",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 35,
       "id": "ov-59e383b1-5e8d-4ee8-829f-72929d751de9",
       "name": "Herrera Plumbing Services",
       "niche": "plumbing",
@@ -924,14 +852,14 @@
       "lat": 32.80261,
       "lon": -96.604,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 36,
       "id": "ov-22c8d944-2da3-4322-9028-a6ac1210b3d9",
       "name": "Plumbing Unique Inc",
       "niche": "plumbing",
@@ -948,38 +876,14 @@
       "lat": 32.79768,
       "lon": -96.61977,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
-      "id": "ov-af37f9ac-6061-4a1e-bd0c-92bd418d3a0b",
-      "name": "Plumb Unique Inc",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "3342 U S 80 Frontage Rd, Mesquite, TX, 75149",
-      "phone": "(972) 863-9301",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.82,
-      "openingHours": null,
-      "lat": 32.79198,
-      "lon": -96.65205,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-cdc00698-7498-4889-a6af-91a80c33c836",
       "name": "J&s Plumbing Services",
       "niche": "plumbing",
@@ -1000,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-f66e836a-93e2-429d-a3b5-aacd74cce816",
       "name": "The Plumbing Connection",
       "niche": "plumbing",
@@ -1024,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 39,
       "id": "ov-5ea64174-da1e-4ca0-b061-87244fa79b18",
       "name": "Don Richey Plumbing, Llc Dba P & R Plumbing M36896",
       "niche": "plumbing",
@@ -1048,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 40,
       "id": "ov-fb11763c-53d6-4784-9720-38c62a71ac12",
       "name": "Above All Plumbing",
       "niche": "plumbing",
@@ -1072,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-6ae59e08-e6f6-4348-9e74-ee52bed79bd6",
       "name": "Rl Allen Plumbing",
       "niche": "plumbing",
@@ -1096,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-340c2d58-0f83-49ab-a85a-997fafdc2829",
       "name": "Buckner Boulevard Plumbing",
       "niche": "plumbing",
@@ -1120,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-4d900028-61bb-4f63-b586-e6e7386c3718",
       "name": "R L Allen Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-5789bced-d53c-4081-9b37-5a613533ac2d",
       "name": "Stone Plumbing",
       "niche": "plumbing",
@@ -1159,7 +1063,7 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 42.96,
+      "score": 43.86,
       "openingHours": null,
       "lat": 32.79159,
       "lon": -96.63493,
@@ -1168,34 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
-      "id": "ov-282a3c95-75e4-44f8-a342-13baf7333072",
-      "name": "Roto-Rooter Mesquite, TX",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "720 Gross Rd, Mesquite, TX, 75149",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/mesquitetx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.89,
-      "openingHours": null,
-      "lat": 32.76679,
-      "lon": -96.59917,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMesquiteTX/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-74b372f6-fa14-49e5-9749-8ce9a94a6ca3",
       "name": "Unified Plumbing & Utility Contractors, Llc",
       "niche": "plumbing",
@@ -1216,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-fc2643e0-673d-4416-90e5-2285cff5796a",
       "name": "Mdc Plumbing Inc",
       "niche": "plumbing",
@@ -1240,34 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-765bb2e9-e8dc-4962-9e99-f7a69eb34711",
-      "name": "Reeves Plumbing Systems",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "844 Dalworth Dr Ste 10, Mesquite, TX, 75149-4162",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.29,
-      "openingHours": null,
-      "lat": 32.76911,
-      "lon": -96.60943,
-      "categories": [
-        "software_development"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 47,
       "id": "ov-802e0cb4-2bd7-4606-95bc-2714ecf52512",
       "name": "Pennway Plumbing Contractors",
       "niche": "plumbing",
@@ -1288,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 48,
       "id": "ov-907a4764-42dc-4111-a27d-1eee1649de0d",
       "name": "Whitaker Electronics",
       "niche": "plumbing",
@@ -1312,34 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-4af92cc0-f4da-4523-91e4-35a0887915ae",
-      "name": "Dan-mar Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "1403 Mariposa Dr Ste E, Mesquite, TX, 75150-6452",
-      "phone": "(469) 474-6776",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.04,
-      "openingHours": null,
-      "lat": 32.79539,
-      "lon": -96.61871,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 49,
       "id": "ov-37e2c03e-c196-4410-b82a-df53459b2664",
       "name": "Double M Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 50,
       "id": "ov-fdfb056a-d4cc-428c-b350-481b3b089d29",
       "name": "Urban Master Plumbing",
       "niche": "plumbing",
@@ -1384,34 +1216,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-d48b59b1-820d-443c-84f9-d5916556565c",
-      "name": "Wright Backflow & Plumbing",
+      "rank": 51,
+      "id": "osm-way-669789478",
+      "name": "Hooper Plumbing",
       "niche": "plumbing",
       "citySlug": "mesquite",
       "stateCode": "TX",
-      "address": "1515 N Town East Blvd Ste 138, Mesquite, TX, 75150-4142",
+      "address": "1313 Nehrmeyer Street, Mesquite, TX 75150",
       "phone": null,
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 36.88,
+      "score": 31.97,
       "openingHours": null,
-      "lat": 32.81239,
-      "lon": -96.61901,
+      "lat": 32.79359,
+      "lon": -96.61514,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/669789478",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 52,
       "id": "ov-b1873b72-6084-4bc1-a12d-da51f22104b9",
       "name": "DWV Plumbing Services",
       "niche": "plumbing",
@@ -1431,59 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/757289350793750",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
-      "id": "osm-way-669789478",
-      "name": "Hooper Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "1313 Nehrmeyer Street, Mesquite, TX 75150",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.07,
-      "openingHours": null,
-      "lat": 32.79359,
-      "lon": -96.61514,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/669789478",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
-      "id": "osm-way-465693142",
-      "name": "Baker Brothers",
-      "niche": "plumbing",
-      "citySlug": "mesquite",
-      "stateCode": "TX",
-      "address": "2615 Big Town Boulevard, Mesquite, TX 75150",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.64,
-      "openingHours": null,
-      "lat": 32.80048,
-      "lon": -96.66913,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/465693142",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
+      "rank": 53,
       "id": "ov-a78bbea0-9084-436a-8f58-05e3ab4409f0",
       "name": "Pipe Down Services, Inc",
       "niche": "plumbing",
@@ -1504,7 +1288,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

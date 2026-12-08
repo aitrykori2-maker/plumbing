@@ -14,12 +14,36 @@
     "lon": -122.2252,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 42,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 33,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-e21b9731-44d6-4fdf-ac16-c20b8ab1fc99",
+      "name": "Bay Area Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "redwood-city",
+      "stateCode": "CA",
+      "address": "30 Stein am Rhein Ct, Redwood City, CA, 94063-4728",
+      "phone": "(650) 508-0522",
+      "email": "baph@baph.com",
+      "website": "http://www.baph.com/services",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.44,
+      "openingHours": null,
+      "lat": 37.49099,
+      "lon": -122.21432,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-63f1548e-7e60-4842-8da5-f7865e17353e",
       "name": "Buckley Patrick Plumbing",
       "niche": "plumbing",
@@ -40,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": "ov-75f4c387-d620-4053-9ff9-0bf21239c880",
+      "name": "Bay Plumbing",
+      "niche": "plumbing",
+      "citySlug": "redwood-city",
+      "stateCode": "CA",
+      "address": "2925 Crocker Ave, Redwood City, CA, 94063",
+      "phone": "(650) 367-9493",
+      "email": "info@bayplumbing.net",
+      "website": "http://www.bayplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.26,
+      "openingHours": null,
+      "lat": 37.47534,
+      "lon": -122.20774,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-e3196358-9e66-4205-9b81-f075c07be5be",
       "name": "Stanley S Plumbing",
       "niche": "plumbing",
@@ -63,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/519311198092823",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "ov-73b99fd8-8111-452b-b085-be44edbba5de",
       "name": "MC Plumbing",
       "niche": "plumbing",
@@ -87,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/650125605599323",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-66261123-238b-456f-8e06-e73683af43dd",
       "name": "Natan Plumbing",
       "niche": "plumbing",
@@ -111,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/382022138330182",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-e21b9731-44d6-4fdf-ac16-c20b8ab1fc99",
-      "name": "Bay Area Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "30 Stein am Rhein Ct, Redwood City, CA, 94063-4728",
-      "phone": "(650) 508-0522",
-      "email": "baph@baph.com",
-      "website": "http://www.baph.com/services",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.94,
-      "openingHours": null,
-      "lat": 37.49099,
-      "lon": -122.21432,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/165355220158100",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-4e6f45ce-8bd1-4e26-9586-3b283c7f2c57",
       "name": "Pro Roto",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-e37d45f9-7ff2-43ba-81c5-05db4dd7f0c0",
       "name": "Elite Rooter",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-87d3ef54-c15c-40aa-a247-c1c341eb1e14",
       "name": "All American Plumbing Company",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-af2f54a2-23ed-40d3-9b26-f21b174ce63c",
       "name": "Shoreway Plumbing, Inc.",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-c33d88d6-a048-437b-b1fd-8182ff709e0b",
       "name": "CAL-STEAM",
       "niche": "plumbing",
@@ -256,31 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-415f659a-94dd-4b0b-8f40-19b2b6ed5dd4",
-      "name": "Discount Plumbing & Rooter Co.",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "540 Veterans Blvd, Redwood City, CA, 94063",
-      "phone": "(650) 481-9194",
-      "email": null,
-      "website": "https://www.discountplumbingandrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.47,
-      "openingHours": null,
-      "lat": 37.49353,
-      "lon": -122.234,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-84494534-11ac-4a3f-9572-ba59d39e1fba",
-      "name": "Ben Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "30 Stein Am Rhein Ct Ste J, Redwood City, CA, 94063",
-      "phone": "(650) 235-1434",
-      "email": null,
-      "website": "http://www.bfplumbingbayarea.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 37.49099,
-      "lon": -122.2143,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-bba9b658-356d-4735-860a-d02edd3e37e8",
       "name": "Elite Rooter Peninsula",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-b04b0fee-e994-4c81-bbb7-a1df477a4a81",
       "name": "Plumbing N' Things",
       "niche": "plumbing",
@@ -375,35 +351,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163697570314768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-2b88b1b9-cb86-4a17-a26d-b9367605e4fe",
-      "name": "Water Heaters Only, Inc",
+      "rank": 15,
+      "id": "ov-7d287af8-a3c0-4870-b52e-785e3debc9c0",
+      "name": "BG Plumbing",
       "niche": "plumbing",
       "citySlug": "redwood-city",
       "stateCode": "CA",
-      "address": "3520 Haven Ave, Unit K, Redwood City, CA, 94063",
-      "phone": "(650) 368-9998",
+      "address": "3520 Haven Ave, Redwood City, CA, 94063",
+      "phone": "(650) 481-5943",
       "email": null,
-      "website": "https://waterheatersonly.com/find-a-local-installer/san-francisco-bay-area-water-heater-repair/redwood-city-water-heaters/?utm_source=bing&utm_medium=Yext",
+      "website": "https://www.bgplumbingredwoodcity.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.23,
       "openingHours": null,
-      "lat": 37.48617,
-      "lon": -122.1889,
+      "lat": 37.48578,
+      "lon": -122.18887,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-aed1ba82-3258-43b9-a28e-ea75df5f088d",
       "name": "Disc0unt Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-2c65a860-4902-4432-96d2-64cce400c568",
       "name": "Mr Drain Plumbing of Redwood City",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-7d287af8-a3c0-4870-b52e-785e3debc9c0",
-      "name": "BG Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "3520 Haven Ave, Redwood City, CA, 94063",
-      "phone": "(650) 481-5943",
-      "email": null,
-      "website": "https://www.bgplumbingredwoodcity.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.72,
-      "openingHours": null,
-      "lat": 37.48578,
-      "lon": -122.18887,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-7d20cedc-d3a3-4e89-907f-f829202120b1",
       "name": "J&K Emergency Plumbing Services",
       "niche": "plumbing",
@@ -492,14 +444,14 @@
       "lat": 37.4719,
       "lon": -122.25973,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-333f9b13-1562-413d-9718-df7eb1f5ce17",
       "name": "Regina Plumbing",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-c51f15cd-10ef-4239-88d0-e26441fe5707",
       "name": "Bayshore Plumbers",
       "niche": "plumbing",
@@ -544,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-324c847f-4e1b-4329-8396-d3c285574c59",
-      "name": "County Consumer Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "1047 Whipple Ave, Redwood City, CA, 94062",
-      "phone": "(800) 378-3747",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.41,
-      "openingHours": null,
-      "lat": 37.49,
-      "lon": -122.24001,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-82299ed5-38f7-4d35-99ea-1d95d7a57f15",
       "name": "Prestige Plumbing Solutions",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-807e4b44-b1d5-4e1e-b8d1-1799f230c217",
       "name": "Boudreau Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -616,43 +544,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-93f44b39-41d4-4289-bbbb-1819f7bf0150",
-      "name": "Dale Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "2925 Crocker Ave, Redwood City, CA, 94063-3374",
-      "phone": "(650) 366-4675",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.26,
-      "openingHours": null,
-      "lat": 37.47538,
-      "lon": -122.2076,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-f9405535-b09c-4211-ae39-fb5c6fd89e70",
-      "name": "Frank Denny Plumbing Inc",
+      "rank": 23,
+      "id": "ov-4066c166-7e99-4859-8c64-157c37742abb",
+      "name": "Synergy Mechanical Contractors",
       "niche": "plumbing",
       "citySlug": "redwood-city",
       "stateCode": "CA",
       "address": "2466 Bay Rd, Redwood City, CA, 94063-3013",
-      "phone": "(650) 326-0534",
+      "phone": "(614) 777-1755",
       "email": null,
-      "website": "https://www.gbacontractors.org/",
+      "website": "https://synergymechanical.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 48.26,
@@ -664,34 +568,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-e8f8d0b6-42b1-4bd0-b7a9-35b0061a6148",
-      "name": "Handy Bay Plumbing",
+      "rank": 24,
+      "id": "osm-node-10065054600",
+      "name": "Green Garden Plumber's Redwood City",
       "niche": "plumbing",
       "citySlug": "redwood-city",
       "stateCode": "CA",
-      "address": "3520 Haven Ave Ste J, Redwood City, CA, 94063-4605",
-      "phone": "(650) 475-6543",
+      "address": "372 Bridge Parkway, Redwood City, CA 94065",
+      "phone": "(650) 881-3530",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 48.14,
-      "openingHours": null,
-      "lat": 37.48609,
-      "lon": -122.18886,
+      "score": 47.99,
+      "openingHours": "Mo-Su 09:00-21:00",
+      "lat": 37.52982,
+      "lon": -122.2566,
       "categories": [
         "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10065054600",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-8ee9d242-80b8-4259-98a5-36b259a4e235",
       "name": "Discount Plumbing",
       "niche": "plumbing",
@@ -712,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "osm-node-10065054600",
-      "name": "Green Garden Plumber's Redwood City",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "372 Bridge Parkway, Redwood City, CA 94065",
-      "phone": "(650) 881-3530",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.09,
-      "openingHours": "Mo-Su 09:00-21:00",
-      "lat": 37.52982,
-      "lon": -122.2566,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/10065054600",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-04d2e5dc-8633-4385-9d5f-3e285e614944",
       "name": "The Leak Detection Company",
       "niche": "plumbing",
@@ -760,34 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-4066c166-7e99-4859-8c64-157c37742abb",
-      "name": "Synergy Mechanical Contractors",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "2466 Bay Rd, Redwood City, CA, 94063-3013",
-      "phone": "(614) 777-1755",
-      "email": null,
-      "website": "https://synergymechanical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.26,
-      "openingHours": null,
-      "lat": 37.48438,
-      "lon": -122.21043,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-722c5661-a544-4efe-81ee-f172def49228",
       "name": "Bullseye Plumbing",
       "niche": "plumbing",
@@ -808,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-10c71d64-1de4-4664-943c-a41e424d9442",
-      "name": "Drp Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "2925 Crocker Ave, Redwood City, CA, 94063-3374",
-      "phone": null,
-      "email": null,
-      "website": "https://www.drpplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.16,
-      "openingHours": null,
-      "lat": 37.47538,
-      "lon": -122.2076,
-      "categories": [
-        "engineering_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 28,
       "id": "ov-f99fe72d-6a80-4fac-b664-a3334135b894",
       "name": "Sanctified Plumbing & Rooter",
       "niche": "plumbing",
@@ -856,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-75f4c387-d620-4053-9ff9-0bf21239c880",
-      "name": "Bay Plumbing",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "2925 Crocker Ave, Redwood City, CA, 94063",
-      "phone": "(650) 367-9493",
-      "email": "info@bayplumbing.net",
-      "website": "http://www.bayplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.17,
-      "openingHours": null,
-      "lat": 37.47534,
-      "lon": -122.20774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103555818824095",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
+      "rank": 29,
       "id": "ov-33033819-c522-491b-8154-4bee4f195542",
       "name": "Eric Soult Plumbing Inc.",
       "niche": "plumbing",
@@ -903,11 +711,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/164137330376771",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 30,
       "id": "ov-3f6cf1e1-e46a-4c9d-8851-1972c6120797",
       "name": "Mr. Rescue Plumbing & Drain Cleaning Of Redwood City",
       "niche": "plumbing",
@@ -928,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-aaae0d50-be71-44f2-abf9-532fc86d26ae",
-      "name": "Plumbing-heating-cooling Contractor Assn Of The Greater Bay Area Inc",
-      "niche": "plumbing",
-      "citySlug": "redwood-city",
-      "stateCode": "CA",
-      "address": "1047 Whipple Ave, Redwood City, CA, 94062-1414",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.31,
-      "openingHours": null,
-      "lat": 37.48993,
-      "lon": -122.2401,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 31,
       "id": "ov-1a519a09-e082-481f-b89a-5627679cf015",
       "name": "Lipp Wm Hydronics",
       "niche": "plumbing",
@@ -976,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 32,
       "id": "ov-c3eccd25-2954-43cc-bb5b-401d174f5ad0",
       "name": "S & E Plumbing Company",
       "niche": "plumbing",
@@ -1000,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 33,
       "id": "ov-d46bea8f-89b0-43f6-a427-010c4a4b09c5",
       "name": "Mr. Drain",
       "niche": "plumbing",
@@ -1024,7 +808,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

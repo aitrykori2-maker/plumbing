@@ -14,9 +14,9 @@
     "lon": -82.1542,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1991238627861970",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-9b83094f-7f1e-4712-af47-b9f20a2dcf23",
-      "name": "Mathis Plumbing & Heating Co., Inc.",
-      "niche": "plumbing",
-      "citySlug": "greenwood",
-      "stateCode": "SC",
-      "address": "1321 Highway 72 W 221, Greenwood, SC, 29649",
-      "phone": "(864) 229-7117",
-      "email": null,
-      "website": "https://www.mathisplumbingheatingair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.44,
-      "openingHours": null,
-      "lat": 34.1945,
-      "lon": -82.1934,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-0e3fefa1-6e02-493f-bae9-6bd9f1ecd428",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-b22c6a28-a784-4e1b-90a8-2cf57450028c",
       "name": "Benjamin Franklin Plumbing of Greenwood",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-495f4c28-01a8-4817-8916-b0eeb3104706",
-      "name": "Mathis Plumbing Heating Air",
-      "niche": "plumbing",
-      "citySlug": "greenwood",
-      "stateCode": "SC",
-      "address": "1321 Reynolds Ave, Greenwood, SC, 29649",
-      "phone": "(864) 229-7117",
-      "email": null,
-      "website": "http://www.mathisplumbingheatingair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.9,
-      "openingHours": null,
-      "lat": 34.248,
-      "lon": -82.14286,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-9d5201c5-ed5f-45a7-80e6-24e0199c6684",
       "name": "Rabon Plumbing And Renovation, Llc",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-5a5a6dec-6c04-45b3-be26-4e1225fa3bd2",
       "name": "Roto-Rooter Greenwood, SC",
       "niche": "plumbing",
@@ -183,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGreenwoodSC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-47c05628-3473-4a0c-9e73-4753844f50df",
       "name": "Mr. Rooter Plumbing of Greenwood",
       "niche": "plumbing",
@@ -207,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1139955972545023",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

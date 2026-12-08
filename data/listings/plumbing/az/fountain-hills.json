@@ -14,9 +14,9 @@
     "lon": -111.7398,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,16 +55,16 @@
       "website": "https://www.travisandsonsplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.27,
+      "score": 66.17,
       "openingHours": "Mo-Fr 08:00-18:00; Sa-Su off",
       "lat": 33.60735,
       "lon": -111.71456,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12541455304",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,19 +88,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-9fbc4416-3f51-4509-9f63-71b0dee75c7f",
-      "name": "Travis and Son's Plumbing",
+      "id": "ov-4a1d6429-cb14-4721-920a-202f862e2c19",
+      "name": "AZ Home Services Group AC Repair & Plumbing Services of Fountain Hills",
       "niche": "plumbing",
       "citySlug": "fountain-hills",
       "stateCode": "AZ",
-      "address": "16930 E Palisades Blvd Ste 100, Fountain Hills, AZ, 85268",
-      "phone": "(480) 837-9422",
+      "address": "16930 E Palisades Blvd Ste 100​, Fountain Hills, AZ, 85268",
+      "phone": "(480) 493-1352",
       "email": null,
-      "website": "https://travisandsonsplumbing.com/",
+      "website": "https://azhomeservices.group/service-areas/fountain-hills-arizona-air-conditioner-plumbing-services/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.36,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-4a1d6429-cb14-4721-920a-202f862e2c19",
-      "name": "AZ Home Services Group AC Repair & Plumbing Services of Fountain Hills",
-      "niche": "plumbing",
-      "citySlug": "fountain-hills",
-      "stateCode": "AZ",
-      "address": "16930 E Palisades Blvd Ste 100​, Fountain Hills, AZ, 85268",
-      "phone": "(480) 493-1352",
-      "email": null,
-      "website": "https://azhomeservices.group/service-areas/fountain-hills-arizona-air-conditioner-plumbing-services/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.39,
-      "openingHours": null,
-      "lat": 33.60692,
-      "lon": -111.71475,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-413da592-b41c-4ead-8e02-bbfe34e19f9a",
       "name": "Fountain Hills Plumbing Pros",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1225944557259315",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-ab10db9b-95d8-42cc-9ff8-d0fb8f954bea",
       "name": "Fast Relief Plumbing Sewer",
       "niche": "plumbing",
@@ -208,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,60 +14,12 @@
     "lon": -122.0016,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 46,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 38,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-fd599bc7-190b-4610-922d-7be46b6fca5b",
-      "name": "UA Local 342 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "935 Detroit Ave, Concord, CA, 94518",
-      "phone": "(925) 686-5880",
-      "email": "info@ua342.com",
-      "website": "http://www.ua342.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.16,
-      "openingHours": null,
-      "lat": 37.95045,
-      "lon": -122.02807,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102317427913340",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-d5413665-1a6e-4d36-be14-bc20e8d9dd53",
-      "name": "Plumbers & Steamfitters Local Union 342",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "935 Detroit Ave, Concord, CA, 94518-2501",
-      "phone": "(925) 686-5880",
-      "email": "info@ua342.com",
-      "website": "http://www.ua342.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.52,
-      "openingHours": null,
-      "lat": 37.95087,
-      "lon": -122.02849,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102317427913340",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-4b25bd3c-6c55-4048-b97f-dd2d8d75122d",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -88,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 2,
+      "id": "ov-3a3a3361-bc25-4d13-84bd-95b49081c129",
+      "name": "Benjamin Franklin Plumbing Concord",
+      "niche": "plumbing",
+      "citySlug": "concord",
+      "stateCode": "CA",
+      "address": "1077 Shary Cir, Concord, CA, 94518-2433",
+      "phone": "(925) 939-7077",
+      "email": "benfranklinplumbing@yahoo.com",
+      "website": "https://www.authoritybrands.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.27,
+      "openingHours": null,
+      "lat": 37.95533,
+      "lon": -122.03172,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-bc61408a-9a36-4b42-84d4-082e45bb1f2c",
       "name": "Platinum Plumbing and Drains",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108489252189417",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-ddde7b82-d047-4ae0-9f95-ad03a1079c9d",
       "name": "All-Ways Home Services",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162416800470665",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d9c4cef5-62a9-4e31-a11a-7684839b0a0d",
       "name": "Plumbing Solutions",
       "niche": "plumbing",
@@ -159,8 +135,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111277153988652",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-6c110b11-673a-483e-88fc-b94078d3919c",
+      "name": "Fm Enterprises",
+      "niche": "plumbing",
+      "citySlug": "concord",
+      "stateCode": "CA",
+      "address": "1870 Arnold Industrial Pl Ste 1040, Concord, CA, 94520-5339",
+      "phone": "(925) 864-3781",
+      "email": "info@slpremodel.com",
+      "website": "http://www.fmenterprisesinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.1,
+      "openingHours": null,
+      "lat": 38.00237,
+      "lon": -122.04353,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162601556928348",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105422892485075",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,35 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159108478108624",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-4b8d2c0c-bf25-4251-b806-eb81d4912f3e",
-      "name": "Square, Level, Plumb Inc.",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "1870 Arnold Industrial Pl, Concord, CA, 94520-5324",
-      "phone": "(925) 768-1703",
-      "email": "info@slpremodel.com",
-      "website": "http://www.slpremodel.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61,
-      "openingHours": null,
-      "lat": 38.0024,
-      "lon": -122.04369,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/811828582256001",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-d1e43af6-2989-4632-b917-62f5d287551e",
       "name": "Warranted Plumbing Services, Inc",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-559237f8-a266-467d-aca8-9d613c19cd1a",
       "name": "Echo Plumbing & Rooter",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-1ef23ed3-c662-419c-b885-728a0cba5965",
       "name": "Hydrolite Plumbing and Gas Fitting",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112104970533706",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-558b217e-fb4f-4aec-8d0c-822cb0bc22cf",
       "name": "Preferred Plumbing & Drain",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-0b206a6e-8bae-44a5-a721-901247b08cbc",
       "name": "Guerra Bros. Plumbing, Inc.",
       "niche": "plumbing",
@@ -376,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-3a3a3361-bc25-4d13-84bd-95b49081c129",
-      "name": "Benjamin Franklin Plumbing Concord",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "1077 Shary Cir, Concord, CA, 94518-2433",
-      "phone": "(925) 939-7077",
-      "email": null,
-      "website": "https://www.authoritybrands.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 37.95533,
-      "lon": -122.03172,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-69580a6e-5702-4098-97c7-e67d566e5d0c",
       "name": "Mr. Drain Plumbing of Concord",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-9d9a50b7-1a58-48a7-adec-eff194e4b0c2",
       "name": "Water Heaters Only, Inc",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-b8c1ef07-eb89-4a47-ac10-6e8549ce2ba8",
       "name": "Draingene",
       "niche": "plumbing",
@@ -472,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-01145bb2-5da4-42f2-9b78-85d6f62dee8b",
-      "name": "Mr Speedy Plumbing",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "2170 Commerce Ave Ste D, Concord, CA, 94520",
-      "phone": "(650) 931-6860",
-      "email": null,
-      "website": "http://www.mrspeedyplumbing.com/plumber-concord.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.2,
-      "openingHours": null,
-      "lat": 37.97647,
-      "lon": -122.04636,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-9d6e433c-5c63-44fe-9802-329f9c48489d",
       "name": "Corsa Plumbing & Rooter",
       "niche": "plumbing",
@@ -520,58 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-2c769a3d-58e3-43c9-8795-3dc70be80684",
-      "name": "In Demand Plumbing",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "1320 Willow Pass Rd Ste 600, Concord, CA, 94520",
-      "phone": "(925) 515-4477",
-      "email": null,
-      "website": "https://www.indemandplumbing.com/near-me/concord-plumbing-services",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.15,
-      "openingHours": null,
-      "lat": 37.96878,
-      "lon": -122.05192,
-      "categories": [
-        "physical_therapy"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-d1f9bd08-039d-4c6e-9789-2f6c7492cf72",
-      "name": "A J Bono Plumbing",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "1870 Arnold Industrial Pl, Concord, CA, 94520",
-      "phone": "(925) 676-1080",
-      "email": null,
-      "website": "https://ajbonoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 38.00283,
-      "lon": -122.04373,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 19,
       "id": "ov-7fd1a0ba-0ff6-4b97-8d3d-b1525b8f8bdd",
       "name": "Water Heaters Masters Inc.",
       "niche": "plumbing",
@@ -592,58 +472,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-dc0009c7-6c9a-407b-800a-419ed188ea4b",
-      "name": "Guerra Brothers Plumbing Inc",
+      "rank": 20,
+      "id": "ov-c90c3121-788a-4f1d-b8b3-07646d0bbf78",
+      "name": "A J Bono Plumbing",
       "niche": "plumbing",
       "citySlug": "concord",
       "stateCode": "CA",
-      "address": "5016 Forni Dr Ste D, Concord, CA, 94520",
-      "phone": "(925) 288-0409",
+      "address": "5036 Commercial Circle, Located in: North Point I, Concord, CA, 94520",
+      "phone": "(925) 676-1080",
       "email": null,
-      "website": "http://guerrabrosplumbing.com/",
+      "website": "https://ajbonoplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.04,
+      "score": 55.67,
       "openingHours": null,
-      "lat": 38.01558,
-      "lon": -122.03329,
+      "lat": 38.0165,
+      "lon": -122.03041,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-b2fe171b-b183-44b8-bfcb-5457c3978810",
-      "name": "Echo Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "4180 Treat Blvd, Concord, CA, 94518",
-      "phone": "(925) 291-6119",
-      "email": null,
-      "website": "http://www.echoplumbingandrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.23,
-      "openingHours": null,
-      "lat": 37.97955,
-      "lon": -122.03083,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 21,
       "id": "ov-e141bd82-66fd-4123-a6e9-3ca92bc62da6",
       "name": "Absolute Plumbing & Drain",
       "niche": "plumbing",
@@ -664,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 22,
       "id": "ov-6df468e7-5c9b-4d64-991c-439cc97963b9",
       "name": "Stanton Plumbing",
       "niche": "plumbing",
@@ -684,14 +540,14 @@
       "lat": 37.99983,
       "lon": -122.03998,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 23,
       "id": "ov-1ec5817a-1bce-4391-9bb3-0af37501b224",
       "name": "Five Star Concord Plumbers",
       "niche": "plumbing",
@@ -711,11 +567,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116591714637361",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 24,
+      "id": "ov-92d06167-a4b1-4adc-9d72-4dfb3c6742c7",
+      "name": "Square, Level, Plumb, Inc.",
+      "niche": "plumbing",
+      "citySlug": "concord",
+      "stateCode": "CA",
+      "address": "1110 Burnett Ave Ste D, Concord, CA, 94520-5611",
+      "phone": "(925) 768-1703",
+      "email": null,
+      "website": "https://www.slpremodel.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.02,
+      "openingHours": null,
+      "lat": 37.97759,
+      "lon": -122.05586,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 25,
       "id": "ov-b23fe542-095b-451a-a940-0a9888f059ed",
       "name": "A+ Plumbing",
       "niche": "plumbing",
@@ -735,35 +615,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/311403342387013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-6976cca8-0d28-4e0d-b873-203e03985b54",
-      "name": "Ben Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "2490 Arnold Industrial Way, Concord, CA, 94520-5328",
-      "phone": "(925) 939-7077",
-      "email": "benfranklinplumbing@yahoo.com",
-      "website": "http://www.bfplumbingbayarea.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.84,
-      "openingHours": null,
-      "lat": 38.0109,
-      "lon": -122.02393,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/188647607943634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 26,
       "id": "ov-317958e7-8aec-4352-b29d-726265aecbbb",
       "name": "Pipe Pros Inc",
       "niche": "plumbing",
@@ -784,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-1d91a7f8-2573-4426-ade7-c53dbe8150ff",
       "name": "Tap Master Inc",
       "niche": "plumbing",
@@ -808,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-e9ed0ac5-c8bf-4fc2-a687-a96cadacf8bc",
       "name": "Flynn Plumbing",
       "niche": "plumbing",
@@ -832,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-e66b8d9b-0ffa-40ea-bc55-92f33ad2062a",
       "name": "Edgewater Plumbing of Benicia, Inc",
       "niche": "plumbing",
@@ -856,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-4a337e50-7dc9-4884-80ec-92137aa62967",
       "name": "Bell Brothers Plumbing Heating & Air",
       "niche": "plumbing",
@@ -880,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 31,
       "id": "ov-8bb59c36-8e9a-465f-98ba-429b712951aa",
       "name": "NorCal Fix It",
       "niche": "plumbing",
@@ -903,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/528408953695753",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 32,
       "id": "ov-f5e0084c-f988-4a4c-80b1-74d9577606fe",
       "name": "1-Tom-Plumber Concord",
       "niche": "plumbing",
@@ -927,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1030854916785465",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 33,
       "id": "ov-b49b107a-c84f-487f-ab2a-279f24a11abc",
       "name": "Lescure Company",
       "niche": "plumbing",
@@ -952,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-6c110b11-673a-483e-88fc-b94078d3919c",
-      "name": "Fm Enterprises",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "1870 Arnold Industrial Pl Ste 1040, Concord, CA, 94520-5339",
-      "phone": "(925) 864-3781",
-      "email": null,
-      "website": "http://www.fmenterprisesinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45,
-      "openingHours": null,
-      "lat": 38.00237,
-      "lon": -122.04353,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-d7126bfa-8870-43d4-b3a0-41a97c81e08c",
       "name": "Bds Plumbing",
       "niche": "plumbing",
@@ -1000,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 35,
       "id": "ov-19a9eba8-62fc-4ead-9b8f-cd63b58447af",
       "name": "Phast rooter & plumbing",
       "niche": "plumbing",
@@ -1023,35 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/580319568494173",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-88b23693-fcf4-43ec-8d8a-887aea2c9745",
-      "name": "Roto-Rooter Concord, CA",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "CA",
-      "address": "3500 Clayton Rd, Ste 113, Concord, CA, 94519",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/concordca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.76,
-      "openingHours": null,
-      "lat": 37.98172,
-      "lon": -122.02591,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterConcordCA",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 36,
       "id": "ov-f63a1f41-5239-4d20-966d-6ac616c17374",
       "name": "Custom Cooling and Plumbing",
       "niche": "plumbing",
@@ -1071,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1770355776509715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 37,
       "id": "ov-0d6965ea-607c-466c-b603-4985407ce40c",
       "name": "Mr Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -1096,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 38,
       "id": "ov-2b8fc300-08ad-4e9f-bef0-5058a14e9730",
       "name": "Letts Plumbing",
       "niche": "plumbing",
@@ -1119,8 +927,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166270637073470",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

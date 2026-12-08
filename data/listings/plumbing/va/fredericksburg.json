@@ -14,9 +14,9 @@
     "lon": -77.4872,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 42,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 36,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterFredericksburgVA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/361457250562726",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-d891ce51-804f-4a37-aec7-4cf1459f641a",
-      "name": "Plumbing Innovators",
+      "id": "ov-f0e068bb-64c6-4323-bff7-9fdb1c8153d0",
+      "name": "Clog Heroes Sewer & Drain",
       "niche": "plumbing",
       "citySlug": "fredericksburg",
       "stateCode": "VA",
-      "address": "6322 Old Plank Rd, Fredericksburg, VA, 22407",
-      "phone": "(540) 679-7608",
-      "email": "richie@plumbinginnovators.com",
-      "website": "https://www.plumbinginnovators.com/",
+      "address": "323b Wallace Lane, Fredericksburg, VA, 22408",
+      "phone": "(540) 518-2564",
+      "email": "service@clogheroes.com",
+      "website": "https://clogheroes.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66,
+      "score": 66.2,
       "openingHours": null,
-      "lat": 38.2895,
-      "lon": -77.55402,
+      "lat": 38.26475,
+      "lon": -77.49937,
       "categories": [
-        "hydraulic_equipment_supplier"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-2d8abe43-fe4e-4336-834d-62d7251d9e9d",
+      "name": "Trident Plumbing",
+      "niche": "plumbing",
+      "citySlug": "fredericksburg",
+      "stateCode": "VA",
+      "address": "2909 Cahill St, Fredericksburg, VA, 22408",
+      "phone": "(540) 642-0023",
+      "email": "brianmeadows@tridentplumbingva.com",
+      "website": "https://www.tridentplumbingva.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.8,
+      "openingHours": null,
+      "lat": 38.2451,
+      "lon": -77.42809,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-dc81ac37-3d49-4180-a394-86e40597fd8c",
       "name": "My Plumber Plus",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/MyPlumberPlusServices/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-a86d560d-4ef8-489c-afff-4b71f0a5eba1",
       "name": "Total Comfort Heating, Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-ccfbda11-cf60-438a-8b27-953f59122604",
       "name": "Oha Hvac, Plumbing, Chimney & Fireplaces",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-6d452b40-c065-4306-81db-178566c00691",
       "name": "Plumb Perfect Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-c2efa7cb-7907-4955-a550-9c6b220209b8",
       "name": "Plumbing Police, LLC",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-cc22d874-b91c-4c93-aa49-76ddef483698",
       "name": "F.H. Furr Plumbing, Heating, Air Conditioning & Electrical",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-0ce8c7ef-908c-4223-9cf1-fbb8baf61b82",
       "name": "Asap - Aquia Stafford Area Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-950ce7f6-8172-489a-b72c-e182fd7e08ca",
       "name": "RightNOW Plumbing",
       "niche": "plumbing",
@@ -276,14 +300,14 @@
       "lat": 38.26107,
       "lon": -77.43726,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-b2c250c3-bd3b-492d-b798-2875a1d77a87",
       "name": "Just Plumbing",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-e3f212e9-df19-4913-a407-2689aa55e7c5",
       "name": "Mr. Rooter Plumbing of Fredericksburg",
       "niche": "plumbing",
@@ -324,35 +348,11 @@
       "lat": 38.2968,
       "lon": -77.49449,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-9cbb215a-21e5-40b1-aa32-06df616b426c",
-      "name": "ECR Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "2215 Plank Rd Ste 190, Fredericksburg, VA, 22401",
-      "phone": "(571) 388-3733",
-      "email": null,
-      "website": "http://www.fredericksburgplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 38.29601,
-      "lon": -77.49626,
-      "categories": [
-        "fireplace_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-f0e068bb-64c6-4323-bff7-9fdb1c8153d0",
-      "name": "Clog Heroes Sewer & Drain",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "323b Wallace Lane, Fredericksburg, VA, 22408",
-      "phone": "(540) 518-2564",
-      "email": null,
-      "website": "https://clogheroes.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.2,
-      "openingHours": null,
-      "lat": 38.26475,
-      "lon": -77.49937,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-98d4ec5a-8033-4bf7-933d-d15bb77c3546",
       "name": "The Pipe Doctor Plumbing & Drain Cleaning Services",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-84d01648-4fdc-4cc1-91ff-dd30ae836b50",
       "name": "J & H Aitcheson",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/165205293506710",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-f907c535-eb26-47b7-8c14-efa574037e61",
       "name": "Atlantic Green Llc",
       "niche": "plumbing",
@@ -472,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-2d8abe43-fe4e-4336-834d-62d7251d9e9d",
-      "name": "Trident Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "2909 Cahill St, Fredericksburg, VA, 22408",
-      "phone": "(540) 642-0023",
-      "email": null,
-      "website": "https://www.tridentplumbingva.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.8,
-      "openingHours": null,
-      "lat": 38.2451,
-      "lon": -77.42809,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-fe4b4850-dc34-4801-9332-12b042ac39be",
       "name": "Precision Plumbing & Gas",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-fea795c8-1189-4526-ba29-7f6dc1353e33",
       "name": "Southern Spotsylvania Plumbing, Inc.",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-53fe135c-2855-4298-8f06-572fc5f6a7ca",
       "name": "Plumb Magic, LLC",
       "niche": "plumbing",
@@ -564,14 +516,38 @@
       "lat": 38.28511,
       "lon": -77.47256,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
+      "id": "ov-0c318bdf-949c-4877-a49d-cc715100adb3",
+      "name": "Plumbing Innovators",
+      "niche": "plumbing",
+      "citySlug": "fredericksburg",
+      "stateCode": "VA",
+      "address": "1209 Bragg Rd, Fredericksburg, VA, 22407-4913",
+      "phone": "(540) 295-8876",
+      "email": "richie@plumbinginnovators.com",
+      "website": "http://plumbinginnovators.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.72,
+      "openingHours": null,
+      "lat": 38.29752,
+      "lon": -77.51958,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 23,
       "id": "ov-4a76ba1b-a076-4ae4-8a14-5d210795a1e9",
       "name": "BARAHONA PLUMBING",
       "niche": "plumbing",
@@ -588,38 +564,14 @@
       "lat": 38.37839,
       "lon": -77.52389,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-8fa949b1-f6f4-4dcd-b131-cb04f44d4c53",
-      "name": "Bestway Plumbing And Drain",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "63 Misty Creek Lane, Fredericksburg, VA, 22406",
-      "phone": "(571) 406-6306",
-      "email": null,
-      "website": "https://bestwayplumbinganddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.49,
-      "openingHours": null,
-      "lat": 38.38614,
-      "lon": -77.52111,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-81fb4e21-a194-48cb-a45f-6b429c7e618a",
       "name": "OHA HVAC, Plumbing, Roofing, Chimney & Fireplaces",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-4a7afab8-0328-4b61-a97d-771e4c6f50d6",
       "name": "Plumb iQ",
       "niche": "plumbing",
@@ -664,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbiq",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-0a230177-faf9-4035-8cc2-b2143bc8aac2",
-      "name": "C & P Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "1320 Central Park Blvd Ste 200, Fredericksburg, VA, 22401-4953",
-      "phone": "(540) 657-4888",
-      "email": null,
-      "website": "https://www.cp-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.27,
-      "openingHours": null,
-      "lat": 38.30212,
-      "lon": -77.51304,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-9ac5e2cc-a4a8-48d6-a2a1-2d013e85cea4",
       "name": "Atlas Rooter",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-327b8613-9dfc-4fe7-95f3-c7e445eb1afd",
       "name": "3-D Roger Rooter Plumbing, Llc",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-70c2c1eb-0b39-4211-b1c4-098c7b4e2da7",
       "name": "Shackleford's Plumbing",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-1656a427-5aaf-4d5e-891a-60375993239c",
       "name": "V&R General Construction",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-bcdde35a-7f26-4f72-8cc7-d901988f121a",
       "name": "Kellam's Plumbing & Heating",
       "niche": "plumbing",
@@ -808,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-1f3da2b7-4934-4304-a297-1ae52c377f29",
-      "name": "3d Roger Rooter Plumbing & Repair",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "10908 Courthouse Rd Ste 102, Fredericksburg, VA, 22408-8604",
-      "phone": "(703) 299-4999",
-      "email": null,
-      "website": "https://3drogerrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.99,
-      "openingHours": null,
-      "lat": 38.25413,
-      "lon": -77.50074,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-cf1268e6-2ac8-48e0-adb5-8ba3183735ec",
       "name": "Eddie's Plumbing",
       "niche": "plumbing",
@@ -856,34 +760,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-43cc3d45-9916-4a22-b70f-f08fde3d0593",
-      "name": "Clog Heroes Plumbing, Sewer & Drain",
+      "rank": 32,
+      "id": "ov-20645e48-6d81-4773-9e85-b1c553ec0af2",
+      "name": "C & P Plumbing",
       "niche": "plumbing",
       "citySlug": "fredericksburg",
       "stateCode": "VA",
-      "address": "2706 Lafayette Blvd, Fredericksburg, VA, 22408",
-      "phone": "(540) 518-2564",
-      "email": "service@clogheroes.com",
-      "website": "http://www.clogheroes.com/",
+      "address": "31 Utah Pl Ste 101, Fredericksburg, VA, 22405-4526",
+      "phone": "(540) 657-4888",
+      "email": null,
+      "website": "https://www.cp-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 43.52,
+      "score": 44.42,
       "openingHours": null,
-      "lat": 38.27183,
-      "lon": -77.48375,
+      "lat": 38.38855,
+      "lon": -77.43991,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101421056339435",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "osm-node-13396004599",
       "name": "Your Plumber",
       "niche": "plumbing",
@@ -895,19 +799,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.28,
+      "score": 44.18,
       "openingHours": null,
       "lat": 38.2808,
       "lon": -77.478,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/13396004599",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-bf5f5921-583c-4e0a-9d27-bab1efea1a23",
       "name": "Workhouse Plumbing and Gas - Fredericksburg",
       "niche": "plumbing",
@@ -927,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/234072057270095",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-7e91a3e8-4e0c-4b4c-8cdf-8f5ac5a91639",
       "name": "OHA HVAC, Plumbing, Roofing, Chimney",
       "niche": "plumbing",
@@ -951,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/528855014227075",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-71047010-321a-4010-9ee2-54f4c72585ab",
       "name": "Grand Slam Plumbing",
       "niche": "plumbing",
@@ -975,56 +879,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109263985476649",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
-      "id": "ov-4635da23-e414-451b-9c84-617056695c64",
-      "name": "Roto-Rooter Fredericksburg, VA",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": "3330 Bourbon St, Ste 106, Fredericksburg, VA, 22408",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/fredericksburgva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.75,
-      "openingHours": null,
-      "lat": 38.30037,
-      "lon": -77.4588,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterFredericksburgVA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 42,
-      "id": "ov-155959ac-51ee-414b-96c0-21cfa5d38c1b",
-      "name": "Trident Plumbing VA",
-      "niche": "plumbing",
-      "citySlug": "fredericksburg",
-      "stateCode": "VA",
-      "address": null,
-      "phone": "(540) 642-0023",
-      "email": "brianmeadows@tridentplumbingva.com",
-      "website": "https://tridentplumbingva.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.02,
-      "openingHours": null,
-      "lat": 38.29641,
-      "lon": -77.45636,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112988316932274",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

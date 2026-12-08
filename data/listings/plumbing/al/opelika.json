@@ -14,9 +14,9 @@
     "lon": -85.3769,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1660946494119523",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162789340406106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-271d97d1-8b36-4cfb-a3c0-1e20af61bcb6",
-      "name": "Dixie Electric, Plumbing And Air",
-      "niche": "plumbing",
-      "citySlug": "opelika",
-      "stateCode": "AL",
-      "address": "2901 Society Hill Rd, Opelika, AL, 36804-4850",
-      "phone": "(334) 246-4914",
-      "email": null,
-      "website": "https://www.calldixie.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.54,
-      "openingHours": null,
-      "lat": 32.61505,
-      "lon": -85.38878,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-7aa23b0e-83a0-46c0-8a1c-17993be58e28",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -111,8 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/136061429589037",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-271d97d1-8b36-4cfb-a3c0-1e20af61bcb6",
+      "name": "Dixie Electric, Plumbing And Air",
+      "niche": "plumbing",
+      "citySlug": "opelika",
+      "stateCode": "AL",
+      "address": "2901 Society Hill Rd, Opelika, AL, 36804-4850",
+      "phone": "(334) 246-4914",
+      "email": null,
+      "website": "https://www.calldixie.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.07,
+      "openingHours": null,
+      "lat": 32.61505,
+      "lon": -85.38878,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,11 +135,35 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/981785138560102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-dcfb31a7-336d-473b-a06a-ecd723ae7d53",
+      "name": "Ben Franklin Plumbing Southeast - Auburn, AL",
+      "niche": "plumbing",
+      "citySlug": "opelika",
+      "stateCode": "AL",
+      "address": "3306 Pepperell Pkwy, Opelika, AL, 36801-6029",
+      "phone": "(334) 787-0035",
+      "email": "benfranklincolumbusga@gmail.com",
+      "website": "http://www.benfranklinsoutheast.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.94,
+      "openingHours": null,
+      "lat": 32.63435,
+      "lon": -85.42696,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-68721b9d-b93d-4c35-916f-c7f29f131dc7",
       "name": "Roto-rooter Sewer & Drain",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-dcfb31a7-336d-473b-a06a-ecd723ae7d53",
-      "name": "Ben Franklin Plumbing Southeast - Auburn, AL",
-      "niche": "plumbing",
-      "citySlug": "opelika",
-      "stateCode": "AL",
-      "address": "3306 Pepperell Pkwy, Opelika, AL, 36801-6029",
-      "phone": "(334) 787-0035",
-      "email": "benfranklincolumbusga@gmail.com",
-      "website": "http://www.benfranklinsoutheast.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.3,
-      "openingHours": null,
-      "lat": 32.63435,
-      "lon": -85.42696,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/574305366076337",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-9f13b641-f94c-4205-9c67-b54874611a73",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "opelika",
-      "stateCode": "AL",
-      "address": "3306 Pepperell Pkwy Ste H, Opelika, AL, 36801-6029",
-      "phone": "(334) 787-0035",
-      "email": null,
-      "website": "https://www.authoritybrands.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.15,
-      "openingHours": null,
-      "lat": 32.69198,
-      "lon": -85.37158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-7862839d-7fa5-498a-aeb8-f8e62ae42655",
       "name": "Professional Plumbing & Piping",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-c9aa9952-0930-40e1-8331-574f702b75be",
       "name": "Prism Plumbing Systems",
       "niche": "plumbing",
@@ -280,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

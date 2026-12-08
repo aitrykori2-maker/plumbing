@@ -14,9 +14,9 @@
     "lon": -91.5846,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/511872845629665",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-585945f2-6d6f-4ad7-971d-c5d968a042e5",
+      "name": "Fosters Kraus Plumbing Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "marion",
+      "stateCode": "IA",
+      "address": "1040 E Post Rd, Marion, IA, 52302-5200",
+      "phone": "(319) 377-6325",
+      "email": "info@fosterskraus.com",
+      "website": "https://fosterskraus.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.43,
+      "openingHours": null,
+      "lat": 42.01992,
+      "lon": -91.59912,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-b219c1be-786a-4b06-977a-4fa4488504e3",
       "name": "Rdw Plumbing Llc",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-53693695-4ea9-439a-ae34-8013bcdce675",
-      "name": "Fosters Kraus Plumbing, Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "IA",
-      "address": "999 Enterprise Dr Ste 100, Marion, IA, 52302",
-      "phone": "(319) 377-6325",
-      "email": "info@fosterskraus.com",
-      "website": "https://fosterskraus.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.3,
-      "openingHours": null,
-      "lat": 42.03453,
-      "lon": -91.53374,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/392558684091357",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-585945f2-6d6f-4ad7-971d-c5d968a042e5",
-      "name": "Fosters Kraus Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "IA",
-      "address": "1040 E Post Rd, Marion, IA, 52302-5200",
-      "phone": "(319) 377-6325",
-      "email": "info@fosterskraus.com",
-      "website": "https://fosterskraus.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.28,
-      "openingHours": null,
-      "lat": 42.01992,
-      "lon": -91.59912,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/392558684091357",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-41114566-9f9b-40d1-a0b6-5ed33060733e",
       "name": "Jones Plumbing, Inc.",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6ff8d009-9c95-4afc-a57c-34ebf9c2f6d4",
       "name": "Quality Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-85ec029a-2fb8-4168-a722-d50fadaa7086",
       "name": "Jp Plumbing & Heating",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-076ec376-ad28-4456-a039-eec6d128d1bd",
       "name": "Hanna Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "osm-way-733333509",
-      "name": "JP Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "IA",
-      "address": "895 7th Avenue, Marion, IA 52302",
-      "phone": "(319) 533-7631",
-      "email": null,
-      "website": "https://plumbingandheatingjp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.31,
-      "openingHours": null,
-      "lat": 42.03299,
-      "lon": -91.60072,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/733333509",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-d5bb8943-f6db-4ac5-b7a2-77d520f162a3",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-59bd96bc-fe4f-41bb-92a0-e544969211f0",
       "name": "Madison's Homes",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/565889640489018",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-59b0996b-ae54-41f7-bd41-cb45bed6727d",
       "name": "Kobliska Plumbing",
       "niche": "plumbing",
@@ -352,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

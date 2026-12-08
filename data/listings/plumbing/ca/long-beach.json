@@ -14,9 +14,9 @@
     "lon": -118.1675,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 80,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 72,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://integrityrepipe.com/long-beach",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.37,
+      "score": 70.37,
       "openingHours": "Mo-Su 08:00-18:00",
       "lat": 33.79627,
       "lon": -118.14304,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLongBeachCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/552075518297266",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/mcp_plumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-8e288deb-7d63-496f-9fc4-30c965250503",
+      "name": "PVD Plumber",
+      "niche": "plumbing",
+      "citySlug": "long-beach",
+      "stateCode": "CA",
+      "address": "1817 Ashbrook Ave, Long Beach, CA, 90815",
+      "phone": "(562) 708-2956",
+      "email": "pvdplumbing@gmail.com",
+      "website": "https://pvdplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.24,
+      "openingHours": null,
+      "lat": 33.78949,
+      "lon": -118.13071,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/longpvd",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-a094f22c-75d0-4d94-9361-6897c6476fe9",
       "name": "The Green Plumber",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/395569689125",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-7bb838f1-7631-4886-8244-7044fbf2c221",
       "name": "Ponce Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-0abfce19-61cc-4797-a077-3bfdc6329aef",
       "name": "A1 Copper Repipe and Plumbing Services",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-a999980a-e841-4152-9751-850d6c60aae7",
       "name": "Anytime Plumbing and Pipe",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111973377294995",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-e62ba3ef-4bb7-4718-9f7b-fbdf1d7ee512",
       "name": "RANDY Herndon Plumbing",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1785504171683009",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-b58da593-02e5-49fa-8d52-2bd44eace9ac",
       "name": "Pacific Remediation",
       "niche": "plumbing",
@@ -279,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1451371651781687",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-30ec43d2-5075-4161-85af-7086eae590d6",
       "name": "Mr. Rooter Plumbing Of Long Beach",
       "niche": "plumbing",
@@ -304,10 +328,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "id": "ov-69e2d807-6255-4a52-8563-636c04eedd14",
+      "name": "McClain Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "long-beach",
+      "stateCode": "CA",
+      "address": "4401 Atlantic Ave, Long Beach, CA, 90807",
+      "phone": "(562) 362-8618",
+      "email": null,
+      "website": "https://www.repipetopteam.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.5,
+      "openingHours": null,
+      "lat": 33.83708,
+      "lon": -118.18552,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
       "id": "ov-27dd26c5-fef4-4e19-bd60-fdaa29dd1d6d",
       "name": "Custom Plumbing",
       "niche": "plumbing",
@@ -328,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "ov-d6748fc3-6ab1-45af-9b3e-04455ac65516",
       "name": "A1 Best Plumbing - Emergency Plumber Long Beach CA",
       "niche": "plumbing",
@@ -352,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-7fbf6c73-107a-45ba-980a-d0fe007dad7c",
       "name": "Prodigy Plumbing | Long Beach Plumber",
       "niche": "plumbing",
@@ -376,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "id": "ov-4bbeda78-9696-4ede-b54e-8eb235f47a4f",
       "name": "Beach Plumbing",
       "niche": "plumbing",
@@ -400,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "id": "ov-56f90b3c-1b8c-4e67-a6f1-347456540e0c",
       "name": "Daniels Plumbing & Son",
       "niche": "plumbing",
@@ -424,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-467b7817-33e4-4148-a88f-62008c30ff5c",
-      "name": "Long Beach Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "1370 Redondo Ave, Long Beach, CA, 90804-2819",
-      "phone": "(562) 577-5096",
-      "email": null,
-      "website": "http://www.longbeachplumbingcompanyinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 33.78401,
-      "lon": -118.15218,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-95cb7a74-ee02-4afc-9a3a-6996c1b27e7b",
       "name": "Best Tech Plumbing Services",
       "niche": "plumbing",
@@ -471,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1423306467930451",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-c2bcbced-7cef-433c-8413-fe7ffc30a75e",
       "name": "williamthomasplumbing",
       "niche": "plumbing",
@@ -495,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/238443686518793",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-d667f9ed-bc48-4c56-b849-513ac537a2cf",
       "name": "Robert's Plumbing & Rooter Services",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-10ff2dbe-4eb7-42c5-b0cb-1bad13766af4",
       "name": "A Plus Plumbing",
       "niche": "plumbing",
@@ -544,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-e68ffde0-9fba-42e4-9cc8-1e1e0ca95d4c",
       "name": "Bathtub Reglazing LB",
       "niche": "plumbing",
@@ -567,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115400361586209",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-ffb7581f-2714-49e3-a0ee-db5413e707bb",
       "name": "Long Beach Plumber",
       "niche": "plumbing",
@@ -591,32 +615,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/362334747295135",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-8e288deb-7d63-496f-9fc4-30c965250503",
-      "name": "PVD Plumber",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "1817 Ashbrook Ave, Long Beach, CA, 90815",
-      "phone": "(562) 708-2956",
-      "email": null,
-      "website": "https://pvdplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 33.78949,
-      "lon": -118.13071,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/longpvd",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,31 +712,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
-      "id": "ov-8dbbab8d-9420-4c28-b74b-984175adcf89",
-      "name": "Monkey Wrench Plumbing, Heating, Air & Electric",
+      "id": "ov-b77782c6-5525-41e0-b683-acce77cc576a",
+      "name": "Pro Plumbing & Drain Solutions",
       "niche": "plumbing",
       "citySlug": "long-beach",
       "stateCode": "CA",
-      "address": "4000 Long Beach Blvd Unit 303, Long Beach, CA, 90807",
-      "phone": "(424) 622-4228",
+      "address": "4000 Long Beach Blvd Ste 311, Long Beach, CA, 90807-2617",
+      "phone": "(714) 248-1454",
       "email": null,
-      "website": "https://www.monkeywrenchplumbers.com/areas-we-serve/long-beach/?utm_source=GMB&utm_medium=organic&utm_campaign=Long_Beach",
+      "website": "https://www.pplumbingdrainsolutions.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.18,
       "openingHours": null,
-      "lat": 33.83093,
-      "lon": -118.18934,
+      "lat": 33.83089,
+      "lon": -118.18914,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -784,7 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -808,7 +808,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,7 +832,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
@@ -856,7 +856,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
@@ -880,7 +880,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -903,8 +903,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/400132403504668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
@@ -928,7 +928,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 39,
@@ -952,7 +952,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 40,
@@ -975,8 +975,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1335746406523252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 41,
@@ -996,11 +996,11 @@
       "lat": 33.78735,
       "lon": -118.16765,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 42,
@@ -1020,11 +1020,11 @@
       "lat": 33.81938,
       "lon": -118.19974,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 43,
@@ -1044,11 +1044,11 @@
       "lat": 33.87142,
       "lon": -118.20323,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 44,
@@ -1071,8 +1071,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/383675388893938",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 45,
@@ -1095,35 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/363585283754980",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 46,
-      "id": "ov-b321b9f6-0624-4d3f-ba3d-3f010462c183",
-      "name": "Repipe Top Team Plumbing",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "4401 Atlantic Ave Ste 200, Long Beach, CA, 90807-2264",
-      "phone": "(562) 213-6430",
-      "email": null,
-      "website": "https://www.repipetopteam.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.04,
-      "openingHours": null,
-      "lat": 33.83698,
-      "lon": -118.18547,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
       "id": "ov-26822a6f-aec9-4a53-862f-1179dc412e8e",
       "name": "Belmont Plumbing",
       "niche": "plumbing",
@@ -1143,35 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1681424408792393",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
-      "id": "ov-69e2d807-6255-4a52-8563-636c04eedd14",
-      "name": "McClain Plumbing & Rooter",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "4401 Atlantic Ave, Long Beach, CA, 90807",
-      "phone": "(562) 362-8618",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.5,
-      "openingHours": null,
-      "lat": 33.83708,
-      "lon": -118.18552,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 47,
       "id": "ov-cb2fae57-01e4-4485-a39d-d7144dc50e8b",
       "name": "Emerald Valley Shower Pans",
       "niche": "plumbing",
@@ -1191,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/252962981432310",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "id": "ov-b03d9e4a-e3f5-4e8e-b986-7735146a94e6",
       "name": "J & D Plumbing & Heating Contractors",
       "niche": "plumbing",
@@ -1216,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 49,
       "id": "ov-d5c54603-c048-4213-8684-12030e30047c",
       "name": "Cardenas Plumbing",
       "niche": "plumbing",
@@ -1240,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 50,
       "id": "ov-cd3a059f-2dcc-4db7-a0b2-1e7e132c818a",
       "name": "Mel's Plumbing Service",
       "niche": "plumbing",
@@ -1263,35 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116986611494635",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
-      "id": "ov-001d3265-1bc3-4c51-a62f-23757b34c97c",
-      "name": "Plumbing By Jacob",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "2990 Gale Ave, Long Beach, CA, 90810",
-      "phone": "(714) 334-1912",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.2,
-      "openingHours": null,
-      "lat": 33.81146,
-      "lon": -118.20763,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-d894e29c-d847-4997-815a-2f7d362ef688",
       "name": "Drain All Rooter",
       "niche": "plumbing",
@@ -1312,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-b6b3a330-9284-4bea-9679-c2cd7b9ea996",
       "name": "Quest Home Services",
       "niche": "plumbing",
@@ -1336,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-5e17342b-3ddf-425e-a5e1-91baab42576b",
       "name": "Dna Plumbing Services",
       "niche": "plumbing",
@@ -1360,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-92d45270-8b3a-4aae-8546-511101f38d62",
-      "name": "Covenant Pipeline Hydro & Rooter Services Inc.",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "3818 Senasac Ave, Long Beach, CA, 90808",
-      "phone": "(562) 421-0230",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48,
-      "openingHours": null,
-      "lat": 33.8276,
-      "lon": -118.11359,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107379001660987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 54,
       "id": "ov-0efe66b5-8c8a-4ba0-8ccd-b24aa46de918",
       "name": "Rooter Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 55,
       "id": "ov-2bbca722-9c38-48d1-b79f-1193aa454cd2",
       "name": "VandAplumbingservices",
       "niche": "plumbing",
@@ -1431,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/569795982887528",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 56,
       "id": "ov-0dd618bf-4680-4745-9787-dd192c23fa87",
       "name": "Sam's Plumbing and Rooter",
       "niche": "plumbing",
@@ -1455,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/428002190402375",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 57,
       "id": "ov-c0c23ea3-10f7-428d-b89e-6d284069d6db",
       "name": "RG Plumbing",
       "niche": "plumbing",
@@ -1476,14 +1380,14 @@
       "lat": 33.80191,
       "lon": -118.15153,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 58,
       "id": "ov-bc74f302-fa00-4c30-9aa5-5d5644ad6366",
       "name": "Kid Rooter Plumbing",
       "niche": "plumbing",
@@ -1500,14 +1404,14 @@
       "lat": 33.8267,
       "lon": -118.18548,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 59,
       "id": "ov-9c0a903a-5eda-4160-b961-0a04db8caafb",
       "name": "House Calls Plumbing",
       "niche": "plumbing",
@@ -1528,34 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
-      "id": "ov-25e5fe87-72df-4b99-a616-6f8000d20fab",
-      "name": "Ken's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "1301 E Burnett St, Long Beach, CA, 90755-3511",
-      "phone": "(562) 435-1224",
-      "email": null,
-      "website": "https://kensplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.42,
-      "openingHours": null,
-      "lat": 33.80101,
-      "lon": -118.17507,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 65,
+      "rank": 60,
       "id": "ov-93d19ad2-228d-46cd-939c-7cac9d7dd284",
       "name": "Hogan Sewer Experts",
       "niche": "plumbing",
@@ -1576,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 61,
       "id": "ov-b6f32098-fc83-42df-b76f-4c1a897c9566",
       "name": "Rs Plumbing Solutions Inc",
       "niche": "plumbing",
@@ -1600,34 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
-      "id": "ov-b77782c6-5525-41e0-b683-acce77cc576a",
-      "name": "Pro Plumbing & Drain Solutions",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "4000 Long Beach Blvd Ste 311, Long Beach, CA, 90807-2617",
-      "phone": "(714) 248-1454",
-      "email": null,
-      "website": "https://www.pplumbingdrainsolutions.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.08,
-      "openingHours": null,
-      "lat": 33.83089,
-      "lon": -118.18914,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 68,
+      "rank": 62,
       "id": "ov-8ccabfaa-2575-4744-85eb-20771ebad9af",
       "name": "Mr.speedy Plumbing",
       "niche": "plumbing",
@@ -1648,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 63,
       "id": "ov-3a4435a4-cb1a-46d7-8954-acaca534e68b",
       "name": "Mullen Plumbing Inc.",
       "niche": "plumbing",
@@ -1671,35 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2043780152591625",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 70,
-      "id": "ov-783ff3bc-c554-4c31-a546-81a2963660d6",
-      "name": "Integrity Flood Inc",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "2201 N Lakewood Blvd, Long Beach, CA, 90815-2552",
-      "phone": "(877) 473-7473",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.27,
-      "openingHours": null,
-      "lat": 33.79629,
-      "lon": -118.14302,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 64,
       "id": "ov-85493f7a-1c14-4a8e-97b3-a1cd5b615baf",
       "name": "Colucci Bros Plumbing",
       "niche": "plumbing",
@@ -1720,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 65,
       "id": "ov-888eaeaf-ea0a-4aea-be61-5eb3fe22a239",
       "name": "Kelso & Phelps Plumbing",
       "niche": "plumbing",
@@ -1744,34 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
-      "id": "ov-e06e774b-33af-4799-b29c-db80d862ba82",
-      "name": "PVD Plumbing & Repipe",
-      "niche": "plumbing",
-      "citySlug": "long-beach",
-      "stateCode": "CA",
-      "address": "18725, Long Beach, CA, 90808",
-      "phone": "(562) 708-2956",
-      "email": "pvdplumbing@gmail.com",
-      "website": "http://pvdplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.95,
-      "openingHours": null,
-      "lat": 33.82147,
-      "lon": -118.1256,
-      "categories": [
-        "building_or_construction_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122461384964987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 74,
+      "rank": 66,
       "id": "ov-41dc0691-b490-4e85-b4de-95e469049fbb",
       "name": "Synergy Plumbing & Repipe",
       "niche": "plumbing",
@@ -1791,11 +1599,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1213361858535653",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 67,
       "id": "ov-aac44a2c-76ba-4058-8cab-050359d0c695",
       "name": "Roto-Rooter Long Beach, CA",
       "niche": "plumbing",
@@ -1815,11 +1623,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 68,
       "id": "ov-a6a886e8-ba2f-41d2-9909-5c348da72a83",
       "name": "Gorsuch Plumbing & Heating",
       "niche": "plumbing",
@@ -1840,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 69,
       "id": "ov-2e60286c-b6b3-45de-b8f8-48000aa05ab5",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -1864,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 70,
       "id": "ov-e7e741c1-1296-4d4d-9359-0fe77a1f253c",
       "name": "Gm Plumbing",
       "niche": "plumbing",
@@ -1888,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 71,
       "id": "ov-2f484ab9-4f56-40fe-ac36-2c299df4919d",
       "name": "Specialized Pipe Technologies",
       "niche": "plumbing",
@@ -1912,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 72,
       "id": "ov-752e222b-6e68-454d-a2ee-90275b126416",
       "name": "Pastusak Plumbing Co",
       "niche": "plumbing",
@@ -1936,7 +1744,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

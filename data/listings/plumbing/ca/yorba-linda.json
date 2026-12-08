@@ -14,9 +14,9 @@
     "lon": -117.7714,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/sunmist_air",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110644734883076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,11 +108,11 @@
       "lat": 33.89498,
       "lon": -117.78516,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-ec773717-80f7-435d-8922-a196bf1f2eff",
+      "name": "Henley's Plumbing and Air",
+      "niche": "plumbing",
+      "citySlug": "yorba-linda",
+      "stateCode": "CA",
+      "address": "22345 E La Palma Ave Suite# 110, Yorba Linda, CA, 92887",
+      "phone": "(714) 844-8798",
+      "email": null,
+      "website": "https://x.com/HenleysYorbaCA",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.11,
+      "openingHours": "Mo-Su 24/7",
+      "lat": 33.88319,
+      "lon": -117.74037,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-23199501-88fe-415f-bbd7-0bb936ac83e3",
       "name": "AA Atlas Plumbing, Heating, & Air",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-e5ce8071-f8d5-469b-97b4-094f89461e4a",
       "name": "Adam's Plumbing",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/962890777090096",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-0d168793-b48e-4d66-a842-e222601c1d33",
       "name": "Tiger Plumbing",
       "niche": "plumbing",
@@ -208,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "osm-node-14243104066",
-      "name": "Henley’s Plumbing & Air",
-      "niche": "plumbing",
-      "citySlug": "yorba-linda",
-      "stateCode": "CA",
-      "address": "22345 E La Palma Ave, Yorba Linda, CA 92887-3803",
-      "phone": "(714) 844-8798",
-      "email": null,
-      "website": "https://www.henleysplumbingair.com/yorba-linda/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": "Mo-Su 24/7",
-      "lat": 33.88323,
-      "lon": -117.74042,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14243104066",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-a6e5bc91-d4e8-48d9-9c02-5b59c014b105",
-      "name": "Owen Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "yorba-linda",
-      "stateCode": "CA",
-      "address": "22775 Savi Ranch Pkwy Ste B, Yorba Linda, CA, 92887-4622",
-      "phone": null,
-      "email": null,
-      "website": "http://www.owenplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.18,
-      "openingHours": null,
-      "lat": 33.87781,
-      "lon": -117.73909,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-991fa5dd-4f63-4cc4-89e1-14eae609fee4",
       "name": "Yorba Linda Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-50c9c8b8-c126-4d44-b28c-f87ea6bbe753",
       "name": "Mr. Drain Plumbing Of Yorba Linda",
       "niche": "plumbing",
@@ -352,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-ec773717-80f7-435d-8922-a196bf1f2eff",
-      "name": "Henley's Plumbing and Air",
-      "niche": "plumbing",
-      "citySlug": "yorba-linda",
-      "stateCode": "CA",
-      "address": "22345 E La Palma Ave Suite# 110, Yorba Linda, CA, 92887",
-      "phone": "(714) 844-8798",
-      "email": null,
-      "website": "https://x.com/HenleysYorbaCA",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.05,
-      "openingHours": null,
-      "lat": 33.88319,
-      "lon": -117.74037,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1428442400342104",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-996393cc-c6b6-4075-937f-b673648615e3",
       "name": "Plomero",
       "niche": "plumbing",
@@ -399,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108412881741422",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

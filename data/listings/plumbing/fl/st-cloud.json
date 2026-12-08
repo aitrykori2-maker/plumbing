@@ -14,12 +14,36 @@
     "lon": -81.2829,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-2c149e15-b852-4a90-9966-7e609ee65b40",
+      "name": "CT Lilly Plumbing, HVAC and Electric",
+      "niche": "plumbing",
+      "citySlug": "st-cloud",
+      "stateCode": "FL",
+      "address": "7 E 17th St, St Cloud, FL, 34769-4758",
+      "phone": "(407) 957-9988",
+      "email": "caitlyn@ctlilly.com",
+      "website": "http://www.ctlilly.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.95,
+      "openingHours": null,
+      "lat": 28.24197,
+      "lon": -81.2677,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-51005d2e-70e7-4b41-9d7c-3ea7a3291703",
       "name": "K & R Plumbing, LLC",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103571782396659",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-248fef53-29a9-439d-a549-98e2854c40fd",
       "name": "Josephine Plumbing LLC.",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112682300424799",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-fc916e3b-067e-4ce1-81a7-b283ca309c79",
       "name": "Mr. Rooter Plumbing of Kissimmee-St. Cloud",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-686d8838-bc44-4d17-a1f3-8656ed0112e1",
       "name": "Discount Plumbing",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-d05dde7c-f4e0-4d1c-92ad-0a70ab5f6200",
-      "name": "Ct Lilly Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "st-cloud",
-      "stateCode": "FL",
-      "address": "7 E 17th St, Saint Cloud, FL, 34769-4758",
-      "phone": "(407) 957-9988",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.95,
-      "openingHours": null,
-      "lat": 28.24189,
-      "lon": -81.26772,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-2c149e15-b852-4a90-9966-7e609ee65b40",
-      "name": "CT Lilly Plumbing, HVAC and Electric",
-      "niche": "plumbing",
-      "citySlug": "st-cloud",
-      "stateCode": "FL",
-      "address": "7 E 17th St, St Cloud, FL, 34769-4758",
-      "phone": "(407) 957-9988",
-      "email": "caitlyn@ctlilly.com",
-      "website": "http://www.ctlilly.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.95,
-      "openingHours": null,
-      "lat": 28.24197,
-      "lon": -81.2677,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/467680396907423",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-36fef4e0-5fc3-40a4-8758-c241828075a2",
       "name": "Plumbing Response Team LLC",
       "niche": "plumbing",
@@ -183,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1041694425687762",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-3db777d3-77e2-41d8-8bd0-937827eb93ab",
-      "name": "K and R Plumbing",
-      "niche": "plumbing",
-      "citySlug": "st-cloud",
-      "stateCode": "FL",
-      "address": "1031 Exchange Pl Ste 103, St Cloud, FL, 34769",
-      "phone": "(407) 979-1033",
-      "email": "krplumbing2019@gmail.com",
-      "website": "http://www.kandrplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.37,
-      "openingHours": null,
-      "lat": 28.24346,
-      "lon": -81.2576,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106426365762860",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-b9a17e1a-859c-4f75-b1da-f9d8539da47a",
       "name": "High Level Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103657918729798",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-ae6c364f-b774-49c7-bcbb-459d100acd99",
       "name": "Leak Tech Plumbing",
       "niche": "plumbing",
@@ -256,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,33 +14,33 @@
     "lon": -77.3461,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c850e3c8-72dd-48fa-b5ea-c41074afd3e2",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-9ec3bf6b-c6bf-4a5b-bc2a-7b4b07036a6b",
+      "name": "Roto-Rooter Reston, VA",
       "niche": "plumbing",
       "citySlug": "reston",
       "stateCode": "VA",
-      "address": "1900 Campus Commons Drive, Reston, VA, 20191",
+      "address": "1900 Campus Commons Dr, Ste 100, Reston, VA, 20191",
       "phone": "(703) 429-8558",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/restonva/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/restonva/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.5,
+      "score": 66.46,
       "openingHours": null,
-      "lat": 38.94473,
-      "lon": -77.33674,
+      "lat": 38.95863,
+      "lon": -77.35701,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/190655514138038",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-9ec3bf6b-c6bf-4a5b-bc2a-7b4b07036a6b",
-      "name": "Roto-Rooter Reston, VA",
-      "niche": "plumbing",
-      "citySlug": "reston",
-      "stateCode": "VA",
-      "address": "1900 Campus Commons Dr, Ste 100, Reston, VA, 20191",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/restonva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 38.95863,
-      "lon": -77.35701,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRestonVA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-abf40183-f237-4824-aeb3-b79d11d22ba4",
       "name": "New Touch Restoration",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157157228046849",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-5682f9a3-485c-4e60-98c9-01430716b627",
       "name": "Liberty Plumbing Llc",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

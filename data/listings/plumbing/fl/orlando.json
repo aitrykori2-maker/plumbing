@@ -14,9 +14,9 @@
     "lon": -81.3369,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 116,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/296845247157111",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/223886391126259",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/562003460530006",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-4dfef9df-1cf0-493b-935f-40697245ac8a",
+      "name": "Fahrenheit Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "4841 Eden View Ct, ORLANDO, FL, 32810",
+      "phone": "(407) 413-9265",
+      "email": "corbin441@gmail.com",
+      "website": "http://www.orlandoplumbingfl.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.01,
+      "openingHours": null,
+      "lat": 28.62999,
+      "lon": -81.43669,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-7cf4e6a3-db2d-4763-bd2b-91035543de4e",
+      "name": "R.J. Kielty Plumbing, Air Conditioning and Electric, Inc.",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "9701 Bachman Rd, Orlando, FL, 32824",
+      "phone": "(407) 855-2636",
+      "email": "customerservice@rjkielty.com",
+      "website": "https://rjkielty.com/location/orlando-florida/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.82,
+      "openingHours": null,
+      "lat": 28.42642,
+      "lon": -81.39189,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-3f6dad84-4d7d-4ec7-88e2-1265444efe5a",
       "name": "Drain Doctor Plumbers",
       "niche": "plumbing",
@@ -112,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-54bba5e7-f2d3-46cd-a19f-ccde0e2d98ca",
       "name": "Tankless Water Heaters of Orlando",
       "niche": "plumbing",
@@ -135,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1251448791605968",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-9a46f12c-c545-4ff4-ae86-f4111e587c3b",
       "name": "Drain Genie Plumbing Services",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-7ca402fe-49c4-43e0-9dd3-4a5de5d76f5c",
       "name": "Brownies Septic & Plumbing",
       "niche": "plumbing",
@@ -183,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116194795062912",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-3cbb33e8-b603-46e8-9d13-05f74ce44b03",
       "name": "Sailors Contractors",
       "niche": "plumbing",
@@ -207,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/491173890755457",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-a148bc31-557e-4b89-9ff6-d2d0219947a4",
       "name": "J Irrigation Repair",
       "niche": "plumbing",
@@ -231,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/540359739651744",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-e8785452-7df4-4e48-829a-26835de0ae5f",
       "name": "The Drain Daddy Of Orlando Llc",
       "niche": "plumbing",
@@ -256,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": "ov-a38d36f3-144b-44d9-a3bf-8320e27b56b7",
       "name": "Dominion Plumbing",
       "niche": "plumbing",
@@ -279,35 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118769954801273",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-a4ae2990-5370-4419-9ebb-305259c511e0",
-      "name": "Hydraulic Plus Corp.",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "6966 Venture Cir, Orlando, FL, 32807",
-      "phone": "(407) 335-4060",
-      "email": "hydraulicplusorlando@outlook.com",
-      "website": "https://www.hydraulicpluscorp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.41,
-      "openingHours": null,
-      "lat": 28.57779,
-      "lon": -81.29563,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100281229025905",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-c1661934-0708-49f7-b4a6-c648e4bc1ff5",
       "name": "On Site Orlando Plumbing",
       "niche": "plumbing",
@@ -327,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114019595049695",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-f330823b-5a12-427e-8e1c-c5be05cc879d",
       "name": "Discount Rooter",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-537a0aa3-7f6f-48e5-ba7c-ec954e2a4c3f",
       "name": "Consolidated Pipe and Supply",
       "niche": "plumbing",
@@ -375,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/144011132297763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-4d52fe90-7f4c-4efe-ba84-ef6693561d63",
       "name": "5 Star Air Quality and Plumbing",
       "niche": "plumbing",
@@ -399,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1813970595518420",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-f6e527ec-f140-4ba3-845f-9597129f49df",
       "name": "Johnny Gibson Plumbing Services",
       "niche": "plumbing",
@@ -423,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100678218351649",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-4bcf7b6a-a860-4beb-a1d9-6e96bf479220",
       "name": "Holloway Plumbing Co.",
       "niche": "plumbing",
@@ -448,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-f9d4e6e9-b29b-49b4-b25a-0d342993f5ed",
       "name": "Holloway Quality Plumbing",
       "niche": "plumbing",
@@ -471,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169979663017731",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-387b084f-e547-4a94-9e9f-fafb8a02cbf7",
       "name": "The Plumbing Service Company",
       "niche": "plumbing",
@@ -495,11 +519,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114977111885463",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-e9773ea4-8f9c-4e08-bdc4-05cc20732ead",
       "name": "Keane Quality Plumbing Services",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-2e1a3944-1bac-4848-8b28-af4feb2bba77",
       "name": "Certified Leak Detection",
       "niche": "plumbing",
@@ -543,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/744082852299282",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-fc4d7202-75c4-4ece-b9db-e32d76c92426",
       "name": "Total Solution Industries",
       "niche": "plumbing",
@@ -567,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/603717280090255",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-f3dfba1c-a5e1-4593-9f4a-c563e2af016b",
       "name": "Greenway Plumbing Services",
       "niche": "plumbing",
@@ -592,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-b24396c9-3728-4a7f-ab43-51ef19284b99",
       "name": "Emerald Plumbing",
       "niche": "plumbing",
@@ -616,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-ce7d1a34-d144-49bf-926a-ad25a3925e58",
       "name": "Associated Piping Services Inc.",
       "niche": "plumbing",
@@ -640,31 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-4e1ee4a9-b0b1-4859-b93a-37a32a0d65bb",
-      "name": "El Plomero Latino",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "25 Drennen Rd Ste 1, Orlando, FL, 32806-8509",
-      "phone": "(407) 362-7654",
-      "email": null,
-      "website": "https://elplomerolatino.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.21,
-      "openingHours": null,
-      "lat": 28.50351,
-      "lon": -81.37779,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
-      "id": "ov-9de67898-4a6c-44c7-92e2-40eb068b4331",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "10355 S Orange Ave Ste B, Orlando, FL, 32824",
-      "phone": "(407) 856-5161",
-      "email": null,
-      "website": "https://www.ferguson.com/store/fl/orlando/plumbingpvf-0052",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.95,
-      "openingHours": null,
-      "lat": 28.41676,
-      "lon": -81.37123,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
       "id": "ov-09e86256-380e-4180-aac5-6860f74fd55a",
       "name": "Michael's Plumbing of Central Florida",
       "niche": "plumbing",
@@ -760,7 +736,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 31,
+      "id": "ov-032a7420-ae5d-4110-87d4-8d8547079fc5",
+      "name": "Jet Rooter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "509 S Chickasaw Trl PMB 193, Orlando, FL, 32825-7801",
+      "phone": "(407) 362-7654",
+      "email": null,
+      "website": "http://www.jetrooterplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.81,
+      "openingHours": null,
+      "lat": 28.53605,
+      "lon": -81.274,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -784,7 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -807,8 +807,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/263591523706275",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,7 +832,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
@@ -856,7 +856,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
@@ -879,8 +879,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/304547689402001",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -904,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
-      "id": "ov-7cf4e6a3-db2d-4763-bd2b-91035543de4e",
-      "name": "R.J. Kielty Plumbing, Air Conditioning and Electric, Inc.",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "9701 Bachman Rd, Orlando, FL, 32824",
-      "phone": "(407) 855-2636",
-      "email": "customerservice@rjkielty.com",
-      "website": "https://rjkielty.com/location/orlando-florida/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.41,
-      "openingHours": null,
-      "lat": 28.42642,
-      "lon": -81.39189,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/521977334541533",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
       "id": "ov-a03cfb4e-34aa-48d8-9eeb-6bf8dcf2587e",
       "name": "Brownie's Septic & Plumbing, A Wind River Environmental Company",
       "niche": "plumbing",
@@ -952,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "ov-a4702a90-6a22-408e-8777-05fefc9fc3df",
       "name": "Pro-tech Air Conditioning & Plumbing Service",
       "niche": "plumbing",
@@ -976,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "ov-b48be90c-5d45-47ee-a134-2c6b1bc985b3",
       "name": "Ferran Air Conditioning, Electrical & Plumbing",
       "niche": "plumbing",
@@ -1000,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "ov-19867de7-540e-43d3-911a-231cdd80a343",
       "name": "Hughes Supply",
       "niche": "plumbing",
@@ -1023,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147453061966423",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "ov-c3761cc4-1673-4973-ac55-a3261d76383e",
       "name": "ServiceOne Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -1048,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "ov-959bb7d9-2a33-4277-91ab-46c9b4d968a2",
       "name": "Orlando Leak Detection",
       "niche": "plumbing",
@@ -1072,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "ov-47dc2939-c8a8-4a9a-80c3-688af770e919",
       "name": "Bixno Handy",
       "niche": "plumbing",
@@ -1096,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "ov-5a325e42-3f37-4147-801f-aa9950e2c868",
       "name": "Emergency Plumber Services",
       "niche": "plumbing",
@@ -1120,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "ov-9bb435e2-9e74-415b-9f22-b09e0785f815",
       "name": "Del-Air Heating, Air Conditioning, Plumbing and Electrical",
       "niche": "plumbing",
@@ -1144,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-15f65c12-2c79-4d3f-8c8c-3a8bfaa63522",
       "name": "Mercury Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "ov-f9b0944f-f290-4c0d-ae97-1ef8e1d3f544",
       "name": "Paul W Wilson Plumbing Inc",
       "niche": "plumbing",
@@ -1192,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "ov-4f10e579-19cb-4748-9815-0474548b772a",
       "name": "Repipe Specialists Of Florida, Inc",
       "niche": "plumbing",
@@ -1216,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "ov-8f011b30-1026-44ab-9ecd-883922e5911b",
       "name": "Water Heater Man",
       "niche": "plumbing",
@@ -1240,34 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-4dfef9df-1cf0-493b-935f-40697245ac8a",
-      "name": "Fahrenheit Plumbing",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "4841 Eden View Ct, ORLANDO, FL, 32810",
-      "phone": "(407) 413-9265",
-      "email": null,
-      "website": "http://www.orlandoplumbingfl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.01,
-      "openingHours": null,
-      "lat": 28.62999,
-      "lon": -81.43669,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 51,
       "id": "ov-a8d47996-0086-4af5-8561-0ae3a9e43284",
       "name": "Your Environment's Solutions Inc.",
       "niche": "plumbing",
@@ -1288,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-b0eb98a9-174d-4395-a418-bb76dd0f6a26",
       "name": "Absolute Best Plumbing",
       "niche": "plumbing",
@@ -1312,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 53,
       "id": "ov-8633b98a-98f3-46ea-90da-4c31979ad00a",
       "name": "Plumbperfect, Llc",
       "niche": "plumbing",
@@ -1336,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 54,
       "id": "ov-51af769b-db4d-4515-8103-23442a68d87e",
       "name": "Stan's Plumbing Services",
       "niche": "plumbing",
@@ -1360,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 55,
       "id": "ov-cc21628c-81fe-45e9-b713-aa5a37110d6b",
       "name": "Mid-state Plumbing Inc",
       "niche": "plumbing",
@@ -1384,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 56,
       "id": "ov-467a8d5d-ed22-4d99-8a90-60e8961760f5",
       "name": "Orlando Water Heater Fixteam",
       "niche": "plumbing",
@@ -1408,10 +1360,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/waterheaterfixt",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 57,
+      "id": "ov-8ddb2528-bc18-4d93-bd56-6bf946be119d",
+      "name": "Cool Today - Cooling, Plumbing, Electrical",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "6203 Chancellor Dr Ste 3600, Orlando, FL, 32809-5645",
+      "phone": "(407) 693-0479",
+      "email": null,
+      "website": "https://cooltoday.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.85,
+      "openingHours": null,
+      "lat": 28.46835,
+      "lon": -81.41259,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 58,
       "id": "ov-89be48c9-10ec-423f-8842-21ddf1529293",
       "name": "First Quality Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "id": "ov-459b8fa2-fd2c-4289-91c6-c60dd91f2504",
       "name": "Plumbing Pro Florida",
       "niche": "plumbing",
@@ -1456,82 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
-      "id": "ov-fe380acb-4601-442d-91e6-6db71a798bf6",
-      "name": "Plumbing Today",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "6203 Chancellor Dr, Orlando, FL, 32809",
-      "phone": "(407) 863-2655",
-      "email": null,
-      "website": "https://plumbingtoday.biz/orlando",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.85,
-      "openingHours": null,
-      "lat": 28.46958,
-      "lon": -81.41277,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
-      "id": "ov-b07b1ef1-9ae7-4c54-b9d7-57f80b58e628",
-      "name": "Plumbers and Pipefitters Apprenticeship School",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "2447 Orlando Central Pkwy, Orlando, FL, 32809",
-      "phone": "(407) 851-7370",
-      "email": null,
-      "website": "http://www.autodentexpress.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.82,
-      "openingHours": null,
-      "lat": 28.46443,
-      "lon": -81.41508,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/392052531311623",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
-      "id": "ov-95faeabe-d7d0-48ca-8f09-375b119ab7bf",
-      "name": "R.J. Kielty Plumbing, Heating and Cooling, Inc.",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "9701 Bachman Rd, Orlando, FL, 32824",
-      "phone": "(321) 344-2021",
-      "email": null,
-      "website": "http://www.rjkielty.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.82,
-      "openingHours": null,
-      "lat": 28.42648,
-      "lon": -81.39191,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 60,
       "id": "ov-7fd7d771-626f-4b5a-8193-4ee80cab87bd",
       "name": "Grace Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 61,
       "id": "ov-3dc552a3-688d-4b7c-92db-94713f42d36f",
       "name": "Infinity Service Plumbing Inc",
       "niche": "plumbing",
@@ -1572,14 +1476,14 @@
       "lat": 28.53759,
       "lon": -81.27535,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 62,
       "id": "ov-7c78c36d-97e0-42e2-a4e4-c9baee64f995",
       "name": "The Leak Doctor Inc",
       "niche": "plumbing",
@@ -1600,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 63,
       "id": "ov-dca886d9-7be9-473c-834b-5f6a6cbdd110",
       "name": "Herrell Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 64,
       "id": "ov-8241355c-9a08-4273-8e63-5f2d450c56f2",
       "name": "Plomeria y Destapes",
       "niche": "plumbing",
@@ -1648,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 65,
       "id": "ov-f2862db7-54eb-44f2-b492-4d32e25c8e13",
       "name": "Blessed solutions Plumbing",
       "niche": "plumbing",
@@ -1672,17 +1576,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
-      "id": "ov-6368f727-adfc-42ee-96af-c0a592307654",
-      "name": "Sewer Line Pro",
+      "rank": 66,
+      "id": "ov-294c1a12-17d5-4160-92b8-c855fec8f72e",
+      "name": "Alpine South Plumbing Co.",
       "niche": "plumbing",
       "citySlug": "orlando",
       "stateCode": "FL",
       "address": "1100 Meadow Ln, Orlando, FL, 32807",
-      "phone": "(689) 867-7323",
+      "phone": "(407) 281-6652",
       "email": null,
       "website": "https://www.sewerlinepro.com/",
       "rating": null,
@@ -1696,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 67,
       "id": "ov-e96a00ed-7077-4bae-9f53-aa897dd6bf29",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -1720,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 68,
       "id": "ov-7d8e3e76-dc3f-44ca-8cc2-755df58f7dba",
       "name": "J S Ferris Plumbing Inc.",
       "niche": "plumbing",
@@ -1744,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 69,
       "id": "ov-d7a4903e-d1ac-42c4-bf4d-cde28cfdf4ef",
       "name": "Creative MultiCare",
       "niche": "plumbing",
@@ -1768,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 70,
       "id": "ov-490498df-c2c4-40bf-94b1-55438a5d2ff1",
       "name": "Choice Plumbing Orlando",
       "niche": "plumbing",
@@ -1792,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 71,
       "id": "ov-5af6873e-e370-4d4a-b2ab-130a169356be",
       "name": "ON POINT LEAK DETECTION LLC",
       "niche": "plumbing",
@@ -1816,34 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
-      "id": "ov-89c50634-2977-456e-a0b5-b8f0a9367828",
-      "name": "Corbin & Corbin Plumbing and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "4841 Eden View Ct, Orlando, FL, 32810-2747",
-      "phone": "(407) 460-0226",
-      "email": "corbin441@gmail.com",
-      "website": "http://www.hvaccontractororlando.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.31,
-      "openingHours": null,
-      "lat": 28.62998,
-      "lon": -81.43668,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/395109451214548",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 77,
+      "rank": 72,
       "id": "ov-81d8e287-aa03-4e3b-a00c-db403f3970fb",
       "name": "Hers & His Plumbing Services",
       "niche": "plumbing",
@@ -1864,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 73,
       "id": "ov-e4eaf2bb-5815-486e-b01e-d7201b0dd9cd",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -1888,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 74,
       "id": "ov-747f2eb1-078d-480b-8415-da69f152d8b8",
       "name": "Bryan Plumbing",
       "niche": "plumbing",
@@ -1912,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 75,
       "id": "ov-5891013f-9463-4c33-ab66-3b8e324afefd",
       "name": "The Blu Plumbing",
       "niche": "plumbing",
@@ -1936,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 76,
       "id": "ov-e84cd976-64e8-4cc2-87ef-29cd329fd617",
       "name": "ARS / Rescue Rooter Orlando",
       "niche": "plumbing",
@@ -1960,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 77,
       "id": "ov-9f03a5f9-df8f-4a37-917b-f07ee976754a",
       "name": "4H Plumbing",
       "niche": "plumbing",
@@ -1984,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 78,
       "id": "ov-bea9d3b6-bc35-438a-8c33-fe8e776110f4",
       "name": "Sunshine Plumbing",
       "niche": "plumbing",
@@ -2008,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 79,
       "id": "ov-8b572788-8af5-4354-bfef-438cf7af00fa",
       "name": "Cj Blake Plumbing",
       "niche": "plumbing",
@@ -2032,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 80,
       "id": "ov-db3a6bb2-7405-40a6-917a-d72033450c82",
       "name": "Partin Plumbing Services",
       "niche": "plumbing",
@@ -2056,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 81,
       "id": "ov-4c96310b-19fb-48b2-ab1a-d008faeca178",
       "name": "Swift Brothers Plumbing, Heating, & Air",
       "niche": "plumbing",
@@ -2080,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 82,
       "id": "ov-8d3f2d07-81e9-4f8a-a80f-3e791adba351",
       "name": "Adams and Son Plumbing",
       "niche": "plumbing",
@@ -2104,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 83,
       "id": "ov-20e463cd-382c-480d-a0f1-cfbc9c08d9f7",
       "name": "Elijahs Plumbing",
       "niche": "plumbing",
@@ -2128,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/elijahs_plum",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 84,
       "id": "ov-9611e82b-02f8-4aa3-8ab8-6be906cd3381",
       "name": "Johnson's Septic Service",
       "niche": "plumbing",
@@ -2152,58 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
-      "id": "ov-85270030-7eb0-4017-9515-41c722225a93",
-      "name": "Quick Plumber Llc",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "750 S Orange Blossom Trl Ste 147, Orlando, FL, 32805-3159",
-      "phone": "(321) 499-7717",
-      "email": null,
-      "website": "http://myquickplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.11,
-      "openingHours": null,
-      "lat": 28.53298,
-      "lon": -81.39756,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 91,
-      "id": "ov-8ddb2528-bc18-4d93-bd56-6bf946be119d",
-      "name": "Cool Today - Cooling, Plumbing, Electrical",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "6203 Chancellor Dr Ste 3600, Orlando, FL, 32809-5645",
-      "phone": "(407) 693-0479",
-      "email": null,
-      "website": "https://cooltoday.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.75,
-      "openingHours": null,
-      "lat": 28.46835,
-      "lon": -81.41259,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 92,
+      "rank": 85,
       "id": "ov-91d47227-d22c-4ba8-ba48-b873eb474996",
       "name": "RooterMan",
       "niche": "plumbing",
@@ -2224,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 86,
       "id": "ov-b811b452-4ea6-49f5-a91f-536a4264a7b2",
       "name": "Certified Plumbing",
       "niche": "plumbing",
@@ -2248,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 87,
       "id": "ov-c1cde816-dfc1-4baf-aba7-19db7f67f994",
       "name": "Steve The Plumber Inc",
       "niche": "plumbing",
@@ -2272,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 88,
       "id": "ov-1485f733-c15e-47fa-bf18-1004b6b35edc",
       "name": "Orlando Winnelson",
       "niche": "plumbing",
@@ -2296,10 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 89,
       "id": "ov-deef099a-6b0a-4ec4-a413-5356b0360e9e",
       "name": "Kgr Plumbing Inc",
       "niche": "plumbing",
@@ -2320,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 90,
       "id": "ov-828fd941-9175-4886-8b16-56c0f5935402",
       "name": "G & R Plumbing Enterprises",
       "niche": "plumbing",
@@ -2343,11 +2175,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161135933911556",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 91,
       "id": "ov-f5a713a4-30b9-431f-8824-b7435c65c591",
       "name": "S R Plumbing",
       "niche": "plumbing",
@@ -2368,34 +2200,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
-      "id": "ov-294c1a12-17d5-4160-92b8-c855fec8f72e",
-      "name": "Alpine South Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "orlando",
-      "stateCode": "FL",
-      "address": "1100 Meadow Ln, Orlando, FL, 32807",
-      "phone": "(407) 281-6652",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.6,
-      "openingHours": null,
-      "lat": 28.56103,
-      "lon": -81.3018,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 100,
+      "rank": 92,
       "id": "ov-d1d8a96f-ae44-4dd0-b044-add4047be31a",
       "name": "Jim's Plumbing & Irrigation",
       "niche": "plumbing",
@@ -2416,7 +2224,583 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-9212cdbe-0d96-4a7f-9ca7-d899c8634360",
+      "name": "Wayne Slaymaker",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2573 N Forsyth Rd, Orlando, FL, 32807-6451",
+      "phone": "(407) 657-5818",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.36,
+      "openingHours": null,
+      "lat": 28.58177,
+      "lon": -81.29324,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-c5a75532-de80-458f-84e4-b537a244f9ff",
+      "name": "Centurion Plumbers",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2502 Tandori Cir, Orlando, FL, 32837",
+      "phone": "(407) 637-6524",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.32,
+      "openingHours": null,
+      "lat": 28.38522,
+      "lon": -81.41429,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-c98bde9f-8b46-4440-8289-cb7773e50c1f",
+      "name": "Metro West Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2274 S Kirkman Rd, Orlando, FL, 32835",
+      "phone": "(407) 863-0756",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.3,
+      "openingHours": null,
+      "lat": 28.51655,
+      "lon": -81.46225,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-b782019e-efd8-4c8c-962e-5995804776c2",
+      "name": "Biasi Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "10151 University Blvd Ste 152, Orlando, FL, 32817",
+      "phone": "(407) 203-9897",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.96,
+      "openingHours": null,
+      "lat": 28.5986,
+      "lon": -81.24233,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-7438f0d6-9137-4991-a156-e5ee6d7e5822",
+      "name": "Dwr Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "6344 All American Blvd, Orlando, FL, 32810-4304",
+      "phone": "(407) 293-3717",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.85,
+      "openingHours": null,
+      "lat": 28.61635,
+      "lon": -81.41966,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-d7fdea50-e977-45bc-8630-de9110705e07",
+      "name": "Bell Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "7034 Villa Estelle Dr, Orlando, FL, 32819",
+      "phone": "(407) 730-7887",
+      "email": "info@bellplumbingcompany.com",
+      "website": "https://bellplumbingcompany.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.25,
+      "openingHours": null,
+      "lat": 28.45972,
+      "lon": -81.48091,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-6f72596d-ef07-41ce-814a-e3cda229ddd7",
+      "name": "The Plumbing Specialist",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "3936 S Semoran Blvd 451, Orlando, FL, 32822",
+      "phone": "(407) 249-7911",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.11,
+      "openingHours": null,
+      "lat": 28.50314,
+      "lon": -81.31017,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-252f5624-1b36-4ab8-b069-fbb0681f1029",
+      "name": "Tropical Plumbing & Septic, Inc",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "19468 E Colonial Dr, Orlando, FL, 32820-3707",
+      "phone": "(407) 568-0111",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.06,
+      "openingHours": null,
+      "lat": 28.54192,
+      "lon": -81.08779,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-4e551b1a-ed52-4110-ab1d-fdf9945be448",
+      "name": "Aquafi",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "111 W Pineloch Ave Ste 8, Orlando, FL, 32806-8563",
+      "phone": "(844) 411-2782",
+      "email": null,
+      "website": "https://theaquafi.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.95,
+      "openingHours": null,
+      "lat": 28.5094,
+      "lon": -81.38026,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-a38a6489-478c-478e-ab2f-1ee925ae2b56",
+      "name": "Sunshine Plumbers In Orlando, Fl",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "7726 Winegard Rd Fl 2, Orlando, FL, 32809-7147",
+      "phone": "(321) 209-8317",
+      "email": null,
+      "website": "https://www.sunshine-plumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.95,
+      "openingHours": null,
+      "lat": 28.45152,
+      "lon": -81.38479,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-14b75eec-a4ba-4c80-b00d-b215d384ea81",
+      "name": "Acorn Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2315 E Central Blvd, Orlando, FL, 32803-6291",
+      "phone": "(407) 331-4242",
+      "email": null,
+      "website": "https://www.acornplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.76,
+      "openingHours": null,
+      "lat": 28.54251,
+      "lon": -81.3524,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-2886294e-058b-4b5b-8651-7149e593e1b1",
+      "name": "Home Choice Services",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "4507 36th St, Orlando, FL, 32811-6520",
+      "phone": "(407) 383-0105",
+      "email": null,
+      "website": "http://homechoiceservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.49,
+      "openingHours": null,
+      "lat": 28.50299,
+      "lon": -81.43632,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-76d06abf-f878-429e-b750-c73738f686c4",
+      "name": "Q&J Classic Services",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "32 S Hudson St, Orlando, FL, 32835-1419",
+      "phone": "(407) 616-0432",
+      "email": "classicservices@ymail.com",
+      "website": "http://qjclassicservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.29,
+      "openingHours": null,
+      "lat": 28.54017,
+      "lon": -81.46167,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-e95c295e-6bbc-4412-b684-ba759f0bcf3b",
+      "name": "Plumbex Orlando, Llc",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "8913 Lake Irma Point, Orlando, FL, 32817",
+      "phone": "(407) 594-4855",
+      "email": "info@plumbexorlando.com",
+      "website": "https://plumbex-orlando-fl.hub.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.88,
+      "openingHours": null,
+      "lat": 28.59134,
+      "lon": -81.26318,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-8bb2995d-9cb1-48a5-85d2-5cf6fadd1665",
+      "name": "Al-Air",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "10450 Turkey Lake Rd, Orlando, FL, 32830-7001",
+      "phone": "(407) 506-5957",
+      "email": "alaircfl@gmail.com",
+      "website": "https://al-airfl.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.64,
+      "openingHours": null,
+      "lat": 28.41567,
+      "lon": -81.47574,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-f88c1f0f-b5d4-4364-9066-921005e21d56",
+      "name": "All Pro Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "7205 Edgewater Dr, Orlando, FL, 32810-3425",
+      "phone": "(407) 295-1000",
+      "email": null,
+      "website": "http://allproway2go.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.6,
+      "openingHours": null,
+      "lat": 28.62239,
+      "lon": -81.43897,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-3b48b653-e4c8-489f-9a36-118a4bf53902",
+      "name": "The Plumbing Angels",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "1424 N Pine Hills Rd, Orlando, FL, 32808-4408",
+      "phone": "(407) 296-5799",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.94,
+      "openingHours": null,
+      "lat": 28.57478,
+      "lon": -81.45232,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-38149658-d653-4635-b44f-aa3b2e321693",
+      "name": "Michel R E Co.",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2799 Eunice Ave, Orlando, FL, 32808-3903",
+      "phone": "(407) 299-9464",
+      "email": null,
+      "website": "http://www.remichel.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39,
+      "openingHours": null,
+      "lat": 28.57929,
+      "lon": -81.42183,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-715e7169-f481-4e0f-bae9-5ffc09729d15",
+      "name": "Valeo Plumbers",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "2148 Orinoco Dr Ste 300, Orlando, FL, 32837-8933",
+      "phone": "(407) 274-2489",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.5,
+      "openingHours": null,
+      "lat": 28.41294,
+      "lon": -81.40774,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-7e0f3f01-1e72-40c2-8948-5388eb263b81",
+      "name": "Sir Maintenance",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "645 Herndon Ave, Orlando, FL, 32803-5190",
+      "phone": "(407) 775-3000",
+      "email": "info@sirmaintenancefl.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.27,
+      "openingHours": null,
+      "lat": 28.55247,
+      "lon": -81.33707,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-30a3cc2e-7501-41c7-82e1-c5ad6094cfc1",
+      "name": "Belzer Plumbing",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "607 N John St, Orlando, FL, 32808-7529",
+      "phone": "(407) 295-0267",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.03,
+      "openingHours": null,
+      "lat": 28.55107,
+      "lon": -81.46215,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-6827e9c6-2812-41f2-bb20-8266fc1fc6f8",
+      "name": "Repipe Experts",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": null,
+      "phone": "(888) 513-7473",
+      "email": "info@repipe.pro",
+      "website": "https://services.repipe.pro/tampametaads",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.32,
+      "openingHours": null,
+      "lat": 28.47442,
+      "lon": -81.51855,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-3f3d3a97-f42d-415c-b770-d6e4e4b11454",
+      "name": "Top Notch Plumbing Services, Llc",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": "4917 S Orange Ave, Orlando, FL, 32806-6932",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 25.11,
+      "openingHours": null,
+      "lat": 28.49104,
+      "lon": -81.37324,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-f6eaca41-f7dd-43b3-85a0-6afab0035068",
+      "name": "Central FL Plumbers",
+      "niche": "plumbing",
+      "citySlug": "orlando",
+      "stateCode": "FL",
+      "address": null,
+      "phone": null,
+      "email": "centralflplumbers@gmail.com",
+      "website": "https://centralflplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 22.72,
+      "openingHours": null,
+      "lat": 28.43778,
+      "lon": -81.42407,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

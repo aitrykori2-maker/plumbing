@@ -14,36 +14,12 @@
     "lon": -74.4772,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-d72cacb5-4e36-4083-8af5-ac0139d0c80c",
-      "name": "Plumberry Designs, Inc.",
-      "niche": "plumbing",
-      "citySlug": "morristown",
-      "stateCode": "NJ",
-      "address": "330 Speedwell Ave, Morristown, NJ, 07960",
-      "phone": "(973) 966-1950",
-      "email": "richard@plumberry.net",
-      "website": "http://www.plumberry.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.19,
-      "openingHours": null,
-      "lat": 40.81413,
-      "lon": -74.48185,
-      "categories": [
-        "interior_design"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161779903862113",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-8e5bf85a-b6a6-450d-887c-05d01c69c6d4",
       "name": "Everlast Heating Cooling and Plumbing",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1482794008410681",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-c7ee9b40-2191-457c-8c75-e7f902efb01a",
       "name": "Kelly Plumbing & Heating Llc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-eea0aac7-1629-4518-8f8e-9ad5087631a0",
       "name": "Green Apple Mechanical",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/863391623810467",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-abfd8955-67c9-4789-851b-ce1436797953",
       "name": "Pro Plumbing & Drain Services",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-7ade89b8-7189-47f8-bb0f-e91d18d2a486",
       "name": "Brady Plumbing Heating",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-3bcc9cd3-d5d1-456b-98af-7e038b916878",
       "name": "All Time Plumbing Heating and Cooling",
       "niche": "plumbing",
@@ -183,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/850461731795297",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-d717d90d-c3e3-40db-a56b-69229b88e9bc",
-      "name": "Tps Plumbing & Heating Supply",
-      "niche": "plumbing",
-      "citySlug": "morristown",
-      "stateCode": "NJ",
-      "address": "108 Ridgedale Ave, Morristown, NJ, 07960-4286",
-      "phone": null,
-      "email": null,
-      "website": "https://tpssupply.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.48,
-      "openingHours": null,
-      "lat": 40.80283,
-      "lon": -74.46664,
-      "categories": [
-        "software_development"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-33a4466f-6aec-4eea-bb67-2b25580c3e9f",
       "name": "Sidekick Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112331198598507",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-bf956127-11e4-4e8e-88c5-8798083bd8ce",
       "name": "M Miller Plumbing, Heating & Drain Cleaning Inc.",
       "niche": "plumbing",
@@ -255,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1402559600002239",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

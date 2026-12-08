@@ -14,9 +14,9 @@
     "lon": -96.5455,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-4e386f80-4ed9-422e-b7f4-fabbba7f38bd",
+      "name": "J-Pro plumbing",
+      "niche": "plumbing",
+      "citySlug": "seagoville",
+      "stateCode": "TX",
+      "address": "105 Environmental Way, Seagoville, TX, 75159",
+      "phone": "(214) 236-3016",
+      "email": "jehenley28@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.51,
+      "openingHours": null,
+      "lat": 32.65263,
+      "lon": -96.5548,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-1992f8b3-55c3-4fb2-9e37-0b2b640f1ea4",
       "name": "C&c Slab Leaks And Plumbing, Llc",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-275eec07-05b5-4943-a5f1-a2409ae91ab7",
       "name": "Right Call Plumbing and HVAC",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-edd02b46-d336-4b89-9db2-8e7578fdcc3c",
       "name": "J&s Plumbing Services, Llc",
       "niche": "plumbing",
@@ -136,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-6ae8fa6f-52fb-44ea-89f9-c8393a46eebf",
-      "name": "Environmental Plumbing Concepts Llc.",
-      "niche": "plumbing",
-      "citySlug": "seagoville",
-      "stateCode": "TX",
-      "address": "105 Environmental Way, Seagoville, TX, 75159-2821",
-      "phone": "(214) 236-3724",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.51,
-      "openingHours": null,
-      "lat": 32.65237,
-      "lon": -96.55504,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-4e386f80-4ed9-422e-b7f4-fabbba7f38bd",
-      "name": "J-Pro plumbing",
-      "niche": "plumbing",
-      "citySlug": "seagoville",
-      "stateCode": "TX",
-      "address": "105 Environmental Way, Seagoville, TX, 75159",
-      "phone": "(214) 236-3016",
-      "email": "jehenley28@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.15,
-      "openingHours": null,
-      "lat": 32.65263,
-      "lon": -96.5548,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1263152750207886",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

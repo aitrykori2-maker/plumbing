@@ -14,12 +14,60 @@
     "lon": -118.3235,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 61,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 56,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-a83196b7-2462-4e6c-a519-d6720f019580",
+      "name": "DropStars Plumbing",
+      "niche": "plumbing",
+      "citySlug": "burbank",
+      "stateCode": "CA",
+      "address": "207 N Victory Blvd, G, Burbank, CA, 91502",
+      "phone": "(818) 275-7114",
+      "email": "info@dropstarsplumbing.com",
+      "website": "https://dropstarsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.2,
+      "openingHours": null,
+      "lat": 34.17515,
+      "lon": -118.31729,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-5d9c7b15-e607-460c-a2b1-3121b4706021",
+      "name": "Number One State Plumbing",
+      "niche": "plumbing",
+      "citySlug": "burbank",
+      "stateCode": "CA",
+      "address": "1607 W Burbank Blvd, Burbank, CA, 91506",
+      "phone": "(877) 737-4734",
+      "email": "repipepro@yahoo.com",
+      "website": "http://www.werepipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.51,
+      "openingHours": null,
+      "lat": 34.18179,
+      "lon": -118.32898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-08a8210f-58a6-4fb7-8757-72c407d9afbc",
       "name": "Doctor P Plumbing, Heating, and Air-Conditioning Inc.",
       "niche": "plumbing",
@@ -39,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/234640656400460",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "id": "ov-cfd1d8b5-9931-412d-96a9-541254860425",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -63,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "ov-56b824ec-d271-46ed-bcae-f196fc9bb091",
       "name": "Drip Too Hard Plumbing",
       "niche": "plumbing",
@@ -79,7 +127,7 @@
       "website": "https://www.driptoohardplumbing.com/burbank-plumber",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.67,
+      "score": 65.97,
       "openingHours": "24/7",
       "lat": 34.1531,
       "lon": -118.34271,
@@ -88,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-d181d870-d93a-4bac-9e75-3a954a87192f",
       "name": "Michael's Valley Plumbing",
       "niche": "plumbing",
@@ -111,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1044044462134942",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-a82ff2f8-5391-4226-8a85-46ab5aa2f370",
       "name": "7 Rico plumbing",
       "niche": "plumbing",
@@ -136,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/7ricoplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-0047ca77-a0e7-4efa-9015-db5510ee0a45",
       "name": "PipEase, Inc.",
       "niche": "plumbing",
@@ -160,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-a83196b7-2462-4e6c-a519-d6720f019580",
-      "name": "DropStars Plumbing",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "207 N Victory Blvd, G, Burbank, CA, 91502",
-      "phone": "(818) 275-7114",
-      "email": null,
-      "website": "https://dropstarsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.2,
-      "openingHours": null,
-      "lat": 34.17515,
-      "lon": -118.31729,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-b0f287db-0ee7-40e4-bcee-62f57fae1a64",
       "name": "JMS Express Plumbing Burbank",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-e03c215b-325b-41b3-a004-29b4876f2be4",
       "name": "Plumbing Dudes",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/252918368549877",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-da7585a3-0ca1-4be1-997f-52bbec38df4e",
       "name": "Miracle Rooter Plumbing Of Burbank",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-261364e3-299c-4ef1-b806-b571d4a21797",
       "name": "Hard Hat Rooter And Plumbing",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-d366b318-5938-4650-8933-46f3dfcdf02d",
       "name": "Asa Plumbing Inc",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-c03274e2-8217-4a9e-9c70-022a03f5ac4f",
       "name": "Dutton Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/duttonpluca",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-7cdf565b-cf18-4736-84e8-362073b5f404",
       "name": "Leon Plumbing Burbank",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-ec8c74b9-698e-46b0-b378-b51d9d398979",
       "name": "Jetters Only",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-3490d988-cb9a-4513-b0e5-cccead133901",
       "name": "Premier 1 Plumbing, Inc.",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-8c5a22c0-13ba-43d0-88d5-1238e109c0c2",
       "name": "Action One Plumbing",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-3c499f1e-71d9-46ce-9929-84c980cfce5c",
       "name": "LA LOCAL PLUMBING",
       "niche": "plumbing",
@@ -448,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-f0ddd2aa-44cd-4aba-8197-c6764455e94d",
       "name": "Vhl Plumbing Inc",
       "niche": "plumbing",
@@ -472,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-28bd2515-5513-470b-bd5e-3b5bb50fd7aa",
       "name": "Rooter Guy Plumbing",
       "niche": "plumbing",
@@ -496,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-5ce215dd-0011-4202-af17-04f1bc364d31",
       "name": "Highland Plumbing",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-b18c64ef-99d0-4b98-ad5e-941bb1e85058",
       "name": "Agent Rooter Plumbing",
       "niche": "plumbing",
@@ -544,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/rooteragent",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-c077ea30-c4d8-4596-a23e-be281274d1ab",
       "name": "Deputy Plumber",
       "niche": "plumbing",
@@ -568,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-0959169b-d017-46c2-862d-71d7399a8e28",
       "name": "Average Joe's Plumbing & Rooter Inc.",
       "niche": "plumbing",
@@ -592,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-4887a3d2-2632-4a60-985b-2da7bcca8fae",
       "name": "Burbank Sewer Srevices",
       "niche": "plumbing",
@@ -616,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-cc83d71e-dc39-4562-993d-6fe260146575",
       "name": "john castro plumbing and construction",
       "niche": "plumbing",
@@ -636,14 +660,14 @@
       "lat": 34.1696,
       "lon": -118.34699,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "ov-538463e1-bf26-4a84-b022-b1c93ee0b58a",
       "name": "Lanier's Plumbing & Repipe Specialists",
       "niche": "plumbing",
@@ -664,58 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "ov-ed78b0d8-6a8a-4763-b270-ae3305017bad",
-      "name": "Repipe Pro",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "1607 W Burbank Blvd, Burbank, CA, 91506-1310",
-      "phone": "(818) 295-3800",
-      "email": "repipepro@yahoo.com",
-      "website": "http://www.werepipe.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.24,
-      "openingHours": null,
-      "lat": 34.18203,
-      "lon": -118.32908,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112789155472935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
-      "id": "ov-5d9c7b15-e607-460c-a2b1-3121b4706021",
-      "name": "Number One State Plumbing",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "1607 W Burbank Blvd, Burbank, CA, 91506",
-      "phone": "(877) 737-4734",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.51,
-      "openingHours": null,
-      "lat": 34.18179,
-      "lon": -118.32898,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
       "id": "ov-f17aade0-6421-4c0b-966d-e74d22da86f6",
       "name": "Olson's Rooter Service",
       "niche": "plumbing",
@@ -736,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-1c92a44b-56d4-4b0d-ba79-377ce785a5dd",
-      "name": "DropStars Plumbing Burbank",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "425 S Victory Blvd A, Burbank, CA, 91502",
-      "phone": "(818) 275-7114",
-      "email": "info@dropstarsplumbing.com",
-      "website": "https://www.dropstarsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.4,
-      "openingHours": null,
-      "lat": 34.16978,
-      "lon": -118.31421,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/754641201069585",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-e2ebb88d-e8d0-407e-9515-fac07a18e779",
       "name": "United Plumbing Services",
       "niche": "plumbing",
@@ -783,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/378966315495561",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-61c823e7-8aa4-4e02-90be-3437e1fd60fc",
       "name": "Don Lollar Plumbing Co., Inc.",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-c14b3047-5ddb-4ae9-815e-5841419b5bdb",
       "name": "Just Drain It Plumbing",
       "niche": "plumbing",
@@ -831,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101529581463691",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-93471720-7080-4981-a5b4-bdda50a5d157",
       "name": "All In One Plumbing Inc",
       "niche": "plumbing",
@@ -856,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-46bbf7a9-22d3-4e91-903e-0ede4ec3cef8",
       "name": "Prc Mechanical",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-9046d56c-8a01-40e8-8cfe-b321a6771429",
       "name": "California Plumbing And Mechanical Contractors Association",
       "niche": "plumbing",
@@ -904,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-4388cdde-7a09-47a3-8b93-6d06f3fdd303",
       "name": "Marc's Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -928,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-aec008ff-aaae-42af-a43e-bbd9cedf4597",
       "name": "Cosio's Plumbing and Rooter",
       "niche": "plumbing",
@@ -952,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-353e0a04-4f04-49b1-b37f-71995bbfae77",
       "name": "Alpha Plumbing and Rooter",
       "niche": "plumbing",
@@ -972,14 +924,14 @@
       "lat": 34.17538,
       "lon": -118.34825,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-497f0ba5-898d-4317-8b05-4162faa93d2a",
       "name": "PSV Plumbing",
       "niche": "plumbing",
@@ -999,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/823924840808842",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-59c51a98-2c83-400a-aee2-f3b0e5fee723",
       "name": "Pacific Technical",
       "niche": "plumbing",
@@ -1024,34 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-2b768b92-33e5-43a1-a690-73579eb6ef5c",
-      "name": "California Sewer And Rooter",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "2612 W Burbank Blvd, Burbank, CA, 91505-2303",
-      "phone": "(818) 848-8306",
-      "email": null,
-      "website": "http://www.californiasewerandrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.32,
-      "openingHours": null,
-      "lat": 34.17798,
-      "lon": -118.33949,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-f2c7b831-61ab-4093-becb-b0e2273032b4",
       "name": "One Time Plumbing",
       "niche": "plumbing",
@@ -1072,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-e27d6fee-7409-4233-8363-c3a09b8ee53d",
       "name": "Express Plumbing Solutions",
       "niche": "plumbing",
@@ -1096,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "ov-5731cdd0-d22b-490e-8b31-456c3083a738",
       "name": "Honest Plumbing & Rooter, Inc.",
       "niche": "plumbing",
@@ -1120,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 44,
       "id": "ov-b966c065-f0a9-4776-b46f-79113e0cbc0e",
       "name": "Charlie's Sewer & Drain",
       "niche": "plumbing",
@@ -1144,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "ov-77f9189d-ccd5-4e83-9148-fe858c083b11",
       "name": "Prestige Plumbing Services, Inc",
       "niche": "plumbing",
@@ -1168,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "ov-0bd15477-a4de-4304-ba99-ec2327fa311a",
       "name": "Roto-Rooter Burbank, CA",
       "niche": "plumbing",
@@ -1191,11 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterBurbankCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "ov-ef42b00f-6152-4bee-83ad-ffef56a0be97",
       "name": "Coblentz Plumbing & Sewer Contractors",
       "niche": "plumbing",
@@ -1215,35 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158490930849757",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-6457e5b4-6602-4d20-9266-9ade35023a6f",
-      "name": "Aaa Backflow Device Testing, Inc",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "675 S Glenwood Pl, Burbank, CA, 91506-2819",
-      "phone": "(818) 240-6383",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.23,
-      "openingHours": null,
-      "lat": 34.16502,
-      "lon": -118.3139,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 48,
       "id": "ov-d2008344-9244-4576-a721-94b077cb1266",
       "name": "Dynamic Plumbing Burbank",
       "niche": "plumbing",
@@ -1263,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101724279471600",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 49,
       "id": "ov-42a4131d-5509-4842-9ddd-48f7c02eed4b",
       "name": "Citywide Rooter & Hydrojet",
       "niche": "plumbing",
@@ -1288,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 50,
       "id": "ov-2b5de1ed-e378-4ea5-b36e-b75af72a94ab",
       "name": "Boss Plumbing",
       "niche": "plumbing",
@@ -1312,34 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-b568c4c7-3ecc-469a-ad1c-60baac6d5eaf",
-      "name": "Burbank Plumbing & Heating Co",
-      "niche": "plumbing",
-      "citySlug": "burbank",
-      "stateCode": "CA",
-      "address": "2120 W Burbank Blvd, Burbank, CA, 91506-1232",
-      "phone": "(323) 849-4924",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.36,
-      "openingHours": null,
-      "lat": 34.1797,
-      "lon": -118.33458,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-d86a8c27-33fa-47bf-b52a-eeb62e65477e",
       "name": "Burbank Plumbing Service & Repair",
       "niche": "plumbing",
@@ -1360,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-42bdc122-42ed-429b-82dd-0fe734e08e56",
       "name": "Mr. Drain Plumbing Of Burbank",
       "niche": "plumbing",
@@ -1384,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 53,
       "id": "ov-7e414983-630a-4b10-a19d-1f185cf91791",
       "name": "Gold Burbank Plumbing Company",
       "niche": "plumbing",
@@ -1407,11 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110075561968723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-6f39b1c7-5350-47b9-a566-f3d6abb8059e",
       "name": "Rooter Boys",
       "niche": "plumbing",
@@ -1431,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1815087225468061",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-eb4ac732-98b4-4b98-a096-b5b4d04b1e73",
       "name": "AJM Plumbing Specialist Inc.",
       "niche": "plumbing",
@@ -1455,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/700017713199688",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-3c35144d-9362-489c-bda2-496ff95d3960",
       "name": "Proview Plumbing & Rooter",
       "niche": "plumbing",
@@ -1479,8 +1359,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183559301508310",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

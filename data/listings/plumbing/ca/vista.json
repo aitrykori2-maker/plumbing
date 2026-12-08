@@ -14,33 +14,33 @@
     "lon": -117.2386,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 46,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 36,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-65c7b3d1-9df1-4955-ae79-35c66e53b084",
-      "name": "Vista Plumbing Inc",
+      "id": "ov-943d9270-b17a-4398-b1b0-404d2bbceda1",
+      "name": "Expert Plumbers, Inc.",
       "niche": "plumbing",
       "citySlug": "vista",
       "stateCode": "CA",
-      "address": "623 S Santa Fe Ave Ste C, Vista, CA, 92083-5949",
-      "phone": "(760) 758-2345",
-      "email": "brooke@vistaplumbing.com",
-      "website": "https://www.vistaplumbing.com/",
+      "address": "1386 Poinsettia Ave Ste F, Vista, CA, 92081",
+      "phone": "(760) 295-3756",
+      "email": "info@expertplumber.net",
+      "website": "http://expertplumber.net/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.53,
+      "score": 66.9,
       "openingHours": null,
-      "lat": 33.19568,
-      "lon": -117.23822,
+      "lat": 33.13789,
+      "lon": -117.22175,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/345609805305961",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-481b7289-d0e0-4d8d-83fc-df8ce386789c",
+      "name": "VistaPlumbing",
+      "niche": "plumbing",
+      "citySlug": "vista",
+      "stateCode": "CA",
+      "address": "623 S Santa Fe Ave, Vista, CA, 92083",
+      "phone": "(760) 758-2345",
+      "email": "brooke@vistaplumbing.com",
+      "website": "https://www.vistaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.38,
+      "openingHours": null,
+      "lat": 33.20831,
+      "lon": -117.24488,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-b9f65e8e-7c07-4fb1-95c7-cea9ee78ec82",
       "name": "Cal Plumbing & Heating INC",
       "niche": "plumbing",
@@ -84,14 +108,14 @@
       "lat": 33.15923,
       "lon": -117.24366,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-341f4b5c-bce0-40eb-85f2-923c3d72122e",
       "name": "JDS Plumbing & Mechanical",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/585012524886187",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-f33d7188-3531-4a3e-9b2c-df40486109b3",
       "name": "Coastal Plumbing Inc.",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1109520499232017",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-ce9ec806-6b1c-4f79-b18f-a5b0328abd3d",
       "name": "Willis Brothers Plumbing And Restoration",
       "niche": "plumbing",
@@ -160,79 +184,55 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-e07d7420-4232-4a06-a528-1a02accbff3e",
-      "name": "Hanna Plumbing & Supply Inc",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "643 S Santa Fe Ave, Vista, CA, 92083-5938",
-      "phone": "(760) 726-2002",
-      "email": null,
-      "website": "https://hannaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.93,
-      "openingHours": null,
-      "lat": 33.19527,
-      "lon": -117.23771,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-6e1f95d6-931c-4f66-a61b-7441833f8301",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-b1584d15-a95c-4447-84b0-fff872e193b6",
+      "name": "Hanna Plumbing And Supply Inc",
       "niche": "plumbing",
       "citySlug": "vista",
       "stateCode": "CA",
-      "address": "2141 Industrial Ct, Vista, CA, 92081",
-      "phone": "(760) 202-5459",
+      "address": "643 S Santa Fe Ave, Vista, CA, 92083",
+      "phone": "(760) 726-2002",
       "email": null,
-      "website": "https://rotorooterca.com/plumber/vista-ca/",
+      "website": "http://hannaplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.42,
+      "score": 58.77,
       "openingHours": null,
-      "lat": 33.16884,
-      "lon": -117.21967,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-c1cfd78c-cb30-42ab-b33f-adea0fc982a2",
-      "name": "Hometown Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "2588 Progress St Ste 7d, Vista, CA, 92081-8443",
-      "phone": "(760) 349-1777",
-      "email": null,
-      "website": "https://www.sandiegoplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.3,
-      "openingHours": null,
-      "lat": 33.14578,
-      "lon": -117.21849,
+      "lat": 33.20835,
+      "lon": -117.24488,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-8bf8bad9-731f-449e-9d72-47aa8ef3b695",
+      "name": "Water Heaters Only, Inc",
+      "niche": "plumbing",
+      "citySlug": "vista",
+      "stateCode": "CA",
+      "address": "2588 Progress St Ste 14, Vista, CA, 92081",
+      "phone": "(760) 722-1507",
+      "email": null,
+      "website": "https://waterheaters-sandiego.com/vista-water-heaters/?utm_source=bing&utm_medium=Yext",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.31,
+      "openingHours": null,
+      "lat": 33.14611,
+      "lon": -117.21899,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-8bf8bad9-731f-449e-9d72-47aa8ef3b695",
-      "name": "Water Heaters Only, Inc",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "2588 Progress St Ste 14, Vista, CA, 92081",
-      "phone": "(760) 722-1507",
-      "email": null,
-      "website": "https://waterheaters-sandiego.com/vista-water-heaters/?utm_source=bing&utm_medium=Yext",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.01,
-      "openingHours": null,
-      "lat": 33.14611,
-      "lon": -117.21899,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-14becccd-023c-46fc-9d73-7da55047252d",
       "name": "Jones Plumbing Service",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-147861e7-9dfc-495c-8677-7cf254d4a78b",
       "name": "Randyman Plumbing",
       "niche": "plumbing",
@@ -327,35 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/527122744151520",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-8fe5e9c9-acb4-4c64-aced-a39e76beb597",
-      "name": "Expert Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "1056 Old Taylor St, Vista, CA, 92084-2630",
-      "phone": "(760) 295-3756",
-      "email": null,
-      "website": "https://www.expertplumber.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.05,
-      "openingHours": null,
-      "lat": 33.22937,
-      "lon": -117.22731,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-3d97a516-213c-4b42-bb75-e95e8401129a",
       "name": "Aqua Bear Plumbing & Drain",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-82659543-af10-4f3b-b116-f2be73d11579",
       "name": "U-Plumber",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-3bd79a1c-134b-4a08-aa6a-fa97b0beac4d",
       "name": "True Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-5a9b4154-cbdc-437a-b07d-7bdc7d9db5c9",
       "name": "Talmadge Baker Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-3766eeb9-d12b-4556-94a4-daada849b10a",
       "name": "KB Plumbing & Remodeling",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-7268aa24-ee28-484a-83e8-c6440f31da18",
       "name": "Pro Plumbers Vista CA",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100658262968002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-23a8b534-fbbd-4b28-b829-5c84d39e89e6",
       "name": "Water Wise Plumbing, Backflow & Drains",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-a3ce0d1d-9afc-48bc-ba10-9e1f26c65766",
       "name": "Vick's Drain Cleaning & Plumbing Repair",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-f77e734a-af8b-4c1f-bda9-fde2963b7be3",
       "name": "211 Plumbing & Drains",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-6b904ee2-f8c3-41fc-9b2b-e7dc68e4a821",
       "name": "Hack's Plumbing & Drain",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-3fdca9fd-dffa-4eee-afa8-821414b55640",
       "name": "RMR Plumbing Inc",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-52de91b4-d08f-468e-9f5f-7e614e8c710e",
       "name": "Burtech Plumbing Vista Headquarters",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-b3e78dfe-af40-4879-bf9a-3b76f5aa6322",
       "name": "Drum Plumbing",
       "niche": "plumbing",
@@ -664,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-6cc4f9d7-b4f0-4e13-94de-05e0c56d30f7",
-      "name": "Pacific Drain & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "2540 Pioneer Ave, Vista, CA, 92081",
-      "phone": "(760) 205-3011",
-      "email": null,
-      "website": "https://www.pacdrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.11,
-      "openingHours": null,
-      "lat": 33.1481,
-      "lon": -117.22114,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-1a99e101-381c-418f-a803-23d5c1e876b5",
       "name": "Brian & Sons Plumbing",
       "niche": "plumbing",
@@ -712,58 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "ov-b1584d15-a95c-4447-84b0-fff872e193b6",
-      "name": "Hanna Plumbing And Supply Inc",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "643 S Santa Fe Ave, Vista, CA, 92083",
-      "phone": "(760) 726-2002",
-      "email": null,
-      "website": "http://hannaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": null,
-      "lat": 33.20835,
-      "lon": -117.24488,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
-      "id": "ov-481b7289-d0e0-4d8d-83fc-df8ce386789c",
-      "name": "VistaPlumbing",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "623 S Santa Fe Ave, Vista, CA, 92083",
-      "phone": "(760) 758-2345",
-      "email": null,
-      "website": "https://www.vistaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": null,
-      "lat": 33.20831,
-      "lon": -117.24488,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-607cc6be-d8c7-4078-a614-cd7ec791307b",
       "name": "Boyd Rogers Plumbing",
       "niche": "plumbing",
@@ -784,82 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-9f46f348-2165-476f-b87e-a934ad1e602b",
-      "name": "Victor's Drain Cleaning And Plumbing Repair",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "2203 Bautista Ave, Vista, CA, 92084",
-      "phone": "(760) 405-6407",
-      "email": null,
-      "website": "http://www.plumbingservicevista.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.54,
-      "openingHours": null,
-      "lat": 33.23965,
-      "lon": -117.24634,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "osm-node-8899313670",
-      "name": "Ferguson Showroom (Vista)",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "1725 Hacienda Drive, Vista, CA 92083",
-      "phone": "(760) 643-4240",
-      "email": null,
-      "website": "https://www.fergusonshowrooms.com/branch/vista-ca-showroom",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.16,
-      "openingHours": null,
-      "lat": 33.18921,
-      "lon": -117.2747,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8899313670",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "osm-way-962064304",
-      "name": "Ferguson Mechanical/Industrial (Vista)",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "2383 La Mirada Drive, Vista, CA 92081",
-      "phone": "(760) 560-0090",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/vista-ca-industrial",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.08,
-      "openingHours": null,
-      "lat": 33.15283,
-      "lon": -117.22745,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/962064304",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 28,
       "id": "ov-1119dd7b-c36c-4fca-9598-a4bf5ec8e3cd",
       "name": "Arrow Pipeline Repair",
       "niche": "plumbing",
@@ -880,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 29,
       "id": "ov-646edd3d-1782-46d5-9514-f33a1ea3add3",
       "name": "C & R Drains and Plumbing",
       "niche": "plumbing",
@@ -903,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/643520572326328",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 30,
       "id": "ov-6a85aed0-90f0-4eba-96de-96234e85567f",
       "name": "North County Plumbing",
       "niche": "plumbing",
@@ -928,58 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-f62aae16-8db6-4cec-9622-9a93dbc4ccb0",
-      "name": "The Eco Plumbers",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "775 Breezehill Rd Ste 1130, Vista, CA, 92081",
-      "phone": "(858) 281-4767",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.33,
-      "openingHours": null,
-      "lat": 33.18814,
-      "lon": -117.2571,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
-      "id": "ov-943d9270-b17a-4398-b1b0-404d2bbceda1",
-      "name": "Expert Plumbers, Inc.",
-      "niche": "plumbing",
-      "citySlug": "vista",
-      "stateCode": "CA",
-      "address": "1386 Poinsettia Ave Ste F, Vista, CA, 92081",
-      "phone": "(760) 295-3756",
-      "email": "info@expertplumber.net",
-      "website": "http://expertplumber.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.78,
-      "openingHours": null,
-      "lat": 33.13789,
-      "lon": -117.22175,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1040912999101226",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 31,
       "id": "ov-378d5764-6b20-4ef8-9f06-02792a8b12ab",
       "name": "Coast to Coast Plumbing",
       "niche": "plumbing",
@@ -999,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110849791987168",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 32,
       "id": "ov-1f60d5e9-cafa-4755-944b-f4aea66f21eb",
       "name": "Trusty Plumbing",
       "niche": "plumbing",
@@ -1024,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 33,
       "id": "ov-3a13654c-d64a-494b-b4ad-85ae97a6eecf",
       "name": "Roto-Rooter Vista, CA",
       "niche": "plumbing",
@@ -1047,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterVistaCA/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 34,
       "id": "ov-32c05f86-154e-434f-a1fe-92015ac25453",
       "name": "Fluidity Inc",
       "niche": "plumbing",
@@ -1072,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 35,
       "id": "ov-3fae424b-3c07-4c9b-8b4b-04432fc81696",
       "name": "All In One",
       "niche": "plumbing",
@@ -1096,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 36,
       "id": "ov-25bc2a96-a12f-418f-a24b-b42a1a63f43d",
       "name": "Ground Up Plumbing",
       "niche": "plumbing",
@@ -1119,8 +879,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113440814440821",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

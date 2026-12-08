@@ -14,33 +14,33 @@
     "lon": -74.501,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c941dcce-2612-49e3-8c8c-f6ebfef67e2d",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-9d0289b0-ec3c-48d6-9bcb-d3039906ae36",
+      "name": "Roto-Rooter Somerset, NJ",
       "niche": "plumbing",
       "citySlug": "somerset",
       "stateCode": "NJ",
-      "address": "80 Veronica Avenue, Somerset, NJ, 08873",
+      "address": "80 Veronica Ave, #100, Somerset, NJ, 08873",
       "phone": "(732) 448-0160",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/somersetnj/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/somersetnj/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.23,
+      "score": 65.4,
       "openingHours": null,
-      "lat": 40.47603,
-      "lon": -74.49183,
+      "lat": 40.52921,
+      "lon": -74.64004,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSomersetNJ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-9d0289b0-ec3c-48d6-9bcb-d3039906ae36",
-      "name": "Roto-Rooter Somerset, NJ",
-      "niche": "plumbing",
-      "citySlug": "somerset",
-      "stateCode": "NJ",
-      "address": "80 Veronica Ave, #100, Somerset, NJ, 08873",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/somersetnj/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.8,
-      "openingHours": null,
-      "lat": 40.52921,
-      "lon": -74.64004,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSomersetNJ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

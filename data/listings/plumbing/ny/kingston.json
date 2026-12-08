@@ -14,9 +14,9 @@
     "lon": -73.9968,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/284652328868760",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,16 +112,16 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-49c05391-f792-4edc-a29a-10a12c4770de",
-      "name": "D. Rohde Home Services",
+      "id": "ov-96c47320-af55-4f52-a7b5-1c34e045bcd6",
+      "name": "D. Rohde Plumbing, Heating & Air Conditioning Of Kingston",
       "niche": "plumbing",
       "citySlug": "kingston",
       "stateCode": "NY",
-      "address": "325 Albany Ave, Kingston, NY, 12401-2544",
+      "address": "325 Albany Ave, Kingston, NY, 12401",
       "phone": "(845) 377-0284",
       "email": null,
       "website": "https://drtotherescue.com/",
@@ -129,41 +129,17 @@
       "reviewCount": 0,
       "score": 57.39,
       "openingHours": null,
-      "lat": 41.93807,
-      "lon": -74.00377,
+      "lat": 41.93794,
+      "lon": -74.00358,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-77a29248-c790-4f33-bb57-a5351a5510e5",
-      "name": "Bath Expressions At Security Supply",
-      "niche": "plumbing",
-      "citySlug": "kingston",
-      "stateCode": "NY",
-      "address": "1074 Morton Blvd, Kingston, NY, 12401-1504",
-      "phone": "(845) 382-1579",
-      "email": null,
-      "website": "http://www.secsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.97,
-      "openingHours": null,
-      "lat": 41.96114,
-      "lon": -73.99266,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/171621369550436",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "osm-way-264327138",
       "name": "A-Team Comfort Systems",
       "niche": "plumbing",
@@ -175,43 +151,19 @@
       "website": "https://www.ateamcomfort.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 50.97,
+      "score": 51.87,
       "openingHours": null,
       "lat": 41.9563,
       "lon": -74.04956,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/264327138",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-96c47320-af55-4f52-a7b5-1c34e045bcd6",
-      "name": "D. Rohde Plumbing, Heating & Air Conditioning Of Kingston",
-      "niche": "plumbing",
-      "citySlug": "kingston",
-      "stateCode": "NY",
-      "address": "325 Albany Ave, Kingston, NY, 12401",
-      "phone": "(845) 377-0284",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.49,
-      "openingHours": null,
-      "lat": 41.93794,
-      "lon": -74.00358,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-cc151f11-c59b-4363-9324-d97aa0fe5841",
       "name": "Woodstock Plumbing Heating Ac Ltd",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-29c5a746-8484-4aaf-aade-9f8b01f9c602",
       "name": "K/w Cross Connection Control",
       "niche": "plumbing",
@@ -256,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-abed1dd7-7b66-4ff3-8917-ac56eb6f4c6d",
-      "name": "Roto-Rooter Kingston, NY",
-      "niche": "plumbing",
-      "citySlug": "kingston",
-      "stateCode": "NY",
-      "address": "42 Crown St, Kingston, NY, 12401",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/kingstonny/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.97,
-      "openingHours": null,
-      "lat": 41.92704,
-      "lon": -73.99736,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMamaroneckNY/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-af611a87-deaa-4344-abea-ed36a39bf7e0",
       "name": "Lambert Plumbing & Heating",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-534f32d5-11cc-4e9a-bd60-54a49321fe01",
       "name": "Henderson Heating",
       "niche": "plumbing",
@@ -327,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/999326850140021",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

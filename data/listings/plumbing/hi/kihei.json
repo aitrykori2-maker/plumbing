@@ -14,9 +14,9 @@
     "lon": -156.4454,
     "timezone": "Pacific/Honolulu"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,58 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-7802535f-2808-4f18-a477-80bf07a8b58f",
-      "name": "Roto-Rooter",
+      "id": "ov-ea570837-bb82-43ad-9286-55616638f0c0",
+      "name": "Roto-Rooter Kihei, HI",
       "niche": "plumbing",
       "citySlug": "kihei",
       "stateCode": "HI",
-      "address": "310 Ohukai Rd Unit 307, Kihei, HI, 96753",
+      "address": "310 Ohukai Rd, #307, Kihei, HI, 96753",
       "phone": "(808) 572-1177",
       "email": null,
       "website": "https://www.rotorooter.com/kiheihi/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.48,
+      "score": 54.2,
       "openingHours": null,
-      "lat": 20.77424,
-      "lon": -156.451,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-0975bab6-557c-4c87-94d1-b9787ff864a3",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "kihei",
-      "stateCode": "HI",
-      "address": "310 Ohukai Rd Unit 307, Kihei, HI, 96753",
-      "phone": "(808) 572-1177",
-      "email": null,
-      "website": "https://www.rotorooter.com/kiheihi/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.19,
-      "openingHours": null,
-      "lat": 20.88009,
-      "lon": -156.47259,
+      "lat": 20.73994,
+      "lon": -156.45418,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-470bc3aa-a775-4ef5-9a72-adf900401370",
       "name": "Richard's Drain & Plumbing",
       "niche": "plumbing",
@@ -136,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-ea570837-bb82-43ad-9286-55616638f0c0",
-      "name": "Roto-Rooter Kihei, HI",
-      "niche": "plumbing",
-      "citySlug": "kihei",
-      "stateCode": "HI",
-      "address": "310 Ohukai Rd, #307, Kihei, HI, 96753",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/kiheihi/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.7,
-      "openingHours": null,
-      "lat": 20.73994,
-      "lon": -156.45418,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

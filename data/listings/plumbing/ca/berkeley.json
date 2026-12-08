@@ -14,9 +14,9 @@
     "lon": -122.276,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/813680189028178",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148115868565317",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "osm-node-9108244764",
-      "name": "The Sink Factory",
-      "niche": "plumbing",
-      "citySlug": "berkeley",
-      "stateCode": "CA",
-      "address": "1826 San Pablo Avenue, Berkeley, CA 94710",
-      "phone": "(510) 540-8193",
-      "email": "ragnar@sinkfactory.com",
-      "website": "http://sinkfactory.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.35,
-      "openingHours": "Tu-Sa 09:00-17:00",
-      "lat": 37.87067,
-      "lon": -122.29288,
-      "categories": [
-        "kitchen"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9108244764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-6b270ef2-d113-4a41-b911-4dcb68546cff",
       "name": "L.j. Kruse Company",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-60f2404f-fa3a-4fde-aed5-5bc907cc6761",
       "name": "Albert Nahman Plumbing, Heating, And Cooling",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c98571dc-25b9-4b58-97bc-93872bc23f7f",
       "name": "One Step Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-a78b12f4-6458-4ec3-81a3-a49e8b1a152a",
       "name": "Pelican Plumbers",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-5192315c-179f-4cd1-9579-ca8dba99827e",
       "name": "Berkeley Plumbing & Heating Co., Inc.",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-840684f1-0699-49d3-ab1b-5c24f73bf04a",
-      "name": "Big Blue Plumbing",
-      "niche": "plumbing",
-      "citySlug": "berkeley",
-      "stateCode": "CA",
-      "address": "2342 Shattuck Ave Ste 169, Berkeley, CA, 94704",
-      "phone": "(510) 540-6060",
-      "email": null,
-      "website": "http://www.bigblueplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.35,
-      "openingHours": null,
-      "lat": 37.86437,
-      "lon": -122.2905,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-3a73991f-f179-4798-8665-2d8bd05e5331",
       "name": "American Leak Detection Of The East Bay",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-e3849c18-ae53-458f-8d56-392a2554d5bc",
       "name": "Bay Plumbing",
       "niche": "plumbing",
@@ -303,35 +255,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/475323196564648",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-2e1e6927-92e1-437f-82c0-cff857f58b26",
-      "name": "Afterglow Heating and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "berkeley",
-      "stateCode": "CA",
-      "address": "1600 Shattuck Ave. Ste 214a, Berkeley, CA, 94709",
-      "phone": "(510) 495-0550",
-      "email": "mniska@callafterglow.com",
-      "website": "https://www.cslb.ca.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.37,
-      "openingHours": null,
-      "lat": 37.87805,
-      "lon": -122.26939,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/676195955588127",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-c17da648-db6a-491c-8ba4-32cfb97ab36b",
       "name": "Triola Plumbing",
       "niche": "plumbing",
@@ -352,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "osm-node-12800893167",
-      "name": "Pelican Plumber",
-      "niche": "plumbing",
-      "citySlug": "berkeley",
-      "stateCode": "CA",
-      "address": "1881 Alcatraz Avenue, Berkeley, CA 94703",
-      "phone": null,
-      "email": null,
-      "website": "http://pelicanplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.24,
-      "openingHours": null,
-      "lat": 37.84922,
-      "lon": -122.26955,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12800893167",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-fc88eaf8-0237-4383-b394-0208f1ee0b8a",
       "name": "Keene Builders Plumbers Inc",
       "niche": "plumbing",
@@ -400,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-8290ce4e-9dc6-4c02-8830-742d078e219a",
       "name": "Mr Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -424,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

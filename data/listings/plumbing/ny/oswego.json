@@ -14,36 +14,12 @@
     "lon": -76.5005,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-39b9424b-69ff-4870-9f72-826641c98321",
-      "name": "Plumbers & Pipefitters Local #73",
-      "niche": "plumbing",
-      "citySlug": "oswego",
-      "stateCode": "NY",
-      "address": "705 E Seneca St, Oswego, NY, 13126-1659",
-      "phone": "(315) 343-4037",
-      "email": "esaunders@uanet.org",
-      "website": "http://www.local73.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.78,
-      "openingHours": null,
-      "lat": 43.4699,
-      "lon": -76.48075,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/270372303074515",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-c3b23608-f580-423b-8c1d-de7fe77c071f",
       "name": "Local",
       "niche": "plumbing",
@@ -51,11 +27,11 @@
       "stateCode": "NY",
       "address": "705 E Seneca St, Oswego, NY, 13126",
       "phone": "(315) 343-1808",
-      "email": null,
+      "email": "esaunders@uanet.org",
       "website": "http://localnet.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.34,
+      "score": 66.34,
       "openingHours": null,
       "lat": 43.46988,
       "lon": -76.48084,
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-eb29c8b8-3be8-4d74-9337-b873ad81119e",
       "name": "Oswego Mechanical Inc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-c1e067fe-cc0b-4678-82e7-f1317fb480ed",
       "name": "Pullen's Plumbing and Heating Supply",
       "niche": "plumbing",
@@ -111,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/358472004206981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

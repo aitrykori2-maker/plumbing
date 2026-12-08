@@ -14,12 +14,36 @@
     "lon": -97.1503,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c28ce619-7a8e-4100-abb5-77da40831111",
+      "name": "Hvac Services",
+      "niche": "plumbing",
+      "citySlug": "southlake",
+      "stateCode": "TX",
+      "address": "2708 E Southlake Blvd, Southlake, TX, 76092-6612",
+      "phone": "(817) 329-0909",
+      "email": "kvick@stowes.biz",
+      "website": "https://stowesis.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.09,
+      "openingHours": null,
+      "lat": 32.93955,
+      "lon": -97.10965,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-b52788ac-3e17-4623-9bc0-78c307c120f8",
       "name": "Tierney Plumbing LLC",
       "niche": "plumbing",
@@ -39,107 +63,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/428641110508840",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-cd408ee2-2ac4-447a-be3e-a11397585540",
-      "name": "Stowe's Independent Services, llc",
-      "niche": "plumbing",
-      "citySlug": "southlake",
-      "stateCode": "TX",
-      "address": "1951 E Continental Blvd, Southlake, TX, 76092-9766",
-      "phone": "(817) 329-0909",
-      "email": "kvick@stowes.biz",
-      "website": "http://stowesis.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.17,
-      "openingHours": null,
-      "lat": 32.92588,
-      "lon": -97.12,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/422334401169787",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-14e3de13-6aef-47a9-82e4-7d691346e9a9",
-      "name": "Berkeys Plumbing, A/C & Electrical",
+      "id": "ov-59d332be-58ec-48a4-9dce-158a69d5a5c8",
+      "name": "Stinson Plumbing & Water Heater Repair",
       "niche": "plumbing",
       "citySlug": "southlake",
       "stateCode": "TX",
-      "address": "1070 S Kimball Ave Suite 131, Southlake, TX",
-      "phone": "(817) 481-5869",
-      "email": null,
-      "website": "https://www.berkeys.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.49,
-      "openingHours": null,
-      "lat": 32.92542,
-      "lon": -97.1123,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-c28ce619-7a8e-4100-abb5-77da40831111",
-      "name": "Hvac Services",
-      "niche": "plumbing",
-      "citySlug": "southlake",
-      "stateCode": "TX",
-      "address": "2708 E Southlake Blvd, Southlake, TX, 76092-6612",
-      "phone": "(817) 329-0909",
-      "email": null,
-      "website": "https://stowesis.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.09,
-      "openingHours": null,
-      "lat": 32.93955,
-      "lon": -97.10965,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "osm-node-13188980278",
-      "name": "Larry Stinson Plumbing & Water Heater Repair",
-      "niche": "plumbing",
-      "citySlug": "southlake",
-      "stateCode": "TX",
-      "address": "1725 East Southlake Boulevard, Southlake, TX 76092",
+      "address": "1725 E Southlake Blvd Ste 295, Southlake, TX, 76092",
       "phone": "(817) 670-4359",
-      "email": null,
+      "email": "support@larrystinsonplumbing.com",
       "website": "https://www.larrystinsonplumbing.com/north/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.21,
+      "score": 66.11,
       "openingHours": "Mo-Fr 07:30-17:30, Sa 08:30-13:30",
-      "lat": 32.94041,
+      "lat": 32.94047,
       "lon": -97.12453,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13188980278",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "id": "ov-b13b1156-930a-4821-ba6f-7276143d7fcf",
+      "name": "Berkeys Plumbing",
+      "niche": "plumbing",
+      "citySlug": "southlake",
+      "stateCode": "TX",
+      "address": "1070 S Kimball Ave #131, Southlake, TX, 76092",
+      "phone": "(817) 481-5869",
+      "email": null,
+      "website": "https://www.berkeys.com/southlake-plumbing",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.54,
+      "openingHours": null,
+      "lat": 32.92859,
+      "lon": -97.11663,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/berkeys",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-67ee64dc-7f04-42be-8ca1-37687a744a32",
       "name": "Mother Modern Plumbing",
       "niche": "plumbing",
@@ -156,38 +132,14 @@
       "lat": 32.92708,
       "lon": -97.11364,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-b13b1156-930a-4821-ba6f-7276143d7fcf",
-      "name": "Berkeys Plumbing",
-      "niche": "plumbing",
-      "citySlug": "southlake",
-      "stateCode": "TX",
-      "address": "1070 S Kimball Ave #131, Southlake, TX, 76092",
-      "phone": "(817) 481-5869",
-      "email": null,
-      "website": "https://www.berkeys.com/southlake-plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.67,
-      "openingHours": null,
-      "lat": 32.92859,
-      "lon": -97.11663,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/berkeys",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-cd09525c-a2e4-4e37-b9f3-0df54a595f35",
       "name": "Kidd Plumbing",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-f43be52b-db1a-4927-92a4-474deab521e4",
       "name": "Cowboys Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1354887461044196",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-e9413f51-5044-4c52-bbd4-b72fb1e1c41a",
       "name": "DFW Plumbing Service",
       "niche": "plumbing",
@@ -255,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1190395341024702",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-bd28327e-bb21-4bde-bf8e-d97290897079",
       "name": "Pro Plumber Southlake",
       "niche": "plumbing",
@@ -279,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/454261474439476",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-cf958792-7f48-44fd-86f8-772fa4ea5ddd",
       "name": "Kline LLC",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/999592793234067",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-fe12f589-0018-4760-a812-36f58ac7571b",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-da5cbb2c-c60f-4133-80d4-e99e74c0b07e",
       "name": "Berkey Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-a5899620-4bf0-47c0-8517-9b63fa54bbf7",
       "name": "Gallaway Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-834fdf9b-356f-4d3a-8fa2-7d2d79237f96",
       "name": "Berkeys Air Conditioning, Plumbing, & Electrical",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-51f5d165-58db-4287-896f-87be599b3681",
       "name": "Southlake Plumbing Services Co.",
       "niche": "plumbing",
@@ -423,32 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/672855232576591",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-59d332be-58ec-48a4-9dce-158a69d5a5c8",
-      "name": "Stinson Plumbing & Water Heater Repair",
-      "niche": "plumbing",
-      "citySlug": "southlake",
-      "stateCode": "TX",
-      "address": "1725 E Southlake Blvd Ste 295, Southlake, TX, 76092",
-      "phone": "(817) 670-4359",
-      "email": "support@larrystinsonplumbing.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 34.24,
-      "openingHours": null,
-      "lat": 32.94047,
-      "lon": -97.12453,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/661451497042351",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

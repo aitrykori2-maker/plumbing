@@ -14,12 +14,36 @@
     "lon": -118.3417,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 66,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 56,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-4fdaa3d7-38e6-4be2-ac50-8c6bfdfb2455",
+      "name": "Pacific Coast Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "torrance",
+      "stateCode": "CA",
+      "address": "21826 Grant Ave, Torrance, CA, 90503",
+      "phone": "(310) 792-9008",
+      "email": "jcullett@yahoo.com",
+      "website": "http://jimcullettplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.44,
+      "openingHours": null,
+      "lat": 33.82994,
+      "lon": -118.35789,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-12983c96-6cef-4792-a19c-6843a371c149",
       "name": "AAA Plumbing Solutions",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/551298618067114",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-3866265c-ff10-4524-b21e-b4f4b65b02ef",
-      "name": "Hillside Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "1840 W 220th St Ste 300, Torrance, CA, 90501",
-      "phone": "(310) 375-9650",
-      "email": "hillsideplumbing@yahoo.com",
-      "website": "http://www.yelp.com/biz/hillside-plumbing-co-palos-verdes-estates",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.32,
-      "openingHours": null,
-      "lat": 33.82756,
-      "lon": -118.3126,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1402500873301938",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100527596962854",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/a1totalsrvcplbg",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/556243560899388",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/262405041264472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,35 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110824807200524",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-defa7450-c424-4162-920d-e99abb163066",
-      "name": "Cullett Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "2550 Pacific Coast Hwy Spc 4, Torrance, CA, 90505",
-      "phone": "(310) 792-9008",
-      "email": "jcullett@yahoo.com",
-      "website": "http://jimcullettplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.08,
-      "openingHours": null,
-      "lat": 33.78953,
-      "lon": -118.32983,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/931553360307069",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-fa923205-4536-498f-acb8-e0c5686218f6",
       "name": "LA Plumbing Co",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-479cd78d-e1ef-4e62-9546-75d1e5a95b83",
       "name": "Leak Hounds Plumbing, Leak Detection & Repiping",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-5df7fa2d-0bd4-4823-a676-765379cf5fe0",
       "name": "WiseWay Plumbing",
       "niche": "plumbing",
@@ -276,11 +252,35 @@
       "lat": 33.81378,
       "lon": -118.33665,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
+      "id": "ov-3866265c-ff10-4524-b21e-b4f4b65b02ef",
+      "name": "Hillside Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "torrance",
+      "stateCode": "CA",
+      "address": "1840 W 220th St Ste 300, Torrance, CA, 90501",
+      "phone": "(310) 375-9650",
+      "email": "hillsideplumbing@yahoo.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.32,
+      "openingHours": null,
+      "lat": 33.82756,
+      "lon": -118.3126,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "ov-076a8168-283a-422b-b29e-19d2f3590d6f",
-      "name": "ANplumbing.com",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "4040 Spencer St Ste A, Torrance, CA, 90503",
-      "phone": "(310) 542-6435",
-      "email": null,
-      "website": "https://www.anplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.5,
-      "openingHours": null,
-      "lat": 33.84413,
-      "lon": -118.35643,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
       "id": "ov-2fe6c9ba-ee00-43fb-8de3-243cf1ea2aab",
       "name": "V-max Plumbing Torrance",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-d830ec17-ff5c-43b9-8cf3-5c96a423e91a",
       "name": "UNCLOG Drain Cleaning Service",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-bebf9d22-2b2b-4888-aa0b-a33f75ed00e5",
       "name": "GM Plumbing Septic And Sewer",
       "niche": "plumbing",
@@ -444,38 +420,14 @@
       "lat": 33.82421,
       "lon": -118.34409,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-39b0190c-c80d-44b4-b46b-4845ec414d51",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "21515 Hawthorne Blvd Ste 252, Torrance, CA, 90503-6501",
-      "phone": "(818) 350-6152",
-      "email": null,
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 33.83278,
-      "lon": -118.3539,
-      "categories": [
-        "water_heater_installation_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-dce07e32-b8c6-4953-87f0-b06d3afc94ee",
       "name": "Affordable Plumbing and Rooter Inc.",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-c032a1be-92ab-4fc7-986d-df2b0257e960",
       "name": "Randy's Plumbing & Heating",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-c1c5db5c-2e8d-498a-8f93-398e1b87d5ce",
       "name": "Plumber Torrance",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/376195532249934",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-c129b6bf-a37b-4a0b-a318-331502ed95a0",
       "name": "Nexgen Hvac & Plumbing",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-1fdca410-2f77-4ca7-ab6b-f0eee26806c8",
       "name": "The Stanley Louis Company",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1444457259108763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-cc431532-d7f6-4eab-b6d4-967418f1fbf7",
       "name": "Ready Plumber Torrance CA",
       "niche": "plumbing",
@@ -615,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/412112735313076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-87f7e6ab-61bb-4ef2-8d8b-f5449dbda1a0",
       "name": "Cornett Plumbing & Heating",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-9423e179-c66e-4edc-8e18-4b1f0018e5ef",
       "name": "Lane's Plumbing",
       "niche": "plumbing",
@@ -664,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-5ff299c9-4b73-4155-b66c-7adbc02798f2",
       "name": "Lucas Plumbing",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-a338ae3e-e714-4182-95a6-4e5159a3b287",
       "name": "So Cal Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-e9f86228-9afa-4a42-b187-f50b9d257451",
       "name": "Kps Plumbing Co Inc.",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-10448917-aff4-4d7b-b0ff-6d29d933ac3f",
       "name": "Mr Rooter Plumbing",
       "niche": "plumbing",
@@ -760,7 +712,55 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 30,
+      "id": "osm-node-13065507682",
+      "name": "Leak Hounds Plumbing, Leak Detection & Water Heater Repair",
+      "niche": "plumbing",
+      "citySlug": "torrance",
+      "stateCode": "CA",
+      "address": "2501 West 237th Street, Torrance, CA 90505",
+      "phone": "(310) 894-8908",
+      "email": null,
+      "website": "https://www.leakhounds.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.11,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 33.81046,
+      "lon": -118.32898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13065507682",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 31,
+      "id": "osm-node-5498143058",
+      "name": "JND Plumbing and Drains",
+      "niche": "plumbing",
+      "citySlug": "torrance",
+      "stateCode": "CA",
+      "address": "1058 West 223 Street, Torrance, CA 90502",
+      "phone": "(310) 944-1213",
+      "email": null,
+      "website": "https://jndplumbinganddrains.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.95,
+      "openingHours": "Mo-Fr 08:30-18:00; Sa 08:30-14:00",
+      "lat": 33.8243,
+      "lon": -118.29454,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/5498143058",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -780,14 +780,38 @@
       "lat": 33.83762,
       "lon": -118.35061,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
+      "id": "ov-e1698d1a-606f-4d30-b6a5-969278ea1e8d",
+      "name": "Peacock Plumbing",
+      "niche": "plumbing",
+      "citySlug": "torrance",
+      "stateCode": "CA",
+      "address": "2539 W 237th St Ste B, Torrance, CA, 90505",
+      "phone": "(888) 650-3880",
+      "email": "info@callpeacockplumbing.com",
+      "website": "http://www.callpeacockplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.22,
+      "openingHours": null,
+      "lat": 33.81127,
+      "lon": -118.33058,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 34,
       "id": "ov-96048b52-7b18-4207-8ba4-b93b16c3bcdb",
       "name": "Express Pipe & Supply",
       "niche": "plumbing",
@@ -807,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186406408404421",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": "ov-b61e531f-bcc5-4b0c-987f-2a46d680af8b",
       "name": "Prudential Plumbing",
       "niche": "plumbing",
@@ -832,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": "ov-6d226c54-b9bc-470c-9244-83bf9cf6f486",
       "name": "The Drain Guys Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -856,82 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-2673af43-3b59-4571-9ffa-b0dea3748623",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "4310 W 190th St, Torrance, CA, 90504",
-      "phone": "(562) 961-8785",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.22,
-      "openingHours": null,
-      "lat": 33.85803,
-      "lon": -118.35275,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
-      "id": "osm-node-13065507682",
-      "name": "Leak Hounds Plumbing, Leak Detection & Water Heater Repair",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "2501 West 237th Street, Torrance, CA 90505",
-      "phone": "(310) 894-8908",
-      "email": null,
-      "website": "https://www.leakhounds.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 33.81046,
-      "lon": -118.32898,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13065507682",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
-      "id": "osm-node-5498143058",
-      "name": "JND Plumbing and Drains",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "1058 West 223 Street, Torrance, CA 90502",
-      "phone": "(310) 944-1213",
-      "email": null,
-      "website": "https://jndplumbinganddrains.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.05,
-      "openingHours": "Mo-Fr 08:30-18:00; Sa 08:30-14:00",
-      "lat": 33.8243,
-      "lon": -118.29454,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/5498143058",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
       "id": "ov-0b688fe0-0765-427a-b318-1cb8b2e50eeb",
       "name": "Living Waters Plumbing",
       "niche": "plumbing",
@@ -951,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/545718278928085",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-1dcf3935-3065-4b4f-a3d8-818fdf04e902",
       "name": "King David Rooter",
       "niche": "plumbing",
@@ -975,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1364611123653012",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-ee3459a5-f0f9-407e-a7de-3f74630c61e4",
       "name": "Jet Drain Plumbing & Rooter",
       "niche": "plumbing",
@@ -1000,17 +952,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-47da82d2-af80-4026-95e0-3e942484b19f",
-      "name": "Good Guy Plumbing",
+      "rank": 40,
+      "id": "ov-c7092d1e-38c7-4e27-aeac-c91a4a70fdba",
+      "name": "Mr Drain Plumbing",
       "niche": "plumbing",
       "citySlug": "torrance",
       "stateCode": "CA",
-      "address": "1450 W 228th St Ste 5, Torrance, CA, 90501-5079",
-      "phone": "(310) 879-5509",
+      "address": "1450 W 228th St Ste 29, Torrance, CA, 90501-5098",
+      "phone": "(310) 496-8244",
       "email": null,
       "website": null,
       "rating": null,
@@ -1024,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": "ov-e738b388-d03c-4533-abfe-ee6111a6606d",
       "name": "Reggie's Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -1047,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/867197553407012",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-e3234e07-b60a-4ace-813c-06bb5b6af8b4",
       "name": "Access Plumbing & Construction inc.",
       "niche": "plumbing",
@@ -1071,59 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312265082183455",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
-      "id": "ov-9c793ac5-9717-4076-86ec-878168966756",
-      "name": "Rhino Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "21515 Hawthorne Blvd Ste 200, Torrance, CA, 90503-6512",
-      "phone": "(310) 802-9269",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.48,
-      "openingHours": null,
-      "lat": 33.83278,
-      "lon": -118.3539,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-4fdaa3d7-38e6-4be2-ac50-8c6bfdfb2455",
-      "name": "Pacific Coast Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "21826 Grant Ave, Torrance, CA, 90503",
-      "phone": "(310) 792-9008",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.44,
-      "openingHours": null,
-      "lat": 33.82994,
-      "lon": -118.35789,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-2f144047-a8ed-4cfe-9c5e-5b20b459d72b",
       "name": "Bob & Marc Plumbing Torrance",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-b4f831c3-c5d4-4cf7-b42c-72cb53268223",
       "name": "Moses Plumbing",
       "niche": "plumbing",
@@ -1168,82 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
-      "id": "ov-e1698d1a-606f-4d30-b6a5-969278ea1e8d",
-      "name": "Peacock Plumbing",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "2539 W 237th St Ste B, Torrance, CA, 90505",
-      "phone": "(888) 650-3880",
-      "email": "info@callpeacockplumbing.com",
-      "website": "http://www.callpeacockplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.34,
-      "openingHours": null,
-      "lat": 33.81127,
-      "lon": -118.33058,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/805466549318476",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 50,
-      "id": "ov-10e7a830-4413-4793-8347-24a06cc1dad5",
-      "name": "Bay Rooter",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "21515 Hawthorne Blvd Ste 200, Torrance, CA, 90503-6512",
-      "phone": "(855) 226-9602",
-      "email": null,
-      "website": "http://www.bayrooterinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.39,
-      "openingHours": null,
-      "lat": 33.83278,
-      "lon": -118.3539,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-38c9927e-e4b7-4563-97dc-0096929204ba",
-      "name": "Clear All Rooter",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "2539 W 237th St Ste B, Torrance, CA, 90505-5239",
-      "phone": "(310) 570-3129",
-      "email": null,
-      "website": "https://www.clearallrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.22,
-      "openingHours": null,
-      "lat": 33.81137,
-      "lon": -118.33052,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
+      "rank": 45,
       "id": "ov-513259c6-010e-409f-8bdd-48335c545893",
       "name": "Mr Speedy Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 46,
       "id": "ov-6c4fc16c-8c3b-4d33-b83e-18fd0a47dca1",
       "name": "Sharp Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 47,
       "id": "ov-4506d478-094c-42c4-98e0-b324514c25c9",
       "name": "Anza Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -1312,34 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-29a57fba-f09f-4ce3-85e5-e8d1890b19ac",
-      "name": "Proficiency Fire Protection & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "2785 Pacific Coast Hwy Ste E-273, Torrance, CA, 90505-7066",
-      "phone": "(800) 385-0585",
-      "email": null,
-      "website": "http://www.fireprotectionca.com/contact",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.05,
-      "openingHours": null,
-      "lat": 33.7944,
-      "lon": -118.33482,
-      "categories": [
-        "fire_protection_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 48,
       "id": "ov-fc91c07b-b51b-4739-bf23-cbd84320ab6f",
       "name": "Ted's Plumbing Service, Inc.",
       "niche": "plumbing",
@@ -1360,34 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-e6ede89f-1d27-424e-95c8-7a2d9a0dc7e6",
-      "name": "Roto-Rooter Torrance, CA",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "21515 Hawthorne Blvd, Ste 252, Torrance, CA, 90503",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/torranceca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.97,
-      "openingHours": null,
-      "lat": 33.83692,
-      "lon": -118.34075,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterTorranceCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 49,
       "id": "ov-227a6be8-f44b-41a6-a00b-3629116f70e7",
       "name": "Victor and Sons Drain Solutions",
       "niche": "plumbing",
@@ -1407,11 +1191,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103408297979025",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 50,
       "id": "ov-2ec54d2d-9245-481a-8f44-9d3470b4f2ff",
       "name": "Kohler & Sons",
       "niche": "plumbing",
@@ -1431,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111383762257007",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 51,
       "id": "ov-113ceff8-91da-443b-b4f2-2f57b729a9a1",
       "name": "AM Plumbing Inc.",
       "niche": "plumbing",
@@ -1455,11 +1239,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/976232695825562",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 52,
       "id": "ov-00f9fccb-f964-4dbb-a875-d2dfa3768cf1",
       "name": "Torrance Plumbing, Heating And Air Conditioning",
       "niche": "plumbing",
@@ -1480,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 53,
       "id": "ov-16325005-4ae7-47fd-90b7-fb0011a487f8",
       "name": "Sam Rooter & Plumbing",
       "niche": "plumbing",
@@ -1504,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-c7092d1e-38c7-4e27-aeac-c91a4a70fdba",
-      "name": "Mr Drain Plumbing",
-      "niche": "plumbing",
-      "citySlug": "torrance",
-      "stateCode": "CA",
-      "address": "1450 W 228th St Ste 29, Torrance, CA, 90501-5098",
-      "phone": "(310) 496-8244",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.09,
-      "openingHours": null,
-      "lat": 33.81636,
-      "lon": -118.30283,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 54,
       "id": "ov-89c6075a-fe21-48a6-8bdf-b52f5411b667",
       "name": "Rapid Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 55,
       "id": "ov-41efaa23-e1dc-4f9f-925f-7c723dedbc4b",
       "name": "J Mckeeve Plumbing",
       "niche": "plumbing",
@@ -1576,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 56,
       "id": "ov-7d77e141-5d03-4298-a7fd-981cd9d2cfd5",
       "name": "Competitive Plumbing",
       "niche": "plumbing",
@@ -1600,7 +1360,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -124.0757,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-ae9c4c10-1842-4bb6-af01-844b70067380",
+      "name": "Roto-Rooter Arcata, CA",
+      "niche": "plumbing",
+      "citySlug": "arcata",
+      "stateCode": "CA",
+      "address": "700 South G Street, Arcata, CA, 95521",
+      "phone": "(707) 822-2688",
+      "email": null,
+      "website": "https://www.rotorooter.com/arcataca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.92,
+      "openingHours": null,
+      "lat": 40.86652,
+      "lon": -124.08283,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-84928c67-65de-407c-a1a8-32d0e3459ee7",
       "name": "Unique Plumbing Solutions",
       "niche": "plumbing",
@@ -112,55 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/uniqueplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "osm-node-11979058507",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "arcata",
-      "stateCode": "CA",
-      "address": "700 South G Street, Arcata, CA 95521",
-      "phone": "(707) 822-2688",
-      "email": null,
-      "website": "https://www.rotorooter.com/arcataca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.37,
-      "openingHours": null,
-      "lat": 40.85619,
-      "lon": -124.08901,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11979058507",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-ae9c4c10-1842-4bb6-af01-844b70067380",
-      "name": "Roto-Rooter Arcata, CA",
-      "niche": "plumbing",
-      "citySlug": "arcata",
-      "stateCode": "CA",
-      "address": "700 South G Street, Arcata, CA, 95521",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/arcataca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.92,
-      "openingHours": null,
-      "lat": 40.86652,
-      "lon": -124.08283,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -101.8878,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 72,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 62,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178761615491257",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/403661859748635",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,11 +159,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118169701572862",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-0d715be9-0c8c-42b1-a8b3-5d53523ffe5a",
+      "name": "Cotton City Plumbing",
+      "niche": "plumbing",
+      "citySlug": "lubbock",
+      "stateCode": "TX",
+      "address": "5707 Avenue Q South Dr, Lubbock, TX, 79412-3015",
+      "phone": "(806) 441-4110",
+      "email": "services@cottoncityplumbing.com",
+      "website": "https://cottoncityplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.81,
+      "openingHours": "Mo-Fr 07:00-19:00, Sa 08:00-12:00",
+      "lat": 33.53387,
+      "lon": -101.9387,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-aa1198e9-7846-4a64-92f4-6830099f736e",
       "name": "Gibson Plumbing, Heating & Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109678229056871",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-527ff5e4-77a3-4f5e-80c2-e4b2203ea15f",
       "name": "M.R. Plumber",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104468411257323",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-d2ca4b68-f886-43ef-864c-cdf0677e3e6b",
       "name": "Total Pump Services",
       "niche": "plumbing",
@@ -231,32 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109139890853767",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-0d715be9-0c8c-42b1-a8b3-5d53523ffe5a",
-      "name": "Cotton City Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "5707 Avenue Q South Dr, Lubbock, TX, 79412-3015",
-      "phone": "(806) 441-4110",
-      "email": "services@cottoncityplumbing.com",
-      "website": "https://cottoncityplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.51,
-      "openingHours": "Mo-Fr 07:00-19:00, Sa 08:00-12:00",
-      "lat": 33.53387,
-      "lon": -101.9387,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105679055651919",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109776430500284",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/373894879692287",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -399,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/405769226502222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,17 +544,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
-      "id": "ov-a7930f93-e34c-4d9b-883c-a063055a5d3b",
-      "name": "Turner & Witt Plumbing Heating & Air Conditioning",
+      "id": "ov-6fb99b80-3051-4205-8e71-0d17e923b57d",
+      "name": "Big Tex Plumbing",
       "niche": "plumbing",
       "citySlug": "lubbock",
       "stateCode": "TX",
-      "address": "2909 Interstate 27, Lubbock, TX, 79404",
-      "phone": "(806) 777-7167",
+      "address": "2909 Interstate 27, Lubbock, TX, 79404-1553",
+      "phone": "(806) 793-7800",
       "email": null,
       "website": "http://turnerandwitt.wixsite.com/",
       "rating": null,
@@ -562,13 +562,13 @@
       "score": 56.19,
       "openingHours": null,
       "lat": 33.56713,
-      "lon": -101.84434,
+      "lon": -101.84409,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -660,11 +660,11 @@
       "lat": 33.54835,
       "lon": -101.94404,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -711,8 +711,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109848510924602",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -736,7 +736,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -784,7 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -807,8 +807,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103846775505557",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,7 +832,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
@@ -856,7 +856,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
@@ -880,7 +880,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -904,7 +904,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
@@ -928,7 +928,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 39,
@@ -952,7 +952,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 40,
@@ -976,7 +976,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 41,
@@ -1000,7 +1000,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 42,
@@ -1024,7 +1024,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 43,
@@ -1048,10 +1048,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 44,
+      "id": "ov-9fb07507-a224-4062-a29f-8541848fc653",
+      "name": "Drum Brothers Plumbing Heating",
+      "niche": "plumbing",
+      "citySlug": "lubbock",
+      "stateCode": "TX",
+      "address": "7106 Santa Fe Dr, Lubbock, TX, 79407-8220",
+      "phone": "(806) 797-6909",
+      "email": "brian.drum@yahoo.com",
+      "website": "http://comfortmaker.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.65,
+      "openingHours": null,
+      "lat": 33.53565,
+      "lon": -101.97157,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 45,
       "id": "ov-aafb8e3f-b67a-4ab7-bfb0-244c83efebe4",
       "name": "J and W Plumbing Heating and AC",
       "niche": "plumbing",
@@ -1071,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111777962183500",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "ov-209d14b8-67ae-46cf-aa80-b1bc56ef1936",
       "name": "Mountain Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -1092,62 +1116,14 @@
       "lat": 33.57581,
       "lon": -101.84663,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-5a71ad5a-e783-477b-81fc-7e902887e80e",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "141 E 42nd St, Lubbock, TX, 79404",
-      "phone": "(806) 765-6888",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54,
-      "openingHours": null,
-      "lat": 33.55612,
-      "lon": -101.83517,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
-      "id": "ov-cd93281b-2aa7-477d-8eb3-6a8d51d23480",
-      "name": "Advanced Plumbing HVAC",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "313 82nd St, Lubbock, TX, 79404",
-      "phone": "(806) 748-5345",
-      "email": null,
-      "website": "https://www.advancedplumbinghvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.82,
-      "openingHours": null,
-      "lat": 33.51981,
-      "lon": -101.83908,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-88fa78e4-f85c-4e8d-ada4-6938fa3a62be",
       "name": "Bros Plumbing",
       "niche": "plumbing",
@@ -1164,38 +1140,14 @@
       "lat": 33.62609,
       "lon": -101.94163,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
-      "id": "ov-c569c10a-bc72-4162-9e9c-7952b7509b4f",
-      "name": "Black Plumbing-Lubbock",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "1207 F M 1585, Lubbock, TX, 79423",
-      "phone": "(806) 787-2200",
-      "email": null,
-      "website": "https://blackplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.43,
-      "openingHours": null,
-      "lat": 33.47592,
-      "lon": -101.84833,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "id": "ov-c0d4d1ee-3dbd-4bd2-acfa-7b0486a62171",
       "name": "Bruce Clingman Plumbing Services",
       "niche": "plumbing",
@@ -1216,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 49,
       "id": "ov-91c86f55-bac6-4698-8d31-e58414816cd4",
       "name": "Earl's Plumbing, Air & Electrical",
       "niche": "plumbing",
@@ -1240,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 50,
       "id": "ov-fc64d6a7-dd91-4ba4-96d2-7bb8196a20d5",
       "name": "Jay Young Plumbing, Heating And Air Conditioning",
       "niche": "plumbing",
@@ -1264,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 51,
       "id": "ov-6d598450-db92-4cc1-9cc4-bde01737083b",
       "name": "Turner And Witt Plumbing, Heating And Air Conditioning",
       "niche": "plumbing",
@@ -1288,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-ea6be64b-32e7-4679-95bc-28d06680e74e",
       "name": "Bailey Boiler Works",
       "niche": "plumbing",
@@ -1312,58 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-9fb07507-a224-4062-a29f-8541848fc653",
-      "name": "Drum Brothers Plumbing Heating",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "7106 Santa Fe Dr, Lubbock, TX, 79407-8220",
-      "phone": "(806) 797-6909",
-      "email": "brian.drum@yahoo.com",
-      "website": "http://comfortmaker.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.88,
-      "openingHours": null,
-      "lat": 33.53565,
-      "lon": -101.97157,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104481375324797",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
-      "id": "ov-062ce119-42c1-4291-b3c8-3fa6b3aaf8c5",
-      "name": "Blue Sky Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "8901 Highway 87 Ste 74, Lubbock, TX, 79423-7154",
-      "phone": "(806) 543-5325",
-      "email": null,
-      "website": "https://www.blueskyplumbingcorp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.82,
-      "openingHours": null,
-      "lat": 33.51339,
-      "lon": -101.84361,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 57,
+      "rank": 53,
       "id": "ov-b2d56c0a-80a5-4648-a5da-45bfc21c70f0",
       "name": "Dwayne Payne Plumbing Company",
       "niche": "plumbing",
@@ -1384,34 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-6e3d901d-7d32-4af3-93d5-102a2cdc18ae",
-      "name": "Lubbock A-1 Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "6515 68th St Ste 201, Lubbock, TX, 79424",
-      "phone": "(806) 796-0206",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.83,
-      "openingHours": null,
-      "lat": 33.53132,
-      "lon": -101.95882,
-      "categories": [
-        "dancewear_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-d26c7515-b7cb-4bdc-98e3-4c6db5980d22",
       "name": "Ricky Boyce Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -1432,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-cd38e295-c350-4a4a-913d-9e09692f2b64",
       "name": "Sinclair Heating, Cooling, Plumbing, Inc.",
       "niche": "plumbing",
@@ -1456,34 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
-      "id": "ov-fdb1c691-641e-4597-8cd8-148a31221b7b",
-      "name": "Tex Pacific Plumber Lubbock TX",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "1225 University Ave, Lubbock, TX, 79401-3607",
-      "phone": "(806) 516-9982",
-      "email": null,
-      "website": "http://texpacificplumberlubbocktx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.34,
-      "openingHours": null,
-      "lat": 33.58387,
-      "lon": -101.87023,
-      "categories": [
-        "architectural_designer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103121492672537",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
+      "rank": 56,
       "id": "ov-3e0aa738-557e-4e4d-a524-e7c4a0fd46d6",
       "name": "Lubbock Plumbers",
       "niche": "plumbing",
@@ -1503,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/448047252045176",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 57,
       "id": "ov-8c5c6f4f-ef01-4b3e-bbd8-d36f0660cf35",
       "name": "Jackie's Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -1524,14 +1380,14 @@
       "lat": 33.55063,
       "lon": -101.85648,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 58,
       "id": "ov-77cb2234-6cb0-4e2a-8a50-8620ad7fe158",
       "name": "Caprock Plumbing",
       "niche": "plumbing",
@@ -1548,14 +1404,14 @@
       "lat": 33.60866,
       "lon": -101.88857,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 59,
       "id": "ov-fd74ff30-5635-4bca-a67a-6ae54051e6dc",
       "name": "Acosta Plumbing",
       "niche": "plumbing",
@@ -1575,35 +1431,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103392844392721",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
-      "id": "ov-d33745f2-bea4-47ca-9273-1a1b58f45775",
-      "name": "Plumbers & Pipefitters Local Union 404 Training Fund",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "2002 Avenue J, Lubbock, TX, 79411-2121",
-      "phone": null,
-      "email": null,
-      "website": "https://ualocal404.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.1,
-      "openingHours": null,
-      "lat": 33.57646,
-      "lon": -101.84689,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 60,
       "id": "ov-17a1c4ae-4e0f-4e9e-b8fb-848f46f0e387",
       "name": "Donnie Holland's Repair Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 61,
       "id": "ov-4db210a0-289a-4eb5-8ef5-cec86b8da568",
       "name": "MG Plumbing Heating & Air",
       "niche": "plumbing",
@@ -1647,83 +1479,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/950539094808190",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 69,
-      "id": "ov-6fb99b80-3051-4205-8e71-0d17e923b57d",
-      "name": "Big Tex Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "2909 Interstate 27, Lubbock, TX, 79404-1553",
-      "phone": "(806) 793-7800",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.09,
-      "openingHours": null,
-      "lat": 33.56713,
-      "lon": -101.84409,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
-      "id": "ov-e4df522b-709d-4920-8e92-7d315f9a8a11",
-      "name": "Brian Drum Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "7106 Santa Fe Dr, Lubbock, TX, 79407-8220",
-      "phone": "(806) 783-9477",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.66,
-      "openingHours": null,
-      "lat": 33.53609,
-      "lon": -101.97137,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 71,
-      "id": "osm-way-674331851",
-      "name": "O'Tool Industries",
-      "niche": "plumbing",
-      "citySlug": "lubbock",
-      "stateCode": "TX",
-      "address": "1322 Erskine Street, Lubbock, TX 79403",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.93,
-      "openingHours": null,
-      "lat": 33.60719,
-      "lon": -101.85066,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/674331851",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 72,
+      "rank": 62,
       "id": "osm-way-1144045883",
       "name": "Gibson Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -1735,16 +1495,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 30.54,
+      "score": 31.44,
       "openingHours": null,
       "lat": 33.48768,
       "lon": -101.84381,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1144045883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

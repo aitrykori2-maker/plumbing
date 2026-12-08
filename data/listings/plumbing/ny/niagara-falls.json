@@ -14,12 +14,36 @@
     "lon": -79.0147,
     "timezone": "America/Toronto"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-6d134d66-7ee6-4a2d-9ac3-a7c607702a51",
+      "name": "Jr Swanson Plumbing",
+      "niche": "plumbing",
+      "citySlug": "niagara-falls",
+      "stateCode": "NY",
+      "address": "413 103rd St, Niagara Falls, NY, 14304-3625",
+      "phone": "(716) 283-3802",
+      "email": "jswanson@jrswanson.com",
+      "website": "https://jrswanson.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 72.38,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 43.07478,
+      "lon": -78.94331,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-37eeb086-0910-454b-866e-06a815956f74",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -39,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterNiagraFallsNY/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "osm-node-12525805354",
-      "name": "J.R. Swanson Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "niagara-falls",
-      "stateCode": "NY",
-      "address": "413 103rd Street, Niagara Falls, NY 14304",
-      "phone": "(716) 283-3802",
-      "email": "jswanson@jrswanson.com",
-      "website": "https://www.jrswanson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.89,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 43.07474,
-      "lon": -78.94348,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12525805354",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-6d134d66-7ee6-4a2d-9ac3-a7c607702a51",
-      "name": "Jr Swanson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "niagara-falls",
-      "stateCode": "NY",
-      "address": "413 103rd St, Niagara Falls, NY, 14304-3625",
-      "phone": "(716) 283-3802",
-      "email": null,
-      "website": "https://jrswanson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.38,
-      "openingHours": null,
-      "lat": 43.07478,
-      "lon": -78.94331,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-3ac57846-1b2e-403f-b124-8c507869ec9a",
       "name": "H.W. Bryk & Sons",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/556029431180539",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-26262c0f-ff17-44f8-83dd-927f61312c3d",
       "name": "Camtech Plumbing And Mechanical",
       "niche": "plumbing",
@@ -136,34 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-27cd2430-0ce4-4a4f-9d1b-89520743a511",
-      "name": "DJR Contracting Corp.",
+      "rank": 5,
+      "id": "ov-0e968fc8-75a5-4597-bec5-d494578405dc",
+      "name": "Djr Plumbing Contracting",
       "niche": "plumbing",
       "citySlug": "niagara-falls",
       "stateCode": "NY",
-      "address": "3525 Packard Rd, Niagara Falls, NY, 14303",
+      "address": "3525 Packard Rd, Niagara Falls, NY, 14303-2225",
       "phone": "(716) 304-4569",
       "email": null,
-      "website": "http://www.djrcontractingcorp.com/",
+      "website": "https://djrplumbingcontractor.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.54,
       "openingHours": null,
-      "lat": 43.08861,
-      "lon": -79.02032,
+      "lat": 43.08852,
+      "lon": -79.02012,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-67f6ecce-87d5-467f-aa08-83b7f86962d6",
       "name": "J.a. Brundage Drain Doctor",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6588f6a8-8eac-417e-a8d4-c1363c26d9ce",
       "name": "Bright Star Plumbing and Contracting",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 43.07362,
       "lon": -78.96151,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-9d20b189-ee49-421b-8fc2-c92e724d6bb5",
       "name": "Lasalle Contracting Corp.",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-1657ec03-5e59-4434-9a59-56d2652bd6b0",
-      "name": "Roto-Rooter Niagara Falls, NY",
-      "niche": "plumbing",
-      "citySlug": "niagara-falls",
-      "stateCode": "NY",
-      "address": "1625 Buffalo Ave, Suite 2B #1, Niagara Falls, NY, 14303",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/niagarafallsny/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.81,
-      "openingHours": null,
-      "lat": 43.09622,
-      "lon": -79.03774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterNiagraFallsNY/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-fb20374e-5a93-4392-ad9d-aeed112f8f7a",
       "name": "Chad Robertson Contracting",
       "niche": "plumbing",
@@ -280,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-0e968fc8-75a5-4597-bec5-d494578405dc",
-      "name": "Djr Plumbing Contracting",
-      "niche": "plumbing",
-      "citySlug": "niagara-falls",
-      "stateCode": "NY",
-      "address": "3525 Packard Rd, Niagara Falls, NY, 14303-2225",
-      "phone": null,
-      "email": null,
-      "website": "https://djrplumbingcontractor.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 33.44,
-      "openingHours": null,
-      "lat": 43.08852,
-      "lon": -79.02012,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "osm-way-1174009532",
       "name": "J.R. Swanson Plumbing",
       "niche": "plumbing",
@@ -319,16 +247,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.26,
+      "score": 32.16,
       "openingHours": null,
       "lat": 43.09135,
       "lon": -78.98564,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1174009532",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

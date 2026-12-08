@@ -14,33 +14,33 @@
     "lon": -91.3867,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-8083f573-fbd2-4b62-99c5-24ee11767b54",
-      "name": "The Plumbing Warehouse LCR",
+      "id": "ov-893ea56a-42fc-4268-9a4c-b24466ca1830",
+      "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
       "citySlug": "natchez",
       "stateCode": "MS",
-      "address": "107 Passbach St, Natchez, MS, 39120",
-      "phone": "(601) 446-7331",
-      "email": "rreyes@tpwmail.com",
-      "website": "http://lcrnatchez.com/",
+      "address": "12 Gordon Pl, Natchez, MS, 39120",
+      "phone": "(601) 445-2120",
+      "email": null,
+      "website": "http://www.rotorooter.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.42,
+      "score": 58.05,
       "openingHours": null,
-      "lat": 31.54377,
-      "lon": -91.36841,
+      "lat": 31.53838,
+      "lon": -91.36742,
       "categories": [
-        "warehouse_club_store"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1137326266403882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/301270403078849",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-ba87ecab-a3e3-4d42-944f-9d7f0c58db8e",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "natchez",
-      "stateCode": "MS",
-      "address": "5 Woodhill Dr, Natchez, MS, 39120",
-      "phone": "(601) 445-2120",
-      "email": null,
-      "website": "https://www.rotorooter.com/natchezms/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.78,
-      "openingHours": null,
-      "lat": 31.61163,
-      "lon": -91.25496,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-893ea56a-42fc-4268-9a4c-b24466ca1830",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "natchez",
-      "stateCode": "MS",
-      "address": "12 Gordon Pl, Natchez, MS, 39120",
-      "phone": "(601) 445-2120",
-      "email": null,
-      "website": "http://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 31.53838,
-      "lon": -91.36742,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-eb6748c9-84ee-476d-bf72-31b753827c26",
       "name": "Adams County Water Association",
       "niche": "plumbing",
@@ -136,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

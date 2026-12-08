@@ -14,9 +14,9 @@
     "lon": -84.5422,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 85,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 73,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "http://www.plumbersnearyou.com/profile/plumbers-4-real-llc-marietta-georgia2.html",
       "rating": null,
       "reviewCount": 0,
-      "score": 70.92,
+      "score": 71.92,
       "openingHours": "24/7",
       "lat": 33.91233,
       "lon": -84.47232,
@@ -40,34 +40,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-84641eec-26f6-45d7-a3e1-93ce0b59f777",
-      "name": "Roto-Rooter Plumbing & Water Cleanup of Marietta",
+      "id": "ov-c858bfbf-d8be-45c0-a7df-dc8f311815dc",
+      "name": "Pro Plumbing Services",
       "niche": "plumbing",
       "citySlug": "marietta",
       "stateCode": "GA",
-      "address": "1341 Canton Road, Marietta, GA, 30066",
-      "phone": "(770) 389-8890",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/mariettaga/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "address": "4901 Olde Towne Pkwy, Marietta, GA, 30068",
+      "phone": "(678) 234-4900",
+      "email": "bob@proplumbingga.com",
+      "website": "https://proplumbingga.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.65,
-      "openingHours": null,
-      "lat": 33.98448,
-      "lon": -84.53828,
+      "score": 69.36,
+      "openingHours": "24/7",
+      "lat": 33.96947,
+      "lon": -84.40933,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-1d800273-6a82-4428-bc78-66661efd8a1a",
+      "name": "Roto-Rooter Marietta, GA",
+      "niche": "plumbing",
+      "citySlug": "marietta",
+      "stateCode": "GA",
+      "address": "1341 Canton Rd, Ste I, Marietta, GA, 30066",
+      "phone": "(770) 389-8890",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/mariettaga/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.92,
+      "openingHours": null,
+      "lat": 33.95325,
+      "lon": -84.54994,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-a21e62d3-8650-435c-9456-739d65c5f12c",
       "name": "Randal Lowe Plumbing",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221927061159886",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-ac51ea0b-c217-4dbf-8982-a0036f636b05",
-      "name": "Fletch Barney Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "552 Atlanta St SE, Marietta, GA, 30060-2281",
-      "phone": "(770) 333-3031",
-      "email": "info@fletchbarney.com",
-      "website": "http://www.fletchbarney.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.44,
-      "openingHours": null,
-      "lat": 33.93904,
-      "lon": -84.54485,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/465254010191770",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101974812281855",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-04596c8d-abca-49d8-88f5-3e4a8e43b0bc",
+      "name": "Fletch-Barney, LLC",
+      "niche": "plumbing",
+      "citySlug": "marietta",
+      "stateCode": "GA",
+      "address": "1440 Atlanta Rd SE, Marietta, GA, 30060",
+      "phone": "(770) 333-3031",
+      "email": "info@fletchbarney.com",
+      "website": "http://www.fletchbarney.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.2,
+      "openingHours": null,
+      "lat": 33.9177,
+      "lon": -84.54074,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-414e9214-3b3c-4464-956e-2f2bef9b922b",
       "name": "Aquaduct Quality Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-434aafc2-dbab-459b-8640-c42d855a22dc",
       "name": "Miller Mechanical Contractors & Engineers",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1753561388246502",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-61dea9fe-84f4-41d8-91fa-4e4dcafa79b7",
       "name": "Clogfree Plumbing LLC",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/clogfreeplumbin",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-a7c0860a-87fa-4b14-afbf-152a2eacee3c",
       "name": "Jones Plumbing",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/476310615897241",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-67432ae1-6c8c-400c-9082-a5cd92048c6a",
       "name": "Dupree Plumbing",
       "niche": "plumbing",
@@ -255,32 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/170862492362",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-583aa5b2-3c21-4a96-9e5c-8acad70e80a2",
-      "name": "Marine Plumbing Service, Inc",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "2550 Sandy Plains Rd Ste 225-413, Marietta, GA, 30066",
-      "phone": "(770) 426-8060",
-      "email": "nick@greenplumber.us",
-      "website": "http://www.marineplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.68,
-      "openingHours": null,
-      "lat": 34.03258,
-      "lon": -84.51395,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,35 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/634840163359814",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-b07fcecd-455c-4fc0-beb3-a5841eebbe2c",
-      "name": "Pro Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "2265 Roswell Rd, Marietta, GA, 30062-2997",
-      "phone": "(678) 234-4900",
-      "email": "bob@proplumbingga.com",
-      "website": "https://proplumbing.services/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.93,
-      "openingHours": "24/7",
-      "lat": 33.97386,
-      "lon": -84.48521,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-0d9e91e9-cd2f-4c7e-9bab-12a91abc87f4",
       "name": "The Pipe Medic",
       "niche": "plumbing",
@@ -351,8 +327,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148389718537349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
+      "id": "ov-84ebb6eb-8bfa-401c-8080-9416c4a5edc8",
+      "name": "Marine Plumbing Service, Inc",
+      "niche": "plumbing",
+      "citySlug": "marietta",
+      "stateCode": "GA",
+      "address": "2550 Sandy Plains Rd Ste 225-413, Marietta, GA, 30066",
+      "phone": "(770) 426-8060",
+      "email": "nick@greenplumber.us",
+      "website": "https://marineplumbingservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.17,
+      "openingHours": null,
+      "lat": 34.03214,
+      "lon": -84.5089,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/plumbingmarine",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -423,35 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101035345149070",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-b97f66ca-f9c3-49dd-ae41-5a16ea565e0d",
-      "name": "Snappy Services - Electric, Plumbing, Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "2200 Canton Rd, Marietta, GA, 30066-5381",
-      "phone": "(678) 929-2255",
-      "email": null,
-      "website": "https://www.snappyservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.35,
-      "openingHours": null,
-      "lat": 34.00755,
-      "lon": -84.52587,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-7737062b-393d-4352-95fe-b57141d0c016",
       "name": "Mr. Plumber",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-bef5b24d-da3d-4ed8-927f-87365954a150",
       "name": "Casteel Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-83e6a345-638c-40f6-aa90-ff18d24da0fe",
       "name": "Sundial Plumbing",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-b2bbaf32-a8e3-4a2e-9ada-b96c3641d041",
       "name": "1-800-plumber +air",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-6e85bbe6-24da-449d-b630-936d89ee282d",
       "name": "Piedmont Plumbing",
       "niche": "plumbing",
@@ -567,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/559788164184592",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-6a677386-a040-4514-b3bb-6d1140b57595",
       "name": "Pro Plumbing Marietta & Drain Services",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-c1183584-1189-4d78-91a0-31af4a06ce4b",
       "name": "Kendrick Plumbing",
       "niche": "plumbing",
@@ -615,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1607565179476198",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-05a5fcf2-4eae-43cc-8921-ba326199827f",
       "name": "Graham Plumbing Heating And Cooling Llc",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-b91b9020-4ee4-48e2-b729-c8d9ed1d8805",
       "name": "Garrett Mechanical",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-e715cb20-fc57-4a11-941b-8d6c754491e0",
       "name": "The Clog Dawg",
       "niche": "plumbing",
@@ -688,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-5425cfd2-cded-41d0-9998-9852638a3b6e",
-      "name": "Williams A L Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "151 Powers Ferry Rd SE, Marietta, GA, 30067",
-      "phone": "(770) 565-2757",
-      "email": null,
-      "website": "http://www.mariettagaplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 33.9484,
-      "lon": -84.50514,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-a617a945-5c0c-4eae-8ad0-29db31c99f12",
       "name": "Assured Comfort Heating, Air, Plumbing",
       "niche": "plumbing",
@@ -736,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-04596c8d-abca-49d8-88f5-3e4a8e43b0bc",
-      "name": "Fletch-Barney, LLC",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "1440 Atlanta Rd SE, Marietta, GA, 30060",
-      "phone": "(770) 333-3031",
-      "email": null,
-      "website": "http://www.fletchbarney.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.2,
-      "openingHours": null,
-      "lat": 33.9177,
-      "lon": -84.54074,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-19bbce18-5e82-4bce-b32e-c5cb741d0994",
       "name": "Norwood Plumbing",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-cbd5d426-7db0-4ec0-b5f1-91c61125cc98",
       "name": "Stasco Mechanical Contractors Inc",
       "niche": "plumbing",
@@ -808,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-4cd53703-cab7-478f-a274-8fd48553a6ea",
-      "name": "Majestic Plumbing & Electric",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "1634 Atlanta Rd SE, Marietta, GA, 30060",
-      "phone": "(470) 866-2464",
-      "email": null,
-      "website": "http://allmajestic.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.14,
-      "openingHours": null,
-      "lat": 33.9127,
-      "lon": -84.53605,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-1219ba25-eea3-4240-b876-1a5c31ae0c9b",
       "name": "Swift Brothers Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -852,14 +756,14 @@
       "lat": 33.9974,
       "lon": -84.53391,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-4a548dbb-afb6-4f55-a489-0e0eaa58ed98",
       "name": "24 HR Emergency Plumber Marietta GA Inc",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-106f38cd-4b6f-42ed-8b36-a93e9a888cce",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -904,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-30331203-7bfb-4eab-884b-eddba2a4e1ba",
       "name": "Plumbpros Plumbing",
       "niche": "plumbing",
@@ -928,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-87b1f2ed-460a-4ee2-b98d-773ca68c4f93",
       "name": "The Clog Dawg Plumbing & Hydrojetting",
       "niche": "plumbing",
@@ -952,34 +856,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-7753ff7a-d54a-49b9-a591-96197d0ed932",
-      "name": "A & G Plumbing and Drain",
+      "rank": 36,
+      "id": "ov-c5484d8e-68d9-4346-9639-ca572106e5bb",
+      "name": "A & G Rooter Service",
       "niche": "plumbing",
       "citySlug": "marietta",
       "stateCode": "GA",
-      "address": "2501 E Piedmont Rd Ste 143, Marietta, GA, 30062",
+      "address": "2501 E Piedmont Rd Ste 108, Marietta, GA, 30062-7753",
       "phone": "(770) 627-4421",
       "email": null,
-      "website": "http://aandgplumbing.com/",
+      "website": "https://superior-maintenance.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.8,
       "openingHours": null,
-      "lat": 34.01129,
-      "lon": -84.49104,
+      "lat": 34.01122,
+      "lon": -84.49099,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213659312028028",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-f9f1183d-3a3a-4412-abad-b834c3167dea",
       "name": "Panther Plumbing of Marietta",
       "niche": "plumbing",
@@ -1000,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-ffbc8497-4c3b-4fab-9bfc-9bfa6c163bff",
       "name": "City Wide Plumbing",
       "niche": "plumbing",
@@ -1024,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 39,
       "id": "ov-9a68667b-b3fb-4816-a934-b5182970fd4b",
       "name": "Plumb Doctor",
       "niche": "plumbing",
@@ -1048,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 40,
       "id": "ov-82ce1941-9fd9-4c13-889d-34b75178e1c8",
       "name": "Plumb Good Plumbing",
       "niche": "plumbing",
@@ -1072,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-e0d657f2-7cd0-41ee-9e39-ab901023572f",
       "name": "New England Plumbing",
       "niche": "plumbing",
@@ -1095,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160237170664374",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-fd8570c4-51bb-490c-90b5-335885382b97",
       "name": "A-Plus Priority Plumbing",
       "niche": "plumbing",
@@ -1119,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/446786408846882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-e83ab853-a185-45fe-88c3-15c2ba8a2e49",
       "name": "Direct Connect Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-dc553f38-6530-4e8a-80f1-f37d2a0d6cdf",
       "name": "Martin Steve Plumbing Co.",
       "niche": "plumbing",
@@ -1167,35 +1071,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157444480962816",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
-      "id": "ov-23077de8-997a-4f35-8ff2-9fc866ac4404",
-      "name": "K L Contractor Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "4901 Olde Towne Pkwy Ste 100, Marietta, GA, 30068",
-      "phone": "(404) 637-2796",
-      "email": null,
-      "website": "https://klplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.36,
-      "openingHours": null,
-      "lat": 33.96951,
-      "lon": -84.40928,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-f9462599-f619-45ed-9489-6143fd0ad23c",
       "name": "Ok Plumbing",
       "niche": "plumbing",
@@ -1216,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-ce443298-3a78-4d95-b1ce-27a4a533b448",
       "name": "Rooter King Plumbers",
       "niche": "plumbing",
@@ -1240,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-56cab31a-1745-4ae9-b78f-e88aea2da336",
       "name": "American Rooter Services Inc. - Plumbing Repair Contractor in Marietta, GA |",
       "niche": "plumbing",
@@ -1264,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-39d963e7-3fd1-4832-9a4b-66125a8cc823",
       "name": "Atlantis Plumbing & Leak Detection",
       "niche": "plumbing",
@@ -1284,14 +1164,14 @@
       "lat": 33.95141,
       "lon": -84.55025,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "ov-20b5782a-ef43-45be-992e-38d5544d33c0",
       "name": "Anytime Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -1312,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "ov-e5c3c1c6-9216-4573-af47-440c01901a49",
       "name": "ARS/Rescue Rooter",
       "niche": "plumbing",
@@ -1336,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-0918af0d-3aaa-4df7-a80e-6776a660b1fc",
       "name": "Atlantis Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-9626352d-aa63-4532-9a8d-07d30683b6d6",
       "name": "Pell Plumbing Co",
       "niche": "plumbing",
@@ -1380,14 +1260,14 @@
       "lat": 34.03892,
       "lon": -84.53018,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 53,
       "id": "ov-1a98bf1f-e192-4830-a988-3c8106fbaa1e",
       "name": "Brown’s Plumbing LLC",
       "niche": "plumbing",
@@ -1408,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-b57b803a-e0e3-4a68-b14a-98507c5dd819",
       "name": "BDS Plumbing Solutions Inc",
       "niche": "plumbing",
@@ -1432,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-3be3a27a-42ed-4b89-9000-ddfe30daadb7",
       "name": "Grace Plumber In Marietta Ga",
       "niche": "plumbing",
@@ -1456,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-7897dbcd-b34d-4cab-963c-cd0ea113adde",
       "name": "Panther Plumbing",
       "niche": "plumbing",
@@ -1479,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/584570411944328",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-144d9f24-c961-4ff2-8f61-1ca402b1db07",
       "name": "All Plumbing Marietta Service",
       "niche": "plumbing",
@@ -1504,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 58,
       "id": "ov-ff24f6b4-2b6d-4c99-ae66-ceae0321d0d8",
       "name": "The Drip Doctor",
       "niche": "plumbing",
@@ -1527,35 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/705755012611607",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
-      "id": "ov-edb8d964-0c21-4bf3-9f80-3ebf0467852f",
-      "name": "Bluefrog Plumbing + Drain of Marietta",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "1791 W Oak Pkwy, Marietta, GA, 30062-2228",
-      "phone": "(404) 850-3567",
-      "email": "marietta@bluefrogplumbing.net",
-      "website": "https://bluefrogplumbing.com/marietta/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.54,
-      "openingHours": null,
-      "lat": 33.98598,
-      "lon": -84.52451,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/664544403419657",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 65,
+      "rank": 59,
       "id": "ov-707d26f2-3e49-4af7-a8f7-384ceb873dc8",
       "name": "Barnett Plumbing",
       "niche": "plumbing",
@@ -1576,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 60,
       "id": "ov-4abc6687-79f6-435e-acc8-ed4521ed47fc",
       "name": "Plumbing Innovation",
       "niche": "plumbing",
@@ -1599,11 +1455,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/202731769937174",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 61,
       "id": "ov-47f11296-00a4-49de-9a0a-96b6365a1876",
       "name": "Tru Flo Plumbing Services",
       "niche": "plumbing",
@@ -1620,14 +1476,14 @@
       "lat": 33.9409,
       "lon": -84.49976,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 62,
       "id": "ov-0fbb0474-3cfe-455c-b575-f49f772901aa",
       "name": "Holmes Plumbing Innovations",
       "niche": "plumbing",
@@ -1644,38 +1500,14 @@
       "lat": 33.99115,
       "lon": -84.5093,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 69,
-      "id": "ov-c8dfbcea-18cf-4afc-858e-b2b4c820805b",
-      "name": "Rescue Rooter Atlanta",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "1775 W Oak Pkwy Ste 800, Marietta, GA, 30062-2266",
-      "phone": "(770) 427-6446",
-      "email": null,
-      "website": "https://www.rescuerooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.09,
-      "openingHours": null,
-      "lat": 33.98472,
-      "lon": -84.51967,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 63,
       "id": "ov-f4c77fe3-b391-434c-97dc-85e9dbb700ab",
       "name": "Xpress Rooter",
       "niche": "plumbing",
@@ -1696,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 64,
       "id": "ov-474f8f3e-7fe0-4cd2-92e5-c5f443cadf93",
       "name": "Greenhomes America By Snappy Electric, Plumbing, Heating, & Air",
       "niche": "plumbing",
@@ -1720,34 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
-      "id": "ov-e6af7ed1-755f-4c4d-85df-fce101b7cede",
-      "name": "Superior Contracting & Maintenance",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "2501 E Piedmont Rd Ste 206, Marietta, GA, 30062-7758",
-      "phone": "(404) 536-8703",
-      "email": null,
-      "website": "https://superior-maintenance.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.7,
-      "openingHours": null,
-      "lat": 34.01122,
-      "lon": -84.49099,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 73,
+      "rank": 65,
       "id": "ov-9ec8b38b-c745-4bd9-964e-992ed07b4c61",
       "name": "Anytime Heating, Cooling and Plumbing",
       "niche": "plumbing",
@@ -1767,11 +1575,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157661184335621",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 66,
       "id": "ov-dc2a4f78-226d-4175-b259-e025e9e59e38",
       "name": "National Leak Detection",
       "niche": "plumbing",
@@ -1792,58 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
-      "id": "ov-60ae3425-bb8b-4b36-ba83-af40cc2b7ab9",
-      "name": "Septic Rooter",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "4355 Shallowford Industrial Pkwy suite d, Marietta, GA, 30066",
-      "phone": "(678) 744-7878",
-      "email": "sales@septicrooter.com",
-      "website": "https://www.septicrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.53,
-      "openingHours": null,
-      "lat": 34.05761,
-      "lon": -84.51569,
-      "categories": [
-        "septic_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/389820314762126",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 76,
-      "id": "ov-1d800273-6a82-4428-bc78-66661efd8a1a",
-      "name": "Roto-Rooter Marietta, GA",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "1341 Canton Rd, Ste I, Marietta, GA, 30066",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/mariettaga/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 33.95325,
-      "lon": -84.54994,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMariettaGA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 77,
+      "rank": 67,
       "id": "ov-e7fd4d31-2fd2-4d52-9796-3d0f57673e3d",
       "name": "Aaron Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -1864,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 68,
       "id": "ov-c20ca61b-8a6a-45d3-b11b-594d798a0075",
       "name": "Atlanta Plumbing Plus",
       "niche": "plumbing",
@@ -1888,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 69,
       "id": "ov-8354630d-10ff-4448-8405-7fb198b40501",
       "name": "Mitchell Service Company",
       "niche": "plumbing",
@@ -1912,34 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
-      "id": "ov-e487e96c-8343-4a1c-9332-1a53add85723",
-      "name": "Blue Frog Plumbing and Drain of Alpharetta",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "28 Brookcrest Dr, Marietta, GA, 30068-3702",
-      "phone": "(404) 386-0203",
-      "email": "bking29997@aol.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.81,
-      "openingHours": null,
-      "lat": 33.94891,
-      "lon": -84.47033,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1175840835609977",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 81,
+      "rank": 70,
       "id": "ov-363fe7ce-a4b4-4910-afbb-16c20683a9a6",
       "name": "Georgia Plumbing Rooter And Backflow",
       "niche": "plumbing",
@@ -1960,34 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
-      "id": "ov-c5484d8e-68d9-4346-9639-ca572106e5bb",
-      "name": "A & G Rooter Service",
-      "niche": "plumbing",
-      "citySlug": "marietta",
-      "stateCode": "GA",
-      "address": "2501 E Piedmont Rd Ste 108, Marietta, GA, 30062-7753",
-      "phone": "(770) 627-4421",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.7,
-      "openingHours": null,
-      "lat": 34.01122,
-      "lon": -84.49099,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 83,
+      "rank": 71,
       "id": "ov-51cb0d37-8c10-4b5a-8aaf-91c504cc4025",
       "name": "Advent Plumbing",
       "niche": "plumbing",
@@ -2007,11 +1719,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/181154978903597",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 72,
       "id": "ov-10dcc384-2a87-4834-90ac-8dbf9f23a894",
       "name": "ordonez irrigation llc",
       "niche": "plumbing",
@@ -2031,11 +1743,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/442762258916294",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 73,
       "id": "ov-0d0adbc4-0453-4aba-ae00-8410d994149e",
       "name": "Quality Construction & Plumbing",
       "niche": "plumbing",
@@ -2056,7 +1768,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

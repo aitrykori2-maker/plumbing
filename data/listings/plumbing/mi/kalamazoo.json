@@ -14,9 +14,9 @@
     "lon": -85.5882,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161617907193680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/294687220594228",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-ac4c1be2-b53d-492f-a0c7-242a0eb528b1",
-      "name": "Hubbard Dale W",
+      "id": "ov-55219407-e7be-45f4-b6e9-4c6b668379b5",
+      "name": "Great Lakes Plumbing",
+      "niche": "plumbing",
+      "citySlug": "kalamazoo",
+      "stateCode": "MI",
+      "address": "860 Gibson St, Kalamazoo, MI, 49001-2518",
+      "phone": "(269) 349-1644",
+      "email": null,
+      "website": "https://www.greatlakesplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.74,
+      "openingHours": null,
+      "lat": 42.28994,
+      "lon": -85.56986,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-0ac35dc5-05e2-42ae-9f9f-5a966cc4fe3a",
+      "name": "Zimmerman Plumbing And Heating Service",
       "niche": "plumbing",
       "citySlug": "kalamazoo",
       "stateCode": "MI",
       "address": "5189 King Hwy, Kalamazoo, MI, 49048-5910",
-      "phone": "(269) 345-6000",
+      "phone": "(269) 218-2246",
       "email": null,
       "website": "https://www.rotorooterkzoo.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.65,
       "openingHours": null,
-      "lat": 42.28713,
-      "lon": -85.52753,
+      "lat": 42.28719,
+      "lon": -85.52758,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116422435085645",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-6a92651d-072e-490a-bd26-e8ca4e66758a",
       "name": "Preferred Plumbing & Heating",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-80c60e1a-39a1-4fc0-b107-059d1b146d4a",
-      "name": "Great Lakes Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "kalamazoo",
-      "stateCode": "MI",
-      "address": "860 Gibson St, Kalamazoo, MI, 49001",
-      "phone": "(269) 743-3378",
-      "email": null,
-      "website": "https://greatlakesplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.49,
-      "openingHours": null,
-      "lat": 42.31789,
-      "lon": -85.58591,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-768f66bd-9300-41ce-b882-052dddb60e10",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "kalamazoo",
-      "stateCode": "MI",
-      "address": "5189 King Hwy, Kalamazoo, MI, 49048",
-      "phone": "(269) 345-6000",
-      "email": null,
-      "website": "https://www.rotorooter.com/kalamazoomi/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.83,
-      "openingHours": null,
-      "lat": 42.28719,
-      "lon": -85.52763,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-efccfbf4-926c-49cf-8138-0f13160a0b6a",
       "name": "Cl Mahoney",
       "niche": "plumbing",
@@ -184,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-55219407-e7be-45f4-b6e9-4c6b668379b5",
-      "name": "Great Lakes Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kalamazoo",
-      "stateCode": "MI",
-      "address": "860 Gibson St, Kalamazoo, MI, 49001-2518",
-      "phone": "(269) 349-1644",
-      "email": null,
-      "website": "https://www.greatlakesplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 42.28994,
-      "lon": -85.56986,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-0ac35dc5-05e2-42ae-9f9f-5a966cc4fe3a",
-      "name": "Zimmerman Plumbing And Heating Service",
-      "niche": "plumbing",
-      "citySlug": "kalamazoo",
-      "stateCode": "MI",
-      "address": "5189 King Hwy, Kalamazoo, MI, 49048-5910",
-      "phone": "(269) 218-2246",
-      "email": null,
-      "website": "https://zimmermanphs.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 42.28719,
-      "lon": -85.52758,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-d5b9b716-ee24-43e3-897d-2830967dcd54",
       "name": "Alliance Plumbing",
       "niche": "plumbing",
@@ -256,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-6b5e9237-49dd-48d4-8f5f-3654f07e5547",
       "name": "Helmus Plumbing Services, Inc.",
       "niche": "plumbing",
@@ -280,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-10b7a3e3-a0fb-4aab-b879-30191418779f",
       "name": "Mr. Rooter Plumbing of Kalamazoo",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-ec0958ba-6f4d-4dda-b444-a71fadc8c79c",
       "name": "All American Plumbing Heating and Cooling",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-c1ef3eab-8dd9-4679-8c0e-c2e7382e6dd1",
       "name": "Dependable Plumbing",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-a1f16b96-b436-470c-a967-7440959dc906",
       "name": "Experienced Plumbing",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-618716ac-8453-4130-926c-dd53a322ca1b",
       "name": "Roto-Rooter Kalamazoo, MI",
       "niche": "plumbing",
@@ -399,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-b11e08c2-f3ef-4fae-8749-e39397828805",
       "name": "Portage Plumbing",
       "niche": "plumbing",
@@ -423,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107340951810980",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

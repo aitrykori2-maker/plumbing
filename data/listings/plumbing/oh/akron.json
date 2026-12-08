@@ -14,9 +14,9 @@
     "lon": -81.5219,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 41,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 34,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,58 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-dbb175aa-783e-4de0-9418-69a06ccc2f99",
-      "name": "UA Local 219 Plumbers and Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "1655 Brittain Rd, Akron, OH, 44310",
-      "phone": "(330) 253-9166",
-      "email": "info@akron219.com",
-      "website": "https://akron219.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.03,
-      "openingHours": null,
-      "lat": 41.10801,
-      "lon": -81.46563,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1657749127664299",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-385a70d6-99fc-47b1-9ade-8082f52d9f49",
-      "name": "E&H Plumbing & Handyman",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "3235 Manchester Road Portage Lakes Plaza, Akron, OH, 44319",
-      "phone": "(866) 347-5862",
-      "email": "plumbing@ehhardware.com",
-      "website": "http://plumbing.ehhardware.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.81,
-      "openingHours": null,
-      "lat": 41.0126,
-      "lon": -81.55287,
-      "categories": [
-        "handyman"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/246097878589324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-d5c12696-d211-4bd8-b4b4-2374a6bd4c77",
       "name": "Clark Plumbing & Heating",
       "niche": "plumbing",
@@ -135,11 +87,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/726125547255405",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-91c3cffc-114d-415b-9a27-6e5b50324413",
       "name": "Correct Plumbing and Drain",
       "niche": "plumbing",
@@ -159,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118930821516385",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-8eef2c68-fa51-41c9-9aa0-ac9cacbd615e",
       "name": "Jeff The Plumber",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-6f6c611c-7537-4561-b19d-e8300969865f",
       "name": "Unique Plumbing & drain inc",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-88831aa2-1ec3-4fbb-89ff-3777e81f0a22",
       "name": "Papa Micks Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1051407544891184",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-de04be2a-fa76-4116-bfa5-0abc958ae1a3",
       "name": "Walter Plumbing & Renovation",
       "niche": "plumbing",
@@ -255,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/44631521491",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-dc78619a-633d-4d4b-9287-2791b7d30d10",
-      "name": "Wilson Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "445 W Cedar St, Akron, OH, 44307",
-      "phone": "(330) 400-3334",
-      "email": null,
-      "website": "https://www.wilsonplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.85,
-      "openingHours": null,
-      "lat": 41.08315,
-      "lon": -81.53533,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-637a8b06-08e8-4440-b13f-26907ef9ebd8",
       "name": "Hefty Plumb Home Repair Services",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-1fa5853c-86fd-46da-9c3c-8569a3cb7919",
       "name": "Pipeline Plumbing Co., Llc",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-04980ee8-1b06-4135-9775-7e4d7fa904e5",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-d9cc7dcc-0f55-4737-b511-8f18546ac9f4",
       "name": "Ash Plumbing & Drain Service",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-063ed670-6ecc-4dbd-bdfe-3dd910027444",
       "name": "H. Jack's Plumbing And Heating Akron",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-a28acf73-7487-4e78-b765-60472e13715d",
       "name": "Big Tom's Plumbing & Drain Inc",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-06d54a5e-f14b-4c64-9e91-ba73f25c14c4",
       "name": "J&j Plumbing, Heating, Cooling, & Electric",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-21239402-b91a-41e8-a5b7-9427bd51381c",
       "name": "Dye Plumbing",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-d641fe77-54a2-46a8-bc95-4d69df0f8518",
       "name": "Akron Plumbing Services",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-6a12bd94-36aa-4c88-b5b4-ac2425be165a",
       "name": "Jennings Heating, Cooling, Plumbing & Electric",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-eed5a4a2-1ff6-4283-846c-a70c69c84eec",
       "name": "Mr. Rooter Plumbing of Akron",
       "niche": "plumbing",
@@ -543,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/378735935326336",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-74882b3e-ca60-41c6-bc8d-b6b5b3bff3a0",
       "name": "Superior Drainage & Plumbing",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-74ec8c02-ca6d-41ac-82fa-923229d72236",
       "name": "Superior Drainage",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-fdd37c0b-1206-4a18-a07b-9d7029bebcbd",
       "name": "US Plumbers Home Service Akron",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-39d28201-6556-4cb0-8258-7ad7736785f1",
       "name": "Advanced Plumbing Services",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-40aa9149-0e27-4b53-bfad-b958beffe430",
       "name": "Ace Brother's Plumbing & Heating Co",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-2d03470e-c05b-476b-b7df-225fe3cb8d2f",
       "name": "All Out Plumbing Service",
       "niche": "plumbing",
@@ -687,35 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/287720557995472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-ed56145f-2c77-4b01-a814-c55414744e2c",
-      "name": "Arlington Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "70 E North St, Akron, OH, 44304-1203",
-      "phone": null,
-      "email": null,
-      "website": "https://www.arlingtonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.36,
-      "openingHours": null,
-      "lat": 41.09031,
-      "lon": -81.51344,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-eac4e841-5c2c-456e-9a60-ca37db4cad51",
       "name": "Middleton",
       "niche": "plumbing",
@@ -736,58 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-7071f9a9-a2c5-42db-a0ef-a5c10141bf5c",
-      "name": "Plumb Line Counseling",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "9 Merriman Rd Ste 5, Akron, OH, 44303-1805",
-      "phone": "(234) 542-8847",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.28,
-      "openingHours": null,
-      "lat": 41.09556,
-      "lon": -81.53724,
-      "categories": [
-        "counseling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
-      "id": "ov-57f678cd-2c6d-4202-9e27-f2e81e64762e",
-      "name": "Roto-Rooter Akron, OH",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "577 Miami St, Akron, OH, 44311",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/akron/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.97,
-      "openingHours": null,
-      "lat": 41.0812,
-      "lon": -81.51884,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAkronOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-88318faa-ae02-4b0a-98c6-b45293239e1a",
       "name": "Bechter Co Inc",
       "niche": "plumbing",
@@ -808,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-2bc6dbfb-fad6-4aa8-ba3b-aebc2fc4e573",
       "name": "Pitsch Plumbing & Heating Co",
       "niche": "plumbing",
@@ -832,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-e35d4a25-068b-4517-9c46-15280128fc97",
       "name": "Rolen Mechanical Plumbing",
       "niche": "plumbing",
@@ -856,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-4b7e27c7-1c33-42c6-9812-0dca596effa7",
-      "name": "Ash Sewer & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "akron",
-      "stateCode": "OH",
-      "address": "61 S Seiberling St, Akron, OH, 44305-4216",
-      "phone": "(330) 376-9714",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.03,
-      "openingHours": null,
-      "lat": 41.06101,
-      "lon": -81.47164,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
+      "rank": 30,
       "id": "ov-febcc7fa-9d1b-4ece-a7bb-767c3c28ebf5",
       "name": "Duke's Discount Drain",
       "niche": "plumbing",
@@ -904,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 31,
       "id": "ov-09fd0836-386b-4e79-b453-e1638d673226",
       "name": "Duke’s Plumbing & Drain",
       "niche": "plumbing",
@@ -927,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/893541534027493",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 32,
       "id": "ov-1cf0d19e-89a8-4bfa-ac55-3022eae48723",
       "name": "Independence Plumbing & Bath",
       "niche": "plumbing",
@@ -951,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/740741866039332",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 33,
       "id": "ov-687dd376-fbd9-4921-9810-7cfc54f6afcd",
       "name": "Superior Heating & Plumbing",
       "niche": "plumbing",
@@ -976,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-7b631a10-2343-4fc0-bad6-9cb8187e433d",
       "name": "Ash Plumbing Inc",
       "niche": "plumbing",
@@ -1000,7 +832,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

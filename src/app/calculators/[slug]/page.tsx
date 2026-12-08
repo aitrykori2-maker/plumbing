@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CallDispatchBanner from "@/components/CallDispatchBanner";
 import FaqAccordion from "@/components/FaqAccordion";
+import CalculatorEmbedBox from "@/components/calculators/CalculatorEmbedBox";
 import DrainSlopeCalc from "@/components/calculators/DrainSlopeCalc";
 import FlatRateCalc from "@/components/calculators/FlatRateCalc";
 import HourlyRateCalc from "@/components/calculators/HourlyRateCalc";
@@ -14,6 +15,8 @@ import RepipeCostCalc from "@/components/calculators/RepipeCostCalc";
 import TanklessSizingCalc from "@/components/calculators/TanklessSizingCalc";
 import WaterLeakCostCalc from "@/components/calculators/WaterLeakCostCalc";
 import { CALCULATORS, getCalculator } from "@/lib/calculators";
+import { getTopMoneyCities } from "@/lib/data";
+import { SYMPTOM_GUIDES } from "@/lib/plumbing-services";
 import { SITE } from "@/lib/site";
 
 type Params = Promise<{ slug: string }>;
@@ -70,9 +73,16 @@ export default async function CalculatorPage({ params }: { params: Params }) {
   if (!calc) notFound();
 
   const others = CALCULATORS.filter((c) => c.slug !== calc.slug);
+  const serviceSlug = calc.moneyServiceSlug ?? "emergency-plumber";
+  const relatedGuides = SYMPTOM_GUIDES.filter((g) => g.moneyServiceSlug === serviceSlug).slice(
+    0,
+    3
+  );
+  const topCities = getTopMoneyCities(8, "plumbing");
+
   const appJsonLd = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "WebApplication",
     name: calc.h1,
     applicationCategory: "UtilitiesApplication",
     operatingSystem: "Any",
@@ -123,6 +133,47 @@ export default async function CalculatorPage({ params }: { params: Params }) {
             />
           </div>
         )}
+
+        <CalculatorEmbedBox slug={calc.slug} title={calc.h1} />
+      </section>
+
+      {/* Internal Linking Bridge: Calculator -> Related Repair Guides -> Top City Money Pages */}
+      <section className="border-t border-slate-200 bg-white">
+        <div className="shell grid gap-8 py-12 lg:grid-cols-2">
+          <div>
+            <h2 className="text-lg font-semibold text-slate-900">Related plumbing repair guides</h2>
+            <ul className="mt-4 space-y-2.5">
+              {relatedGuides.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={`/plumbing/services/${g.slug}/`}
+                    className="group flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm font-medium text-slate-800 hover:border-blue-200 hover:bg-white hover:text-blue-600"
+                  >
+                    <span>{g.h1}</span>
+                    <ArrowRight className="h-4 w-4 shrink-0 text-slate-300 group-hover:text-blue-600" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-lg font-semibold text-slate-900">
+              Compare local plumbing companies in major cities
+            </h2>
+            <div className="mt-4 grid grid-cols-2 gap-2.5">
+              {topCities.map((c) => (
+                <Link
+                  key={`${c.stateCode}-${c.slug}`}
+                  href={`/plumbing/${c.stateSlug}/${c.slug}/${serviceSlug}/`}
+                  className="rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-700 hover:border-blue-200 hover:text-blue-600"
+                >
+                  {c.city}, {c.stateCode} →
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* FAQ */}

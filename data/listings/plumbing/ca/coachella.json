@@ -14,14 +14,14 @@
     "lon": -116.143,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-7d56939f-ae40-4e9a-91b5-01c6dc80dba9",
-      "name": "Anthem Mechanical",
+      "id": "ov-443352fa-cda5-426f-9082-4d6cf11fb031",
+      "name": "Anthem Air Conditioning & Plumbing",
       "niche": "plumbing",
       "citySlug": "coachella",
       "stateCode": "CA",
@@ -31,43 +31,19 @@
       "website": "http://www.anthemcv.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.53,
-      "openingHours": null,
-      "lat": 33.65748,
-      "lon": -116.14634,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/350520428760076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-443352fa-cda5-426f-9082-4d6cf11fb031",
-      "name": "Anthem Air Conditioning & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "coachella",
-      "stateCode": "CA",
-      "address": "53800 Polk St, Coachella, CA, 92236",
-      "phone": "(760) 895-2621",
-      "email": null,
-      "website": "http://www.anthemcv.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.6,
+      "score": 67.6,
       "openingHours": null,
       "lat": 33.65747,
       "lon": -116.14594,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-69abe7e0-fed6-465a-8295-4a432f6bc635",
       "name": "Desert Leak Detection",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-4d0147e9-ff8d-48e0-8d26-b1fd9fd5e332",
       "name": "S-Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-b56d767f-247b-4f6c-a543-2b9bec42ca2b",
       "name": "Leak Specialties",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1716552448604860",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

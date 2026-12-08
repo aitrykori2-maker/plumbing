@@ -14,9 +14,9 @@
     "lon": -117.3894,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101024409086122",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/143219415724347",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,11 +108,11 @@
       "lat": 34.09951,
       "lon": -117.38187,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,10 +136,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "osm-node-10821558549",
+      "name": "Golden Hand Handyman",
+      "niche": "plumbing",
+      "citySlug": "rialto",
+      "stateCode": "CA",
+      "address": "19466 Country Club Drive, Rialto, CA 92377",
+      "phone": "(909) 236-4163",
+      "email": null,
+      "website": "https://goldenhandhandyman.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.04,
+      "openingHours": "Mo-Su 08:00-18:00",
+      "lat": 34.14885,
+      "lon": -117.37967,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10821558549",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
+      "id": "ov-709e604e-00f3-46a1-90f8-4ae9e5240f24",
+      "name": "Chico's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "rialto",
+      "stateCode": "CA",
+      "address": "2026 N Riverside Ave, Rialto, CA, 92377-4602",
+      "phone": "(951) 536-5722",
+      "email": "chicoplumbing4u@hotmail.com",
+      "website": "http://www.chicosplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.22,
+      "openingHours": null,
+      "lat": 34.13847,
+      "lon": -117.37186,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-0b9960c0-32df-44ca-b4ba-85657e50acde",
       "name": "Rooter 66 Plumbing",
       "niche": "plumbing",
@@ -156,59 +204,11 @@
       "lat": 34.10103,
       "lon": -117.37998,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "osm-node-10821558549",
-      "name": "Golden Hand Handyman",
-      "niche": "plumbing",
-      "citySlug": "rialto",
-      "stateCode": "CA",
-      "address": "19466 Country Club Drive, Rialto, CA 92377",
-      "phone": "(909) 236-4163",
-      "email": null,
-      "website": "https://goldenhandhandyman.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.14,
-      "openingHours": "Mo-Su 08:00-18:00",
-      "lat": 34.14885,
-      "lon": -117.37967,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/10821558549",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-709e604e-00f3-46a1-90f8-4ae9e5240f24",
-      "name": "Chico's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rialto",
-      "stateCode": "CA",
-      "address": "2026 N Riverside Ave, Rialto, CA, 92377-4602",
-      "phone": "(951) 536-5722",
-      "email": "chicoplumbing4u@hotmail.com",
-      "website": "http://www.chicosplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.31,
-      "openingHours": null,
-      "lat": 34.13847,
-      "lon": -117.37186,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/195815893830492",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/633267520090672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-2228c536-d78c-4d8e-8bb9-dc32acf077db",
-      "name": "Anytime Plumbing And Sewer",
-      "niche": "plumbing",
-      "citySlug": "rialto",
-      "stateCode": "CA",
-      "address": "2026 N Riverside Ave Ste C303, Rialto, CA, 92377-4685",
-      "phone": "(562) 206-4857",
-      "email": null,
-      "website": "https://www.anytimeplumbingandsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.22,
-      "openingHours": null,
-      "lat": 34.13849,
-      "lon": -117.37188,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

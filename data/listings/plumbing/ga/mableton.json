@@ -14,9 +14,9 @@
     "lon": -84.5656,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/people/Relied-Services/61571337090031",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-3bbd20c1-ca44-4203-9255-534cad4d6afd",
-      "name": "The Plumbing Shop",
-      "niche": "plumbing",
-      "citySlug": "mableton",
-      "stateCode": "GA",
-      "address": "676 Puckett Dr, Mableton, GA, 30126-3312",
-      "phone": "(770) 948-7988",
-      "email": null,
-      "website": "https://physicalplant.wisc.edu/service-areas/plumbing-shop",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.41,
-      "openingHours": null,
-      "lat": 33.81743,
-      "lon": -84.5742,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-14189cb6-e9a4-4ca3-8d98-5e1355cef712",
       "name": "Quick Action Plumbers",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-e9b93372-0589-446c-891d-4dca2a8220be",
       "name": "Northwest Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-7889d6f8-ab75-4bc1-91ea-6a70876ba93a",
       "name": "Northwest Plumbing Warehouse",
       "niche": "plumbing",
@@ -183,32 +159,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1112793475401569",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-3ecf1727-2420-4f31-a7ce-9f196dcf6337",
-      "name": "Nwp Enterprises Inc",
-      "niche": "plumbing",
-      "citySlug": "mableton",
-      "stateCode": "GA",
-      "address": "6310 Mableton Pkwy Sw Ste 1000, Mableton, GA, 30126-5252",
-      "phone": "(770) 941-5421",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.35,
-      "openingHours": null,
-      "lat": 33.80005,
-      "lon": -84.56711,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

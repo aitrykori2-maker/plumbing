@@ -14,33 +14,33 @@
     "lon": -80.0905,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c097f9fd-59b5-4b55-a8a3-5be0c034ada8",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-c045d56e-2cad-434f-8ccd-ace7700c826d",
+      "name": "Roto-Rooter Delray Beach, FL",
       "niche": "plumbing",
       "citySlug": "delray-beach",
       "stateCode": "FL",
-      "address": "2201 Seacrest Boulevard, Delray Beach, FL, 33444",
+      "address": "2201 Seacrest Blvd, Ste A-8, Delray Beach, FL, 33444",
       "phone": "(561) 515-0127",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/delraybeachfl/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/delraybeachfl/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.6,
+      "score": 68.8,
       "openingHours": null,
-      "lat": 26.48595,
-      "lon": -80.07104,
+      "lat": 26.46385,
+      "lon": -80.07384,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterDelrayBeachFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213338935185213",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125860298001087",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-e3729975-6693-40c7-a1ad-5d6dd1399896",
+      "name": "Bergeron Plumber Delray Beach",
+      "niche": "plumbing",
+      "citySlug": "delray-beach",
+      "stateCode": "FL",
+      "address": "777 W Atlantic Ave, Delray Beach, FL, 33444",
+      "phone": "(561) 445-2115",
+      "email": null,
+      "website": "http://www.bergeronplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.34,
+      "openingHours": null,
+      "lat": 26.4617,
+      "lon": -80.06603,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-95a174bf-7a40-4e6f-b7b8-ae07e4abbf1b",
       "name": "Palm Plumber & Air",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-e3729975-6693-40c7-a1ad-5d6dd1399896",
-      "name": "Bergeron Plumber Delray Beach",
-      "niche": "plumbing",
-      "citySlug": "delray-beach",
-      "stateCode": "FL",
-      "address": "777 W Atlantic Ave, Delray Beach, FL, 33444",
-      "phone": "(561) 445-2115",
-      "email": null,
-      "website": "http://www.bergeronplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.25,
-      "openingHours": null,
-      "lat": 26.4617,
-      "lon": -80.06603,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-ff7e18f6-22d9-4ec8-8b74-d9a8c3d5c91d",
-      "name": "Bergeron Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "delray-beach",
-      "stateCode": "FL",
-      "address": "5562 Aspen Ridge Cir, Delray Beach, FL, 33484",
-      "phone": "(561) 445-2115",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.18,
-      "openingHours": null,
-      "lat": 26.46259,
-      "lon": -80.13195,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-82d3306d-d937-4e61-a4f6-4f295d2c975c",
       "name": "Plumbing Master",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-3f3660d6-9ff9-4370-801e-ee795109d59e",
       "name": "Your 1 Plumber",
       "niche": "plumbing",
@@ -279,59 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/656825250837013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-c045d56e-2cad-434f-8ccd-ace7700c826d",
-      "name": "Roto-Rooter Delray Beach, FL",
-      "niche": "plumbing",
-      "citySlug": "delray-beach",
-      "stateCode": "FL",
-      "address": "2201 Seacrest Blvd, Ste A-8, Delray Beach, FL, 33444",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/delraybeachfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.81,
-      "openingHours": null,
-      "lat": 26.46385,
-      "lon": -80.07384,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterDelrayBeachFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-57dd5819-b59b-4fbf-a801-122975558fb4",
-      "name": "Rooter Sewer Drain Man",
-      "niche": "plumbing",
-      "citySlug": "delray-beach",
-      "stateCode": "FL",
-      "address": "2055 S Congress Ave, Delray Beach, FL, 33445-7309",
-      "phone": null,
-      "email": null,
-      "website": "https://rootersewerdrainman.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.28,
-      "openingHours": null,
-      "lat": 26.43481,
-      "lon": -80.09174,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-ededcdfa-0936-4b72-a0d2-e2ec9928c22b",
       "name": "Certified Plumbing Solutions",
       "niche": "plumbing",
@@ -352,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

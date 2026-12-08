@@ -14,9 +14,9 @@
     "lon": -73.4856,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,58 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-a0cfeb54-fa9e-42ae-b816-1b43920b0fcc",
-      "name": "Perry's Plumbing & Heating, Inc.",
-      "niche": "plumbing",
-      "citySlug": "bethpage",
-      "stateCode": "NY",
-      "address": "339 Hicksville Rd Unit 365, Bethpage, NY, 11714",
-      "phone": "(516) 249-7473",
-      "email": null,
-      "website": "https://perrytheplumber.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 40.7334,
-      "lon": -73.49371,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-f9002c51-a806-4df9-8404-9ffd316e68ee",
-      "name": "RooterMan Long Island",
-      "niche": "plumbing",
-      "citySlug": "bethpage",
-      "stateCode": "NY",
-      "address": "17 Cambridge Ave, Bethpage, NY, 11714",
-      "phone": "(516) 530-7578",
-      "email": null,
-      "website": "https://www.rooterman.com/long-island/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.38,
-      "openingHours": null,
-      "lat": 40.7417,
-      "lon": -73.47601,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-3896b60d-a99a-49b6-8a6f-b826721206d9",
       "name": "Danesco Water And Heat Repairs",
       "niche": "plumbing",
@@ -148,10 +100,10 @@
       "address": "339 Hicksville Rd Unit 1073, Bethpage, NY, 11714-8051",
       "phone": "(516) 735-4499",
       "email": null,
-      "website": null,
+      "website": "https://perrytheplumber.net/",
       "rating": null,
       "reviewCount": 0,
-      "score": 48.41,
+      "score": 56.41,
       "openingHours": null,
       "lat": 40.73378,
       "lon": -73.49392,
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-e3443aa8-dd27-474b-9cab-440ad95650bd",
       "name": "Long Island Plumbing Repair",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-14d0e546-6f28-4f9b-9141-eb4d7c8e0dfe",
       "name": "Nassau County Plumbing And Heating",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-3d3d6a4f-319c-4089-a29b-f79bdd3fef42",
       "name": "Five Aces Plumbing And Heating",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

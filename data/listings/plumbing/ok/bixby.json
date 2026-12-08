@@ -14,36 +14,12 @@
     "lon": -95.8773,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-77690c1e-a9f5-4208-bd5d-20d605bec651",
-      "name": "Infinite Plumbline",
-      "niche": "plumbing",
-      "citySlug": "bixby",
-      "stateCode": "OK",
-      "address": "14515 S Yale Ave, Bixby, OK, 74008",
-      "phone": "(918) 770-9951",
-      "email": "info@infiniteplumbline.org",
-      "website": "http://infiniteplumbline.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.19,
-      "openingHours": null,
-      "lat": 35.9484,
-      "lon": -95.92187,
-      "categories": [
-        "counseling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111895615196574",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-4ab4e5e3-3954-4e6d-95e0-f315078e03c0",
       "name": "Gary's Plumbing Service",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1655581891360367",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-37fa6d13-24b2-43b7-8dfd-66cf3ab9b0f2",
       "name": "Big C's Plumbing Services",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-94ef9ecf-dcba-4ced-9b05-94cc6f09ec51",
       "name": "Stone Creek Plumbing Co. Tulsa",
       "niche": "plumbing",
@@ -108,14 +84,14 @@
       "lat": 35.95983,
       "lon": -95.97595,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-81229a89-0257-49b1-aad0-ad55709fd65c",
       "name": "Stevenson Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

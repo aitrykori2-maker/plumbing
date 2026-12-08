@@ -14,33 +14,33 @@
     "lon": -78.6956,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "osm-node-14102769268",
-      "name": "R.I.C. Plumbing, Inc.",
+      "id": "ov-a6368cab-6087-4575-b535-65519a8c8fe5",
+      "name": "RIC Plumbing, Inc",
       "niche": "plumbing",
       "citySlug": "lockport",
       "stateCode": "NY",
-      "address": "5984 Dunnigan Road, Lockport, NY 14094",
+      "address": "5984 Dunnigan Rd, Lockport, NY, 14094",
       "phone": "(716) 625-8200",
       "email": "info@ricplumbing.com",
       "website": "https://www.ricplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.74,
+      "score": 69.84,
       "openingHours": "Mo-Fr 07:00-15:30; Sa,Su closed",
-      "lat": 43.10234,
-      "lon": -78.71,
+      "lat": 43.10278,
+      "lon": -78.71002,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14102769268",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,58 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-a6368cab-6087-4575-b535-65519a8c8fe5",
-      "name": "RIC Plumbing, Inc",
-      "niche": "plumbing",
-      "citySlug": "lockport",
-      "stateCode": "NY",
-      "address": "5984 Dunnigan Rd, Lockport, NY, 14094",
-      "phone": "(716) 625-8200",
-      "email": null,
-      "website": "https://www.ricplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.84,
-      "openingHours": null,
-      "lat": 43.10278,
-      "lon": -78.71002,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-02417c76-7e0d-456f-94ac-b9c69c0a337d",
-      "name": "Towlson Plumbing Heating & Cooling Inc.",
-      "niche": "plumbing",
-      "citySlug": "lockport",
-      "stateCode": "NY",
-      "address": "5991 Riddle Rd, Lockport, NY, 14094",
-      "phone": "(716) 434-9298",
-      "email": null,
-      "website": "http://www.towlsonplumbingandhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.81,
-      "openingHours": null,
-      "lat": 43.13027,
-      "lon": -78.61584,
-      "categories": [
-        "truck_dealer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-e5a4f7ef-2b1c-4c98-bfec-0f1ae4be5a84",
       "name": "R. Peer Plumbing & Heating",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-2f298d8f-8e0e-4d49-8014-233107e3b880",
       "name": "Niagara Cooler Inc",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-c7bdeb00-2601-4ccd-a803-fd8e6bfee896",
       "name": "Sparks Plumbing & Heating",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

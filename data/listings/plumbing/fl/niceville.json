@@ -14,12 +14,36 @@
     "lon": -86.4754,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c9d55e14-db1a-416d-b168-15038bb5f679",
+      "name": "Mr. Rooter Plumbing of NW Florida",
+      "niche": "plumbing",
+      "citySlug": "niceville",
+      "stateCode": "FL",
+      "address": "112 Wise Ave Ste 5, Niceville, FL, 32578",
+      "phone": "(850) 659-2406",
+      "email": "gasworksllc@hotmail.com",
+      "website": "http://www.mrrooter.com/northwest-florida",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.4,
+      "openingHours": null,
+      "lat": 30.51398,
+      "lon": -86.46439,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-c415f369-ce08-43ce-a987-63717ffcdc06",
       "name": "We Care Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-ca6951da-f1d0-48bc-8ac9-af00fa68cf27",
-      "name": "Gasworks LLC",
-      "niche": "plumbing",
-      "citySlug": "niceville",
-      "stateCode": "FL",
-      "address": "112 Wise Ave Unit B, Niceville, FL, 32578",
-      "phone": "(850) 603-2550",
-      "email": "gasworksllc@hotmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.4,
-      "openingHours": null,
-      "lat": 30.51394,
-      "lon": -86.4641,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/978732702184565",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-c9d55e14-db1a-416d-b168-15038bb5f679",
-      "name": "Mr. Rooter Plumbing of NW Florida",
-      "niche": "plumbing",
-      "citySlug": "niceville",
-      "stateCode": "FL",
-      "address": "112 Wise Ave Ste 5, Niceville, FL, 32578",
-      "phone": "(850) 659-2406",
-      "email": null,
-      "website": "http://www.mrrooter.com/northwest-florida",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.3,
-      "openingHours": null,
-      "lat": 30.51398,
-      "lon": -86.46439,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-3aac9895-f0f6-41a2-a6fe-f93353b3eb65",
       "name": "Grandstaff Plumbing & Gas",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-d4d6baf6-ae45-4f86-b156-b7546f5f17ef",
       "name": "Elliott Plumbing Service",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,33 +14,33 @@
     "lon": -93.3565,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "osm-way-1251844983",
-      "name": "Pistol's Plumbing",
+      "id": "ov-cfe720b8-875b-400b-85ba-87289a32d560",
+      "name": "Pistol's Plumbing & Maintenance, Inc.",
       "niche": "plumbing",
       "citySlug": "sulphur",
       "stateCode": "LA",
-      "address": "4416 Maplewood Drive, Sulphur, LA 70663",
+      "address": "4416 Maplewood Dr, Sulphur, LA, 70663-6416",
       "phone": "(337) 533-8415",
       "email": "postolsplumbing@aol.com",
-      "website": "https://www.pistolsplumbing.com/",
+      "website": "https://pistolsplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.13,
+      "score": 70.23,
       "openingHours": "Mo-Fr 07:30-17:00",
-      "lat": 30.22807,
-      "lon": -93.31829,
+      "lat": 30.22806,
+      "lon": -93.31828,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1251844983",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -60,11 +60,11 @@
       "lat": 30.23077,
       "lon": -93.35463,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,58 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-cfe720b8-875b-400b-85ba-87289a32d560",
-      "name": "Pistol's Plumbing & Maintenance, Inc.",
-      "niche": "plumbing",
-      "citySlug": "sulphur",
-      "stateCode": "LA",
-      "address": "4416 Maplewood Dr, Sulphur, LA, 70663-6416",
-      "phone": "(337) 533-8415",
-      "email": null,
-      "website": "https://pistolsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 30.22806,
-      "lon": -93.31828,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "osm-way-1081814488",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "sulphur",
-      "stateCode": "LA",
-      "address": "2853 Calcasieu Industrial Drive, Sulphur, LA 70665",
-      "phone": "(337) 533-8847",
-      "email": null,
-      "website": "https://www.fergusonindustrial.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.25,
-      "openingHours": null,
-      "lat": 30.21187,
-      "lon": -93.3395,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1081814488",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-27f06bf0-8d25-44d9-ab79-30c7b41de6d5",
       "name": "Fred Baden Plumbing",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-67c48826-abdb-4494-8e80-31fda509154d",
       "name": "Southcoast Mechanical Group Llc",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-ef9d4c23-ed6b-4a2a-aa13-5894c0e7729e",
       "name": "Dowers Plumbing",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1462224580726468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "osm-way-1447032045",
       "name": "Jackson Plumbing",
       "niche": "plumbing",
@@ -223,16 +175,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.37,
+      "score": 32.27,
       "openingHours": null,
       "lat": 30.23944,
       "lon": -93.3505,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1447032045",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

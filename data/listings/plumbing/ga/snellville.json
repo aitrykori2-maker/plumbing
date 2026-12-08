@@ -14,12 +14,36 @@
     "lon": -84.0038,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-f7149270-8b18-4996-a0bd-64e569a0c788",
+      "name": "Meticulous",
+      "niche": "plumbing",
+      "citySlug": "snellville",
+      "stateCode": "GA",
+      "address": "2121 Hewatt Rd Ste L, Snellville, GA, 30039-7009",
+      "phone": "(678) 545-3639",
+      "email": "678likenew@gmail.com",
+      "website": "https://www.meticulous.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.04,
+      "openingHours": null,
+      "lat": 33.84371,
+      "lon": -84.06189,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-ed97fb7b-c19c-4f85-8dd6-13d64dbe4111",
       "name": "ALP Plumbing LLC",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-5e9dfb93-918d-4aa3-9954-51965ccdc60f",
       "name": "The Plumbarius Company LLC",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/294537367406942",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-321a5872-59a6-4ade-8a6d-eaa2c6e9374c",
-      "name": "Action Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "snellville",
-      "stateCode": "GA",
-      "address": "2121 Hewatt Rd L, Snellville, GA, 30039",
-      "phone": "(678) 545-3639",
-      "email": "678likenew@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.04,
-      "openingHours": null,
-      "lat": 33.84372,
-      "lon": -84.06167,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115606077789497",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-04ad80a6-9b04-44c6-8803-3782791dda35",
-      "name": "Hubb Plumbing",
-      "niche": "plumbing",
-      "citySlug": "snellville",
-      "stateCode": "GA",
-      "address": "3695 Hewatt Ct Ste A, Snellville, GA, 30039",
-      "phone": "(404) 925-4675",
-      "email": null,
-      "website": "http://www.hubbplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.07,
-      "openingHours": null,
-      "lat": 33.83776,
-      "lon": -84.05616,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-fb539e53-2404-44c5-b75c-095fa66cda2d",
       "name": "Royal Flush Plumbing Of Snellville",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-93a8f328-737c-4629-bd8e-8256763a769d",
       "name": "Hubb Plumbing Contractors",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-a6305e86-72dd-4855-9554-21a6a3d3e681",
       "name": "Aventra Plumbing LLC,",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-3524ac46-3bf5-4c8b-9023-bbf81f4aa301",
       "name": "True Blue Plumbing Services",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-0e19a1e1-b6c1-45a4-8c26-edbce8161272",
       "name": "Hers & His Plumbing Services LLC",
       "niche": "plumbing",
@@ -276,14 +252,14 @@
       "lat": 33.83221,
       "lon": -84.00845,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-3bcbf552-99c3-41af-a280-9a281fc416eb",
       "name": "At Your Service Water Heaters",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-20ef9576-5c90-4c82-b0b2-fbf837a33d7d",
-      "name": "Plumbing Installation & Engineering, Inc",
-      "niche": "plumbing",
-      "citySlug": "snellville",
-      "stateCode": "GA",
-      "address": "2073 Westside Ct Ste B, Snellville, GA, 30078-8815",
-      "phone": "(770) 736-9751",
-      "email": null,
-      "website": "http://pie-ga.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.04,
-      "openingHours": null,
-      "lat": 33.84696,
-      "lon": -84.0526,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-28a27e4e-d640-438d-9100-8c3b1ee43165",
       "name": "Pure Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-f41d7eac-b468-4a41-a481-318191da6e8b",
       "name": "ASAP Affordable Plumbing",
       "niche": "plumbing",
@@ -372,38 +324,14 @@
       "lat": 33.83341,
       "lon": -84.02991,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-f7149270-8b18-4996-a0bd-64e569a0c788",
-      "name": "Meticulous",
-      "niche": "plumbing",
-      "citySlug": "snellville",
-      "stateCode": "GA",
-      "address": "2121 Hewatt Rd Ste L, Snellville, GA, 30039-7009",
-      "phone": "(678) 545-3639",
-      "email": null,
-      "website": "https://www.meticulous.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.95,
-      "openingHours": null,
-      "lat": 33.84371,
-      "lon": -84.06189,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-58c4dcc7-2644-4261-a36a-aeb0e71cdf3d",
       "name": "Metro Plumbing",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-e45acb1d-9d2b-40ef-91b4-0a87a439c4a4",
       "name": "Rize Beyond Home Services",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-b98dbcce-cff8-41bd-8926-1a7e8efda090",
       "name": "Greater Gwinnett Plumbing Inc",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-6dc3884d-0250-4388-8a89-2583895f5bcc",
       "name": "Speedy Pete's Drains & Repair",
       "niche": "plumbing",
@@ -495,8 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/431975976946647",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

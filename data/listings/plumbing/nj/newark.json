@@ -14,9 +14,9 @@
     "lon": -74.1725,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1759759987587692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,67 +103,19 @@
       "website": "https://newlegendplumbingandheatingrestoration.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.18,
+      "score": 56.08,
       "openingHours": "Mo-Fr 09:00-17:00",
       "lat": 40.75183,
       "lon": -74.18496,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12047299322",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-d867e8df-5397-4c2c-80f0-886ec10912eb",
-      "name": "Achieve Plumbing Group",
-      "niche": "plumbing",
-      "citySlug": "newark",
-      "stateCode": "NJ",
-      "address": "36 Goble St, Newark, NJ, 07114-2702",
-      "phone": "(973) 273-9228",
-      "email": "achieveplumbinggroup@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.43,
-      "openingHours": null,
-      "lat": 40.72041,
-      "lon": -74.17418,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/190855870953406",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-242fdb88-0d8d-46a3-a09a-e826e9f391ed",
-      "name": "Master Plumbers Pro Board",
-      "niche": "plumbing",
-      "citySlug": "newark",
-      "stateCode": "NJ",
-      "address": "124 Halsey St # 6, Newark, NJ, 07102-3017",
-      "phone": "(973) 504-6420",
-      "email": null,
-      "website": "https://njconsumeraffairs.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.44,
-      "openingHours": null,
-      "lat": 40.72512,
-      "lon": -74.1797,
-      "categories": [
-        "government_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-692d8e32-c910-4e2a-b759-fd461a211cf9",
       "name": "Power Plumbing & Heating",
       "niche": "plumbing",
@@ -184,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-5dd9e577-f60c-43c4-82f0-38059485c782",
-      "name": "Local Plumbing",
-      "niche": "plumbing",
-      "citySlug": "newark",
-      "stateCode": "NJ",
-      "address": "88 Stuyvesant Ave, Newark, NJ, 07106",
-      "phone": "(973) 877-8077",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.07,
-      "openingHours": null,
-      "lat": 40.74335,
-      "lon": -74.2299,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-a754acd5-ef8d-43a5-9f4a-c851dd737aae",
       "name": "Vah Mechanical Plumbing & Heating",
       "niche": "plumbing",
@@ -232,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-eda4b68f-f777-4da9-b6bd-b95b70bb2486",
-      "name": "Continental Plumbing & Heating Inc",
-      "niche": "plumbing",
-      "citySlug": "newark",
-      "stateCode": "NJ",
-      "address": "36 Calumet St, Newark, NJ, 07105",
-      "phone": "(973) 900-0430",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.44,
-      "openingHours": null,
-      "lat": 40.7216,
-      "lon": -74.16676,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 7,
       "id": "ov-bb6abc3f-b766-4a67-90e7-b6983457ffd0",
       "name": "Weinstock Supply Co Inc",
       "niche": "plumbing",
@@ -280,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 8,
       "id": "ov-9775d7f3-a389-4285-87fe-38c62ff52190",
       "name": "12th St Plumbing Co.",
       "niche": "plumbing",
@@ -303,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121757514829104",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 9,
       "id": "ov-dada5e5f-8669-45c9-bd66-77f183e9400a",
       "name": "Kitchen Sink Repair & Installation",
       "niche": "plumbing",
@@ -327,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101820355075307",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

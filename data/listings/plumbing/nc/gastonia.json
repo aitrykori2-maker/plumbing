@@ -14,9 +14,9 @@
     "lon": -81.1853,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 22,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/376157632545718",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112657238403548",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "osm-node-13368223383",
+      "name": "Cold Air Rentals",
+      "niche": "plumbing",
+      "citySlug": "gastonia",
+      "stateCode": "NC",
+      "address": "112 Davidson Avenue, Gastonia, NC 28054",
+      "phone": "(980) 391-2905",
+      "email": "sales@coldairrentals.com",
+      "website": "https://www.coldairrentals.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.12,
+      "openingHours": "Mo-Fr 07:00-19:00",
+      "lat": 35.27452,
+      "lon": -81.18125,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13368223383",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-d271f960-0b30-4d6c-bf31-b9be0083d3dc",
       "name": "Turners Plumbing and Property Services",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103380264554504",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "osm-node-13368223383",
-      "name": "Cold Air Rentals",
-      "niche": "plumbing",
-      "citySlug": "gastonia",
-      "stateCode": "NC",
-      "address": "112 Davidson Avenue, Gastonia, NC 28054",
-      "phone": "(980) 391-2905",
-      "email": "sales@coldairrentals.com",
-      "website": "https://www.coldairrentals.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.22,
-      "openingHours": "Mo-Fr 07:00-19:00",
-      "lat": 35.27452,
-      "lon": -81.18125,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13368223383",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1550744858562192",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/153806751322689",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/139147776148798",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,10 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
+      "id": "ov-6db000ca-66b3-46d0-bb19-aefd3edddae8",
+      "name": "Roto-Rooter Gastonia, NC",
+      "niche": "plumbing",
+      "citySlug": "gastonia",
+      "stateCode": "NC",
+      "address": "409 S Vance St, Ste B, Gastonia, NC, 28052",
+      "phone": "(704) 741-7819",
+      "email": null,
+      "website": "https://www.rotorooter.com/gastonianc/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.86,
+      "openingHours": null,
+      "lat": 35.26217,
+      "lon": -81.18708,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 16,
       "id": "ov-08ae28e1-42f0-4988-b275-05165e035a09",
       "name": "Champion Plumbing of the Carolinas",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-c1e1ecef-2da0-4722-adf4-a97312280a68",
       "name": "Gastonia Plumbing & Heating Co",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-6be3f8c8-49c5-4719-b59d-3c39ea126571",
       "name": "Advance Plumbing",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-82fc7397-e07a-4fa9-bca4-6c25b6e3a963",
       "name": "Dependable Plumbing",
       "niche": "plumbing",
@@ -448,31 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-7ebb2aae-28de-402f-98a6-2f26c1fecdca",
-      "name": "Plumbing Giant",
-      "niche": "plumbing",
-      "citySlug": "gastonia",
-      "stateCode": "NC",
-      "address": "409 S Vance St, Gastonia, NC, 28052-3729",
-      "phone": "(704) 741-7819",
-      "email": null,
-      "website": "https://plumbinggiant.com/plumber-clayton",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.32,
-      "openingHours": null,
-      "lat": 35.25752,
-      "lon": -81.20244,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -495,35 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/933328060056839",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
-      "id": "ov-6db000ca-66b3-46d0-bb19-aefd3edddae8",
-      "name": "Roto-Rooter Gastonia, NC",
-      "niche": "plumbing",
-      "citySlug": "gastonia",
-      "stateCode": "NC",
-      "address": "409 S Vance St, Ste B, Gastonia, NC, 28052",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/gastonianc/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 35.26217,
-      "lon": -81.18708,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGastoniaNC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
       "id": "ov-53447120-b5f0-4b48-961c-7d743db166b5",
       "name": "Access Plumbing & Layout Services LLC",
       "niche": "plumbing",
@@ -543,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1242127452318011",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-54854f9f-14cc-421e-b44f-a7bbddf9b211",
       "name": "Jimmy Jones HVAC & Plumbing",
       "niche": "plumbing",
@@ -567,8 +543,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/821210464389460",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

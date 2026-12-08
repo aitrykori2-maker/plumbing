@@ -14,12 +14,36 @@
     "lon": -87.5341,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 32,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 24,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-c03c5e32-e976-44ee-a4b6-7481d9acb4df",
+      "name": "Pcr Plumbing",
+      "niche": "plumbing",
+      "citySlug": "evansville",
+      "stateCode": "IN",
+      "address": "600 Ingle St, Evansville, IN, 47708-1346",
+      "phone": "(812) 425-3350",
+      "email": "pcrplumbing@att.net",
+      "website": "https://www.jiffyrooterllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.24,
+      "openingHours": "24/7",
+      "lat": 37.97658,
+      "lon": -87.57181,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-fd3e5801-46fb-4917-9b3d-a99c8265e196",
       "name": "Altstadt Hoffman Plumbing Services",
       "niche": "plumbing",
@@ -31,7 +55,7 @@
       "website": "https://www.altstadtplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.06,
+      "score": 70.06,
       "openingHours": "24/7",
       "lat": 37.99106,
       "lon": -87.59486,
@@ -40,34 +64,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
-      "id": "ov-9f656dfb-d044-45fe-aa2a-4563423ecd1a",
-      "name": "ACE Construction, Roofing, Fence & Plumbing",
+      "rank": 3,
+      "id": "ov-399f85ee-eda5-41c7-8e3d-ba5088df0f57",
+      "name": "Ace Plumbing",
       "niche": "plumbing",
       "citySlug": "evansville",
       "stateCode": "IN",
-      "address": "1429 W Franklin St, Evansville, IN, 47710",
-      "phone": "(812) 226-0277",
+      "address": "1429 W Franklin St, Evansville, IN, 47710-1029",
+      "phone": "(812) 428-0050",
       "email": "office@everythingace.com",
       "website": "https://www.everythingace.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.14,
+      "score": 68.5,
       "openingHours": null,
-      "lat": 37.98053,
-      "lon": -87.58524,
+      "lat": 37.97974,
+      "lon": -87.53714,
       "categories": [
-        "building_or_construction_service"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183892831654953",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-518275c7-a958-41f8-9e01-0bb470507fbf",
+      "name": "Roto-Rooter",
+      "niche": "plumbing",
+      "citySlug": "evansville",
+      "stateCode": "IN",
+      "address": "2501 S Kentucky Ave, Evansville, IN, 47714",
+      "phone": "(812) 422-3184",
+      "email": "dispatch@hydromaxplumbing.com",
+      "website": "http://gabemehringerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.29,
+      "openingHours": null,
+      "lat": 37.94381,
+      "lon": -87.54818,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-9a36c707-ba04-4cd8-bc0e-974620779816",
       "name": "A1 Redi Rooter",
       "niche": "plumbing",
@@ -87,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/488173834665877",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-a6ba30fb-3044-47a4-a5bb-4422d8390f1c",
-      "name": "Plumbers & Steamfitters, Local 136",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "2300 Saint Joseph Ind Park Dr, Evansville, IN, 47720-1251",
-      "phone": "(812) 423-8043",
-      "email": "cschmitt@plumbers-supply-co.com",
-      "website": "http://www.ualocal136.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.48,
-      "openingHours": null,
-      "lat": 38.01948,
-      "lon": -87.59806,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/242742969179427",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-36da6256-ba50-4ca2-9d0f-829b6a395872",
       "name": "Gary's Plumbing Service",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1069611833058452",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-afab7593-592e-46c2-b908-68342e3e1bb7",
-      "name": "Hydromax Services",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "2501 S Kentucky Ave, Evansville, IN, 47714",
-      "phone": "(812) 925-3930",
-      "email": "dispatch@hydromaxplumbing.com",
-      "website": "https://www.instagram.com/hydromax.services/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.08,
-      "openingHours": null,
-      "lat": 37.94362,
-      "lon": -87.54976,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110284051808934",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,59 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161756883851924",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-c03c5e32-e976-44ee-a4b6-7481d9acb4df",
-      "name": "Pcr Plumbing",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "600 Ingle St, Evansville, IN, 47708-1346",
-      "phone": "(812) 425-3350",
-      "email": "pcrplumbing@att.net",
-      "website": "https://pcrplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.15,
-      "openingHours": "Mo-Fr 10:30-17:00",
-      "lat": 37.97658,
-      "lon": -87.57181,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-3e569648-591f-46e9-a9dd-1d074ffcd9a0",
-      "name": "Jiffy Rooter, Llc",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "600 Ingle St, Evansville, IN, 47708-1346",
-      "phone": "(812) 424-7422",
-      "email": null,
-      "website": "https://www.jiffyrooterllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 59.24,
-      "openingHours": "24/7",
-      "lat": 37.97658,
-      "lon": -87.57181,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-5060f711-676a-499b-9717-e73f0b8ef0c7",
       "name": "Brackett Heating, Air & Plumbing",
       "niche": "plumbing",
@@ -280,58 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-399f85ee-eda5-41c7-8e3d-ba5088df0f57",
-      "name": "Ace Plumbing",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "1429 W Franklin St, Evansville, IN, 47710-1029",
-      "phone": "(812) 428-0050",
-      "email": null,
-      "website": "https://www.everythingace.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.4,
-      "openingHours": null,
-      "lat": 37.97974,
-      "lon": -87.53714,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-dbb2a298-27a8-4324-842a-b6cbeffd7505",
-      "name": "Weinzapfel Well Drilling & Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "430 S Posey County Line Rd, Evansville, IN, 47712",
-      "phone": "(812) 469-0041",
-      "email": null,
-      "website": "https://indianagroundwater.org/contractor/weinzapfel-water-well-drilling",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 37.97445,
-      "lon": -87.69681,
-      "categories": [
-        "well_drilling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 10,
       "id": "ov-971f0137-4b40-4f05-be12-e2c166f49aa6",
       "name": "Bryant Heating, Cooling, Plumbing & Electric",
       "niche": "plumbing",
@@ -352,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-3d2e677e-9bfc-466a-80c4-c418a5b80045",
       "name": "Bud's Plumbing & Repair Service",
       "niche": "plumbing",
@@ -376,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-022320da-0d89-45a6-987b-2aff9667e9e6",
-      "name": "Sims Electrical Plumbing & Mechanical",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "1126 N 1st Ave, Evansville, IN, 47710",
-      "phone": "(812) 647-9990",
-      "email": null,
-      "website": "http://www.simselectriccompany.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 37.98856,
-      "lon": -87.57484,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 12,
       "id": "ov-2d6871f0-fbfa-4c36-a22c-9a0276d5858a",
       "name": "Baize Plumbing",
       "niche": "plumbing",
@@ -424,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 13,
       "id": "ov-178636d1-f220-4cb4-93f8-15ae8c7bfb6c",
       "name": "Howard C Johns Inc",
       "niche": "plumbing",
@@ -448,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 14,
       "id": "ov-60f4d9b6-297e-4388-b94a-d227752e072d",
       "name": "H.A. Lewis Heating, Cooling & Plumbing, Inc.",
       "niche": "plumbing",
@@ -472,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 15,
       "id": "ov-f702a659-930e-4617-8752-02fdf7a1eb42",
       "name": "First Call Plumbing & Drains",
       "niche": "plumbing",
@@ -495,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/231698173350560",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 16,
       "id": "ov-7f0a28ec-79ff-4c03-8333-1043c8322ec0",
       "name": "Joe Bolin Plumbing Inc The Underground Plumber",
       "niche": "plumbing",
@@ -520,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-a51d7d05-ac20-4414-9f03-434e5382fe5c",
-      "name": "Ferguson Home",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "6620 Interchange Rd S, Evansville, IN, 47715",
-      "phone": "(812) 250-7691",
-      "email": null,
-      "website": "https://www.fergusonhome.com/showroom/branch/evansville-in-showroom-2050",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.94,
-      "openingHours": null,
-      "lat": 37.99693,
-      "lon": -87.47105,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 17,
       "id": "ov-d5c8a87f-84bf-4b9d-8ffd-a1fb07bf76b6",
       "name": "US Plumbers Home Service Evansville",
       "niche": "plumbing",
@@ -568,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 18,
       "id": "ov-3434cc94-3217-485f-9a58-8719af099192",
       "name": "US HVAC & Plumbers Home Service Evansville",
       "niche": "plumbing",
@@ -592,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-5da55c1d-7240-4ccb-83e5-055af8799049",
-      "name": "Gabe Mehringer Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "2501 S Kentucky Ave, Evansville, IN, 47714-4510",
-      "phone": "(812) 479-1614",
-      "email": null,
-      "website": "http://gabemehringerplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.99,
-      "openingHours": null,
-      "lat": 37.94375,
-      "lon": -87.55025,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 19,
       "id": "ov-0dbed245-11bb-4514-af22-c1ad9ddc79aa",
       "name": "Bill's Plumbing Service",
       "niche": "plumbing",
@@ -640,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-518275c7-a958-41f8-9e01-0bb470507fbf",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "evansville",
-      "stateCode": "IN",
-      "address": "2501 S Kentucky Ave, Evansville, IN, 47714",
-      "phone": "(812) 422-3184",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.29,
-      "openingHours": null,
-      "lat": 37.94381,
-      "lon": -87.54818,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 20,
       "id": "ov-ab15714b-aebc-46d6-8494-3cf269258a3a",
       "name": "Plumbing Repairs - Evansville",
       "niche": "plumbing",
@@ -688,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 21,
       "id": "ov-c9df367d-28d8-48cf-b266-8d1280fd1ceb",
       "name": "F & S Plumbing",
       "niche": "plumbing",
@@ -711,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/433999710125710",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 22,
       "id": "ov-799e8f76-43c8-4ab7-ae08-0fd4670f1a8b",
       "name": "Wilburn E Muensterman Plumbing",
       "niche": "plumbing",
@@ -736,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 23,
       "id": "ov-895915e0-7c4b-40d5-a2ab-e31f31ab0ef1",
       "name": "Mick Greubel Plumbing",
       "niche": "plumbing",
@@ -760,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 24,
       "id": "ov-bc4af7fe-4206-4d1f-9abf-058698319802",
       "name": "Marsch Plumbing",
       "niche": "plumbing",
@@ -784,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

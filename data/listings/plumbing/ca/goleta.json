@@ -14,9 +14,9 @@
     "lon": -119.8596,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260332910662229",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "osm-node-4448706042",
+      "name": "One Call Plumber Goleta",
+      "niche": "plumbing",
+      "citySlug": "goleta",
+      "stateCode": "CA",
+      "address": "140 Nectarine Avenue, Goleta, CA 93117",
+      "phone": "(805) 284-0441",
+      "email": null,
+      "website": "https://plumbersgoleta.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.1,
+      "openingHours": null,
+      "lat": 34.43681,
+      "lon": -119.82644,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/4448706042",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-6e081db4-2e94-4888-b47c-8f1ac314ce86",
       "name": "Mission Plumbing",
       "niche": "plumbing",
@@ -136,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "osm-node-13378821394",
-      "name": "Good Land Plumbing & Construction",
-      "niche": "plumbing",
-      "citySlug": "goleta",
-      "stateCode": "CA",
-      "address": "282 Orange Avenue, Goleta, CA 93117",
-      "phone": "(805) 968-2730",
-      "email": null,
-      "website": "https://www.goletaplumber.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.22,
-      "openingHours": null,
-      "lat": 34.43404,
-      "lon": -119.82873,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13378821394",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "osm-node-4448706042",
-      "name": "One Call Plumber Goleta",
-      "niche": "plumbing",
-      "citySlug": "goleta",
-      "stateCode": "CA",
-      "address": "140 Nectarine Avenue, Goleta, CA 93117",
-      "phone": "(805) 284-0441",
-      "email": null,
-      "website": "https://plumbersgoleta.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.2,
-      "openingHours": null,
-      "lat": 34.43681,
-      "lon": -119.82644,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4448706042",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-3a8b32e8-2ec1-43ba-a0b4-a223e4acd6e9",
       "name": "Delgado's Plumbing",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/797275553994980",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-549b74ba-8d3a-40ff-8bba-48065442f09b",
       "name": "Riviera Plumbing Llc",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-5d6d488b-e1ae-4e58-9b01-3923cfd6c95b",
       "name": "Emergency Drain Services",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-e8822220-add7-4927-a063-cab9afecbdcc",
       "name": "Jerry The Plumber",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-f0908caa-521e-450f-9d56-208acbd52a29",
       "name": "Jeff Carroll Plumbing",
       "niche": "plumbing",
@@ -304,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

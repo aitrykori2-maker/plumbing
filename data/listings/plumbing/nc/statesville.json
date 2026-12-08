@@ -14,9 +14,9 @@
     "lon": -80.8714,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/10150135834420221",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/490886071377768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-224abde2-5e63-4afd-881e-91e065b89891",
+      "name": "Parlier Plymbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "statesville",
+      "stateCode": "NC",
+      "address": "118 Stockton St, Statesville, NC, 28677-5244",
+      "phone": "(704) 872-2421",
+      "email": null,
+      "website": "https://www.parlierph.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.44,
+      "openingHours": null,
+      "lat": 35.78823,
+      "lon": -80.8883,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-621f9f94-4123-45a3-aa08-f8d8124a3df3",
       "name": "Jp's Plumbing & Heating",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-c2e8d03c-eb06-46cb-9148-9e1a018fb098",
       "name": "Hall's Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-9418abe2-b00b-4cfc-80a4-90e9f5f74fd9",
       "name": "Brothers Air, Heat & Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-ccb45914-341d-4a3a-b7ac-9aae50941e47",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-852ff5bf-9d50-4fe1-885c-9606bce6d675",
       "name": "Top Notch Plumbing Services Inc.",
       "niche": "plumbing",
@@ -208,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-34e03658-db43-4ec9-9e11-4bbcfd1be811",
-      "name": "Parlier Plumbing And Heating, Llc",
-      "niche": "plumbing",
-      "citySlug": "statesville",
-      "stateCode": "NC",
-      "address": "3815 Taylorsville Hwy, Statesville, NC, 28625-2589",
-      "phone": "(704) 872-2421",
-      "email": null,
-      "website": "https://www.parlierph.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.67,
-      "openingHours": null,
-      "lat": 35.81584,
-      "lon": -80.96641,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/133274250057337",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-224abde2-5e63-4afd-881e-91e065b89891",
-      "name": "Parlier Plymbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "statesville",
-      "stateCode": "NC",
-      "address": "118 Stockton St, Statesville, NC, 28677-5244",
-      "phone": "(704) 872-2421",
-      "email": null,
-      "website": "https://www.parlierph.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.34,
-      "openingHours": null,
-      "lat": 35.78823,
-      "lon": -80.8883,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-44531e3e-29ee-4ed2-b4c9-d317533064b1",
       "name": "David Small Inc.",
       "niche": "plumbing",
@@ -351,8 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/905143952687731",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

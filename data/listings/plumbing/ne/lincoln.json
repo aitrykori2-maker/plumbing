@@ -14,9 +14,9 @@
     "lon": -96.6788,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 57,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 48,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155494517822203",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160120964127573",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112294275139966",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-6f4af213-a9f5-4677-843b-42441537c473",
-      "name": "JT and K Services Inc",
+      "id": "ov-584d9bcb-9316-49ba-95ce-e9a0fdd2b8fc",
+      "name": "Bob and Dons Plumbing of Lincoln Inc",
       "niche": "plumbing",
       "citySlug": "lincoln",
       "stateCode": "NE",
-      "address": "3730 N 56th St Ste 1, Lincoln, NE, 68507",
-      "phone": "(402) 466-5300",
-      "email": "service@jtkservicesinc.com",
+      "address": "3730 N 56th St, Lincoln, NE, 68504-1775",
+      "phone": "(402) 464-2999",
+      "email": "bobanddonsplumbing@gmail.com",
       "website": "http://www.jtkservicesinc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.05,
       "openingHours": null,
-      "lat": 40.85047,
-      "lon": -96.64383,
+      "lat": 40.85044,
+      "lon": -96.64342,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148514143152",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "osm-node-14252795623",
+      "name": "Next Plumbers",
+      "niche": "plumbing",
+      "citySlug": "lincoln",
+      "stateCode": "NE",
+      "address": "2950 Cornhusker Highway, Lincoln, NE 68504",
+      "phone": "(402) 402-6816",
+      "email": "next1plumber@gmail.com",
+      "website": "https://nextplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.03,
+      "openingHours": "24/7",
+      "lat": 40.8427,
+      "lon": -96.67927,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14252795623",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-a0e337f4-c5b3-42db-9d6e-a33f221ca66b",
       "name": "Spring Plumbing",
       "niche": "plumbing",
@@ -159,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/739960822746237",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-49a4eac6-227d-44c1-9fc5-fc09f9203fae",
       "name": "Midtown Plumbing",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155066244532712",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-332eade4-4013-491d-a215-9d3e5bd4f065",
       "name": "Davis Plumbing",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/498358756884038",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-a0da74af-8f4e-4f6d-a614-d8a1193ee136",
       "name": "Lincoln Winwater Works Co.",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134121487763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-f37826d7-3aa5-4f9c-9541-d183648c10ce",
       "name": "Patriot Plumbing, Heating & AC",
       "niche": "plumbing",
@@ -255,59 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1391192444509340",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "osm-node-14252795623",
-      "name": "Next Plumbers",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "2950 Cornhusker Highway, Lincoln, NE 68504",
-      "phone": "(402) 402-6816",
-      "email": "next1plumber@gmail.com",
-      "website": "https://nextplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.13,
-      "openingHours": "24/7",
-      "lat": 40.8427,
-      "lon": -96.67927,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14252795623",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-afc51a8f-afc2-4991-9a63-9b99efcb4ad1",
-      "name": "Bethany Repair Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "2322 N Cotner, Lincoln, NE, 68507",
-      "phone": "(402) 304-9133",
-      "email": "bethanyplumbing@gmail.com",
-      "website": "http://www.thedrainspecialist.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.59,
-      "openingHours": null,
-      "lat": 40.8358,
-      "lon": -96.63004,
-      "categories": [
-        "automotive_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-7a33d566-ab4c-46ba-b1ca-0675f684216d",
       "name": "Simmons Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-d1c9645d-3a2e-4f19-b587-1d72fb129efc",
       "name": "Biggerstaff Plumbing Heating & Air",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-9be81000-e60e-4d09-928b-f85e2d54cfee",
       "name": "Folmerservice",
       "niche": "plumbing",
@@ -375,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/544675355402743",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-27e9156e-9fe2-4f88-b4f2-40069b9a2c6b",
       "name": "Craig Hansen Plumbing",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/326100460754556",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-5bacd439-efd3-4dd7-b045-38ff37081918",
       "name": "Bob Nohavec Plumbing Inc",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-40a99318-9c58-4c1a-be88-618e09b25fa3",
       "name": "ServiceOne Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-01b5f030-1c6b-4ef2-b46a-9d283fff53c8",
       "name": "Primetime Plumbers Lincoln",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-ebcdb896-55c4-4950-a588-e3f78a6db91e",
       "name": "Taylor's Drain & Sewer Service",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-b2c3aabf-632a-4b08-bd6c-1a9346d1bbc6",
       "name": "Bigfoot Sewer Drain and Plumbing Repair",
       "niche": "plumbing",
@@ -520,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-57825c3d-1131-47e9-ba7b-f648ff97559d",
       "name": "John Henry's Plumbing, Heating, Air and Electrical",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-d9d44059-5b98-42d0-8144-988e65507707",
       "name": "Select Plumbing",
       "niche": "plumbing",
@@ -568,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-3df6f395-f192-425c-9bb7-202f8ccc6ba0",
       "name": "Lincoln Winpump",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-c2586aad-0d52-42bf-912c-483d8b85c2c9",
       "name": "Mark's Plumbing",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-e90b14fe-34fc-439c-8eb9-1d480a4ab8c6",
       "name": "Action Plumbing, Heating, A/c & Electrical",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-2c202fd8-4ba7-4f61-95d3-66c0b1c368f9",
       "name": "Reddick Plumbing",
       "niche": "plumbing",
@@ -664,34 +640,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-626d494e-4108-465a-983c-cea1eeb62355",
-      "name": "Green's Furnace & Plumbing",
+      "rank": 27,
+      "id": "ov-761b5b1e-1028-4fc6-8749-ebc5304c9886",
+      "name": "Green Furnace & Plumbing Co.",
       "niche": "plumbing",
       "citySlug": "lincoln",
       "stateCode": "NE",
-      "address": "1701 Cushman Dr, Lincoln, NE, 68512",
+      "address": "4200 N 48th St, Lincoln, NE, 68504",
       "phone": "(402) 467-4444",
       "email": null,
       "website": "http://callgreens.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.05,
+      "score": 56.04,
       "openingHours": null,
-      "lat": 40.76185,
-      "lon": -96.69718,
+      "lat": 40.85565,
+      "lon": -96.65363,
       "categories": [
         "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-10a48dc0-ddc0-4fcd-922b-2e33496f2aa1",
       "name": "Matt'S Sewer And Drain",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-97b97a66-e143-4ffb-9b2f-d9c3834f154a",
       "name": "Bryant Air Conditioning, Heating, Electrical & Plumbing",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-4273d458-fb5b-4a6f-80ff-e6d244750df9",
       "name": "Bouwens Plumbing Inc",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-3a11e7c6-766e-4fde-a5ca-f4e8d3b62029",
       "name": "Prairie Mechanical Corporation",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-eb3096ef-aebc-401c-8875-aaa1227605e8",
       "name": "JC Plus Plumbing",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-745c3c41-3f36-4b7d-9d29-8eb983e221ab",
       "name": "Fast Freddy's Plumbing",
       "niche": "plumbing",
@@ -832,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-873d1d75-12cc-47e6-a579-69937b5d6d7a",
-      "name": "Bethany Repair Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "5325 S 79th St, Lincoln, NE, 68516",
-      "phone": "(402) 304-9133",
-      "email": null,
-      "website": "http://www.thedrainspecialist.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.61,
-      "openingHours": null,
-      "lat": 40.75983,
-      "lon": -96.61446,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-612317ec-cd23-4baf-b673-9843c39f4fdf",
       "name": "Excel Plumbing",
       "niche": "plumbing",
@@ -880,34 +832,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-2d4e156f-3bd3-4475-90a6-0d7653005d3c",
-      "name": "Lincoln Sewer & Drain Plumbing",
+      "rank": 35,
+      "id": "ov-c0c85384-3ea0-486c-9801-156a086ab2d7",
+      "name": "THE DRAIN SPECIALISTS- Bethany Repair Plumbing and Rooter",
       "niche": "plumbing",
       "citySlug": "lincoln",
       "stateCode": "NE",
-      "address": "2905 W Denton Rd, Lincoln, NE, 68523",
-      "phone": "(402) 423-3954",
+      "address": "5325 S 79th St, Lincoln, NE, 68516",
+      "phone": "(402) 304-9133",
       "email": null,
-      "website": "http://lincolnseweranddrain.com/",
+      "website": "http://www.thedrainspecialist.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.57,
+      "score": 55.48,
       "openingHours": null,
-      "lat": 40.74096,
-      "lon": -96.76124,
+      "lat": 40.72854,
+      "lon": -96.68967,
       "categories": [
-        "professional_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
+      "id": "ov-b6574da0-ebc5-466c-ac00-791a0d209a37",
+      "name": "King and sons plumbing",
+      "niche": "plumbing",
+      "citySlug": "lincoln",
+      "stateCode": "NE",
+      "address": "6007 N 14th St, Lincoln, NE, 68521-8910",
+      "phone": "(402) 486-0606",
+      "email": "kingandsonsplumbing@yahoo.com",
+      "website": "http://www.kingandsonsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.77,
+      "openingHours": null,
+      "lat": 40.87225,
+      "lon": -96.70177,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 37,
       "id": "ov-6b0de4d9-1a17-40cc-8e24-fd609e05308d",
       "name": "A&B Plumbing Inc.",
       "niche": "plumbing",
@@ -924,38 +900,14 @@
       "lat": 40.79489,
       "lon": -96.69506,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "osm-node-11450209661",
-      "name": "Cornhusker Winnelson",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "3200 North 19th Street, Lincoln, NE 68521",
-      "phone": "(402) 434-2600",
-      "email": null,
-      "website": "https://www.winsupplyinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.09,
-      "openingHours": "Mo-Fr 07:00-17:00",
-      "lat": 40.84394,
-      "lon": -96.69316,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11450209661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-2e95c928-85ab-49ac-af08-e5141430aa6b",
       "name": "Plumber in the Lincoln Area Services",
       "niche": "plumbing",
@@ -972,38 +924,14 @@
       "lat": 40.77732,
       "lon": -96.7095,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
-      "id": "ov-c0c85384-3ea0-486c-9801-156a086ab2d7",
-      "name": "THE DRAIN SPECIALISTS- Bethany Repair Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "5325 S 79th St, Lincoln, NE, 68516",
-      "phone": "(402) 304-9133",
-      "email": null,
-      "website": "http://www.thedrainspecialist.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.6,
-      "openingHours": null,
-      "lat": 40.72854,
-      "lon": -96.68967,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-861785bc-31a0-4509-9c9d-96552d14b2bc",
       "name": "Aqua Systems of Nebraska",
       "niche": "plumbing",
@@ -1023,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/171919362879632",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-23f7179d-9b47-4e86-8bce-4e9561789182",
       "name": "Giebelhaus-Hoffman & Dorsey Plumbing",
       "niche": "plumbing",
@@ -1048,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-54083f16-776c-40d5-8355-f8ed664f24ea",
       "name": "464 Steamfitters & Plumbers",
       "niche": "plumbing",
@@ -1071,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157855480912385",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-35672459-29cd-4e1c-8fa7-075a5e224d8e",
       "name": "Liberty Mechanical",
       "niche": "plumbing",
@@ -1096,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "ov-ec2ff34b-f894-4a94-b889-e5710de44a29",
       "name": "Norman Plumbing",
       "niche": "plumbing",
@@ -1120,34 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-761b5b1e-1028-4fc6-8749-ebc5304c9886",
-      "name": "Green Furnace & Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "4200 N 48th St, Lincoln, NE, 68504",
-      "phone": "(402) 467-4444",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.04,
-      "openingHours": null,
-      "lat": 40.85565,
-      "lon": -96.65363,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-dece1ba8-2fb1-401c-afa7-5b182e2cabf4",
       "name": "D & D Plumbing Heating A/C & Refrigeration",
       "niche": "plumbing",
@@ -1168,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-2c214adc-9019-4d76-b5a4-1ff337ce718a",
       "name": "Mike Standley Plumbing",
       "niche": "plumbing",
@@ -1191,35 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112501224402588",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-b6574da0-ebc5-466c-ac00-791a0d209a37",
-      "name": "King and sons plumbing",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "6007 N 14th St, Lincoln, NE, 68521-8910",
-      "phone": "(402) 486-0606",
-      "email": "kingandsonsplumbing@yahoo.com",
-      "website": "http://www.kingandsonsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.5,
-      "openingHours": null,
-      "lat": 40.87225,
-      "lon": -96.70177,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/988956027634258",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-a0203583-9d95-4969-a8c5-ae3ca9bb5bc7",
       "name": "Matt's Plumbing",
       "niche": "plumbing",
@@ -1239,35 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104697984305972",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
-      "id": "ov-7c070e27-7409-4753-9a29-3b76e19df1a8",
-      "name": "King & Sons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "1151 Saunders Ave, Lincoln, NE, 68521-2328",
-      "phone": "(402) 486-0606",
-      "email": null,
-      "website": "http://kingandsonsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.13,
-      "openingHours": null,
-      "lat": 40.83631,
-      "lon": -96.70428,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 47,
       "id": "ov-2e07c9ce-999b-451d-b966-d4b6b03fcb55",
       "name": "Peak Plumbing",
       "niche": "plumbing",
@@ -1288,82 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
-      "id": "ov-11f343d7-7b31-4ff6-aa97-220434e5979f",
-      "name": "Roto-Rooter Lincoln, NE",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "3901 W Cavalry Ct, Lincoln, NE, 68528",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/lincoln/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.79,
-      "openingHours": null,
-      "lat": 40.81366,
-      "lon": -96.70258,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLincolnNE/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 55,
-      "id": "ov-584d9bcb-9316-49ba-95ce-e9a0fdd2b8fc",
-      "name": "Bob and Dons Plumbing of Lincoln Inc",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "3730 N 56th St, Lincoln, NE, 68504-1775",
-      "phone": "(402) 464-2999",
-      "email": "bobanddonsplumbing@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.24,
-      "openingHours": null,
-      "lat": 40.85044,
-      "lon": -96.64342,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102508151452672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
-      "id": "ov-e2b5b9dc-2dbc-48fb-9d3b-759e38668e7b",
-      "name": "Bob & Don's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "NE",
-      "address": "4810 Adams St, Lincoln, NE, 68504-2121",
-      "phone": "(402) 464-2999",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.07,
-      "openingHours": null,
-      "lat": 40.84286,
-      "lon": -96.65327,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 57,
+      "rank": 48,
       "id": "ov-615a988b-942d-4f05-8602-b422b5c81579",
       "name": "Lincoln Mechanical",
       "niche": "plumbing",
@@ -1384,7 +1168,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

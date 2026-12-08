@@ -14,9 +14,9 @@
     "lon": -117.8218,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 72,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 63,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,11 +111,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/188166934664596",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-ba008d9b-bb09-46fd-860a-2dec6452d32e",
+      "name": "Old Towne Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "orange",
+      "stateCode": "CA",
+      "address": "112 E Chapman Ave, Orange, CA, 92866-1454",
+      "phone": "(714) 532-6274",
+      "email": "info@oldtowneplumbing.com",
+      "website": "http://www.oldtowneplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.26,
+      "openingHours": null,
+      "lat": 33.78761,
+      "lon": -117.85223,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-6a2c9802-d201-460e-b66f-086e031a7cfc",
+      "name": "Service Lion Plumbing and Rooter",
+      "niche": "plumbing",
+      "citySlug": "orange",
+      "stateCode": "CA",
+      "address": "521 W Briardale Ave, Orange, CA, 92865",
+      "phone": "(657) 567-7305",
+      "email": "servicerequests@callservicelion.com",
+      "website": "http://www.callservicelion.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.23,
+      "openingHours": null,
+      "lat": 33.81726,
+      "lon": -117.85782,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-68eb491b-541c-420c-9e5b-5ca4336a7f16",
       "name": "Do It Right Plumbers Inc.",
       "niche": "plumbing",
@@ -136,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/dirplumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-1fd9b27f-4e0f-449f-a8cf-667f235ffcc7",
       "name": "P&M Plumbing",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/m_heating",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-ba117c6c-693e-4afb-8327-ac2b75da96a1",
       "name": "Ace Construction and Plumbing",
       "niche": "plumbing",
@@ -172,7 +220,7 @@
       "address": "1127 E Del Mar Ave, Orange, CA, 92865",
       "phone": "(714) 335-7596",
       "email": "team@acedesignoc.com",
-      "website": "https://www.instagram.com/aceconstructiondesign",
+      "website": "http://ace-construction.org/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.6,
@@ -183,35 +231,11 @@
         "building_or_construction_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162960687057173",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-b3cf351b-e07d-4a3b-b180-dcc93da8d063",
-      "name": "Ua Local 582 Plumbers & Steamfitters",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1916 W Chapman Ave, Orange, CA, 92868-2608",
-      "phone": "(714) 978-0582",
-      "email": null,
-      "website": "https://ualocal582.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.39,
-      "openingHours": null,
-      "lat": 33.78757,
-      "lon": -117.87303,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-f4999fec-b778-4290-88da-28e8de9b00db",
       "name": "Moffett Plumbing & Air",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-2fde751d-9cc0-476e-982a-34d2c3161de4",
       "name": "H2O Leak Pros",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111169935025379",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-ed53c559-3ade-49c7-8a56-4d55658cc713",
       "name": "Water Heaters Only, Inc",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-5e4ae54e-7186-4a61-83d3-4b1c9c106e2b",
       "name": "Gallagher Plumbing",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-54c63643-c0ba-4148-86d7-3b7b5abfce46",
       "name": "All Pro Jetting & Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-24c2002f-46f2-483b-aee0-ba230ca0c8c3",
       "name": "Water Leak Detector Usa",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-e65a1859-9963-4d5f-8785-a33aac06b456",
       "name": "P B Plumbing",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-9cb1de07-c9d5-4f4d-846e-3163aee845ae",
       "name": "Evans Leak Detection and Slab Leak Repair",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-1b418966-da65-450d-b741-bdc7505c30b9",
       "name": "Biard & Crockett Plumbing, Heating, And Air Conditioning",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-d1f5382a-2d5c-475b-ad2a-0a056a518f3e",
       "name": "The Power Plumber",
       "niche": "plumbing",
@@ -444,14 +468,14 @@
       "lat": 33.80392,
       "lon": -117.85423,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-6d1541cf-497f-4c1e-965a-788d02f2ba38",
       "name": "Super Line Plumbers Orange",
       "niche": "plumbing",
@@ -471,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115185291574027",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-8c260134-5b62-4987-9d6c-321a3df4da20",
       "name": "Rooter Man Plumbing",
       "niche": "plumbing",
@@ -496,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-ad99ba0e-1452-4a6e-939f-0fa305293d00",
       "name": "Rescue Rooter",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-9db7b736-2d13-4289-8498-7e095b9ddd2f",
       "name": "County Wide Plumbing Heating and Air",
       "niche": "plumbing",
@@ -544,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-37125696-3345-45f8-b097-41e9a94bd2da",
       "name": "Elder & Young Plumbing",
       "niche": "plumbing",
@@ -568,31 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "ov-1adabeee-a2f1-4c2e-9532-6dac0a825b2c",
-      "name": "Global Plumbing & Fire Supply",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1247 N Batavia St, Orange, CA, 92867",
-      "phone": "(714) 288-2087",
-      "email": null,
-      "website": "https://www.gpfsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 33.80812,
-      "lon": -117.86154,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/499040887180887",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,58 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
-      "id": "ov-0c2ca676-2c5c-4143-abb3-d21654f92c27",
-      "name": "Old Towne Plumbing",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "811 W Barkley Ave, Orange, CA, 92868",
-      "phone": "(714) 532-6274",
-      "email": null,
-      "website": "http://oldtowneplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 33.80143,
-      "lon": -117.86095,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-5a2fdab0-def0-4d44-9e6f-a6d6e87187cc",
-      "name": "Service Lion Plumbing Heating Air Electric",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "521 W Briardale Ave, Orange, CA, 92865",
-      "phone": "(714) 622-7698",
-      "email": null,
-      "website": "https://callservicelion.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 33.81706,
-      "lon": -117.85774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
       "id": "ov-98446c5c-1010-48e6-b258-417c78915996",
       "name": "Regency Plumbing & Piping Inc",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-d44be9c5-8fd7-429a-9922-a9a0723bda88",
       "name": "Donnie Smith Plumbing",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-8deeeeb8-b8a1-4f4e-94ac-8832e5a24d72",
       "name": "Heaton & Son Plumbing",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-52e347a0-8cbe-4785-bc90-b5e881d67f28",
       "name": "We Care Plumbing, Heating And Air",
       "niche": "plumbing",
@@ -760,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-f53ed796-4ee0-457d-8bac-88cf9104be04",
       "name": "Elite Rooter Orange",
       "niche": "plumbing",
@@ -784,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-b344def3-62e0-41bf-950b-60c4612e216d",
       "name": "Radiant Water",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-217d0bdf-75fb-4bc8-b767-3e5710afb2c8",
       "name": "Degennaro Plumbing",
       "niche": "plumbing",
@@ -832,34 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-ba7c1468-18ba-45c5-8bc8-0fb785c50a6b",
-      "name": "Superior Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "20351 Acre, Orange, CA, 92869",
-      "phone": "(714) 744-8045",
-      "email": null,
-      "website": "http://www.ocsuperiorplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.17,
-      "openingHours": null,
-      "lat": 33.80912,
-      "lon": -117.7764,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-f4f75b63-b0fa-4d09-80a0-0f9b54206508",
       "name": "Knights Plumbing",
       "niche": "plumbing",
@@ -876,14 +804,14 @@
       "lat": 33.80671,
       "lon": -117.86893,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-f9b2f09e-54db-4a23-b39e-c2d81de08d12",
       "name": "Fast Water Heater Company",
       "niche": "plumbing",
@@ -904,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 35,
       "id": "ov-037547eb-f1b2-4f51-9997-395b62a104a4",
       "name": "Done-Rite Plumbing and Rooter",
       "niche": "plumbing",
@@ -928,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 36,
       "id": "ov-9984ac1d-6e42-4d0a-af8f-5ce858b012b5",
       "name": "Orange Coast Plumbing",
       "niche": "plumbing",
@@ -952,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 37,
       "id": "ov-2b776741-3040-42ed-9b5f-92230fcd995c",
       "name": "Orange County Plumbing & Restoration",
       "niche": "plumbing",
@@ -976,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 38,
       "id": "ov-a7122945-48f7-4e32-8ade-90d0f6571ea5",
       "name": "Garrett's Plumbing",
       "niche": "plumbing",
@@ -996,14 +924,14 @@
       "lat": 33.78443,
       "lon": -117.83755,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-c22f91fa-11c2-44c6-9b42-6cb520e5ddf8",
       "name": "Most Valuable Plumber",
       "niche": "plumbing",
@@ -1024,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-b48a197e-be0d-4cf9-a55b-672412a6b0ab",
       "name": "Rhino Rooter Plumbing",
       "niche": "plumbing",
@@ -1048,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-4a701e58-ddd8-4807-a4c8-5555547824da",
       "name": "Modern Culture Plumbing",
       "niche": "plumbing",
@@ -1068,14 +996,14 @@
       "lat": 33.78359,
       "lon": -117.83018,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-4b655c42-f484-40d9-b4a5-1cb070dd1880",
       "name": "Rooter Hero Plumbing",
       "niche": "plumbing",
@@ -1092,62 +1020,14 @@
       "lat": 33.8269,
       "lon": -117.86209,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-ba008d9b-bb09-46fd-860a-2dec6452d32e",
-      "name": "Old Towne Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "112 E Chapman Ave, Orange, CA, 92866-1454",
-      "phone": "(714) 532-6274",
-      "email": "info@oldtowneplumbing.com",
-      "website": "http://www.oldtowneplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.09,
-      "openingHours": null,
-      "lat": 33.78761,
-      "lon": -117.85223,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1637811269849692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
-      "id": "ov-efc00fa0-2721-4d75-9182-efac8869d567",
-      "name": "Pfs Group",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1247 N Batavia St, Orange, CA, 92867-4617",
-      "phone": "(714) 288-2087",
-      "email": null,
-      "website": "http://firesprinklerstore.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.63,
-      "openingHours": null,
-      "lat": 33.80814,
-      "lon": -117.86102,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1333249430056234",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-71172c9c-8f8a-40be-913c-04c1850bea7b",
       "name": "Coastline Plumbing Solutions",
       "niche": "plumbing",
@@ -1167,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/303504913192112",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-407eb130-79ad-4bf6-bf6a-73b7976fffea",
       "name": "J&L Plumbing Services",
       "niche": "plumbing",
@@ -1192,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-207b84cb-ab17-43e6-b0ff-d239aa4d1060",
       "name": "Water Heater Man",
       "niche": "plumbing",
@@ -1215,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1099901853366899",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-f6f9c3ae-e946-4577-9b52-15eb329c9a40",
       "name": "Clean Out Hydro Jetting",
       "niche": "plumbing",
@@ -1240,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-d9b22763-caac-4bf0-9963-9348d372ad22",
       "name": "FHL Plumbing",
       "niche": "plumbing",
@@ -1263,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/619930865085731",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-007aa95b-315a-4b5d-9a6e-3ae691a1a6df",
       "name": "Crave's Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "ov-a57c2503-6b13-4496-ad84-ac3f6bf4d57b",
       "name": "Southwest Plumbing",
       "niche": "plumbing",
@@ -1311,11 +1191,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1004590653055107",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "ov-1211c324-58e7-444d-b11d-e27dd61dca69",
       "name": "Terrana's Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -1336,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-ae241e05-47dd-4547-8cd3-6f19e3dcfcc1",
       "name": "K C Plumbing",
       "niche": "plumbing",
@@ -1360,34 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-544f9dcd-ba8a-4b4b-9714-52faeae785f9",
-      "name": "California Plumbing Parts",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1912 N Batavia St, Orange, CA, 92865-4139",
-      "phone": "(888) 440-9847",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.18,
-      "openingHours": null,
-      "lat": 33.81938,
-      "lon": -117.86255,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 52,
       "id": "ov-8a5f0bba-a7f1-43d1-be90-3a709a9d338b",
       "name": "We Care Plumbing Heating Air and Solar",
       "niche": "plumbing",
@@ -1408,34 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
-      "id": "ov-6a2c9802-d201-460e-b66f-086e031a7cfc",
-      "name": "Service Lion Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "521 W Briardale Ave, Orange, CA, 92865",
-      "phone": "(657) 567-7305",
-      "email": "servicerequests@callservicelion.com",
-      "website": "http://www.callservicelion.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.23,
-      "openingHours": null,
-      "lat": 33.81726,
-      "lon": -117.85782,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/222143977830678",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 53,
       "id": "ov-be0218fa-ec5b-4fb7-b7f1-608a8120b503",
       "name": "Peters Plumbing",
       "niche": "plumbing",
@@ -1455,11 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/663851556819996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 54,
       "id": "ov-316bf8af-b014-4010-a76d-6b8250dfda59",
       "name": "Prestige Plumbing Specialists",
       "niche": "plumbing",
@@ -1479,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/385744317965795",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 55,
       "id": "ov-78d864db-3b14-4b8d-a07b-11f9ebbd35c4",
       "name": "J & P Plumbing",
       "niche": "plumbing",
@@ -1504,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 56,
       "id": "ov-c0d037ca-bfce-45bc-a449-1331671d6c4f",
       "name": "D & E Plumbing",
       "niche": "plumbing",
@@ -1528,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 57,
       "id": "ov-2b2e59c2-eb5c-4422-9529-30044f71251d",
       "name": "Ironwood Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 58,
       "id": "ov-6fdf5abe-c660-4212-a238-5d4dfa4dcce7",
       "name": "Proficient Plumbing & Rooter Inc.",
       "niche": "plumbing",
@@ -1576,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 59,
       "id": "ov-8788a2fa-4823-4154-b219-50b7452681b4",
       "name": "Roto-Rooter Orange, CA",
       "niche": "plumbing",
@@ -1599,59 +1431,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterOrangeCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 67,
-      "id": "ov-749d3218-66ec-46b0-872c-8c068017ec2c",
-      "name": "American Eagle Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1411 N Batavia St Ste 112, Orange, CA, 92867-3526",
-      "phone": "(714) 744-2715",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.13,
-      "openingHours": null,
-      "lat": 33.81105,
-      "lon": -117.86119,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
-      "id": "ov-c1007980-f2c4-42d1-a32b-9cfeb27b4ce3",
-      "name": "Freedom Plumbing Heating Air",
-      "niche": "plumbing",
-      "citySlug": "orange",
-      "stateCode": "CA",
-      "address": "1050 W Katella Ave, Orange, CA, 92867-3551",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.11,
-      "openingHours": null,
-      "lat": 33.8085,
-      "lon": -117.8634,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 69,
+      "rank": 60,
       "id": "ov-53d28943-739f-4d9e-9b41-95195af4b5f3",
       "name": "Mr Drain Plumbing Of Orange",
       "niche": "plumbing",
@@ -1672,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 61,
       "id": "ov-e75e57ff-d95c-49b6-b745-bd72a4f33cae",
       "name": "Carr Plumbing Contractors",
       "niche": "plumbing",
@@ -1696,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 62,
       "id": "ov-0de65daa-f087-42db-abe3-27a0841ad88b",
       "name": "A-ames Plumbing & Heating",
       "niche": "plumbing",
@@ -1720,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 63,
       "id": "ov-275bc8e8-5aa2-4f33-a262-2c84387688e0",
       "name": "So Cal Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -1744,7 +1528,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

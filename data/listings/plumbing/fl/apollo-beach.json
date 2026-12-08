@@ -14,9 +14,9 @@
     "lon": -82.4002,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2011534395814819",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-596e3cae-5020-43bd-8c42-3af18462c9dc",
-      "name": "Apollo Beach Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "apollo-beach",
-      "stateCode": "FL",
-      "address": "135 Silver Falls Dr, Apollo Beach, FL, 33572",
-      "phone": "(813) 645-0300",
-      "email": null,
-      "website": "http://www.apollobeachplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.58,
-      "openingHours": null,
-      "lat": 27.76228,
-      "lon": -82.40181,
-      "categories": [
-        "business_broker"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-46eeba4f-fdc1-4511-b29c-ae245f9ac969",
       "name": "Paradise Bay Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-413a9c2f-e536-4c61-8039-b324da15f36f",
       "name": "A-Stone Plumbing Company of Hillsborough County",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-71ec5a2b-5cd8-4feb-88c9-d4796558c593",
       "name": "Del-Air Heating, Air Conditioning and Plumbing - Apollo Beach",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100607422263146",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

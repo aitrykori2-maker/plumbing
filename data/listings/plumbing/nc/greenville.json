@@ -14,9 +14,9 @@
     "lon": -77.3768,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/456409517561090",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/249957938715139",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-8d523501-e3e1-4a93-bec0-010dc01eed61",
-      "name": "NuBlue Electric, Plumbing and Air",
+      "id": "ov-fbec93c6-b592-4b0b-b8f6-61d1c10b2eae",
+      "name": "Delcor Inc Heating, Cooling, & Plumbing",
       "niche": "plumbing",
       "citySlug": "greenville",
       "stateCode": "NC",
-      "address": "2106 B Stokes Rd, Greenville, NC, 27858",
-      "phone": "(252) 275-6899",
-      "email": null,
-      "website": "https://callnublue.com/service-area/greenville/?utm_source=localfx&utm_medium=organic&utm_campaign=localfx&utm_content=greenville",
+      "address": "834 Rivit St, Greenville, NC, 27834-0846",
+      "phone": "(252) 321-8868",
+      "email": "mark@delcorinc.com",
+      "website": "https://www.delcorinc.com/contact",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.81,
+      "score": 55.35,
       "openingHours": null,
-      "lat": 35.54478,
-      "lon": -77.3166,
+      "lat": 35.57121,
+      "lon": -77.4386,
       "categories": [
-        "electrician"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-9a51f45a-1e56-4cd8-9ee9-e923c52b4753",
-      "name": "Delcor",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "NC",
-      "address": "1905 Old Firetower Rd, Greenville, NC, 27858",
-      "phone": "(252) 321-8868",
-      "email": "jennifer@delcorinc.com",
-      "website": "http://delcorinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.57,
-      "openingHours": null,
-      "lat": 35.56355,
-      "lon": -77.35504,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199866223364680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-1882006e-7182-4eef-bf64-a649fd05d0e8",
       "name": "A-1 Plumbing",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/124124317924133",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-298ce21c-55f5-4f91-b21b-b229bb8552f4",
       "name": "National Water Heater",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-9f70a602-5bd7-4e83-8d8d-0b262629ac30",
       "name": "Ease Plumbing - Greenville, Nc",
       "niche": "plumbing",
@@ -328,55 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-fbec93c6-b592-4b0b-b8f6-61d1c10b2eae",
-      "name": "Delcor Inc Heating, Cooling, & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "NC",
-      "address": "834 Rivit St, Greenville, NC, 27834-0846",
-      "phone": "(252) 321-8868",
-      "email": "mark@delcorinc.com",
-      "website": "https://www.delcorinc.com/contact",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.08,
-      "openingHours": null,
-      "lat": 35.57121,
-      "lon": -77.4386,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/140506935998363",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-c7dc5f82-5c72-403f-8e40-1c5a5f84d25f",
-      "name": "Roto-Rooter Greenville, NC",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "NC",
-      "address": "301 Hooker Rd, Ste 112, Greenville, NC, 27834",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/greenvillenc/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.82,
-      "openingHours": null,
-      "lat": 35.61153,
-      "lon": -77.37521,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterGreenvilleNC",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -95.9042,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 93,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 78,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155185627876033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-9b2ea66b-0a84-445a-abae-7b2a020b222e",
+      "name": "Solid Plumbing",
+      "niche": "plumbing",
+      "citySlug": "tulsa",
+      "stateCode": "OK",
+      "address": "4125 S 68th East Ave Ste E, Tulsa, OK, 74145",
+      "phone": "(918) 960-3170",
+      "email": "brandon@nextgridplumbing.com",
+      "website": "https://solidplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.32,
+      "openingHours": null,
+      "lat": 36.1036,
+      "lon": -95.90074,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-b7b3a411-2213-42cd-8778-70086dd2a7dd",
       "name": "Hudson Plumbing Heating Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107084779344458",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-8ef8d488-fc80-459d-b00a-f72fbc9a5e89",
       "name": "Chadwick Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-2180f569-4f8c-4a62-a111-23eee1f8099a",
       "name": "CRS Plumbing and Mechanical",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2011739735716871",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-3b1e132e-643a-42e9-9ab6-071a017d3690",
-      "name": "Wise Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "5649 S Mingo Rd Unit D, Tulsa, OK, 74146",
-      "phone": "(918) 482-4222",
-      "email": "info@wiseplumb.com",
-      "website": "http://wiseplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.99,
-      "openingHours": null,
-      "lat": 36.08178,
-      "lon": -95.86859,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107287025315426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -175,16 +175,16 @@
       "website": "https://wootenknockoutplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.24,
+      "score": 61.14,
       "openingHours": null,
       "lat": 36.07604,
       "lon": -96.0291,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/12294016414",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -228,16 +228,16 @@
       "lat": 36.08768,
       "lon": -95.83712,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/aircomfortsolutionsok/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-618d20d8-f6c9-4798-bd8b-fcce615d74df",
-      "name": "Roto-Rooter",
+      "id": "ov-accdcdcb-1c9d-4123-a7f4-2f8718b3a8ac",
+      "name": "Roto-Rooter Tulsa, OK",
       "niche": "plumbing",
       "citySlug": "tulsa",
       "stateCode": "OK",
@@ -247,16 +247,16 @@
       "website": "https://www.rotorooter.com/tulsa/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.02,
+      "score": 57.88,
       "openingHours": null,
-      "lat": 36.07933,
-      "lon": -95.85815,
+      "lat": 36.15514,
+      "lon": -95.98949,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/alertplumbingheatair",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,58 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-7b9a2f22-dfa5-4d13-8b67-fdedf74ff339",
-      "name": "Maston's Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "4107 S 72nd East Ave, Tulsa, OK, 74145",
-      "phone": "(918) 998-1930",
-      "email": null,
-      "website": "https://mastonstulsa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 36.10395,
-      "lon": -95.8968,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-9b2ea66b-0a84-445a-abae-7b2a020b222e",
-      "name": "Solid Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "4125 S 68th East Ave Ste E, Tulsa, OK, 74145",
-      "phone": "(918) 960-3170",
-      "email": null,
-      "website": "https://solidplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 36.1036,
-      "lon": -95.90074,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-75f7048f-2dd7-4ecb-84a1-bd46729266cc",
       "name": "Niagara Plumbing",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120265744498209",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-9c9599d9-336d-4121-9401-629957b0c411",
       "name": "York Plumbing",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/341007309336037",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-b95dbb13-3bef-4e44-9380-d5e0ae55261c",
       "name": "R & L Plumbing Co",
       "niche": "plumbing",
@@ -520,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-faa518d1-290c-4dc9-82ab-b5f41ea328aa",
-      "name": "Allied Plumbing, Heat and Air",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "1407 S Harvard Ave, Tulsa, OK, 74112",
-      "phone": "(918) 744-1000",
-      "email": null,
-      "website": "http://alliedplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 36.14209,
-      "lon": -95.94036,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-e020719e-b684-4e98-ab49-b2aa6080c3eb",
       "name": "Headrick Plumbing Co Inc",
       "niche": "plumbing",
@@ -568,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-d44a720b-539b-4346-9838-5b33e7b0624d",
-      "name": "York Plumbing - Tulsa Plumbing Company, Tulsa Plumbers",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "8510 E 44th St, Tulsa, OK, 74145-4827",
-      "phone": "(918) 833-3200",
-      "email": null,
-      "website": "https://www.yorkplumbingtulsa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 36.09912,
-      "lon": -95.88142,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-3db00c33-0366-4761-b6ac-b1d69b482505",
-      "name": "Acts of Service Plumbing Broken Arrow",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "11423 B E 19th St, Tulsa, OK, 74128",
-      "phone": "(918) 891-1737",
-      "email": null,
-      "website": "http://www.actsofserviceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 36.13574,
-      "lon": -95.84845,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-2c0e59ef-4b43-4108-ab57-e8de4a25332f",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -640,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
       "id": "ov-8d742dd4-633b-46fc-ac5a-1e91142c32f9",
       "name": "Discount Drains",
       "niche": "plumbing",
@@ -664,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-6e82525b-2c5d-4c32-ae89-ebd5834e94bc",
-      "name": "Williams Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "10321 E 47th Pl, Tulsa, OK, 74146-4812",
-      "phone": "(918) 205-7845",
-      "email": null,
-      "website": "http://www.williamsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.06,
-      "openingHours": null,
-      "lat": 36.09508,
-      "lon": -95.86047,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 23,
       "id": "ov-cf3c21c0-c8a3-47ce-a223-7b32c46a62d7",
       "name": "A A Electric & Plumbing Inc",
       "niche": "plumbing",
@@ -712,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 24,
       "id": "ov-4b378ab9-3f2d-45f4-97c5-95ce6d0e3b66",
       "name": "American Pipe Bending",
       "niche": "plumbing",
@@ -736,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 25,
       "id": "ov-9100b23c-dc15-4afb-8b15-cc8532295ca9",
       "name": "Aaa Auger Plumbing Services",
       "niche": "plumbing",
@@ -760,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 26,
       "id": "ov-7b5773a1-0259-4b7f-8141-bbf85653ce16",
       "name": "Ellis Bros Plumbing",
       "niche": "plumbing",
@@ -783,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1378255899075888",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-47cd622a-9a28-4a85-9ecd-9cb3be8cd55d",
       "name": "Tulsa Plumbing And Remodeling, Llc",
       "niche": "plumbing",
@@ -808,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-ee0e8a26-3574-43e5-81c1-625f721955b9",
       "name": "Acme Plumbing & Heating Co",
       "niche": "plumbing",
@@ -828,38 +684,14 @@
       "lat": 36.16242,
       "lon": -95.97763,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-e168db63-90b9-47ee-82f5-c5eaa211cb87",
-      "name": "Acts of Service Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "7920 S 85 e Ave, tulsa, OK, 74133",
-      "phone": "(918) 891-1737",
-      "email": null,
-      "website": "http://actsofserviceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.84,
-      "openingHours": null,
-      "lat": 36.04901,
-      "lon": -95.88142,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 29,
       "id": "ov-15917fc8-d9d1-470f-a100-eefa7f4cbb70",
       "name": "Infinity Plumbing Services",
       "niche": "plumbing",
@@ -880,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 30,
       "id": "ov-2990b47f-bbcb-4cfa-8977-8c9e893c5020",
       "name": "Southeast Plumbing Inc",
       "niche": "plumbing",
@@ -904,34 +736,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-69ee5178-3492-42d1-af95-1f5876f3bbfc",
-      "name": "Plumbline Ministries, Inc.",
+      "rank": 31,
+      "id": "osm-node-8757770406",
+      "name": "Locke Supply 41 (Plumbing)",
       "niche": "plumbing",
       "citySlug": "tulsa",
       "stateCode": "OK",
-      "address": "8990 S Sheridan Rd Ste A, Tulsa, OK, 74133",
-      "phone": "(918) 477-9068",
+      "address": "5670 South Garnett Road East, Tulsa, OK 74146",
+      "phone": "(918) 252-5619",
       "email": null,
-      "website": "http://www.plumblineonline.com/",
+      "website": "https://lockesupply.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.53,
-      "openingHours": null,
-      "lat": 36.03254,
-      "lon": -95.90494,
+      "score": 55.7,
+      "openingHours": "Mo-Fr 07:30-17:00, Sa 07:30-12:00",
+      "lat": 36.08075,
+      "lon": -95.8527,
       "categories": [
-        "family_counseling"
+        "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/8757770406",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 32,
       "id": "ov-fde0b1a1-95f0-4f68-bf81-c79e2b5e7e3f",
       "name": "Cooper Perry Plumbing",
       "niche": "plumbing",
@@ -952,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 33,
       "id": "ov-f6a90d7d-a6b3-4386-8ae4-000db54c0604",
       "name": "Wooten Plumbing",
       "niche": "plumbing",
@@ -976,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-eb34de8b-c528-4ba7-b7a4-23ac5d90f51e",
       "name": "Clear Creek Plumbing",
       "niche": "plumbing",
@@ -999,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/403510443033143",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 35,
       "id": "ov-4a384f8a-4465-42da-95e6-0bebe742a4b7",
       "name": "Wooten Knockout Plumbing",
       "niche": "plumbing",
@@ -1024,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 36,
       "id": "ov-cee30709-7b03-48bf-bfd1-076fafe28009",
       "name": "Stevenson Service Plumbing",
       "niche": "plumbing",
@@ -1048,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 37,
       "id": "ov-64cb32bf-c41e-4b12-9916-ad316265f2fc",
       "name": "Total Plumbing & Drain",
       "niche": "plumbing",
@@ -1071,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154727607896017",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 38,
       "id": "ov-823a925f-5512-4502-af61-5a4947995cbc",
       "name": "Harp Services",
       "niche": "plumbing",
@@ -1096,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 39,
       "id": "ov-8d4a681b-6dd1-4817-80aa-77c492c8805d",
       "name": "Sooner Plumbing",
       "niche": "plumbing",
@@ -1120,58 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-bc4485b2-5112-4131-aac0-db1a80dafa5c",
-      "name": "Duvall Plumbing Heating and Cooling",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "11059 S Memorial Dr, Tulsa, OK, 74133",
-      "phone": "(918) 221-5662",
-      "email": null,
-      "website": "http://duvallplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.06,
-      "openingHours": null,
-      "lat": 36.0038,
-      "lon": -95.88582,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
-      "id": "osm-way-384547230",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "7102 East 11th Street South, Tulsa, OK 74112",
-      "phone": "(539) 444-2656",
-      "email": null,
-      "website": "https://www.ferguson.com/store/ok/tulsa/mechanicalindustrial-0262",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": "Sa-Su off; Mo-Fr 07:30-16:30; PH \"Holiday hours may vary.\"",
-      "lat": 36.14729,
-      "lon": -95.89697,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/384547230",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
+      "rank": 40,
       "id": "ov-d080bc49-da82-496d-b6e2-9203e6a25436",
       "name": "Galli Plumbing Services, INC",
       "niche": "plumbing",
@@ -1191,83 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1691184784235403",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "osm-node-8757770415",
-      "name": "Locke Supply",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "3720 East Admiral Place South, Tulsa, OK 74115",
-      "phone": "(918) 582-8821",
-      "email": null,
-      "website": "https://lockesupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.05,
-      "openingHours": "Mo-Fr 07:30-17:00, Sa 07:30-12:00",
-      "lat": 36.16028,
-      "lon": -95.93532,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8757770415",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
-      "id": "ov-03ee380d-eeab-47cc-a8be-ff0b0640bf36",
-      "name": "Plumbline Ministries, Inc. - Stickman Teaching",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "8222 E 103rd St, Tulsa, OK, 74133-7026",
-      "phone": "(918) 477-9068",
-      "email": "plumblineministriesstickman@gmail.com",
-      "website": "http://www.plumblineonline.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.82,
-      "openingHours": null,
-      "lat": 36.01308,
-      "lon": -95.88422,
-      "categories": [
-        "religious_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/640586226563647",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
-      "id": "osm-node-8757770406",
-      "name": "Locke Supply 41 (Plumbing)",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "5670 South Garnett Road East, Tulsa, OK 74146",
-      "phone": "(918) 252-5619",
-      "email": null,
-      "website": "https://lockesupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.8,
-      "openingHours": "Mo-Fr 07:30-17:00, Sa 07:30-12:00",
-      "lat": 36.08075,
-      "lon": -95.8527,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8757770406",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 41,
       "id": "ov-ad794fe3-7549-45fe-9132-1b9e60152872",
       "name": "Quality Heating, Cooling, Plumbing & Electric",
       "niche": "plumbing",
@@ -1288,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 42,
       "id": "ov-e8db2a05-0ee5-47a6-96a2-f39e61655518",
       "name": "King Plumber, LLC",
       "niche": "plumbing",
@@ -1312,10 +1024,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 43,
+      "id": "osm-way-1288766291",
+      "name": "Roto-Rooter",
+      "niche": "plumbing",
+      "citySlug": "tulsa",
+      "stateCode": "OK",
+      "address": "5700 South 107th Avenue East, Tulsa, OK 74146",
+      "phone": "(918) 609-9095",
+      "email": null,
+      "website": "https://www.rotorooter.com/tulsa/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.71,
+      "openingHours": null,
+      "lat": 36.07903,
+      "lon": -95.85818,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/1288766291",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 44,
       "id": "ov-15ac55ff-24fa-4b89-a320-84dbdbaccce5",
       "name": "Big C's Plumbing Services",
       "niche": "plumbing",
@@ -1335,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/272821469793451",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 45,
       "id": "ov-90faefba-19cd-4640-b6f8-5ddf8b292ce2",
       "name": "Quest Plumbing Inc",
       "niche": "plumbing",
@@ -1360,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 46,
       "id": "ov-c8156d56-58a8-4f3d-b3d7-cc0596fcea73",
       "name": "Service Experts Tulsa",
       "niche": "plumbing",
@@ -1383,11 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1146982235382937",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 47,
       "id": "ov-2862226c-7202-46d6-aa3b-138bd3838b5c",
       "name": "Top Quality Plumbing",
       "niche": "plumbing",
@@ -1407,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1006147165913883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 48,
       "id": "ov-ef53b315-28b5-4704-a848-887651f7e925",
       "name": "One Way Plumbing",
       "niche": "plumbing",
@@ -1431,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/188918331648542",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 49,
       "id": "ov-13737bf4-1f68-4050-a8eb-b09e0a4b0bbf",
       "name": "Plumb Crazy Plumbing",
       "niche": "plumbing",
@@ -1456,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 50,
       "id": "ov-de1bff25-b3cd-48bc-8469-3597194ebdf6",
       "name": "Action Plumbing & Drain",
       "niche": "plumbing",
@@ -1479,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204456566270838",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 51,
       "id": "ov-f208e3fc-d9a5-4aa6-ad8b-fb47f778fb1e",
       "name": "Remco Supply Inc",
       "niche": "plumbing",
@@ -1504,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 52,
       "id": "ov-33a126c5-5a1b-46f7-9c85-d114fc0c755b",
       "name": "Pacific Plumbing Inc.",
       "niche": "plumbing",
@@ -1528,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 53,
       "id": "ov-75f8c97a-9f91-4fb1-af27-806a343f46a1",
       "name": "E C Plumbing & Drain",
       "niche": "plumbing",
@@ -1548,14 +1284,14 @@
       "lat": 36.09561,
       "lon": -95.86295,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 54,
       "id": "ov-b8861eb7-9cfb-46de-b446-1551cf374ba0",
       "name": "Star Plumbing",
       "niche": "plumbing",
@@ -1576,10 +1312,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 55,
+      "id": "ov-813d0499-6e1f-4f8d-8445-201d95ec8a52",
+      "name": "L & M Plumbing Contractors",
+      "niche": "plumbing",
+      "citySlug": "tulsa",
+      "stateCode": "OK",
+      "address": "5426 S 108th East Ave, Tulsa, OK, 74146-5817",
+      "phone": "(918) 622-2955",
+      "email": null,
+      "website": "http://www.totalplumbingsolutionswy.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.87,
+      "openingHours": null,
+      "lat": 36.08619,
+      "lon": -95.85734,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 56,
       "id": "ov-210a0e1b-1a01-407d-9808-bcdf39fcebdb",
       "name": "AvantGarde Plumbing And Drain",
       "niche": "plumbing",
@@ -1600,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 57,
       "id": "ov-961326a8-de25-4b25-80a3-3687d48d9d51",
       "name": "Drain Cleaning Services",
       "niche": "plumbing",
@@ -1624,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 58,
       "id": "ov-f3ecf42d-bff6-4813-aee9-577999452bbb",
       "name": "Leak Detection Pros",
       "niche": "plumbing",
@@ -1647,11 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/543316768868596",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 59,
       "id": "ov-311080c3-a082-41f5-b7c1-bb07174d0d5c",
       "name": "Tulsa DunRite Plumbing & Remodeling - OK 66727",
       "niche": "plumbing",
@@ -1671,35 +1431,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/328253273894694",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
-      "id": "ov-50285877-43d9-43d0-8abe-2acad1ce502f",
-      "name": "Next Grid Commercial Utilities and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "4125 S 68th East Ave, Tulsa, OK, 74145-4619",
-      "phone": "(918) 409-5803",
-      "email": "brandon@nextgridplumbing.com",
-      "website": "http://nextgridplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.68,
-      "openingHours": null,
-      "lat": 36.10355,
-      "lon": -95.90095,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1249299868275258",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 71,
+      "rank": 60,
       "id": "ov-8a86c271-ebcb-4c78-bdb2-9ecc4791b506",
       "name": "All American Plumbing",
       "niche": "plumbing",
@@ -1720,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 61,
       "id": "ov-4d867fce-41fe-4d8e-89ab-0e65ac676375",
       "name": "LEE Plumbing, Heat & Air, Electrical",
       "niche": "plumbing",
@@ -1743,11 +1479,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107154164896639",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 62,
       "id": "ov-cf07bbfd-1951-4cc3-8d54-924360ad985e",
       "name": "Dependable Plumbing & Rooter Service LLC",
       "niche": "plumbing",
@@ -1767,11 +1503,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/205494722994495",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 63,
       "id": "ov-a94d72fc-ce2e-40c7-9439-1fde625f458f",
       "name": "Santa Fe Rooter Plumbing Services",
       "niche": "plumbing",
@@ -1788,14 +1524,14 @@
       "lat": 36.17609,
       "lon": -95.93928,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 64,
       "id": "ov-1c507a71-c2f3-428e-8e7a-005ec082a926",
       "name": "First Response Plumbing",
       "niche": "plumbing",
@@ -1815,11 +1551,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/493134000553253",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 65,
       "id": "ov-bd762e0e-83ae-44ef-b528-9b69e5c678a0",
       "name": "Star Plumbing and Drains",
       "niche": "plumbing",
@@ -1839,11 +1575,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1252284614638172",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 66,
+      "id": "ov-33741fd8-5ad7-41f9-b584-a16568521077",
+      "name": "Wise Plumbing",
+      "niche": "plumbing",
+      "citySlug": "tulsa",
+      "stateCode": "OK",
+      "address": "8730 E 46th St, Tulsa, OK, 74145",
+      "phone": "(918) 482-4222",
+      "email": "info@wiseplumb.com",
+      "website": "http://wiseplumb.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.16,
+      "openingHours": null,
+      "lat": 36.09748,
+      "lon": -95.87845,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 67,
       "id": "ov-112910a8-c980-486b-a50f-fd604030372b",
       "name": "Hickman Plumbing Heating Cooling",
       "niche": "plumbing",
@@ -1863,11 +1623,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/150149494846827",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 68,
       "id": "ov-981b7438-eb3f-483b-ae3e-5ce8f3c9d71f",
       "name": "Syama O'Connor Plumbing",
       "niche": "plumbing",
@@ -1887,35 +1647,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/389227007605813",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
-      "id": "ov-accdcdcb-1c9d-4123-a7f4-2f8718b3a8ac",
-      "name": "Roto-Rooter Tulsa, OK",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "5700 S 107th East Ave, Tulsa, OK, 74146",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/tulsa/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.18,
-      "openingHours": null,
-      "lat": 36.15514,
-      "lon": -95.98949,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterTulsaOK/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 80,
+      "rank": 69,
       "id": "ov-77d0d92c-ec9b-4113-a911-8808cddf20aa",
       "name": "Bearden Mechanical Inc",
       "niche": "plumbing",
@@ -1936,34 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
-      "id": "ov-813d0499-6e1f-4f8d-8445-201d95ec8a52",
-      "name": "L & M Plumbing Contractors",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "5426 S 108th East Ave, Tulsa, OK, 74146-5817",
-      "phone": "(918) 622-2955",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.87,
-      "openingHours": null,
-      "lat": 36.08619,
-      "lon": -95.85734,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 82,
+      "rank": 70,
       "id": "ov-00f856e2-6e1c-4baa-bc9b-2870f2097758",
       "name": "Logan Smith Plumbing Co Inc",
       "niche": "plumbing",
@@ -1984,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 71,
       "id": "ov-0774c6b3-6328-4820-b5d9-268f0357ab1d",
       "name": "Custom Plumbing Solutions",
       "niche": "plumbing",
@@ -2007,11 +1719,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/877227472130485",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 72,
       "id": "ov-601cfc3d-671c-44e4-b4ea-1110cc18d9bb",
       "name": "Ohana Plumbing and Drain Services",
       "niche": "plumbing",
@@ -2031,11 +1743,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1262426953626185",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 73,
       "id": "ov-bc6a430b-eae7-4091-94b0-2240515f47b5",
       "name": "Beene Plumbing",
       "niche": "plumbing",
@@ -2056,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 74,
       "id": "ov-b018b27f-9830-452c-928f-b0f98e6cbeea",
       "name": "Taylor Plumbing Company",
       "niche": "plumbing",
@@ -2080,34 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
-      "id": "ov-1039cc2a-8db2-4694-b906-4226e0edc7eb",
-      "name": "Total Plumbing Solutions",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "5426 S 108th East Ave, Tulsa, OK, 74146-5817",
-      "phone": null,
-      "email": null,
-      "website": "http://www.totalplumbingsolutionswy.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.87,
-      "openingHours": null,
-      "lat": 36.08619,
-      "lon": -95.85734,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 88,
+      "rank": 75,
       "id": "ov-4fb87504-2e4b-4582-a738-9f0c94a9af96",
       "name": "Elevate Home Solutions",
       "niche": "plumbing",
@@ -2127,11 +1815,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/384048798114692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 76,
       "id": "ov-9fa81fb8-9cc2-427c-a2c3-b894031d9e4e",
       "name": "Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -2151,35 +1839,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109516680926048",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
-      "id": "osm-way-1442942251",
-      "name": "Alert Plumbing",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "3975 South Sheridan Road, Tulsa, OK 74145",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 31.26,
-      "openingHours": null,
-      "lat": 36.10712,
-      "lon": -95.90397,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1442942251",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 91,
+      "rank": 77,
       "id": "ov-f3c74022-4ce7-40cc-9d29-3fdd539a64ef",
       "name": "Apex Plumbing Heating & Piping",
       "niche": "plumbing",
@@ -2200,34 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
-      "id": "osm-relation-20226523",
-      "name": "H&M",
-      "niche": "plumbing",
-      "citySlug": "tulsa",
-      "stateCode": "OK",
-      "address": "311 East 3rd Street South, Tulsa, OK 74120",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.7,
-      "openingHours": null,
-      "lat": 36.15509,
-      "lon": -95.98693,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/relation/20226523",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 93,
+      "rank": 78,
       "id": "ov-e0ba6558-61f1-4c38-8cfb-0158992f6f14",
       "name": "Ted the plumber DRAIN CLEANING",
       "niche": "plumbing",
@@ -2247,8 +1887,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/257811144836040",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

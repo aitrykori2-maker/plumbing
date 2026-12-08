@@ -14,12 +14,36 @@
     "lon": -77.5544,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-4481f6ca-7f20-4239-9f2b-b37272d482e1",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "leesburg",
+      "stateCode": "VA",
+      "address": "222 Catoctin Circle Northeast, Leesburg, VA, 20175",
+      "phone": "(703) 444-3050",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/leesburgva/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.81,
+      "openingHours": null,
+      "lat": 39.11,
+      "lon": -77.55655,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-caa4784a-1b45-44a1-afb7-5dbe35be1f3d",
       "name": "M.E. Flow, Inc.",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/185605454831655",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-52458d0f-cc35-417b-bc6e-9a5fbb83032c",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "leesburg",
-      "stateCode": "VA",
-      "address": "222 Catoctin Cir SE, Ste 227, Leesburg, VA, 20175",
-      "phone": "(703) 483-8901",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/leesburgva",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.75,
-      "openingHours": null,
-      "lat": 39.1162,
-      "lon": -77.55217,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/196288597401240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,11 +132,11 @@
       "lat": 39.11509,
       "lon": -77.54429,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147306678646877",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-e430be45-566f-4c7a-831c-15d20f9d0fd2",
-      "name": "Plumbline Training",
-      "niche": "plumbing",
-      "citySlug": "leesburg",
-      "stateCode": "VA",
-      "address": "751 Miller Dr SE, Leesburg, VA, 20175",
-      "phone": "(703) 717-2767",
-      "email": null,
-      "website": "http://plumblinetraining.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 39.08281,
-      "lon": -77.55664,
-      "categories": [
-        "gym"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-486ea479-12b9-4b64-a7db-5e452bb19a9a",
       "name": "Line Locators, Inc",
       "niche": "plumbing",
@@ -280,10 +256,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
+      "id": "ov-fcfa6d9e-6873-4dac-80ba-8e4e3c6986ba",
+      "name": "Roto-Rooter Leesburg, VA",
+      "niche": "plumbing",
+      "citySlug": "leesburg",
+      "stateCode": "VA",
+      "address": "222 Catoctin Cir SE, Ste 227, Leesburg, VA, 20175",
+      "phone": "(703) 483-8901",
+      "email": null,
+      "website": "https://www.rotorooter.com/leesburgva/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.86,
+      "openingHours": null,
+      "lat": 39.11545,
+      "lon": -77.56454,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
+      "id": "osm-node-13455600893",
+      "name": "Brick Street Plumbing, Water Heaters, AC & Furnace Repair",
+      "niche": "plumbing",
+      "citySlug": "leesburg",
+      "stateCode": "VA",
+      "address": "312 East Market Street, Leesburg, VA 20176",
+      "phone": "(301) 969-4911",
+      "email": null,
+      "website": "https://brickstreetplumbinghvac.com/leesburg-va/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.31,
+      "openingHours": null,
+      "lat": 39.11276,
+      "lon": -77.55873,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13455600893",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-28286d89-da09-4b56-bf76-0bf1537f814c",
       "name": "US Plumbers & HVAC Home Service Leesburg",
       "niche": "plumbing",
@@ -304,31 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "osm-node-13455600893",
-      "name": "Brick Street Plumbing, Water Heaters, AC & Furnace Repair",
-      "niche": "plumbing",
-      "citySlug": "leesburg",
-      "stateCode": "VA",
-      "address": "312 East Market Street, Leesburg, VA 20176",
-      "phone": "(301) 969-4911",
-      "email": null,
-      "website": "https://brickstreetplumbinghvac.com/leesburg-va/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.41,
-      "openingHours": null,
-      "lat": 39.11276,
-      "lon": -77.55873,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13455600893",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123734744363697",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/639967932745380",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -399,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/773472239400520",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,31 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-fcfa6d9e-6873-4dac-80ba-8e4e3c6986ba",
-      "name": "Roto-Rooter Leesburg, VA",
-      "niche": "plumbing",
-      "citySlug": "leesburg",
-      "stateCode": "VA",
-      "address": "222 Catoctin Cir SE, Ste 227, Leesburg, VA, 20175",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/leesburgva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 39.11545,
-      "lon": -77.56454,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterLeesburgVA",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

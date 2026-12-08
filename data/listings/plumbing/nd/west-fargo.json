@@ -14,9 +14,9 @@
     "lon": -96.9057,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-1baf916c-1d78-4a43-abde-46fea55b3353",
-      "name": "Skooters Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "west-fargo",
-      "stateCode": "ND",
-      "address": "772 Center St, West fargo, ND, 58078",
-      "phone": "(701) 799-4357",
-      "email": null,
-      "website": "http://www.skootersplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 46.88605,
-      "lon": -96.89983,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-b2b107ed-ffaa-48c1-8131-748d075d8744",
       "name": "Precision Plumbing, Heating, Cooling & Dirtworks",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-1a06af2b-69c2-4c2f-ad6b-55acb23cae35",
       "name": "Skooters Plumbing",
       "niche": "plumbing",
@@ -127,7 +103,7 @@
       "website": "http://www.skootersplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.14,
+      "score": 56.24,
       "openingHours": null,
       "lat": 46.88935,
       "lon": -96.90389,
@@ -136,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-002ee8d7-5917-4e7f-a765-6933d62d0750",
-      "name": "Skooter's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-fargo",
-      "stateCode": "ND",
-      "address": "722 Center Street, West Fargo, ND, 58078",
-      "phone": "(701) 799-4357",
-      "email": null,
-      "website": "https://skootersplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.89,
-      "openingHours": null,
-      "lat": 46.8756,
-      "lon": -96.90076,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

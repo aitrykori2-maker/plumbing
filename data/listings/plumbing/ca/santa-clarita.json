@@ -14,9 +14,9 @@
     "lon": -118.4964,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 40,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 36,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104015701535082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122124406244001530",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134672989917432",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,11 +111,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100306379458443",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-5c862a7e-bfeb-4248-b93e-c80caf931b19",
+      "name": "Dutton Plumbing",
+      "niche": "plumbing",
+      "citySlug": "santa-clarita",
+      "stateCode": "CA",
+      "address": "25852 Mcbean Pkwy Ste 313, Santa Clarita, CA, 91355",
+      "phone": "(661) 252-5199",
+      "email": "tommysplumbingandrooter@gmail.com",
+      "website": "http://www.duttonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.07,
+      "openingHours": null,
+      "lat": 34.40212,
+      "lon": -118.55124,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-32c58b97-e331-4cc0-b9d9-fd6675056079",
       "name": "Water Damage Specialist & Rooter",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/458201794675324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-1a55e400-5bd2-4f15-8cb2-9ea6bc26cecf",
       "name": "Victor Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-98767ecb-a22d-4b55-8905-fb753c595771",
       "name": "All Heart Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-c4363dbf-61e0-4648-819f-ee14f643c5ad",
       "name": "Sewer Inspection Pros",
       "niche": "plumbing",
@@ -207,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106127199200815",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-7e760152-d5e9-4023-86da-6085e41853d0",
-      "name": "Tommy's Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "santa-clarita",
-      "stateCode": "CA",
-      "address": "25852 McBean Pkwy, Santa Clarita, CA, 91355",
-      "phone": "(661) 888-0886",
-      "email": "tommysplumbingandrooter@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.08,
-      "openingHours": null,
-      "lat": 34.40303,
-      "lon": -118.55045,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/658715684740075",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-82fa9997-07e3-4edf-a903-6392ffacc404",
-      "name": "Gavina Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "santa-clarita",
-      "stateCode": "CA",
-      "address": "26911 Ruether Ave Ste N, Santa Clarita, CA, 91351-6516",
-      "phone": "(818) 723-6892",
-      "email": null,
-      "website": "https://gavinaplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.52,
-      "openingHours": null,
-      "lat": 34.4238,
-      "lon": -118.49902,
-      "categories": [
-        "building_or_construction_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-e36d3b43-05d9-497d-8d38-e387b69b2906",
       "name": "Shellback Plumbing & Drain",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-cabd9618-970e-44bd-a7a2-c463d1fce0fb",
       "name": "Detour Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-6b133e13-c515-403e-8225-085235fdd958",
       "name": "Red Rock Plumbing And Hvac",
       "niche": "plumbing",
@@ -400,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-0c4c3113-dd80-4eb8-9d52-404a3ce5f828",
-      "name": "Side City Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-clarita",
-      "stateCode": "CA",
-      "address": "19548 Aldbury St, Santa Clarita, CA, 91351",
-      "phone": "(818) 200-7611",
-      "email": null,
-      "website": "https://www.sidecityplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 34.43286,
-      "lon": -118.47828,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-18945819-2052-4030-a69a-ff3484cc2f25",
       "name": "Mike Wooley Plumbing",
       "niche": "plumbing",
@@ -448,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-5c862a7e-bfeb-4248-b93e-c80caf931b19",
-      "name": "Dutton Plumbing",
-      "niche": "plumbing",
-      "citySlug": "santa-clarita",
-      "stateCode": "CA",
-      "address": "25852 Mcbean Pkwy Ste 313, Santa Clarita, CA, 91355",
-      "phone": "(661) 252-5199",
-      "email": null,
-      "website": "http://www.duttonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.07,
-      "openingHours": null,
-      "lat": 34.40212,
-      "lon": -118.55124,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-f72656e0-4768-410b-864a-e4c118a865dd",
       "name": "Rooter Hero Plumbing & Air",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-8b35bd46-e8ce-4c95-b299-aaef7b5f58bd",
       "name": "Rooter Hero Plumbing of San Fernando",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-fef6fd49-58c3-48b6-97cd-8564d23245f1",
       "name": "Most Valuable Plumber",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-8af9bcb1-91ac-44c0-a1bd-d217ba41e7b1",
       "name": "Heys Plumbing",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-3ab2ddd8-751b-4c87-935f-21c1d6f3511d",
       "name": "Turbo Plumbing and Rooter",
       "niche": "plumbing",
@@ -588,14 +516,14 @@
       "lat": 34.40279,
       "lon": -118.52813,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-4622b1d5-af1c-4e42-b0a9-b01a3ca6b24f",
       "name": "Bob's Rooter & Plumbing",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-d484d1f0-ea70-4b84-99e9-cc93152e0f79",
       "name": "Rowin Plumbing Santa Clarita",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-36ac41e7-d322-462e-a0f3-ea710ad3209a",
       "name": "Hallway Plumbing & Drain Service",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-eea2748d-4c47-45cc-90c3-6a0fbbc884a8",
       "name": "KARE Construction & Plumbing inc.",
       "niche": "plumbing",
@@ -687,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115178265218737",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-b73174d9-e09f-4af6-9908-e0f3e1135d2c",
       "name": "Castillo's Plumbing and Rooter Service",
       "niche": "plumbing",
@@ -711,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160920213935986",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-16a4836a-7984-403b-b034-4602df282038",
       "name": "La Drain Medic",
       "niche": "plumbing",
@@ -736,34 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-595ce1cd-0cb5-453c-ad48-ff8a03175686",
-      "name": "US Plumbers Home Service Santa Clarita",
-      "niche": "plumbing",
-      "citySlug": "santa-clarita",
-      "stateCode": "CA",
-      "address": "27150 Bouquet Canyon Rd, Santa Clarita, CA, 91350",
-      "phone": "(949) 522-8815",
-      "email": null,
-      "website": "https://ushomeservices.us/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.1,
-      "openingHours": null,
-      "lat": 34.05851,
-      "lon": -118.54779,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-c8a76143-9375-44f3-9ed6-397e120342b2",
       "name": "Savior Leak Detection Inc.",
       "niche": "plumbing",
@@ -783,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260869387449117",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-4c118990-bac9-4f70-b06d-1aa219a6e1a7",
       "name": "Art & Team Plumbing Service",
       "niche": "plumbing",
@@ -807,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/632708266591929",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 30,
       "id": "ov-48f64751-d4ef-4f21-a59e-0ae1f13e1013",
       "name": "Plumbing Connection",
       "niche": "plumbing",
@@ -832,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-2a5618f8-7285-40db-bebf-08430e28cbdc",
       "name": "Santa Clarita Plumbing",
       "niche": "plumbing",
@@ -855,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1317768441421627",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-b82ce0ae-179c-4b70-bd94-770c4969e850",
       "name": "The Plumbologist",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-a7cd2d7b-52b5-429f-abee-eee48f115760",
       "name": "All Star Plumbing & Rooter Inc.",
       "niche": "plumbing",
@@ -903,11 +807,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/627884277227912",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-27d92c36-25b9-4d66-84e8-d4a2f491c936",
       "name": "West Coast Water Heaters",
       "niche": "plumbing",
@@ -927,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260219597172410",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-11db3411-da46-4d8f-96d6-8daf78a69c0b",
       "name": "Mr. Drain Plumbing Of Santa Clarita",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-8c433845-e35c-4498-b91c-1d3c58ddbe94",
       "name": "Certified Plumbing Professionals",
       "niche": "plumbing",
@@ -976,7 +880,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

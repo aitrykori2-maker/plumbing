@@ -14,12 +14,36 @@
     "lon": -117.7626,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-5a8ee094-2910-4377-b12e-a825f112d756",
+      "name": "Mike Diamond Plumbing, Hvac & Electrical - Pomona",
+      "niche": "plumbing",
+      "citySlug": "pomona",
+      "stateCode": "CA",
+      "address": "154 University Pkwy, Pomona, CA, 91768-4311",
+      "phone": "(909) 498-3976",
+      "email": "mikeelectrical895@gmail.com",
+      "website": "https://mikediamondservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.15,
+      "openingHours": "24/7",
+      "lat": 34.05008,
+      "lon": -117.80961,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-7dcdb257-5fd9-4dc2-9f88-f206535e9f1b",
       "name": "Dawson Co",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1679648915606590",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-869acbb3-bce6-4f39-b44c-8933f63ffe88",
       "name": "Pomona Valley Plumbing Heating & Air",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "osm-node-12918921638",
-      "name": "Mike Diamond Plumbing, HVAC & Electrical",
-      "niche": "plumbing",
-      "citySlug": "pomona",
-      "stateCode": "CA",
-      "address": "154 University Pkwy, Pomona, CA 91768",
-      "phone": "(909) 498-3976",
-      "email": "mikeelectrical895@gmail.com",
-      "website": "https://www.mikediamondservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.06,
-      "openingHours": "24/7",
-      "lat": 34.05004,
-      "lon": -117.80973,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12918921638",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-5a8ee094-2910-4377-b12e-a825f112d756",
-      "name": "Mike Diamond Plumbing, Hvac & Electrical - Pomona",
-      "niche": "plumbing",
-      "citySlug": "pomona",
-      "stateCode": "CA",
-      "address": "154 University Pkwy, Pomona, CA, 91768-4311",
-      "phone": "(909) 498-3976",
-      "email": null,
-      "website": "https://mikediamondservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.15,
-      "openingHours": null,
-      "lat": 34.05008,
-      "lon": -117.80961,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-8e32dfdf-9901-4807-a849-db5662b0d166",
       "name": "Sierra Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-eef59f72-82ad-4edb-a8ae-8be420059641",
       "name": "Pomona Plumbing & Drain Clean Company",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-f38fa594-0b05-4743-a2d7-6beaa7169807",
       "name": "Master Plumbers",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-de327767-64ff-4141-9121-0459ebd2339f",
       "name": "Hank & Sons Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-8bdc6a53-ab7d-4f79-88c4-2c07bcaee5fc",
       "name": "Bruce Allyn Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-db2a1edb-5f06-4100-94b9-920add07cc5f",
       "name": "The Drain Doctor",
       "niche": "plumbing",
@@ -375,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/832982876864768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-f2bed05a-a2e5-4fa9-9d79-f21c28266b06",
       "name": "Currier Plumbing",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-a3a8558d-9640-4073-a59a-ad192dff7e2b",
       "name": "Mr. Drain Plumbing Of Pomona",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-ffe1f3e2-6052-4cb5-bcf7-1649f263a288",
       "name": "The Repipe Crew",
       "niche": "plumbing",
@@ -447,8 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/177059929448962",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

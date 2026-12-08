@@ -14,12 +14,36 @@
     "lon": -112.3176,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-b88d9f81-2a49-450a-add9-f6f1ae9f8b05",
+      "name": "Yavapai Design Build, LLC",
+      "niche": "plumbing",
+      "citySlug": "prescott-valley",
+      "stateCode": "AZ",
+      "address": "5860 N Fulton Dr, Prescott Valley, AZ, 86314",
+      "phone": "(928) 776-0382",
+      "email": "bgolin@ypeinc.com",
+      "website": "https://www.yavmech.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.57,
+      "openingHours": null,
+      "lat": 34.62723,
+      "lon": -112.32304,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-89b85583-5127-47ec-99ec-5b2796a3ea68",
       "name": "Miracle Man Plumbing Inc.",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/502465839809074",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-cfd91673-756b-41d5-afa3-434f94f9b4d6",
       "name": "Dependable Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-01619967-e689-4dbd-8f1f-0ea8c03a215a",
       "name": "Dependable Dutchman Plumbing",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166563940758834",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-baad1c7f-4329-47e2-bd3d-6fcd86c769e2",
-      "name": "Yavapai Mechanical LLC",
-      "niche": "plumbing",
-      "citySlug": "prescott-valley",
-      "stateCode": "AZ",
-      "address": "5860 N Fulton Dr, Prescott Valley, AZ, 86314",
-      "phone": "(928) 756-8724",
-      "email": null,
-      "website": "https://www.yavmech.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.57,
-      "openingHours": null,
-      "lat": 34.62723,
-      "lon": -112.32304,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/752159854835433",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100951642330683",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -348,38 +348,14 @@
       "lat": 34.58051,
       "lon": -112.34856,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-b88d9f81-2a49-450a-add9-f6f1ae9f8b05",
-      "name": "Yavapai Design Build, LLC",
-      "niche": "plumbing",
-      "citySlug": "prescott-valley",
-      "stateCode": "AZ",
-      "address": "5860 N Fulton Dr, Prescott Valley, AZ, 86314",
-      "phone": "(928) 776-0382",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.21,
-      "openingHours": null,
-      "lat": 34.62723,
-      "lon": -112.32304,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-229a2231-a987-4cab-a882-e786757440cf",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -400,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-da39cc2e-b8ed-41aa-b75a-74866c1628ce",
-      "name": "Yavapai Plumbing & Heating, LLC",
-      "niche": "plumbing",
-      "citySlug": "prescott-valley",
-      "stateCode": "AZ",
-      "address": "5860 N Fulton Dr, Prescott Valley, AZ, 86314-4276",
-      "phone": "(928) 776-7025",
-      "email": "bgolin@ypeinc.com",
-      "website": "http://www.ypeinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.76,
-      "openingHours": null,
-      "lat": 34.62755,
-      "lon": -112.32355,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/299888160025504",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-20841923-86ae-4c56-b7c5-36ee4eb0403a",
       "name": "Victory Plumbing Solutions",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101350088627390",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-60cfe914-588c-48fe-9a1c-e004cd5502ae",
       "name": "Refuge Plumbing LLC",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/697008780154106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-2c0537c5-f2f5-4285-a29d-4b1e9057aa81",
       "name": "Burchill's Plumbing",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109106978810623",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-81914f1d-c5a4-4d63-9d36-ce16ebdd48a9",
       "name": "Red Plumbing",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-e371db60-85fd-4da2-b920-4f4a1de50509",
       "name": "Burgie's Plumbing",
       "niche": "plumbing",
@@ -543,8 +495,8 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104540692054844",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

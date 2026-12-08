@@ -14,9 +14,9 @@
     "lon": -121.8152,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1912934965627863",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103022789373604",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-cf31dab4-7ac2-4b60-91f3-ef37f2aa8cef",
+      "name": "Attaboy Plumbing, Drains, & Water Heater Specialists",
+      "niche": "plumbing",
+      "citySlug": "chico",
+      "stateCode": "CA",
+      "address": "3028 Esplanade Ste G, Chico, CA, 95973",
+      "phone": "(530) 354-9609",
+      "email": "attaboyplumbingservice@gmail.com",
+      "website": "https://attaboyplumbingnow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.13,
+      "openingHours": null,
+      "lat": 39.76512,
+      "lon": -121.86898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-a81bc050-d090-481d-9e77-af4111e22561",
       "name": "G and S Residential Pump Service",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/822200277937806",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-d6857038-655c-4822-acb8-de9b2e278ba5",
       "name": "Moe's Plumbing",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1442655395981480",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-e03eb095-028c-4c78-8e6b-0450feb836fa",
       "name": "Mr. Rooter Plumbing of Chico",
       "niche": "plumbing",
@@ -160,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-1d694e38-00cb-4c8b-a882-6bc507d66d44",
-      "name": "MT Plumbing",
-      "niche": "plumbing",
-      "citySlug": "chico",
-      "stateCode": "CA",
-      "address": "14 N Valley Ct, Chico, CA, 95973",
-      "phone": "(530) 354-9609",
-      "email": null,
-      "website": "https://mtplumbingnow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 39.76191,
-      "lon": -121.80965,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-13862263-1cdd-407c-8300-6016a77de1b5",
-      "name": "PlumbingSupply.com",
-      "niche": "plumbing",
-      "citySlug": "chico",
-      "stateCode": "CA",
-      "address": "994 E 20th St, Chico, CA, 95928",
-      "phone": "(530) 891-6428",
-      "email": null,
-      "website": "https://www.plumbingsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 39.72532,
-      "lon": -121.8159,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-e84d990a-db20-4af8-92ec-0fb9c345102c",
       "name": "Earl's Performance Plumbing",
       "niche": "plumbing",
@@ -232,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-cf31dab4-7ac2-4b60-91f3-ef37f2aa8cef",
-      "name": "Attaboy Plumbing, Drains, & Water Heater Specialists",
-      "niche": "plumbing",
-      "citySlug": "chico",
-      "stateCode": "CA",
-      "address": "3028 Esplanade Ste G, Chico, CA, 95973",
-      "phone": "(530) 354-9609",
-      "email": null,
-      "website": "https://attaboyplumbingnow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.13,
-      "openingHours": null,
-      "lat": 39.76512,
-      "lon": -121.86898,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-0bff2890-d6e5-4fd4-b51a-45253374ab65",
-      "name": "Able Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "chico",
-      "stateCode": "CA",
-      "address": "551 Country Dr Ste 150, Chico, CA, 95928",
-      "phone": "(530) 899-9009",
-      "email": null,
-      "website": "http://www.callablefirst.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.1,
-      "openingHours": null,
-      "lat": 39.71382,
-      "lon": -121.80295,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-1cfc84f7-b40e-45c4-9b86-89aa489ff11f",
       "name": "Thrifty Rooter",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-6ed914fa-d3f6-477f-9aba-1e0a6c7e7139",
       "name": "Chico Plumbing Solutions",
       "niche": "plumbing",
@@ -327,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/452276225116880",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-9f7f2061-aff8-43cb-8995-6a1385ceb12a",
       "name": "Fletcher's Plumbing & Contracting, Inc - Chico, Ca",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-9a3aaba7-f1a9-4077-877d-1be9a29204e7",
       "name": "Affordable Plumbing",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-d8ee114c-440f-4e67-ae8b-ff1a03b5c652",
       "name": "Watkins Plumbing Inc.",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-d66cb102-a743-42ca-bcf2-244009b6013f",
       "name": "Mj Shelton General Engineering Inc.",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-1eabf5be-4b65-4567-b72d-2c04ad11403a",
       "name": "Mr. Rooter Plumbing of Northern California",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1227639110587874",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-0a1121f8-6d0b-4276-811c-476b60168bde",
       "name": "Plumber Near Me",
       "niche": "plumbing",
@@ -471,35 +399,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/759398820583941",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-afc55040-1b7c-4b55-a364-ac576e9e370d",
-      "name": "Attaboy Plumbing",
-      "niche": "plumbing",
-      "citySlug": "chico",
-      "stateCode": "CA",
-      "address": "14 N Valley Ct, Chico, CA, 95973-8239",
-      "phone": "(530) 354-9609",
-      "email": "attaboyplumbingservice@gmail.com",
-      "website": "http://attaboyplumbingnow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.51,
-      "openingHours": null,
-      "lat": 39.76191,
-      "lon": -121.80965,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/449581905441952",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-a50e604d-d4ee-45a4-9d19-b6148a55286a",
       "name": "Urban Design",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-10b25236-46ff-429c-bd8e-8c542363fbfe",
       "name": "Roto-Rooter Chico, CA",
       "niche": "plumbing",
@@ -543,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-80320cfb-0dd6-4e9a-8a53-6d2a33763234",
       "name": "Bkg Plumbing",
       "niche": "plumbing",
@@ -568,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-21627ecf-1028-4837-9693-4ad4ae905ea3",
       "name": "Tlc Plumbing",
       "niche": "plumbing",
@@ -592,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -86.9906,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/675236969222323",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/738179356287515",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1470552979894321",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,16 +103,16 @@
       "website": "http://benjaminfranklindecatur.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.87,
+      "score": 61.77,
       "openingHours": null,
       "lat": 34.51878,
       "lon": -86.9689,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/396699868",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-5a3355fc-fbae-402d-b4de-a523c9bb9cc0",
-      "name": "Roto; Rooter",
-      "niche": "plumbing",
-      "citySlug": "decatur",
-      "stateCode": "AL",
-      "address": "301 Austinville Flint Rd SW, Decatur, AL, 35603",
-      "phone": "(256) 274-8039",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.98,
-      "openingHours": null,
-      "lat": 34.52337,
-      "lon": -86.98365,
-      "categories": [
-        "plastics_company"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-8e038232-5bc4-40ee-9671-7a2c4b653706",
       "name": "Draingo of Alabama",
       "niche": "plumbing",
@@ -184,58 +160,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-2007d3ec-20d8-444f-b962-3163a235b17b",
-      "name": "Davids Gas Plumbing",
+      "rank": 7,
+      "id": "ov-18ab70e6-fd46-4249-a3e9-666f23c06d1a",
+      "name": "Jackson Plumbing, Heating & Cooling",
       "niche": "plumbing",
       "citySlug": "decatur",
       "stateCode": "AL",
-      "address": "920 4th Ave SE, Decatur, AL, 35601",
-      "phone": "(256) 350-9247",
+      "address": "4504 US Highway 31 S, Decatur, AL, 35603-5004",
+      "phone": "(256) 916-3544",
       "email": null,
-      "website": "http://www.davidsgasplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 34.59381,
-      "lon": -86.98277,
-      "categories": [
-        "natural_gas_utility_provider"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-cf256685-c5d6-4c07-8506-f1f6cd9e9b8d",
-      "name": "Drain Pro LLC",
-      "niche": "plumbing",
-      "citySlug": "decatur",
-      "stateCode": "AL",
-      "address": "4504 US Highway 31 S, Decatur, AL, 35603",
-      "phone": "(256) 445-6820",
-      "email": null,
-      "website": "http://www.drainproal.com/",
+      "website": "https://www.jacksonplumbingheatingandcooling.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.34,
       "openingHours": null,
-      "lat": 34.51879,
-      "lon": -86.96889,
+      "lat": 34.51869,
+      "lon": -86.96853,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-1b8a13ac-58fe-4440-96cf-070be5114c43",
       "name": "Aqua Systems of Alabama",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-1009cc33-fefd-4032-b06a-8eb9a69537e2",
       "name": "A Plumber",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-f6a6baad-e5ac-492d-8e30-2ba5970306e5",
       "name": "Higdon Service Heating, Cooling, Plumbing",
       "niche": "plumbing",
@@ -300,14 +252,14 @@
       "lat": 34.61881,
       "lon": -87.01566,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-75088147-153e-4305-981c-c358e5624c0a",
       "name": "American Pipe Supply",
       "niche": "plumbing",
@@ -327,35 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125198204201218",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-18ab70e6-fd46-4249-a3e9-666f23c06d1a",
-      "name": "Jackson Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "decatur",
-      "stateCode": "AL",
-      "address": "4504 US Highway 31 S, Decatur, AL, 35603-5004",
-      "phone": "(256) 916-3544",
-      "email": null,
-      "website": "https://www.jacksonplumbingheatingandcooling.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.96,
-      "openingHours": null,
-      "lat": 34.51869,
-      "lon": -86.96853,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-0226579a-31a8-4a56-a605-56d7d6c28295",
       "name": "Skyward Heating Air Plumbing",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-a66a89ca-ae7f-42e8-b3e7-f009c8aa7300",
       "name": "DrainPro Express",
       "niche": "plumbing",
@@ -400,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-8bcff8c8-f77d-4fa0-bd54-fc405c427fc6",
-      "name": "Drain Go Plumbing",
-      "niche": "plumbing",
-      "citySlug": "decatur",
-      "stateCode": "AL",
-      "address": "211 Central Cir SW, Decatur, AL, 35603-1676",
-      "phone": "(256) 971-9494",
-      "email": null,
-      "website": "https://draingoal.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.11,
-      "openingHours": null,
-      "lat": 34.53853,
-      "lon": -86.98177,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-b419d89e-c6c9-43d2-934f-24d06ca34f8d",
       "name": "Wilbanks Services LLC",
       "niche": "plumbing",
@@ -447,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/717831348070248",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-2cd1427e-fb5e-45f8-a334-45978e7961ff",
       "name": "Triple B Plumbing",
       "niche": "plumbing",
@@ -471,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2140871209557286",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-b657f8e2-82b7-408a-b1b8-3398b7d39bb6",
       "name": "Lovelace Plumbing",
       "niche": "plumbing",
@@ -496,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-2fef9712-e49a-4c3b-9cdd-49bdd58767e3",
       "name": "Lamco Plumbing Repair",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-8017131f-bab6-4527-b341-519894e1efa3",
       "name": "1st Call Plumbing",
       "niche": "plumbing",
@@ -543,8 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/817277604999644",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,60 +14,36 @@
     "lon": -90.5157,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-73e10798-28c1-4ee5-8ff5-63445fe7922f",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-484a2e12-ed10-40fc-b215-8104acc072cd",
+      "name": "Roto-Rooter St Charles, MO",
       "niche": "plumbing",
       "citySlug": "st-charles",
       "stateCode": "MO",
-      "address": "3715 Mueller Road, Saint Charles, MO, 63301",
+      "address": "3715 Mueller Road, Ste A, St Charles, MO, 63301",
       "phone": "(636) 724-7350",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/stcharlesmo/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/stcharlesmo/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.68,
+      "score": 68.67,
       "openingHours": null,
-      "lat": 38.82195,
-      "lon": -90.50292,
+      "lat": 38.78332,
+      "lon": -90.48158,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c06fb683-fb1b-4bbc-8608-3220f45887a4",
-      "name": "Two Plumbers Brewery and Arcade",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "745 Friedens Rd, St Charles, MO, 63303",
-      "phone": "(636) 224-8626",
-      "email": "info@twoplumbers.com",
-      "website": "http://twoplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.82,
-      "openingHours": null,
-      "lat": 38.76429,
-      "lon": -90.52074,
-      "categories": [
-        "brewery"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1476905359267164",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-c5a205fa-7512-4826-b758-71b30b817ec6",
       "name": "Meinert Plumbing",
       "niche": "plumbing",
@@ -88,7 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "osm-node-4814967704",
+      "name": "St Charles Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "st-charles",
+      "stateCode": "MO",
+      "address": "3441 Ipswich Lane, St. Charles, MO 63301",
+      "phone": "(636) 336-6944",
+      "email": "sales@stcharlesplumbingco.com",
+      "website": "http://stcharlesplumbingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.14,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 38.79983,
+      "lon": -90.54555,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/4814967704",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141302505729266",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115855305142579",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "osm-node-4814967704",
-      "name": "St Charles Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "3441 Ipswich Lane, St. Charles, MO 63301",
-      "phone": "(636) 336-6944",
-      "email": "sales@stcharlesplumbingco.com",
-      "website": "http://stcharlesplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.24,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 38.79983,
-      "lon": -90.54555,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4814967704",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-bd00f3a2-2595-4955-b8aa-4177b6507fec",
       "name": "Olney Sewer and Drain",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/298401410667235",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-5a5f05ce-0008-4bb7-9588-d8a97b24ee7d",
       "name": "B & B Heating, Cooling, Plumbing, & Electrical",
       "niche": "plumbing",
@@ -208,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-64b315de-12a5-4ab7-b69a-13ce64d2ad7c",
-      "name": "Two Plumbers Brewery + Arcade",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "2236 1st Capitol Dr, Saint Charles, MO, 63301",
-      "phone": "(636) 224-8626",
-      "email": null,
-      "website": "http://twoplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.56,
-      "openingHours": null,
-      "lat": 38.77917,
-      "lon": -90.5082,
-      "categories": [
-        "brewery"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/twoplumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-8b32df90-8d46-4d89-975e-dca236b9f9af",
       "name": "Burke Plumbing",
       "niche": "plumbing",
@@ -256,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-9e670e7d-646c-489e-bc19-051d42eed159",
-      "name": "Behrle Plumbing",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "2153 S Old Highway 94, Saint Charles, MO, 63303",
-      "phone": "(314) 248-0727",
-      "email": null,
-      "website": "https://behrleplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 38.76209,
-      "lon": -90.53687,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-45510450-1c53-4503-9146-ab1903383fa9",
       "name": "Pipe Guys",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-079ad082-8f00-4a6f-8730-4ecca1fbc771",
       "name": "Creve Coeur Plumbing",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-5673a1e8-50d3-4253-8607-3c2eaab3a886",
       "name": "Abbco Plumbing and Drain",
       "niche": "plumbing",
@@ -352,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-989647bb-3472-4337-866e-66343b0c9fbe",
-      "name": "Two Plumbers Brewery + Event Space",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "745 Friedens Rd, Saint Charles, MO, 63303",
-      "phone": "(636) 323-9787",
-      "email": null,
-      "website": "http://twoplumbersevents.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.75,
-      "openingHours": null,
-      "lat": 38.76424,
-      "lon": -90.52093,
-      "categories": [
-        "event_venue"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-6df915ac-c558-4845-aec8-87a78d90d194",
       "name": "The Little Hills Plumbing Co",
       "niche": "plumbing",
@@ -400,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-16ab26c3-d08c-496e-80f6-fa4c8b222df7",
       "name": "Mccartney Plumbing",
       "niche": "plumbing",
@@ -424,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-977aede7-acdf-4212-9c5d-a46298c962ea",
       "name": "Access Plumbing And Drain Care",
       "niche": "plumbing",
@@ -448,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-4a6e5ae7-a588-4002-9cf1-577463a799d4",
       "name": "able plumbing and sewer cleaning Company",
       "niche": "plumbing",
@@ -472,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-6c241131-9ad0-427e-afe0-10729f657a28",
       "name": "M & S Plumbing, Llc",
       "niche": "plumbing",
@@ -496,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-29d3f54b-97e7-4142-9950-9ce43e846d71",
       "name": "Tom Byrd Plumbing",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-995020ed-a5d8-467f-8537-672d98bb120f",
       "name": "1 Call Plumbing Sewer & Drain",
       "niche": "plumbing",
@@ -543,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/638733819512175",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-57c697c2-54e0-48f7-a38a-67a6511fa71e",
       "name": "Plumbing Experts LLC",
       "niche": "plumbing",
@@ -567,11 +471,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102678521366663",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 20,
+      "id": "ov-928624ea-b55d-48c8-84c2-38b49bf7662a",
+      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "st-charles",
+      "stateCode": "MO",
+      "address": "3041 Elm Point Industrial Dr, Saint Charles, MO, 63301-4335",
+      "phone": "(314) 963-7444",
+      "email": null,
+      "website": "https://www.chemed.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.2,
+      "openingHours": null,
+      "lat": 38.82174,
+      "lon": -90.50646,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 21,
       "id": "ov-aa699136-97af-462a-94a3-a49c7f5ae530",
       "name": "Schneider Heating Cooling Plumbing",
       "niche": "plumbing",
@@ -592,31 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-484a2e12-ed10-40fc-b215-8104acc072cd",
-      "name": "Roto-Rooter St Charles, MO",
-      "niche": "plumbing",
-      "citySlug": "st-charles",
-      "stateCode": "MO",
-      "address": "3715 Mueller Road, Ste A, St Charles, MO, 63301",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/stcharlesmo/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.68,
-      "openingHours": null,
-      "lat": 38.78332,
-      "lon": -90.48158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterStCharles/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

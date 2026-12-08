@@ -14,9 +14,9 @@
     "lon": -105.2118,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.fixmyhome.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.2,
+      "score": 72.2,
       "openingHours": "24/7",
       "lat": 39.78089,
       "lon": -105.18379,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134568009928923",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120698438002050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-0b57729a-b97c-471f-b6e4-7abe3720176e",
+      "name": "Mac-vik Plumbing, Heating, And Electrical",
+      "niche": "plumbing",
+      "citySlug": "golden",
+      "stateCode": "CO",
+      "address": "13050 W 43rd Dr Ste 100, Golden, CO, 80403-7245",
+      "phone": "(303) 279-7971",
+      "email": "macvik16190@gmail.com",
+      "website": "https://macvik.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.91,
+      "openingHours": null,
+      "lat": 39.77672,
+      "lon": -105.14631,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-3bfc21d7-a9a0-434c-aa5e-fce1786d4ab2",
       "name": "Appletree Plumbing Heating & Drains",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/136635873736759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-7bc6cebe-8576-49d1-8e18-bb93935ebf47",
-      "name": "Mac-Vik Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "golden",
-      "stateCode": "CO",
-      "address": "16190 S Golden Rd, Golden, CO, 80401-3767",
-      "phone": "(303) 279-7971",
-      "email": "macvik16190@gmail.com",
-      "website": "http://macvik.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.5,
-      "openingHours": null,
-      "lat": 39.73413,
-      "lon": -105.18179,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/874332165947150",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-0b57729a-b97c-471f-b6e4-7abe3720176e",
-      "name": "Mac-vik Plumbing, Heating, And Electrical",
-      "niche": "plumbing",
-      "citySlug": "golden",
-      "stateCode": "CO",
-      "address": "13050 W 43rd Dr Ste 100, Golden, CO, 80403-7245",
-      "phone": "(303) 279-7971",
-      "email": null,
-      "website": "https://macvik.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.91,
-      "openingHours": null,
-      "lat": 39.77672,
-      "lon": -105.14631,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-00c9a638-ab62-42c5-8836-efedeae39cff",
       "name": "Mighty Pine Home Services",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112477284437738",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-fdfc0f4d-e0cb-43b7-8e94-6fdb1b6072fc",
       "name": "Martin's Sewer And Drain Cleaning",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1012504115460155",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-f52f7900-a8ed-43b0-9a5d-6ed4df14ca75",
       "name": "Lewis Water & Sewer",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-b6b2a1ec-cc98-489c-b051-f934c04a0524",
       "name": "Peek's Plumbing and Mechanical",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/262816078423",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-7b1d81a2-33c0-400b-9dcf-fc664264c30d",
       "name": "Performance Plumbing & Heating",
       "niche": "plumbing",
@@ -352,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

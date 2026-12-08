@@ -14,9 +14,9 @@
     "lon": -120.6691,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/434230366599296",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,16 +88,16 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-8755810f-0952-464c-9712-1664ddcab158",
-      "name": "Culbert Plumbing Inc.",
+      "id": "ov-10babe67-4c90-4044-a4f5-a246c44f6f7d",
+      "name": "Culbert Construction & Plumbing Inc.",
       "niche": "plumbing",
       "citySlug": "san-luis-obispo",
       "stateCode": "CA",
-      "address": "3055 McMillan Ave, San Luis Obispo, CA, 93401-6729",
+      "address": "3055 Mcmillan Ave, San Luis Obispo, CA, 93401",
       "phone": "(805) 594-1020",
       "email": null,
       "website": "https://culbertplumbing.com/",
@@ -105,14 +105,14 @@
       "reviewCount": 0,
       "score": 58.58,
       "openingHours": null,
-      "lat": 35.26262,
-      "lon": -120.6487,
+      "lat": 35.26256,
+      "lon": -120.64816,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,31 +184,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-10babe67-4c90-4044-a4f5-a246c44f6f7d",
-      "name": "Culbert Construction & Plumbing Inc.",
+      "id": "ov-e8e4b58e-f42f-4756-b5d0-6329b087fe63",
+      "name": "Roto-Rooter San Luis Obispo, CA",
       "niche": "plumbing",
       "citySlug": "san-luis-obispo",
       "stateCode": "CA",
-      "address": "3055 Mcmillan Ave, San Luis Obispo, CA, 93401",
-      "phone": "(805) 594-1020",
+      "address": "205 Suburban Rd, San Luis Obispo, CA, 93401",
+      "phone": "(805) 250-5330",
       "email": null,
-      "website": "https://culbertplumbing.com/",
+      "website": "https://www.rotorooter.com/sanluisobispoca/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.4,
       "openingHours": null,
-      "lat": 35.26256,
-      "lon": -120.64816,
+      "lat": 35.28275,
+      "lon": -120.65962,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-83b1f94f-1a34-4894-aee0-934587333951",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "san-luis-obispo",
-      "stateCode": "CA",
-      "address": "205 Suburban Rd, San Luis Obispo, CA, 93401",
-      "phone": "(805) 250-5330",
-      "email": null,
-      "website": "https://rotorooterca.com/plumber/san-luis-obispo-ca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 35.24404,
-      "lon": -120.66721,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-c101fc2c-e7ae-4d50-a920-16a1de91a771",
       "name": "SLO County Plumbing",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-e8e4b58e-f42f-4756-b5d0-6329b087fe63",
-      "name": "Roto-Rooter San Luis Obispo, CA",
-      "niche": "plumbing",
-      "citySlug": "san-luis-obispo",
-      "stateCode": "CA",
-      "address": "205 Suburban Rd, San Luis Obispo, CA, 93401",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/sanluisobispoca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.8,
-      "openingHours": null,
-      "lat": 35.28275,
-      "lon": -120.65962,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-db2258ff-ca7d-4a33-923b-803d48281e6f",
       "name": "Available Plumbing Services",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/401683693316921",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-b1f8b923-8a87-4b6b-ac62-b91b6b5ecdb9",
       "name": "Payne Plumbing",
       "niche": "plumbing",
@@ -376,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

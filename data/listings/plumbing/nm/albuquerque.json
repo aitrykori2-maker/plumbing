@@ -14,12 +14,36 @@
     "lon": -106.6464,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 126,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-77b3feab-dea5-4818-9ec3-c055d3a15278",
+      "name": "Davis The Plumber Heating And Cooling",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "820 Rankin Rd NE, Albuquerque, NM, 87107-2113",
+      "phone": "(505) 881-7811",
+      "email": "office@davistheplumber.com",
+      "website": "http://www.davistheplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.23,
+      "openingHours": null,
+      "lat": 35.12152,
+      "lon": -106.6243,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-9463dcb2-c4bc-483e-885e-bf14d9dfb879",
       "name": "Dub-L-Ee",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/286308338121817",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-cedf9d30-f6fb-4c4f-abd0-ac0d9cf4e889",
       "name": "Donner Plumbing & Heating",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168781210518651",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-d876f032-4877-4b63-a1c8-fabcd2c1f559",
       "name": "Nunez Refrigeration",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104669558884505",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-14aa59be-8430-4891-9440-d01fb3e832e9",
       "name": "3 J's Plumbing & Heating",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/425146064297196",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-5f022b0b-ac14-429e-9f0a-2035e7180577",
       "name": "Signature Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-c2b5154a-05ef-4a5e-8a6f-e5d89b12c882",
       "name": "Al's Sewer Service",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-fcd09b8e-7e6d-438d-9ca2-4fcfb1498eed",
-      "name": "Davis the Plumber",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "3231 Vassar Dr NE, Albuquerque, NM, 87107-2021",
-      "phone": "(505) 881-7811",
-      "email": "office@davistheplumber.com",
-      "website": "http://www.davistheplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.29,
-      "openingHours": null,
-      "lat": 35.1173,
-      "lon": -106.61582,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1352719558077134",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/firstratephc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/619699237904446",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1749095668701312",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110740362324102",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/245190895951",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101480868915700",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -399,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104277597718740",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,31 +424,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-a822c389-5785-4cd1-b30e-9bceda399d8e",
-      "name": "White Polar HVAC Company New Mexico",
+      "id": "ov-645f0d58-a392-491b-a273-02607b7dedba",
+      "name": "Pinky's Plumbing Express",
       "niche": "plumbing",
       "citySlug": "albuquerque",
       "stateCode": "NM",
-      "address": "11305 Campo Del Oso Ave, Albuquerque, NM, 87123",
-      "phone": "(505) 305-8573",
-      "email": "whitepolarnm@gmail.com",
-      "website": "https://youtube.com/@whitepolarabq?si=vmMAxxT0cfIAJLoN",
+      "address": "7905 Academy Trl NE, Albuquerque, NM, 87109",
+      "phone": "(505) 417-0993",
+      "email": "plumbingexpress@icloud.com",
+      "website": "http://www.plumbingexpressabq.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.47,
+      "score": 65.66,
       "openingHours": null,
-      "lat": 35.0858,
-      "lon": -106.52493,
+      "lat": 35.14512,
+      "lon": -106.55539,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/782040271663905",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -471,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/296018497253321",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -495,8 +495,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/583981715627204",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -519,8 +519,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1629463303991096",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -543,8 +543,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/181536098544139",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -639,8 +639,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107545645335792",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -711,8 +711,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/388620438172865",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -735,8 +735,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/383147055208498",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -783,8 +783,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1583172708644777",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -808,7 +808,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,31 +832,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
-      "id": "ov-a91b3e43-49cd-4b5b-baad-e7f3b0086983",
-      "name": "Reece Plumbing",
+      "id": "ov-a822c389-5785-4cd1-b30e-9bceda399d8e",
+      "name": "White Polar HVAC Company New Mexico",
       "niche": "plumbing",
       "citySlug": "albuquerque",
       "stateCode": "NM",
-      "address": "1 Claremont Ave NW, Albuquerque, NM, 87107",
-      "phone": "(505) 265-6102",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
+      "address": "11305 Campo Del Oso Ave, Albuquerque, NM, 87123",
+      "phone": "(505) 305-8573",
+      "email": "whitepolarnm@gmail.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 57.84,
+      "score": 57.47,
       "openingHours": null,
-      "lat": 35.11562,
-      "lon": -106.64064,
+      "lat": 35.0858,
+      "lon": -106.52493,
       "categories": [
-        "home_decor_store"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
@@ -879,8 +879,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/286445221479962",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -900,14 +900,38 @@
       "lat": 35.16836,
       "lon": -106.60606,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
+      "id": "ov-f15d251b-0d3a-49e6-9d90-1e4e3bdffee8",
+      "name": "Sun State Mechanical",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "174 Sandia Rd NW, Albuquerque, NM, 87107-5037",
+      "phone": "(505) 345-3409",
+      "email": null,
+      "website": "https://www.sun-state.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.1,
+      "openingHours": null,
+      "lat": 35.14043,
+      "lon": -106.63517,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 39,
       "id": "ov-957086bd-4a88-4f0b-8616-39a8f1de8e20",
       "name": "Ace Heating, Cooling, Plumbing and Electrical",
       "niche": "plumbing",
@@ -924,14 +948,14 @@
       "lat": 35.09892,
       "lon": -106.53336,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "ov-e1445308-c51e-4d9b-8fdc-b9f8c58348d8",
       "name": "Mr. Rooter Plumbing of Albuquerque",
       "niche": "plumbing",
@@ -952,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "id": "ov-60fd1067-ea64-46fa-96ef-bc7c297cfb2c",
       "name": "Ken's Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -976,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "id": "ov-3249fb38-f9c4-45a0-ac86-4a91d3c8fb72",
       "name": "Baker Plumbing & Heating LLC",
       "niche": "plumbing",
@@ -1000,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "ov-1737d3b5-ebaf-4070-a466-7648f2539483",
       "name": "Ac&r Heating Cooling And Plumbing",
       "niche": "plumbing",
@@ -1024,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "ov-220b0055-66b9-4577-a07f-960dab198196",
       "name": "First Rate Plumbing Heating And Cooling Inc",
       "niche": "plumbing",
@@ -1048,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "ov-773e1374-38ad-436b-b7fe-4b51c33ded94",
       "name": "Number One Plumbing, A/c, Solar & Electric",
       "niche": "plumbing",
@@ -1072,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "ov-02a73647-e580-4197-8812-7976f4d21a68",
       "name": "Hydro Physics",
       "niche": "plumbing",
@@ -1096,31 +1120,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-720c1e65-6b84-4778-b888-6eba2195c62c",
-      "name": "Albuquerque Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "4300 2nd St NW, Albuquerque, NM, 87107-4038",
-      "phone": "(505) 508-3808",
-      "email": null,
-      "website": "https://www.abqplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 35.12604,
-      "lon": -106.63945,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 47,
@@ -1144,7 +1144,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 48,
@@ -1168,7 +1168,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 49,
@@ -1192,7 +1192,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 50,
@@ -1216,34 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 51,
-      "id": "ov-5b13a844-06a1-4ae8-a2dd-8a0955daa53a",
-      "name": "Academy Plumbing Heating Air",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "3271 Candelaria Rd NE, Albuquerque, NM, 87107",
-      "phone": "(505) 293-4949",
-      "email": null,
-      "website": "https://academyplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 35.11653,
-      "lon": -106.60923,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
       "id": "ov-ffedd914-93db-4fb3-a63f-cf9fa58c6f2a",
       "name": "Specialized Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -1264,34 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
-      "id": "ov-f15d251b-0d3a-49e6-9d90-1e4e3bdffee8",
-      "name": "Sun State Mechanical",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "174 Sandia Rd NW, Albuquerque, NM, 87107-5037",
-      "phone": "(505) 345-3409",
-      "email": null,
-      "website": "https://www.sun-state.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.19,
-      "openingHours": null,
-      "lat": 35.14043,
-      "lon": -106.63517,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-c26cae85-8ca5-47a3-aa4a-99a190c0a57c",
       "name": "Wolff Heating, Cooling and Plumbing",
       "niche": "plumbing",
@@ -1308,14 +1260,14 @@
       "lat": 35.12234,
       "lon": -106.61604,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 53,
       "id": "ov-a2f77e1a-76ce-4a7e-bee7-eefda5043922",
       "name": "Us Home Renovation",
       "niche": "plumbing",
@@ -1336,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 54,
       "id": "ov-28e3f343-4266-413c-bc10-15d7a417de42",
       "name": "Austin Drain, Gas & Plumbing Services",
       "niche": "plumbing",
@@ -1360,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 55,
       "id": "ov-a4236fa0-bcf8-40ba-a0e8-8f41cd6db817",
       "name": "Robert Wilson Plumbing Heating & Air Conditioning LLC",
       "niche": "plumbing",
@@ -1384,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 56,
       "id": "ov-6d93ccf5-f1e8-41c8-9b14-4ee6fce6a1ff",
       "name": "Jersey's Plumbing & Heating",
       "niche": "plumbing",
@@ -1408,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 57,
       "id": "ov-b0e93686-315b-497b-8c24-86e28a8b98e1",
       "name": "Rocketman Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 58,
       "id": "ov-e18ca79a-8e03-4b92-9211-382c60739c27",
       "name": "Daniels Plumbing, Heating and Air Conditioning, LLC",
       "niche": "plumbing",
@@ -1456,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 59,
       "id": "ov-9d86982d-6431-401e-999c-bf8d4029dfc2",
       "name": "Steward's Plumbing Inc",
       "niche": "plumbing",
@@ -1480,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 60,
       "id": "ov-91c195d9-b9da-455e-86a0-36260ff419f7",
       "name": "Courtesy Plumbing Heating & AC",
       "niche": "plumbing",
@@ -1504,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 61,
       "id": "ov-229a5c1c-89d9-484f-b77f-5a40973817d2",
       "name": "Reliable Plumbers",
       "niche": "plumbing",
@@ -1527,11 +1479,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102738959384584",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 62,
+      "id": "ov-072196ec-27c2-431e-a976-b6c97af4d9ee",
+      "name": "Albuquerque Plumbing",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "216 Wayne Rd NW, Albuquerque, NM, 87114",
+      "phone": "(505) 508-3808",
+      "email": null,
+      "website": "http://www.abqplumb.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.81,
+      "openingHours": null,
+      "lat": 35.17433,
+      "lon": -106.62582,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 63,
       "id": "ov-24857c19-b4c4-4772-921d-b6b980b8c9e3",
       "name": "Drainworks Caitco",
       "niche": "plumbing",
@@ -1552,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 64,
       "id": "ov-5aea2b00-4455-4619-a521-12d6e3100229",
       "name": "Albuquerque Sewer Cleaning",
       "niche": "plumbing",
@@ -1576,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 65,
       "id": "ov-42026438-f724-47db-8e90-1cc680d7df68",
       "name": "B. Carlson Heating, Cooling & Plumbing, Inc.",
       "niche": "plumbing",
@@ -1600,34 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
-      "id": "ov-645f0d58-a392-491b-a273-02607b7dedba",
-      "name": "Pinky's Plumbing Express",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "7905 Academy Trl NE, Albuquerque, NM, 87109",
-      "phone": "(505) 417-0993",
-      "email": null,
-      "website": "http://www.plumbingexpressabq.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.66,
-      "openingHours": null,
-      "lat": 35.14512,
-      "lon": -106.55539,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 68,
+      "rank": 66,
       "id": "ov-3900ca17-9b73-4b32-b4fe-89f4bd340cd0",
       "name": "Advance Plumbing",
       "niche": "plumbing",
@@ -1648,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 67,
       "id": "ov-000453e1-e61e-45d9-b7e4-2188188a7e06",
       "name": "Big M Plumbing Inc",
       "niche": "plumbing",
@@ -1672,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 68,
       "id": "ov-2daaa515-d5b7-4a19-adf6-faa0e0750194",
       "name": "Rodgers Plumbing & Heating Co., Inc.",
       "niche": "plumbing",
@@ -1696,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 69,
       "id": "ov-dcbbbea0-ab33-4d79-87be-0875f239a2f8",
       "name": "JP Plumbery",
       "niche": "plumbing",
@@ -1720,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 70,
       "id": "ov-41370c58-9e12-4108-8a6e-9458d128d6f1",
       "name": "A & S Plumbing Inc",
       "niche": "plumbing",
@@ -1744,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 71,
       "id": "ov-06a9d216-7789-4ac0-ae0b-b25e8a85762f",
       "name": "Sunshine Plumbing",
       "niche": "plumbing",
@@ -1768,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 72,
       "id": "ov-f3ef8ef7-cbec-4e12-a7d8-3d7197d6b8b7",
       "name": "Unlimited Plumbing",
       "niche": "plumbing",
@@ -1792,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 73,
       "id": "ov-9602c578-68df-4540-96f8-33268a39fbd3",
       "name": "A Quality Plumbing & Heating",
       "niche": "plumbing",
@@ -1815,11 +1767,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105320989535769",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 74,
       "id": "ov-202e8da2-06d8-46f8-aea8-9eb86c1acc11",
       "name": "Swanson Air Conditioning, Heating & Plumbing of NM",
       "niche": "plumbing",
@@ -1840,34 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
-      "id": "ov-e4a55613-9e08-432f-9be4-babee5cd4d05",
-      "name": "Plumbing Express and Utility corp.",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "3100 Pan American Fwy NE, Albuquerque, NM, 87107-4700",
-      "phone": "(505) 417-0993",
-      "email": "plumbingexpress@icloud.com",
-      "website": "http://www.plumbingexpressabq.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.65,
-      "openingHours": null,
-      "lat": 35.11516,
-      "lon": -106.62276,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160963340725283",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
+      "rank": 75,
       "id": "ov-2aad34f9-eea4-474c-b5c1-5e67a50a1536",
       "name": "Ideal Plumbing & Heating, Llc",
       "niche": "plumbing",
@@ -1888,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 76,
       "id": "ov-b34e6913-61ff-4f1c-804a-b3f1c8e28f38",
       "name": "Plumber In Albuquerque Ltd.",
       "niche": "plumbing",
@@ -1908,38 +1836,14 @@
       "lat": 35.08174,
       "lon": -106.57762,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
-      "id": "ov-072196ec-27c2-431e-a976-b6c97af4d9ee",
-      "name": "Albuquerque Plumbing",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "216 Wayne Rd NW, Albuquerque, NM, 87114",
-      "phone": "(505) 508-3808",
-      "email": null,
-      "website": "http://www.abqplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.71,
-      "openingHours": null,
-      "lat": 35.17433,
-      "lon": -106.62582,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 81,
+      "rank": 77,
       "id": "ov-78850084-9b6b-4b14-8b48-c0f1e2c7e0f7",
       "name": "A-1 plumbing heating cooling & mechanical llc",
       "niche": "plumbing",
@@ -1960,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 78,
       "id": "ov-aaad1161-8c2b-47ce-abe4-edc49a3a7621",
       "name": "D & J Pipe Specialist",
       "niche": "plumbing",
@@ -1984,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 79,
       "id": "ov-375a7a09-f16f-48e9-926e-269dbc4ee108",
       "name": "Certified Plumbing Heating",
       "niche": "plumbing",
@@ -2008,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 80,
       "id": "ov-b82cf532-1297-4a5d-9130-039f9b50e295",
       "name": "P3 Plumbing Inc",
       "niche": "plumbing",
@@ -2032,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 81,
       "id": "ov-2632dc05-84ef-418f-a479-2c038e0ffe6a",
       "name": "Paulson Plumbing & Mechanical, LLC.",
       "niche": "plumbing",
@@ -2055,11 +1959,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1462147344036039",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 82,
       "id": "ov-8df5e68b-3650-4ff7-9e03-4f4ff3fa70e9",
       "name": "Roadrunner Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -2080,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 83,
       "id": "ov-f5c3b7d2-add0-476a-8b7a-d88352a965d7",
       "name": "Lira's Plumbing & Heating",
       "niche": "plumbing",
@@ -2103,11 +2007,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/334362790069948",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 84,
       "id": "ov-d9649850-282a-4cbe-bdb6-cca7121dbd32",
       "name": "Ashcraft Mechanical",
       "niche": "plumbing",
@@ -2127,11 +2031,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/435863223277144",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 85,
       "id": "ov-8f510132-d2ab-4669-bce4-e91ffb3f1514",
       "name": "Reddi Services",
       "niche": "plumbing",
@@ -2152,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
+      "rank": 86,
       "id": "ov-8342ca2c-c374-4b24-a07c-385cc25ae834",
       "name": "Walk On Water Plumbing And Maintenance",
       "niche": "plumbing",
@@ -2176,58 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
-      "id": "ov-f9033a74-3b32-46b0-b0de-d49de488e724",
-      "name": "Ua Local 412 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "510 San Pedro Dr SE, Albuquerque, NM, 87108-3730",
-      "phone": "(505) 265-1513",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.41,
-      "openingHours": null,
-      "lat": 35.07201,
-      "lon": -106.57731,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 92,
-      "id": "ov-77b3feab-dea5-4818-9ec3-c055d3a15278",
-      "name": "Davis The Plumber Heating And Cooling",
-      "niche": "plumbing",
-      "citySlug": "albuquerque",
-      "stateCode": "NM",
-      "address": "820 Rankin Rd NE, Albuquerque, NM, 87107-2113",
-      "phone": "(505) 881-7811",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.23,
-      "openingHours": null,
-      "lat": 35.12152,
-      "lon": -106.6243,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 93,
+      "rank": 87,
       "id": "ov-2d568865-6dca-4e00-b889-eac70956d2c9",
       "name": "Rp Mechanical And Refrigeration",
       "niche": "plumbing",
@@ -2248,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 88,
       "id": "ov-1a7e61b1-430b-40a0-9c59-75e0094756b1",
       "name": "Royal Plumbing & Heating",
       "niche": "plumbing",
@@ -2272,10 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 89,
       "id": "ov-5382adae-d09a-4bac-95f9-963426c3328d",
       "name": "Hanna Plumbing & Heating Co",
       "niche": "plumbing",
@@ -2296,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 90,
       "id": "ov-1c4a03e9-55ec-43b3-8183-b3b2cf4f8a87",
       "name": "Affordable Leak Finders",
       "niche": "plumbing",
@@ -2319,11 +2175,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/747927391905630",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 91,
       "id": "ov-af590458-031b-4874-90fc-e2e85803b856",
       "name": "Lon Caster Plumbing & Heating",
       "niche": "plumbing",
@@ -2344,10 +2200,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 92,
       "id": "ov-8efb5310-2d1e-406c-b8be-85883c3f191b",
       "name": "Pacheco's Plumbing & Heating",
       "niche": "plumbing",
@@ -2368,10 +2224,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
+      "rank": 93,
       "id": "ov-caeab797-145f-4284-85ba-db5fd82fe211",
       "name": "Gardner Plumbing & Heating",
       "niche": "plumbing",
@@ -2392,10 +2248,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 94,
       "id": "ov-a3b07d44-9679-4e1e-9a83-d64d67596a5d",
       "name": "Aceph Mechanical Inc",
       "niche": "plumbing",
@@ -2416,7 +2272,775 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-620876d5-c60f-4ab5-8fbf-3c491a41cf85",
+      "name": "Ami Mechanical Corp",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "2716 Vassar Pl NE, Albuquerque, NM, 87107-1869",
+      "phone": "(505) 903-6087",
+      "email": null,
+      "website": "https://www.amiservice.tech/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.12,
+      "openingHours": null,
+      "lat": 35.12611,
+      "lon": -106.61381,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-f15886ee-561d-4b06-935d-fe393cd927f7",
+      "name": "Enchantment Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3849 Riverview Rd NW, Albuquerque, NM, 87105",
+      "phone": "(505) 384-6632",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.12,
+      "openingHours": null,
+      "lat": 35.10169,
+      "lon": -106.69849,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-8106c4d1-f455-451b-9cc3-9f404820962d",
+      "name": "American Leak Detection Of New Mexico",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "4500 Bogan Ave NE, Albuquerque, NM, 87109-2215",
+      "phone": "(505) 466-5649",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.03,
+      "openingHours": null,
+      "lat": 35.13488,
+      "lon": -106.59542,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-5411360f-6af2-4517-a06d-7b05296a863f",
+      "name": "First Choice Plumbing",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "220 Abajo Rd SE, Albuquerque, NM, 87102",
+      "phone": "(505) 435-4777",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.01,
+      "openingHours": null,
+      "lat": 35.05259,
+      "lon": -106.64999,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-6ea7eea1-f358-48b0-ae31-f30b354df5f7",
+      "name": "Rudy's Plumbing Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "335 San Pedro Dr NE, Albuquerque, NM, 87108-1845",
+      "phone": "(505) 255-8100",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.92,
+      "openingHours": null,
+      "lat": 35.08205,
+      "lon": -106.57776,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-6ff19408-fdf9-4735-b531-60b472d7ad92",
+      "name": "Reliable Tech Abq Heating,cooling And Plumbing",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3754 Hawkins St NE, Albuquerque, NM, 87109-4511",
+      "phone": "(505) 345-1179",
+      "email": null,
+      "website": "https://reliabletechhvacp.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.75,
+      "openingHours": null,
+      "lat": 35.16184,
+      "lon": -106.60159,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-f447f53a-759c-4dde-a02b-9da6e7d803de",
+      "name": "Performance Plumbing,LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "8416 La Paloma Ct NW, Albuquerque, NM, 87120",
+      "phone": "(505) 321-2674",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.7,
+      "openingHours": null,
+      "lat": 35.17915,
+      "lon": -106.68704,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-ddbf4b36-fe34-440a-9363-63e87ae92b3c",
+      "name": "Amity Plumbing & Heating LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "1538 Parsifal St NE, Albuquerque, NM, 87112",
+      "phone": "(505) 385-8020",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.6,
+      "openingHours": null,
+      "lat": 35.09795,
+      "lon": -106.53699,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-486bf1f3-bb6e-44f2-9745-e88873417250",
+      "name": "Kenco Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "1621 Eubank Blvd NE, Albuquerque, NM, 87112-4114",
+      "phone": "(505) 271-2047",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.57,
+      "openingHours": null,
+      "lat": 35.09902,
+      "lon": -106.53338,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-605e5ef0-13aa-4c0b-b213-37027ef4636f",
+      "name": "Silverado Plumbing And Heating Co",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "116 Mountain Park Pl NW, Albuquerque, NM, 87114-2273",
+      "phone": "(505) 792-0511",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.55,
+      "openingHours": null,
+      "lat": 35.19467,
+      "lon": -106.60874,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-6fcf23d5-dc31-4d60-a835-277ed2957189",
+      "name": "AIO Trades, LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3117 Arizona St NE, Albuquerque, NM, 87110-2601",
+      "phone": "(505) 270-5298",
+      "email": "service@aiotrades.com",
+      "website": "http://aiotrades.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.52,
+      "openingHours": null,
+      "lat": 35.1179,
+      "lon": -106.577,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-fe1bf21d-6975-42d4-8ffa-071f6fa2935b",
+      "name": "Khalsa Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "10813 Claremont Ave NE, Albuquerque, NM, 87112",
+      "phone": "(855) 873-8259",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.46,
+      "openingHours": null,
+      "lat": 35.11246,
+      "lon": -106.52117,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-be97caab-c61f-46ec-b666-bd98e533eabb",
+      "name": "Water Works Mechanical",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "2414 Juan Tabo Blvd NE, Albuquerque, NM, 87112-1818",
+      "phone": "(505) 292-8464",
+      "email": null,
+      "website": "https://wwmech.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.3,
+      "openingHours": null,
+      "lat": 35.10953,
+      "lon": -106.51505,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-93c0139c-9819-46f2-a764-df32f48ba4e0",
+      "name": "DJ’s Plumbing & Mechanical LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "2015 7th St NW, Albuquerque, NM, 87102",
+      "phone": "(505) 315-5789",
+      "email": "djsplumbingabq@gmail.com",
+      "website": "http://djabq.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.15,
+      "openingHours": null,
+      "lat": 35.10622,
+      "lon": -106.65287,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-881afa4e-a029-4d26-81c2-ffb114221641",
+      "name": "Dependable Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "2013 Coe Rd SW, Albuquerque, NM, 87105",
+      "phone": "(505) 872-1111",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.04,
+      "openingHours": null,
+      "lat": 34.97341,
+      "lon": -106.70274,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-d877dad0-a3db-4f23-87f8-28aa2b43b890",
+      "name": "JLC Professional Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "1404 Sigma Chi Rd NE, Albuquerque, NM, 87106-4546",
+      "phone": "(505) 206-9067",
+      "email": "jlc_plubming@icloud.com",
+      "website": "http://www.jlcproplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.86,
+      "openingHours": null,
+      "lat": 35.08812,
+      "lon": -106.62804,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-016f0bbe-3877-4152-aeff-3dc9ae670a04",
+      "name": "J&J Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "1230 Vito Romero Rd SW, Albuquerque, NM, 87105",
+      "phone": "(505) 589-6934",
+      "email": "admin@jandjplumbingllc.com",
+      "website": "https://jandjplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.57,
+      "openingHours": null,
+      "lat": 35.04685,
+      "lon": -106.67227,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-717391cf-6fbe-42a9-b200-619d270c4ea1",
+      "name": "Hausermann Mechanical",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3832 Inca St NE, Albuquerque, NM, 87111-3620",
+      "phone": "(505) 459-5730",
+      "email": "jhausermann@comcast.net",
+      "website": "http://www.hausermannmechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.92,
+      "openingHours": null,
+      "lat": 35.12676,
+      "lon": -106.52811,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-cd788bdf-4cb1-49aa-b63a-ab906a6493e2",
+      "name": "Central Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "10420 Griffon Dr NW, ALBUQUERQUE, NM, 87114",
+      "phone": "(505) 216-2717",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.12,
+      "openingHours": null,
+      "lat": 35.20112,
+      "lon": -106.74209,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-00f111a8-be41-4308-8825-45be9b81f772",
+      "name": "Comfort Solutions Of New Mexico",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "8301 Zuni Rd SE, Albuquerque, NM, 87108-3226",
+      "phone": "(505) 265-8398",
+      "email": null,
+      "website": "https://comfortsolutionsnm.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.59,
+      "openingHours": null,
+      "lat": 35.07334,
+      "lon": -106.55443,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-5491f2a0-e1a8-4000-9b35-cfe170191b3a",
+      "name": "Red Mountain Services",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3705 Ellison Rd Nw Ste B1, Albuquerque, NM, 87114-7015",
+      "phone": "(505) 264-0615",
+      "email": null,
+      "website": "https://rick-plumbing-heating.business.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.34,
+      "openingHours": null,
+      "lat": 35.20952,
+      "lon": -106.65334,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-fff61c9d-0c58-4702-91ef-940b1dc025a1",
+      "name": "Zoom Drain",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "6616 Gulton Ct NE Ste 50, Albuquerque, NM, 87109",
+      "phone": "(505) 531-5100",
+      "email": "newmexico@zoomdrain.com",
+      "website": "https://www.zoomdrain.com/new-mexico/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.63,
+      "openingHours": null,
+      "lat": 35.15378,
+      "lon": -106.59912,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-5222d455-b928-4517-b08f-3675f5348f01",
+      "name": "EM Plumbing Htg. Mech",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "5113 Lomas De Atrisco Rd NW, Albuquerque, NM, 87105",
+      "phone": "(505) 980-9334",
+      "email": "emplumbingabq@gmail.com",
+      "website": "http://www.emplumbingabq.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.48,
+      "openingHours": null,
+      "lat": 35.09398,
+      "lon": -106.69691,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-98972b3b-cfe9-4282-a188-03df00f14104",
+      "name": "My Plumber",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3750 Hawkins St NE, Albuquerque, NM, 87109-4511",
+      "phone": "(505) 559-0369",
+      "email": "myplumbernm@gmail.com",
+      "website": "http://myplumbernm.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.71,
+      "openingHours": null,
+      "lat": 35.16151,
+      "lon": -106.60156,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "ov-c6a9a51d-ce68-44ce-a1b4-9c2611fccde2",
+      "name": "Horizon HVAC & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "Natural Dental Services, 8400 Osuna Rd NE, Albuquerque, NM, 87111-2040",
+      "phone": "(505) 467-4966",
+      "email": "horizon.hvac.nm@gmail.com",
+      "website": "https://www.505horizon.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.73,
+      "openingHours": null,
+      "lat": 35.08116,
+      "lon": -106.62661,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-7129445f-af69-4541-b553-594ca620dce2",
+      "name": "Rooter Plus Plumbing & Heating, Llc",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "4609 Lumber Ave NE, Albuquerque, NM, 87109-2146",
+      "phone": "(505) 615-9647",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.91,
+      "openingHours": null,
+      "lat": 35.13531,
+      "lon": -106.59295,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-86b8954c-aa6f-41ab-80da-9ccf48ce232f",
+      "name": "Red Sky Mechanical, Llc",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "137 San Pedro Dr NE, Albuquerque, NM, 87108-1841",
+      "phone": "(505) 764-0044",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.81,
+      "openingHours": null,
+      "lat": 35.07839,
+      "lon": -106.57778,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-7d89948c-5df5-4495-9b53-2a52e0d8a063",
+      "name": "Plumb-mechanical",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "9005 Washington St NE, Albuquerque, NM, 87113-2705",
+      "phone": "(505) 822-1225",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.47,
+      "openingHours": null,
+      "lat": 35.18842,
+      "lon": -106.59603,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-0e626e43-b5e5-400c-b04b-39d4f0223632",
+      "name": "Rowen Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "11933 Menaul Blvd NE, Albuquerque, NM, 87112-2421",
+      "phone": "(505) 298-1421",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.24,
+      "openingHours": null,
+      "lat": 35.10917,
+      "lon": -106.50755,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-8907de32-4058-4642-8eac-ccbd539c750c",
+      "name": "Day & Night Plumbing Heating Cooling",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "3300 Columbia Dr NE, Albuquerque, NM, 87107-2003",
+      "phone": "(505) 974-5797",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.24,
+      "openingHours": null,
+      "lat": 35.11683,
+      "lon": -106.62144,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-c9571a5e-dc7a-4fcd-8c71-50cb34338c05",
+      "name": "Central Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "6401 Locust St NE, Albuquerque, NM, 87113-1012",
+      "phone": "(505) 316-1233",
+      "email": null,
+      "website": "http://www.centralheatingandplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.15,
+      "openingHours": null,
+      "lat": 35.14815,
+      "lon": -106.61902,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-75f3c5f4-740c-471c-be60-02d81c82c06b",
+      "name": "Ultra Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "albuquerque",
+      "stateCode": "NM",
+      "address": "5701 Coronado Ave NE, Albuquerque, NM, 87109-4602",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.61,
+      "openingHours": null,
+      "lat": 35.16585,
+      "lon": -106.58156,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

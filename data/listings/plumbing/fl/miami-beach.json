@@ -14,9 +14,9 @@
     "lon": -80.1396,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/210458525486532",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,32 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-afda1e7c-4684-4fc6-8875-c841272db7d4",
-      "name": "AAA Plumbing Services",
+      "id": "ov-1d744b86-84db-4bf6-9f2e-b6f15cb083f5",
+      "name": "Mister Service",
       "niche": "plumbing",
       "citySlug": "miami-beach",
       "stateCode": "FL",
-      "address": "1000 5th St, Miami Beach, FL, 33139-6505",
-      "phone": "(305) 504-3504",
+      "address": "1000 5th St Ste 200, Miami Beach, FL, 33139-6510",
+      "phone": "(305) 504-2727",
       "email": "aaaplumbing@gmail.com",
-      "website": "http://www.aaaplumbingservices.com/",
+      "website": "https://www.mistermarx.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.12,
       "openingHours": null,
-      "lat": 25.77412,
-      "lon": -80.13862,
+      "lat": 25.7739,
+      "lon": -80.13861,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/558035180973680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 25.79108,
       "lon": -80.13448,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,79 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-1d744b86-84db-4bf6-9f2e-b6f15cb083f5",
-      "name": "Mister Service",
-      "niche": "plumbing",
-      "citySlug": "miami-beach",
-      "stateCode": "FL",
-      "address": "1000 5th St Ste 200, Miami Beach, FL, 33139-6510",
-      "phone": "(305) 504-2727",
-      "email": null,
-      "website": "https://www.mistermarx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.73,
-      "openingHours": null,
-      "lat": 25.7739,
-      "lon": -80.13861,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-796dd40d-43c7-4157-ad42-03ba8bb7f01a",
-      "name": "Plumbingflow.com",
-      "niche": "plumbing",
-      "citySlug": "miami-beach",
-      "stateCode": "FL",
-      "address": "1000 5th St, Miami Beach, FL, 33139-6508",
-      "phone": "(786) 393-1771",
-      "email": null,
-      "website": "http://plumbingflow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.58,
-      "openingHours": null,
-      "lat": 25.7739,
-      "lon": -80.13867,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1576725415989333",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-0f270702-4011-4503-8386-aca0e79c830b",
-      "name": "Roto-Rooter Miami Beach, FL",
-      "niche": "plumbing",
-      "citySlug": "miami-beach",
-      "stateCode": "FL",
-      "address": "560 Lincoln Rd, #300-6, Miami Beach, FL, 33139",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/miamibeachfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.69,
-      "openingHours": null,
-      "lat": 25.79066,
-      "lon": -80.13005,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMiamiBeachFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

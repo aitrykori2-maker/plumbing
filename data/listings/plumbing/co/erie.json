@@ -14,12 +14,36 @@
     "lon": -105.0398,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-65874843-e7d6-4506-99c7-89ba9bd0d399",
+      "name": "Colorado Green Plumbing, Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "erie",
+      "stateCode": "CO",
+      "address": "1927 Quest Dr, Erie, CO, 80516",
+      "phone": "(720) 263-0572",
+      "email": "info@cgplumbing.com",
+      "website": "https://cgplumbing.com/plumbers/erie-co?utm_source=GMB&utm_medium=Erie&utm_campaign=Website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.28,
+      "openingHours": null,
+      "lat": 40.01572,
+      "lon": -105.05897,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-107cdfe9-dc16-49b5-83d6-e40eab164b48",
       "name": "Sleep Tight Plumbing LLC",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-65874843-e7d6-4506-99c7-89ba9bd0d399",
-      "name": "Colorado Green Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "erie",
-      "stateCode": "CO",
-      "address": "1927 Quest Dr, Erie, CO, 80516",
-      "phone": "(720) 263-0572",
-      "email": null,
-      "website": "https://cgplumbing.com/plumbers/erie-co?utm_source=GMB&utm_medium=Erie&utm_campaign=Website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.28,
-      "openingHours": null,
-      "lat": 40.01572,
-      "lon": -105.05897,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-ee6f3bc0-9cd7-4a78-8d91-201e30c009e9",
-      "name": "Colorado Green Plumbing",
-      "niche": "plumbing",
-      "citySlug": "erie",
-      "stateCode": "CO",
-      "address": "2831 Bonanza Dr, Erie, CO, 80516-8144",
-      "phone": "(720) 263-0572",
-      "email": "info@cgplumbing.com",
-      "website": "https://book.housecallpro.com/book/Colorado-Green-Plumbing-Heating--Cooling/35a489799f4644409d20057cd4feba55?v2=true",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.04,
-      "openingHours": null,
-      "lat": 40.00269,
-      "lon": -105.03534,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/909767688894634",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-b827d5b4-a344-4e23-9d8c-5a63e96956a6",
       "name": "Glacier Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 40.04859,
       "lon": -105.04977,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-35766fc1-c261-4363-b1f7-0a41ac68217f",
       "name": "Connection Plumbing",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178595115550412",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-5619d314-841a-4a8c-b85f-348cc9442666",
       "name": "Around the Clog",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/265005093529454",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

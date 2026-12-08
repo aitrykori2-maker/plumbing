@@ -14,9 +14,9 @@
     "lon": -93.4409,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-3c065946-dd70-46ef-bbc4-5003b51eeb81",
+      "name": "Minnesota Plumbing & Home Services",
+      "niche": "plumbing",
+      "citySlug": "prior-lake",
+      "stateCode": "MN",
+      "address": "14105 Rutgers St NE, Prior Lake, MN, 55372-1454",
+      "phone": "(952) 469-8341",
+      "email": "info@mnplumbing.com",
+      "website": "http://www.mnplumbingandappliance.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.1,
+      "openingHours": null,
+      "lat": 44.74484,
+      "lon": -93.38406,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-19b7be95-39fc-4702-bd63-89435aa17369",
       "name": "Master Pro Plumbing & Heating",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-cf858396-307b-47e5-b282-9f319c216eb3",
       "name": "Admiral Heating/Cooling and Plumbing Services",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-ff65bf3e-2fea-4a85-a4ee-40fc65e72ec4",
       "name": "Clearwater Farmington Plumbing Heating and Cooling",
       "niche": "plumbing",
@@ -108,35 +132,11 @@
       "lat": 44.6711,
       "lon": -93.41969,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-4a081361-0428-4a65-b041-80d1580b19fe",
-      "name": "MN Plumbing & Home Services",
-      "niche": "plumbing",
-      "citySlug": "prior-lake",
-      "stateCode": "MN",
-      "address": "8850 204th St E, Prior Lake, MN, 55372",
-      "phone": "(952) 469-8341",
-      "email": null,
-      "website": "https://mnplumbingandhomeservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.48,
-      "openingHours": null,
-      "lat": 44.65393,
-      "lon": -93.34157,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159171900772237",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-3c065946-dd70-46ef-bbc4-5003b51eeb81",
-      "name": "Minnesota Plumbing & Home Services",
-      "niche": "plumbing",
-      "citySlug": "prior-lake",
-      "stateCode": "MN",
-      "address": "14105 Rutgers St NE, Prior Lake, MN, 55372-1454",
-      "phone": "(952) 469-8341",
-      "email": "info@mnplumbing.com",
-      "website": "http://www.mnplumbingandappliance.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.92,
-      "openingHours": null,
-      "lat": 44.74484,
-      "lon": -93.38406,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147474979439139",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-9d1d2ae6-0497-4c47-8231-f7b45e5a18b0",
       "name": "Birchwood Plumbing MN",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1017233494809330",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

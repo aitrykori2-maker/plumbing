@@ -14,12 +14,36 @@
     "lon": -111.8726,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-59b1c57a-7267-4f9f-b897-e35b4895c106",
+      "name": "Slate Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "lehi",
+      "stateCode": "UT",
+      "address": "3300 N Ashton Blvd, Lehi, UT, 84043-5338",
+      "phone": "(801) 515-0672",
+      "email": "admin@slateplumbingco.com",
+      "website": "https://slateplumbingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.42,
+      "openingHours": null,
+      "lat": 40.4017,
+      "lon": -111.85899,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-42d7c551-7afd-45fb-8f3a-09a9439e76ee",
       "name": "YES! Air Conditioning, Heating, Plumbing and Electric",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-0a5d384c-bb1e-497b-8d93-265104e4d8de",
       "name": "1-800-Plumber +Air",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-e783a064-f466-4e1d-9681-728af0aad183",
       "name": "Schoonover Plumbing & Heating",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-5f2128f3-974e-4266-9233-6f0e432db3f2",
       "name": "Utah Valley Plumbing",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-f6db8208-5dad-4a26-a4b9-a6a0668790aa",
-      "name": "Slate Plumbing, Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "lehi",
-      "stateCode": "UT",
-      "address": "3300 N Ashton Blvd Ste #350, Lehi, UT, 84043",
-      "phone": "(801) 515-0672",
-      "email": null,
-      "website": "https://slateplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 40.42916,
-      "lon": -111.89273,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-facb79d9-c450-49e4-9d46-cad585ec8693",
-      "name": "Lehi Plumbing & Drain Co",
-      "niche": "plumbing",
-      "citySlug": "lehi",
-      "stateCode": "UT",
-      "address": "520 S 850 E Ste D20, Lehi, UT, 84043",
-      "phone": "(801) 753-9152",
-      "email": null,
-      "website": "http://lehiplumbingut.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.13,
-      "openingHours": null,
-      "lat": 40.38191,
-      "lon": -111.83681,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-0c638923-249e-4a99-9bea-c97ad46811b9",
       "name": "Sunset Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f1b95dd3-bcff-4eed-802b-b428fd98b90a",
       "name": "Beehive Plumbing Lehi",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-39a2fd11-f2aa-416d-928e-5c9910db47d7",
       "name": "Aloha Plumbing, Sewers & Drains",
       "niche": "plumbing",
@@ -304,58 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-59b1c57a-7267-4f9f-b897-e35b4895c106",
-      "name": "Slate Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "lehi",
-      "stateCode": "UT",
-      "address": "3300 N Ashton Blvd, Lehi, UT, 84043-5338",
-      "phone": "(801) 515-0672",
-      "email": "admin@slateplumbingco.com",
-      "website": "https://slateplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.81,
-      "openingHours": null,
-      "lat": 40.4017,
-      "lon": -111.85899,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111349491703051",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-9ba0c47b-f6a5-4ada-bf4a-d1a20487a969",
-      "name": "Slate Plumbing and Water Heaters",
-      "niche": "plumbing",
-      "citySlug": "lehi",
-      "stateCode": "UT",
-      "address": "3300 N Ashton Blvd, Lehi, UT, 84043",
-      "phone": "(801) 515-0672",
-      "email": "admin@slateplumbingco.com",
-      "website": "https://slateplumbingco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.42,
-      "openingHours": null,
-      "lat": 40.42819,
-      "lon": -111.89425,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111349491703051",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-613a7ff5-7cb9-4241-86aa-f3da24766dbb",
       "name": "Howard Plumbing & Mechanical",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-a87a3a0c-72ad-4404-a563-6c4348c96dbb",
       "name": "S&L Plumbing Co. Llc",
       "niche": "plumbing",
@@ -396,14 +324,14 @@
       "lat": 40.42308,
       "lon": -111.90665,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-ccb69b58-67dc-4b1a-8b26-333edad93808",
       "name": "Ben Franklin Plumbing",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-e4eb7029-9076-4bbd-b6af-9a5088b2cbda",
       "name": "Lehi Plumber Pros",
       "niche": "plumbing",
@@ -447,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2324093744534905",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

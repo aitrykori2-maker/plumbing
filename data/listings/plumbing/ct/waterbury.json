@@ -14,9 +14,9 @@
     "lon": -73.0361,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,32 +63,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105892561831610",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-9f56841a-2fa4-47df-a052-34358d1590b2",
-      "name": "Waterbury Plumbing & Heating Supply",
+      "id": "ov-f6d6efac-c68a-4b50-bbe1-a45bd6d9c303",
+      "name": "Bender",
       "niche": "plumbing",
       "citySlug": "waterbury",
       "stateCode": "CT",
-      "address": "1344 Meriden Rd, Waterbury, CT, 06705",
-      "phone": "(203) 756-4411",
-      "email": "sales@waterburysupply.com",
-      "website": "http://waterburysupply.com/",
+      "address": "155 S Leonard St, Waterbury, CT, 06708",
+      "phone": "(203) 756-8013",
+      "email": "david@benderplumbing.com",
+      "website": "http://benderplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.09,
+      "score": 61.9,
       "openingHours": null,
-      "lat": 41.55344,
-      "lon": -72.97501,
+      "lat": 41.5415,
+      "lon": -73.04384,
       "categories": [
-        "warehouse_club_store"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/958166797534220",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-f6d6efac-c68a-4b50-bbe1-a45bd6d9c303",
-      "name": "Bender",
-      "niche": "plumbing",
-      "citySlug": "waterbury",
-      "stateCode": "CT",
-      "address": "155 S Leonard St, Waterbury, CT, 06708",
-      "phone": "(203) 756-8013",
-      "email": null,
-      "website": "http://benderplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.9,
-      "openingHours": null,
-      "lat": 41.5415,
-      "lon": -73.04384,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-24955913-2664-479d-a983-2b6a1d3d7062",
-      "name": "Bender Plumbing Supplies",
-      "niche": "plumbing",
-      "citySlug": "waterbury",
-      "stateCode": "CT",
-      "address": "145 Cherry St, Waterbury, CT, 06702-1640",
-      "phone": "(203) 756-8013",
-      "email": "david@benderplumbing.com",
-      "website": "http://www.benderplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.67,
-      "openingHours": null,
-      "lat": 41.55757,
-      "lon": -73.03421,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/136214263089216",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-5dced0cf-3a10-48b5-9e38-f8945d225073",
       "name": "Coviello Plumbing & Heating",
       "niche": "plumbing",
@@ -280,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-1a2b84ba-cfa7-47d4-acc0-17073ee8234b",
-      "name": "Roto-Rooter Waterbury, CT",
-      "niche": "plumbing",
-      "citySlug": "waterbury",
-      "stateCode": "CT",
-      "address": "411 Highland Ave, #2N, Waterbury, CT, 06708",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/waterburyct/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.87,
-      "openingHours": null,
-      "lat": 41.55816,
-      "lon": -73.05149,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterWaterburyCT/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-e12e17f6-d2ad-4d55-a63a-33ab44e4bc11",
       "name": "Phil's Y.E.S Plumbing CT",
       "niche": "plumbing",
@@ -327,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1231035403432240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

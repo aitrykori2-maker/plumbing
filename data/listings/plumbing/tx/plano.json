@@ -14,12 +14,60 @@
     "lon": -96.7487,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 81,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 70,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-d2de7445-3341-4141-bd1e-64faed5b6a89",
+      "name": "ALD Plumbing",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "1200 Commerce Dr, Plano, TX, 75093-5800",
+      "phone": "(469) 718-7940",
+      "email": "gregk@alddfw.com",
+      "website": "http://www.theplanoplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.49,
+      "openingHours": null,
+      "lat": 33.01315,
+      "lon": -96.77019,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-b0e376bd-592e-4fa0-8246-d34ef5dc68d8",
+      "name": "Dna Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "542 Haggard St Ste 512, Plano, TX, 75074-5562",
+      "phone": "(214) 817-3755",
+      "email": "info@dnaplumbingservices.com",
+      "website": "https://www.dnaplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.3,
+      "openingHours": null,
+      "lat": 33.026,
+      "lon": -96.70628,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-284ab2f8-3ce6-4799-8f44-59fd30e76271",
       "name": "Emergency Plumbing Plano",
       "niche": "plumbing",
@@ -39,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/764354526956575",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "id": "ov-e6f57c96-12ad-4cb3-bcb8-6ebb2c5c0ef6",
       "name": "Amstel Plumbing Co.",
       "niche": "plumbing",
@@ -64,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "ov-e91ca10e-2492-4ed7-a8d3-17c68e703195",
       "name": "Water Heater Repair Plano TX",
       "niche": "plumbing",
@@ -88,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/heater_plano",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-3c561b2f-115d-4041-8703-54e671fa7ece",
       "name": "At-Ease Plumbing",
       "niche": "plumbing",
@@ -111,11 +159,35 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/806112852793708",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "id": "osm-node-11770963026",
+      "name": "NOMI - Bathroom Remodeling",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "820 West Spring Creek Parkway, Plano, TX 75023",
+      "phone": "(800) 371-8970",
+      "email": "info@nomibath.com",
+      "website": "https://nomibath.com/location/bathroom-remodel-plano/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.02,
+      "openingHours": "Mo-Fr 08:30-16:30",
+      "lat": 33.05521,
+      "lon": -96.70819,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/11770963026",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-0a417f4d-77ba-41a3-a14e-5f9c8de8600e",
       "name": "Total Air & Heat Co.",
       "niche": "plumbing",
@@ -135,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/418662713008",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "id": "ov-45948907-28fc-468e-b0f4-ff2f7f5ea869",
       "name": "Amundson Plumbing",
       "niche": "plumbing",
@@ -159,35 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/612764615259419",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "osm-node-11770963026",
-      "name": "NOMI - Bathroom Remodeling",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "820 West Spring Creek Parkway, Plano, TX 75023",
-      "phone": "(800) 371-8970",
-      "email": "info@nomibath.com",
-      "website": "https://nomibath.com/location/bathroom-remodel-plano/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.12,
-      "openingHours": "Mo-Fr 08:30-16:30",
-      "lat": 33.05521,
-      "lon": -96.70819,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11770963026",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-aefd582f-9164-4b84-8ce1-c24265523795",
       "name": "plano waterheaters",
       "niche": "plumbing",
@@ -207,11 +255,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/321562661044627",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
+      "id": "ov-83bf43d8-b126-4745-b080-38ced8e2b39a",
+      "name": "My Local Plumber Water Heater Repairs and Leak Detection",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "820 W Spring Creek Pkwy, Plano, TX, 75023",
+      "phone": "(972) 645-2363",
+      "email": null,
+      "website": "https://mylocalplumber.net/plumber-plano-tx/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.59,
+      "openingHours": "24/7",
+      "lat": 33.05541,
+      "lon": -96.70862,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-e8096b96-06d8-47e6-bdca-80f290e6f25c",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -232,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-b0e376bd-592e-4fa0-8246-d34ef5dc68d8",
-      "name": "Dna Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "542 Haggard St Ste 512, Plano, TX, 75074-5562",
-      "phone": "(214) 817-3755",
-      "email": null,
-      "website": "https://www.dnaplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.3,
-      "openingHours": null,
-      "lat": 33.026,
-      "lon": -96.70628,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 13,
       "id": "ov-e2e005f0-c11b-44b7-8d5e-8a23ba4af8d5",
       "name": "Reliable & Fast Plumbing Services Plano TX",
       "niche": "plumbing",
@@ -276,14 +324,14 @@
       "lat": 33.04157,
       "lon": -96.75397,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": "ov-500951db-e9b4-4dac-93bc-f63d3ab85ddc",
       "name": "Plano TX Water Heater",
       "niche": "plumbing",
@@ -304,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "id": "ov-160e5303-c0ac-43da-a8c2-2e93b4682af5",
       "name": "Plano Plumbers Elite",
       "niche": "plumbing",
@@ -327,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/805481452947687",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "ov-fb826a37-78d8-4449-bfb9-0567f32dd1a9",
       "name": "Nabera services",
       "niche": "plumbing",
@@ -351,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/586683341362115",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-c56eb3ae-f814-4df7-8e3f-0721b74dfef7",
       "name": "Plumbing Services Of Plano",
       "niche": "plumbing",
@@ -376,55 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-14c4fc54-2569-47ca-a50c-a76b7bd1c03f",
-      "name": "Milestone Electric, Air, & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "2901 N Central Expressway Ste 102, Plano, TX, 75075",
-      "phone": "(972) 564-8373",
-      "email": null,
-      "website": "https://callmilestone.com/plano/?_vsrefdom=bingpl972",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.8,
-      "openingHours": null,
-      "lat": 33.0366,
-      "lon": -96.70639,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-83bf43d8-b126-4745-b080-38ced8e2b39a",
-      "name": "My Local Plumber Water Heater Repairs and Leak Detection",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "820 W Spring Creek Pkwy, Plano, TX, 75023",
-      "phone": "(972) 645-2363",
-      "email": null,
-      "website": "https://mylocalplumber.net/plumber-plano-tx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.59,
-      "openingHours": null,
-      "lat": 33.05541,
-      "lon": -96.70862,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -492,11 +492,11 @@
       "lat": 33.02931,
       "lon": -96.70033,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -591,8 +591,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/evolutionplumbingllc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,31 +616,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
-      "id": "ov-83e7aca0-43db-4c4d-9d87-4cdff15c4293",
-      "name": "24 Hour Plumbers Palno",
+      "id": "ov-57b29abe-4de5-44cb-966b-987bc0dfe741",
+      "name": "24 Hour Plumbers Plano",
       "niche": "plumbing",
       "citySlug": "plano",
       "stateCode": "TX",
       "address": "2049 Coit Rd, Plano, TX, 75075",
       "phone": "(469) 634-1094",
       "email": null,
-      "website": "http://24hourplumbers-plano.com/",
+      "website": "https://24hourplumbers-plano.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.29,
+      "score": 56.23,
       "openingHours": null,
-      "lat": 33.02975,
-      "lon": -96.77151,
+      "lat": 33.03389,
+      "lon": -96.71501,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": "https://www.twitter.com/hourplumberspl",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
-      "id": "ov-4df78e98-5229-4ada-a66f-e2fd48d7bd9f",
-      "name": "O'Bryan Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "800 Fulgham Rd Ste 35, Plano, TX, 75093",
-      "phone": "(972) 810-1017",
-      "email": null,
-      "website": "https://obryanplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 33.01343,
-      "lon": -96.78092,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/795733390464666",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
       "id": "ov-d488646e-f1f0-4300-8317-8e8fdc5d376f",
       "name": "Plumbers Plano TX",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-370db507-30a2-4a85-8e25-84d9dbe6dfbb",
       "name": "Signature Plumbing Company",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-6c69cbdd-94c9-4aa0-b8b6-320981427ec9",
       "name": "Toilet Repair Plano TX",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/toiletrepairpla",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-b52fbfbf-cfa4-4c80-97f5-67de99c9c447",
       "name": "Plumbing Plano Texas",
       "niche": "plumbing",
@@ -832,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-2a19d3f0-a65a-4332-b438-c4ff88927d41",
       "name": "Plumbing Repair Plano",
       "niche": "plumbing",
@@ -852,14 +828,14 @@
       "lat": 33.02477,
       "lon": -96.69772,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-edb5e19f-9ecb-4316-b528-6c6628e9ab65",
       "name": "Horizon Plumbing Services",
       "niche": "plumbing",
@@ -880,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-997ad754-eed1-4632-99ad-03a176192942",
       "name": "At-ease Plumbing Plano",
       "niche": "plumbing",
@@ -904,7 +880,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 37,
+      "id": "ov-5e9f9ed1-09f1-4edd-a018-beed2972f934",
+      "name": "Cody & Sons Plumbing, Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "701 E Plano Pkwy Ste 400, Plano, TX, 75074",
+      "phone": "(469) 373-3571",
+      "email": null,
+      "website": "https://draincleaningtx.blogspot.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.98,
+      "openingHours": null,
+      "lat": 33.00803,
+      "lon": -96.70491,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
@@ -928,58 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 39,
-      "id": "ov-a44203d7-a7eb-41bf-a965-738731ca019e",
-      "name": "Smith And Son Plumbing",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "8105 Rasor Blvd, Plano, TX, 75024",
-      "phone": "(214) 430-7747",
-      "email": null,
-      "website": "https://smithandsonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.98,
-      "openingHours": null,
-      "lat": 33.08876,
-      "lon": -96.79583,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
-      "id": "ov-16a18071-27f1-4654-be96-6db01f26a06b",
-      "name": "Drain Cleaning Plano",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "701 E Plano Pkwy Ste 505, Plano, TX, 75074",
-      "phone": "(469) 248-6537",
-      "email": null,
-      "website": "https://draincleaningtx.blogspot.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.97,
-      "openingHours": null,
-      "lat": 33.00823,
-      "lon": -96.70368,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
       "id": "ov-02614e41-11ff-4bd4-8a60-77b873b6c01b",
       "name": "Staggs Plumbing",
       "niche": "plumbing",
@@ -1000,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-b1e9dbe8-913b-4b32-b816-58de3f2a63e9",
       "name": "Toilet Repair Plano",
       "niche": "plumbing",
@@ -1024,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "id": "ov-03fce697-f021-47f4-b344-1ddce8a2c756",
       "name": "Classic Plumbing",
       "niche": "plumbing",
@@ -1048,10 +1000,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
+      "id": "osm-node-8947864304",
+      "name": "Water Heater Hero",
+      "niche": "plumbing",
+      "citySlug": "plano",
+      "stateCode": "TX",
+      "address": "3905 Hedgcoxe Road, Plano, TX 75025",
+      "phone": "(469) 456-1855",
+      "email": null,
+      "website": "https://waterheaterherotx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.95,
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "lat": 33.0866,
+      "lon": -96.76993,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/8947864304",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 43,
       "id": "ov-8cbbb230-a97d-4079-b89b-53342c11c3c1",
       "name": "H2O Plumbing and Hot Water Systems",
       "niche": "plumbing",
@@ -1072,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "ov-2f51951e-5283-4d92-b482-cddb02e86d78",
       "name": "Bacon Plumbing Heating Air Electric",
       "niche": "plumbing",
@@ -1096,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "ov-d90f5662-b22e-4d38-b8c7-3b42682925db",
       "name": "Prime Plumbing and Rooter",
       "niche": "plumbing",
@@ -1120,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "ov-0595ddea-2b07-4ade-a1c5-ef908ef1e0d8",
       "name": "Accurate Leak and Line - Plano",
       "niche": "plumbing",
@@ -1144,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-07ecd12c-9bb4-44b4-aa92-597b75991966",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "ov-617b614b-f447-4f71-b8c5-835666c3f46d",
       "name": "Dallas Plumbing & Air Conditioning",
       "niche": "plumbing",
@@ -1192,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "ov-0e893f28-f287-4d17-b810-0a256f16b97b",
       "name": "Plano Plumber",
       "niche": "plumbing",
@@ -1216,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "ov-2f08e2da-23b7-4ae7-adc4-8c9aad3dca1f",
       "name": "FPP Plumbing",
       "niche": "plumbing",
@@ -1236,14 +1212,14 @@
       "lat": 33.07092,
       "lon": -96.82008,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 51,
       "id": "ov-fb1480a5-8fab-454a-9443-f82908e8e13d",
       "name": "Plano Plumbing Service",
       "niche": "plumbing",
@@ -1260,14 +1236,14 @@
       "lat": 33.03975,
       "lon": -96.75159,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "id": "ov-88ef1255-3473-4150-b6e6-a395a2284eb1",
       "name": "Plano TX Plumbing",
       "niche": "plumbing",
@@ -1288,58 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/planotxplumbin",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
-      "id": "osm-node-13169072544",
-      "name": "My Local Plumber",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "820 West Spring Creek Parkway, Plano, TX 75023",
-      "phone": "(972) 645-2363",
-      "email": null,
-      "website": "https://mylocalplumber.net/plumber-plano-tx/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.12,
-      "openingHours": "24/7",
-      "lat": 33.05525,
-      "lon": -96.70854,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/13169072544",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 55,
-      "id": "osm-node-8947864304",
-      "name": "Water Heater Hero",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "3905 Hedgcoxe Road, Plano, TX 75025",
-      "phone": "(469) 456-1855",
-      "email": null,
-      "website": "https://waterheaterherotx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.05,
-      "openingHours": "Mo-Fr 08:00-17:00",
-      "lat": 33.0866,
-      "lon": -96.76993,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8947864304",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-aff2d856-d9ec-4fe4-bf6b-cec98b21e6ce",
       "name": "Plumbing Plano TX",
       "niche": "plumbing",
@@ -1356,14 +1284,14 @@
       "lat": 33.02057,
       "lon": -96.70345,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "ov-305eb0a1-f397-4898-ac3e-40c8f3070f1b",
       "name": "Al's Plumbing Heat & Air Conditioning",
       "niche": "plumbing",
@@ -1384,58 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
-      "id": "ov-710dde4f-6bbb-470c-9380-9a6de41fb65f",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "1331 E Plano Pkwy Ste A, Plano, TX, 75074",
-      "phone": "(972) 309-0521",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.81,
-      "openingHours": null,
-      "lat": 33.00744,
-      "lon": -96.69524,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 59,
-      "id": "ov-57b29abe-4de5-44cb-966b-987bc0dfe741",
-      "name": "24 Hour Plumbers Plano",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "2049 Coit Rd, Plano, TX, 75075",
-      "phone": "(469) 634-1094",
-      "email": null,
-      "website": "https://24hourplumbers-plano.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.74,
-      "openingHours": null,
-      "lat": 33.03389,
-      "lon": -96.71501,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/hourplumberspl",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-510922ad-4472-4b74-b2fc-ceaecd18780a",
       "name": "911 Water Heater Plano",
       "niche": "plumbing",
@@ -1456,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/wheaterplano",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-eb6ec8bf-4846-42ea-b197-380707b84d8d",
       "name": "Salas Plumbing, Inc.",
       "niche": "plumbing",
@@ -1480,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-af3de018-6613-4805-a350-46e669081a93",
       "name": "Slab Leak Doctor",
       "niche": "plumbing",
@@ -1504,82 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-be923fbc-37c0-4964-85d6-c51914dba14a",
-      "name": "American Leak Detection Of Dallas",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "1200 Commerce Dr Ste 105, Plano, TX, 75093-5800",
-      "phone": "(972) 996-7995",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.49,
-      "openingHours": null,
-      "lat": 33.01315,
-      "lon": -96.7702,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
-      "id": "ov-d2de7445-3341-4141-bd1e-64faed5b6a89",
-      "name": "ALD Plumbing",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "1200 Commerce Dr, Plano, TX, 75093-5800",
-      "phone": "(469) 718-7940",
-      "email": "gregk@alddfw.com",
-      "website": "http://www.theplanoplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.23,
-      "openingHours": null,
-      "lat": 33.01315,
-      "lon": -96.77019,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/129428090463617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 65,
-      "id": "ov-35a94d73-b81e-448d-8b4c-3e36175f5e78",
-      "name": "DNA Plumbing Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "542 Haggard St, Plano, TX, 75074",
-      "phone": "(214) 817-3755",
-      "email": "info@dnaplumbingservices.com",
-      "website": "https://www.dnaplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.98,
-      "openingHours": null,
-      "lat": 33.02572,
-      "lon": -96.70629,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1558175504307884",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
+      "rank": 58,
       "id": "ov-9e57224c-b515-48aa-a847-9f97aadd97a5",
       "name": "Plano Plumbing & Leak Detection",
       "niche": "plumbing",
@@ -1600,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 59,
       "id": "ov-515c13cc-4d80-47f4-bc88-e63fd606860c",
       "name": "Dagen Plumbing Inc.",
       "niche": "plumbing",
@@ -1624,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 60,
       "id": "ov-37136b7f-567b-4cf2-9201-e2031b1a50eb",
       "name": "Roto Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -1648,34 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
-      "id": "ov-5e9f9ed1-09f1-4edd-a018-beed2972f934",
-      "name": "Cody & Sons Plumbing, Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "701 E Plano Pkwy Ste 400, Plano, TX, 75074",
-      "phone": "(469) 373-3571",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.98,
-      "openingHours": null,
-      "lat": 33.00803,
-      "lon": -96.70491,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 70,
+      "rank": 61,
       "id": "ov-55533372-c3d1-4c6a-b4dc-3136797f7675",
       "name": "Apogee Plumbing Group",
       "niche": "plumbing",
@@ -1696,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 62,
       "id": "ov-e448559e-247a-4396-8722-cd34ec4f7f62",
       "name": "Terrell Plumbing Co.",
       "niche": "plumbing",
@@ -1719,11 +1503,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146048905455498",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 63,
       "id": "ov-b578b438-e6e1-44d7-8ecb-08447210149b",
       "name": "Sailor's Air & Plumbing",
       "niche": "plumbing",
@@ -1743,11 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1099202069941596",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 64,
       "id": "ov-fe942358-dffb-41e3-bf9b-f28b3ce23b8a",
       "name": "All Around Plumbing",
       "niche": "plumbing",
@@ -1768,58 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
-      "id": "ov-4d60b1f4-c22f-4eeb-adc0-9195b172f6e1",
-      "name": "Al's Plumbing Heating And Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "2600 Technology Dr, Plano, TX, 75074-3732",
-      "phone": "(972) 225-5257",
-      "email": null,
-      "website": "https://www.alsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.72,
-      "openingHours": null,
-      "lat": 33.01209,
-      "lon": -96.67864,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
-      "id": "ov-968fa16c-69c0-4dce-ae0b-ce49db9ec9de",
-      "name": "Triple Crown Plumbing",
-      "niche": "plumbing",
-      "citySlug": "plano",
-      "stateCode": "TX",
-      "address": "542 Haggard St Ste 514, Plano, TX, 75074",
-      "phone": "(972) 544-6544",
-      "email": "info@dnaplumbingservices.com",
-      "website": "https://www.triplecrownplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.84,
-      "openingHours": null,
-      "lat": 33.02571,
-      "lon": -96.70628,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1620122151621282",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 76,
+      "rank": 65,
       "id": "ov-d7122bcc-9762-4e8a-8b36-2bebe2e03d5d",
       "name": "Sapphire Plumbing",
       "niche": "plumbing",
@@ -1840,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 66,
       "id": "ov-320447f1-8421-44eb-9c42-c6eb93d70fd8",
       "name": "Plumb Quick Company",
       "niche": "plumbing",
@@ -1863,11 +1599,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/756448844499117",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 67,
       "id": "ov-138a0e3d-2524-4e4f-9702-6bbf486c5721",
       "name": "Roto-Rooter Plano, TX",
       "niche": "plumbing",
@@ -1887,11 +1623,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 68,
       "id": "ov-4d9690c1-ccb4-4a83-9259-33d0bedc9877",
       "name": "Hrs Plumbing",
       "niche": "plumbing",
@@ -1912,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 69,
       "id": "ov-48376c9b-ca22-45b0-a87a-ef9c1844ae3e",
       "name": "Always Available Discount Plumbers",
       "niche": "plumbing",
@@ -1936,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 70,
       "id": "ov-d512ad2f-aea9-46d3-963e-c6a99fbe0415",
       "name": "Ru•bric Plumbing",
       "niche": "plumbing",
@@ -1959,8 +1695,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109032835209742",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

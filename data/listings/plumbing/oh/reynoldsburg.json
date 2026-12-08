@@ -14,9 +14,9 @@
     "lon": -82.7944,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "http://www.performanceplumbingpiping.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.63,
+      "score": 64.03,
       "openingHours": null,
       "lat": 39.9952,
       "lon": -82.76617,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/202174803308522",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158162537584637",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-5e1741a7-6c92-4b1a-9168-77701ec62305",
-      "name": "Plumbing & Drain Professionals",
-      "niche": "plumbing",
-      "citySlug": "reynoldsburg",
-      "stateCode": "OH",
-      "address": "153 Cedar St, Unit PATASKALA, Reynoldsburg, OH, 43062",
-      "phone": "(614) 776-0998",
-      "email": null,
-      "website": "http://www.plumbinganddrainpro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.52,
-      "openingHours": null,
-      "lat": 39.99707,
-      "lon": -82.67795,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-a5daeeae-7e96-407c-aea1-b6c657618c44",
       "name": "D&D Diamond Construction Services",
       "niche": "plumbing",
@@ -111,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108378155894151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-c948544b-0eef-4322-a830-2a368245a170",
-      "name": "Plumbing and Drain Professionals",
-      "niche": "plumbing",
-      "citySlug": "reynoldsburg",
-      "stateCode": "OH",
-      "address": "177 Cypress St SW, Reynoldsburg, OH, 43068",
-      "phone": "(614) 999-3279",
-      "email": null,
-      "website": "http://www.plumbinganddrainpro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.01,
-      "openingHours": null,
-      "lat": 39.99544,
-      "lon": -82.7616,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-617b541f-d2bd-4d93-8786-38eea21b288d",
       "name": "Ohio Water Heaters",
       "niche": "plumbing",
@@ -160,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -75.382,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,17 +40,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/service_mark",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-acd655f0-e7f2-4b30-97b4-a819772b67fc",
-      "name": "Tankless Industries Llc | Tankless Hot Water Heaters",
+      "id": "ov-e8f21bd9-2b0e-4464-ab5c-258876aa37fb",
+      "name": "American Drain Cleaning And Plumbing",
       "niche": "plumbing",
       "citySlug": "king-of-prussia",
       "stateCode": "PA",
-      "address": "314 S Henderson Rd Ste 337, King of Prussia, PA, 19406-2449",
-      "phone": "(484) 319-6068",
+      "address": "314 S Henderson Rd Ste G-334, King of Prussia, PA, 19406-2449",
+      "phone": "(267) 719-3030",
       "email": null,
       "website": "https://tanklessindustries.com/",
       "rating": null,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,59 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/401324390637635",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-e8f21bd9-2b0e-4464-ab5c-258876aa37fb",
-      "name": "American Drain Cleaning And Plumbing",
-      "niche": "plumbing",
-      "citySlug": "king-of-prussia",
-      "stateCode": "PA",
-      "address": "314 S Henderson Rd Ste G-334, King of Prussia, PA, 19406-2449",
-      "phone": "(267) 719-3030",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.29,
-      "openingHours": null,
-      "lat": 40.0914,
-      "lon": -75.35865,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-f120e4fd-ecc1-47d7-a478-4bc419a7f5c6",
-      "name": "Joseph Plumb Martin Trail",
-      "niche": "plumbing",
-      "citySlug": "king-of-prussia",
-      "stateCode": "PA",
-      "address": "1400 N Outer Line Dr, King of Prussia, PA, 19406-1000",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.35,
-      "openingHours": null,
-      "lat": 40.10115,
-      "lon": -75.42203,
-      "categories": [
-        "hiking_trail"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1989796077753249",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "osm-way-1104516005",
       "name": "Tankless Industries LLC",
       "niche": "plumbing",
@@ -151,16 +103,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.3,
+      "score": 32.2,
       "openingHours": null,
       "lat": 40.09118,
       "lon": -75.35915,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/1104516005",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

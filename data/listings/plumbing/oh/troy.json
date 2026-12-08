@@ -14,9 +14,9 @@
     "lon": -84.2191,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/cprforpipes",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-c2110191-2ca9-4790-b880-094eb7fa32ca",
-      "name": "SB plumbing and Electric",
-      "niche": "plumbing",
-      "citySlug": "troy",
-      "stateCode": "OH",
-      "address": "22 N Market St Suiet Ste c, Troy, OH, 45373",
-      "phone": "(937) 250-2176",
-      "email": null,
-      "website": "http://sbplumbingandelectric.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.46,
-      "openingHours": null,
-      "lat": 40.04061,
-      "lon": -84.203,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-6d394700-de3b-4eb8-8187-b19f4167131c",
       "name": "D and K Plumbing",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104935182882349",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-bc734add-3055-479f-869a-07ea6dec4247",
       "name": "Korrect Plumbing, Heating & Air Conditioning, Inc.",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-cef217ec-65a8-4ac9-9e2a-994b45480822",
       "name": "Moore & Sons Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -184,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-9ad68b47-4e31-4f58-875a-092d0875bba5",
-      "name": "Richard Plumb, Do",
-      "niche": "plumbing",
-      "citySlug": "troy",
-      "stateCode": "OH",
-      "address": "700 S Stanfield Rd Ste A, Troy, OH, 45373-2569",
-      "phone": "(937) 339-5355",
-      "email": null,
-      "website": "https://www.ketteringphysiciannetwork.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.31,
-      "openingHours": null,
-      "lat": 40.04543,
-      "lon": -84.24109,
-      "categories": [
-        "family_practice"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-27a442d6-0f82-44c5-9a20-6c03db425e68",
       "name": "Plumb Shop",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-6f395f33-cdac-4efb-abb9-deee4e863819",
       "name": "Troy Plumbing Heating & Air Conditioning Srvcs",
       "niche": "plumbing",
@@ -256,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -116.904,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://integrityrepipe.com/lakeside",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.2,
+      "score": 70.2,
       "openingHours": "24/7",
       "lat": 32.829,
       "lon": -116.93244,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104434886289360",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-464c9076-dbac-4141-915c-ea1ba599acfa",
+      "name": "Core Plumbing Lakeside",
+      "niche": "plumbing",
+      "citySlug": "lakeside",
+      "stateCode": "CA",
+      "address": "13115 Beacon View Ln, Lakeside, CA, 92040",
+      "phone": "(619) 633-2140",
+      "email": null,
+      "website": "https://www.coreplumbingsd.com/lakeside/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.31,
+      "openingHours": "24/7",
+      "lat": 32.83016,
+      "lon": -116.90884,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-6e7aecc9-f20f-4087-a276-61952949ff1e",
       "name": "Dave Larson Plumbing Co.",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-464c9076-dbac-4141-915c-ea1ba599acfa",
-      "name": "Core Plumbing Lakeside",
-      "niche": "plumbing",
-      "citySlug": "lakeside",
-      "stateCode": "CA",
-      "address": "13115 Beacon View Ln, Lakeside, CA, 92040",
-      "phone": "(619) 633-2140",
-      "email": null,
-      "website": "https://www.coreplumbingsd.com/lakeside/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 32.83016,
-      "lon": -116.90884,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "osm-node-11542189040",
-      "name": "Core Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lakeside",
-      "stateCode": "CA",
-      "address": "13115 Beacon View Lane, Lakeside, CA 92040",
-      "phone": "(619) 633-2140",
-      "email": null,
-      "website": "https://www.coreplumbingsd.com/lakeside/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": "24/7",
-      "lat": 32.83013,
-      "lon": -116.90879,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11542189040",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-41d2544f-69ff-4cec-81f0-87817573f199",
       "name": "Hungry Plumber",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-1c709d9c-a5de-4a29-b5c1-375138849c86",
       "name": "Rl Fick & Son Plumbing, Inc.",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-648f0088-d9f6-4192-828c-b9a6f622897c",
       "name": "Manchester and Mcgraw Plumbing Ent",
       "niche": "plumbing",
@@ -255,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1129950703543086",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

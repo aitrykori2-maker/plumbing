@@ -14,12 +14,36 @@
     "lon": -117.1315,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 38,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-da0696c5-d676-4b54-a2aa-36080dffcfd4",
+      "name": "Everyday Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "temecula",
+      "stateCode": "CA",
+      "address": "41593 Winchester Road, Temecula, CA, 92590",
+      "phone": "(951) 458-1734",
+      "email": "everydayplumbinginc@gmail.com",
+      "website": "https://everydayplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.44,
+      "openingHours": null,
+      "lat": 33.5209,
+      "lon": -117.16654,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-5faad08d-04e8-46a2-9944-f08d4c709fe6",
       "name": "Joe Gray's Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/124075084329128",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-710c1746-eee1-41a9-8d21-5fc16d0ad7ca",
       "name": "McCann & Sons Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -63,11 +87,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/224148940970004",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-bc26d702-ed06-4253-923b-8875eeab6650",
+      "name": "We Care Plumbing, Heating And Air",
+      "niche": "plumbing",
+      "citySlug": "temecula",
+      "stateCode": "CA",
+      "address": "27720 Jefferson Ave Ste 100, Temecula, CA, 92590-2609",
+      "phone": "(951) 277-6848",
+      "email": null,
+      "website": "https://wecareteam.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.95,
+      "openingHours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-17:00",
+      "lat": 33.51214,
+      "lon": -117.15802,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-cf3ac25e-8a00-454c-9305-4c920407ac38",
+      "name": "Guardian Plumbers",
+      "niche": "plumbing",
+      "citySlug": "temecula",
+      "stateCode": "CA",
+      "address": "27895 Diaz Rd Ste C, Temecula, CA, 92590-3422",
+      "phone": "(951) 254-7077",
+      "email": null,
+      "website": "https://guardianplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.29,
+      "openingHours": "Mo-Su 08:00-17:00",
+      "lat": 33.50571,
+      "lon": -117.16032,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-219f66fb-3a24-4658-9327-73cd05cae686",
       "name": "Rocketman Plumbing and Rooter",
       "niche": "plumbing",
@@ -88,58 +160,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-bc26d702-ed06-4253-923b-8875eeab6650",
-      "name": "We Care Plumbing, Heating And Air",
+      "rank": 7,
+      "id": "ov-eb84c863-c152-4de9-aca0-d5c935ba0272",
+      "name": "So Cal Services",
       "niche": "plumbing",
       "citySlug": "temecula",
       "stateCode": "CA",
-      "address": "27720 Jefferson Ave Ste 100, Temecula, CA, 92590-2609",
-      "phone": "(951) 277-6848",
-      "email": null,
-      "website": "https://wecareteam.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 59.95,
-      "openingHours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-17:00",
-      "lat": 33.51214,
-      "lon": -117.15802,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-b498de58-7d95-479b-b2a0-7cc98e353567",
-      "name": "Executive Plumbing & Drain, INC.",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "26111 Ynez Rd Ste B-30, Temecula, CA, 92591",
-      "phone": "(951) 289-3075",
+      "address": "26111 Ynez Rd Ste B2, Temecula, CA, 92591-6044",
+      "phone": "(951) 926-1978",
       "email": null,
       "website": "http://executivepd.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.1,
+      "score": 60.09,
       "openingHours": "Mo-Su 12:00-23:45",
-      "lat": 33.52864,
-      "lon": -117.16409,
+      "lat": 33.52915,
+      "lon": -117.16367,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-35dce0b8-84f2-41fc-abfc-61b2745dbdee",
       "name": "Oasis Plumbing & Drain Services Inc.",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-6fbd9a15-aa58-4db8-93f0-2e49a586e3fa",
       "name": "All Pro Cooling, Heating, Plumbing & Electrical",
       "niche": "plumbing",
@@ -180,14 +228,14 @@
       "lat": 33.51406,
       "lon": -117.17833,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/allpro_plumbers",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-3705a376-2206-4d07-b493-fa71cbb16a51",
       "name": "Direct Plumbing and Drains Inc.",
       "niche": "plumbing",
@@ -204,14 +252,14 @@
       "lat": 33.5115,
       "lon": -117.17065,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-b6036c1f-103f-4232-a58c-dc47fbb758dd",
       "name": "By the Book Plumbing, Heating Air Conditioning",
       "niche": "plumbing",
@@ -232,34 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-772a4fe9-4c87-4597-93e6-53d4bee57096",
-      "name": "Cisneros Brothers Plumbing, Heating & Ac Repair, Water Damage Restoration & Flood Services",
+      "rank": 12,
+      "id": "ov-026ae1c2-f1fa-4948-8594-9408cb341e14",
+      "name": "Cisneros Brothers Plumbing, Septic, Restoration & Flood Services",
       "niche": "plumbing",
       "citySlug": "temecula",
       "stateCode": "CA",
-      "address": "28822 Old Town Front St Ste 304, Temecula, CA, 92590-2723",
-      "phone": "(951) 584-1805",
+      "address": "28822 Old Town Front St Unit 304, Temecula, CA, 92590",
+      "phone": "(951) 365-0075",
       "email": null,
-      "website": "https://855gotclog.com/",
+      "website": "https://www.855gotclog.com/temecula/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.34,
+      "score": 57.36,
       "openingHours": null,
-      "lat": 33.48157,
-      "lon": -117.14262,
+      "lat": 33.48807,
+      "lon": -117.14502,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": "ov-17b4ee91-4c4c-42ce-8f9d-00ab2f6b51ca",
       "name": "Temecula Drain Service & Plumbing",
       "niche": "plumbing",
@@ -280,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-026ae1c2-f1fa-4948-8594-9408cb341e14",
-      "name": "Cisneros Brothers Plumbing, Septic, Restoration & Flood Services",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "28822 Old Town Front St Unit 304, Temecula, CA, 92590",
-      "phone": "(951) 365-0075",
-      "email": null,
-      "website": "https://www.855gotclog.com/temecula/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.46,
-      "openingHours": null,
-      "lat": 33.48807,
-      "lon": -117.14502,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-b63fc865-ac2e-431c-ae88-4d87c2ad54a2",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-a12639ce-094a-4647-aa63-02669678d2b0",
       "name": "Sir Gregorys Plumbing And Drain Clean",
       "niche": "plumbing",
@@ -352,31 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-cf3ac25e-8a00-454c-9305-4c920407ac38",
-      "name": "Guardian Plumbers",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "27895 Diaz Rd Ste C, Temecula, CA, 92590-3422",
-      "phone": "(951) 254-7077",
-      "email": null,
-      "website": "https://guardianplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 33.50571,
-      "lon": -117.16032,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
-      "id": "ov-da0696c5-d676-4b54-a2aa-36080dffcfd4",
-      "name": "Everyday Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "41593 Winchester Road, Temecula, CA, 92590",
-      "phone": null,
-      "email": "everydayplumbinginc@gmail.com",
-      "website": "https://everydayplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.44,
-      "openingHours": null,
-      "lat": 33.5209,
-      "lon": -117.16654,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/people/Every-Day-Plumbing/pfbid0TWSUPmyafuyyn6J2xneGZyYVNiTct2G33nEeoRAmSAY6aSWWKAZu8aAwyff5xDkml/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "osm-way-962064305",
-      "name": "Ferguson Plumbing (Temecula)",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "43244 Rancho Way, Temecula, CA 92590",
-      "phone": "(951) 676-9339",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/temecula-ca-plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.21,
-      "openingHours": null,
-      "lat": 33.50274,
-      "lon": -117.16035,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/962064305",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
       "id": "ov-fad80a10-acc3-4278-9235-eceb710b2c7e",
       "name": "Rhew Plumbing & Mechanical Inc",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-d011c868-61dd-44ad-a430-4211460b3082",
       "name": "Top Service Plumbing",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/617165291720250",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-070d82ab-bc17-4415-9766-95cd8e73d27f",
       "name": "Doolan Plumbing",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-1bedb031-e437-4903-93f5-fb3ce4a9a263",
       "name": "Albert The Plumber - Affordable Plumbing",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-223a4c29-725d-421b-a704-ecd762cb72e1",
       "name": "New Standard Plumbing",
       "niche": "plumbing",
@@ -663,59 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/972661099267573",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "ov-0db44b9c-91c5-4dfc-b9e2-2923a2260ff6",
-      "name": "First Division Plumbing of Temecula",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "41593 Winchester Rd, Temecula, CA, 92590",
-      "phone": "(951) 458-1734",
-      "email": "hello@calivibesplumbing.com",
-      "website": "http://calivibesplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.43,
-      "openingHours": null,
-      "lat": 33.52089,
-      "lon": -117.16653,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1368208346366156",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-a6620144-dd7b-4c96-94d3-dca225d542dd",
-      "name": "Craftsmen Plumbing Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "27636 Ynez Rd Ste L7338, Temecula, CA, 92591-5600",
-      "phone": "(951) 676-6838",
-      "email": null,
-      "website": "https://www.craftsmenphc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.29,
-      "openingHours": null,
-      "lat": 33.50482,
-      "lon": -117.14841,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-11ce6358-4342-464e-b58f-303ad4f45f7f",
       "name": "24-7 Plumbing And Drain",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-c49cd983-f9b6-48e9-a6e2-108289d884dc",
       "name": "Master Plumbing And Leak Detection",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-5c71fd02-4f2f-4e08-aafa-83360f54f8b3",
       "name": "Top Line Industrial Products",
       "niche": "plumbing",
@@ -783,59 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/137730106268320",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "osm-node-14063722843",
-      "name": "Guardian Plumbers, Heating, Air & Electrical",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "27895 Diaz Road, Temecula, CA 92590",
-      "phone": null,
-      "email": null,
-      "website": "https://guardianplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.19,
-      "openingHours": "Mo-Su 08:00-17:00",
-      "lat": 33.50592,
-      "lon": -117.16054,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14063722843",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "ov-118da716-5be6-4fde-acf6-8a23362e5e65",
-      "name": "Roto-Rooter Temecula, CA",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "41919 Moreno Rd, Temecula, CA, 92592",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/temeculaca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 33.49343,
-      "lon": -117.14881,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterCoronaCA/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-50bbc8ec-1c5a-4f2c-9157-2bf30f14afcb",
       "name": "Advantage Reline",
       "niche": "plumbing",
@@ -856,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
-      "id": "ov-045e7abb-60ec-40fc-af8b-5f41880b25f5",
-      "name": "Kilroy Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "27636 Ynez Rd Ste 153, Temecula, CA, 92591-5600",
-      "phone": "(951) 775-8597",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.29,
-      "openingHours": null,
-      "lat": 33.50482,
-      "lon": -117.14841,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
+      "rank": 30,
       "id": "ov-f7cbff50-9c12-4ede-b7df-623fa0db3ed5",
       "name": "All American Team Inc.",
       "niche": "plumbing",
@@ -903,32 +735,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/490380900986717",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
-      "id": "ov-eb84c863-c152-4de9-aca0-d5c935ba0272",
-      "name": "So Cal Services",
-      "niche": "plumbing",
-      "citySlug": "temecula",
-      "stateCode": "CA",
-      "address": "26111 Ynez Rd Ste B2, Temecula, CA, 92591-6044",
-      "phone": "(951) 926-1978",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37,
-      "openingHours": null,
-      "lat": 33.52915,
-      "lon": -117.16367,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

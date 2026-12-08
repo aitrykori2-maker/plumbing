@@ -14,9 +14,9 @@
     "lon": -117.7253,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,31 +40,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c12ace34-0ffe-4753-8a32-c0019fd4ff8a",
-      "name": "Grand Slam Plumbing",
+      "id": "ov-f0b82eac-ea74-4089-ac29-e8e210b84091",
+      "name": "Bullthread Plumbing",
       "niche": "plumbing",
       "citySlug": "chino-hills",
       "stateCode": "CA",
-      "address": "2935 Chino Ave Ste E5-12, Chino Hills, CA, 91709",
-      "phone": "(310) 507-5290",
+      "address": "2935 Chino Ave Ste E5, Chino Hills, CA, 91709-3513",
+      "phone": "(951) 830-1145",
       "email": null,
       "website": "http://trying.grandslamplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.93,
+      "score": 55.92,
       "openingHours": null,
-      "lat": 34.00896,
-      "lon": -117.74123,
+      "lat": 34.00996,
+      "lon": -117.7415,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/g_s_plumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,38 +108,14 @@
       "lat": 34.00039,
       "lon": -117.7298,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-f0b82eac-ea74-4089-ac29-e8e210b84091",
-      "name": "Bullthread Plumbing",
-      "niche": "plumbing",
-      "citySlug": "chino-hills",
-      "stateCode": "CA",
-      "address": "2935 Chino Ave Ste E5, Chino Hills, CA, 91709-3513",
-      "phone": "(951) 830-1145",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.83,
-      "openingHours": null,
-      "lat": 34.00996,
-      "lon": -117.7415,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-059583f3-d1bc-4571-828a-2351dac1ba65",
       "name": "Glover Plumbing Solutions Inc.",
       "niche": "plumbing",
@@ -159,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1321815171004105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

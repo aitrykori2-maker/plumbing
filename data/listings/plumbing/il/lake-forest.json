@@ -14,36 +14,12 @@
     "lon": -87.8596,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-eaa36c76-3d7d-4dfc-bddd-e11e9eed404f",
-      "name": "Killian Lake Forest Plumbing, Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "lake-forest",
-      "stateCode": "IL",
-      "address": "1355 N Western Ave, Lake Forest, IL, 60045",
-      "phone": "(847) 234-0335",
-      "email": "vjkillian@aol.com",
-      "website": "https://www.vjkillian.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.78,
-      "openingHours": null,
-      "lat": 42.26443,
-      "lon": -87.84416,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-54644e09-b41d-4611-bb16-7c60ebd4fee1",
       "name": "V. J. Killian Co.",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-5d65c956-c60d-4b5c-99e9-b94654c4c35a",
       "name": "Plume Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-9cdb5383-c4a8-4a0d-8ada-66ae906b6fb3",
       "name": "Biagi Plumbing Corporation",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-dfa769d5-1530-4eba-93ac-7df233d933ce",
       "name": "Palmer Plumbing & Heating",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

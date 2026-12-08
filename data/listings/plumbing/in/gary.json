@@ -14,33 +14,33 @@
     "lon": -87.3472,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-964576dc-3abd-4e61-8103-1a8cf534d14a",
-      "name": "AJ the Plumber, LLC",
+      "id": "ov-d1f11c1e-f43e-458d-96ba-a3dc4d916378",
+      "name": "A J's Plumbing & Sewer",
       "niche": "plumbing",
       "citySlug": "gary",
       "stateCode": "IN",
-      "address": "934 E 21st Ave, Gary, IN, 46407",
-      "phone": "(219) 427-0300",
+      "address": "934 E 21st Ave, Gary, IN, 46407-2814",
+      "phone": "(219) 938-8577",
       "email": "arthur.brown@ajtheplumber.com",
-      "website": "https://ajtheplumber.com/",
+      "website": "http://www.ajtheplumber.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.38,
       "openingHours": null,
-      "lat": 41.58028,
-      "lon": -87.32505,
+      "lat": 41.58048,
+      "lon": -87.32515,
       "categories": [
-        "b2b_water_treatment_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-d1f11c1e-f43e-458d-96ba-a3dc4d916378",
-      "name": "A J's Plumbing & Sewer",
-      "niche": "plumbing",
-      "citySlug": "gary",
-      "stateCode": "IN",
-      "address": "934 E 21st Ave, Gary, IN, 46407-2814",
-      "phone": "(219) 938-8577",
-      "email": null,
-      "website": "http://www.ajtheplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.62,
-      "openingHours": null,
-      "lat": 41.58048,
-      "lon": -87.32515,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/575769729145660",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

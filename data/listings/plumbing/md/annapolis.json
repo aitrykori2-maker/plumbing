@@ -14,36 +14,12 @@
     "lon": -76.5047,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-ac6cb6c0-288b-4204-b187-9cfbe77b2402",
-      "name": "David E White's Plumbing, Heating & Repair Company",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "2 OAK Ct, Annapolis, MD, 21401",
-      "phone": "(410) 216-7132",
-      "email": null,
-      "website": "https://davidwhiteplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 59.16,
-      "openingHours": "24/7",
-      "lat": 38.9853,
-      "lon": -76.5518,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-d8d7c028-495e-4292-b553-86a06646ed9a",
       "name": "R E Robertson Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -64,34 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-f4d810ec-2856-4d6e-9932-7abb79e838d4",
-      "name": "Catons Plumbing, Drains & Water Cleanup",
+      "rank": 2,
+      "id": "ov-43dcf6e4-03f1-42fd-bed5-5f1e4dfa848d",
+      "name": "Catons Plumbing and Drain",
       "niche": "plumbing",
       "citySlug": "annapolis",
       "stateCode": "MD",
-      "address": "41 State Cir Ste 5, Annapolis, MD, 21401-1904",
-      "phone": "(410) 647-1860",
+      "address": "41 State Cir, Annapolis, MD, 21401",
+      "phone": "(410) 647-1861",
       "email": null,
-      "website": "https://callcatons.com/",
+      "website": "https://www.callcatons.com/annapolis-plumber/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.62,
       "openingHours": null,
-      "lat": 38.97842,
-      "lon": -76.49,
+      "lat": 38.97837,
+      "lon": -76.48988,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": "https://www.twitter.com/rotorooter",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-8059d5cc-2559-4c84-81a0-51e09330b65b",
       "name": "Heidler Inc",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-516c6f63-b0a6-4a9c-b355-9941e312ba99",
       "name": "W.L. Staton Plumbing",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 38.97742,
       "lon": -76.52218,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-dbc614b6-9965-4f8d-b802-009b7a447671",
       "name": "Benjamin Franklin Plumbing of Annapolis",
       "niche": "plumbing",
@@ -160,58 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-8a1988e4-de8d-48ca-a1af-1e0410fdf8f8",
+      "name": "Roto-Rooter Annapolis, MD",
+      "niche": "plumbing",
+      "citySlug": "annapolis",
+      "stateCode": "MD",
+      "address": "222 Severn Ave, Ste 13, Annapolis, MD, 21403",
+      "phone": "(410) 919-9959",
+      "email": null,
+      "website": "https://www.rotorooter.com/annapolismd/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.45,
+      "openingHours": null,
+      "lat": 38.97643,
+      "lon": -76.48965,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-21e36ffa-a0b2-4aff-a0bc-f98cfe4daadc",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "222 Severn Ave Ste 13, Annapolis, MD, 21403-2581",
-      "phone": "(410) 919-9959",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 38.97264,
-      "lon": -76.48106,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-298c6dff-c341-4e7c-9792-6745906dad86",
-      "name": "Staton Heating, Cooling & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "1991 Moreland Pkwy, Annapolis, MD, 21401",
-      "phone": "(410) 263-5100",
-      "email": null,
-      "website": "https://callstaton.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.35,
-      "openingHours": null,
-      "lat": 38.98285,
-      "lon": -76.52835,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-2ef4cb5a-95cf-46c1-8e85-4a130ec1dfe7",
       "name": "Howard Plumbing",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-a99f5f87-a51e-45e9-a13d-ffd9d36836c2",
       "name": "First Class Plumbing Llc",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-b1e7117e-bc2b-4ae7-9d14-5fcb7047c130",
       "name": "USA Plumbing, Inc.",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-21354607-cae6-4f5f-a263-7da80f921e48",
       "name": "W E Jenkins Plumbing Service",
       "niche": "plumbing",
@@ -304,10 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
+      "id": "ov-de80e9cd-5e85-4ba1-bd63-60a0fd0bd957",
+      "name": "David E White's Plumbing, Heating & Repair Company",
+      "niche": "plumbing",
+      "citySlug": "annapolis",
+      "stateCode": "MD",
+      "address": "2 Oak Ct, Annapolis, MD, 21401",
+      "phone": "(410) 216-7132",
+      "email": null,
+      "website": "http://davidwhiteplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.52,
+      "openingHours": "24/7",
+      "lat": 39.03438,
+      "lon": -76.44462,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-8a7cc6fb-5568-4b37-9e8f-bc35e5712913",
       "name": "JP Plumbing",
       "niche": "plumbing",
@@ -327,35 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/90875822685",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-bfe915a3-79e8-4d45-9ceb-731ea9c0da1b",
-      "name": "R E Robertson Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "1829 George Ave, Annapolis, MD, 21401",
-      "phone": "(410) 757-0023",
-      "email": null,
-      "website": "http://rerobertson.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": null,
-      "lat": 38.98513,
-      "lon": -76.53216,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-f298a5f2-699a-46e3-afea-3806637e50be",
       "name": "Werrlein Companies",
       "niche": "plumbing",
@@ -376,41 +328,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-43dcf6e4-03f1-42fd-bed5-5f1e4dfa848d",
-      "name": "Catons Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "41 State Cir, Annapolis, MD, 21401",
-      "phone": "(410) 647-1861",
-      "email": null,
-      "website": "https://www.callcatons.com/annapolis-plumber/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.95,
-      "openingHours": null,
-      "lat": 38.97837,
-      "lon": -76.48988,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/rotorooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-1e71eeb2-4f95-4585-ade5-c5557b5b6b56",
-      "name": "All State Plumbing Heating & Cooling",
+      "rank": 14,
+      "id": "ov-0ca8fe67-5d0a-45bb-b1a4-eede8926526f",
+      "name": "My Plumber",
       "niche": "plumbing",
       "citySlug": "annapolis",
       "stateCode": "MD",
       "address": "9 Northwest St, Annapolis, MD, 21401-1910",
-      "phone": "(410) 268-5653",
+      "phone": "(410) 295-9497",
       "email": null,
       "website": "https://asphc.com/",
       "rating": null,
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-13e41a9f-e48c-4bf4-aab2-4f3e06379686",
       "name": "Aloha Plumbing",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101101019201547",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-2ffdbc77-746c-41a2-a320-d76eee817743",
       "name": "Peterson Family Plumbing",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102745052324454",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-ac8b521a-0703-4f5c-8892-3d1111cfd4f7",
       "name": "James A. Douglas Plumbing & Gas Fitting LLC",
       "niche": "plumbing",
@@ -495,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/579351708593652",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-7f598688-1e0f-48bd-9ae8-15586767c3f0",
       "name": "Branzell Plumbing & Heating",
       "niche": "plumbing",
@@ -520,82 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-8a1988e4-de8d-48ca-a1af-1e0410fdf8f8",
-      "name": "Roto-Rooter Annapolis, MD",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "222 Severn Ave, Ste 13, Annapolis, MD, 21403",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/annapolismd/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.85,
-      "openingHours": null,
-      "lat": 38.97643,
-      "lon": -76.48965,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterAnnapolisMD/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-dc66892b-c943-4d5a-97b3-968a208d81cc",
-      "name": "Pasden Incorporated Plumbing Contractor",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "1401 Harmony Ln, Annapolis, MD, 21409-5720",
-      "phone": "(410) 757-5255",
-      "email": "pasdeninc@msn.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.2,
-      "openingHours": null,
-      "lat": 39.04172,
-      "lon": -76.42693,
-      "categories": [
-        "automotive_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1595724350701715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "ov-0ca8fe67-5d0a-45bb-b1a4-eede8926526f",
-      "name": "My Plumber",
-      "niche": "plumbing",
-      "citySlug": "annapolis",
-      "stateCode": "MD",
-      "address": "9 Northwest St, Annapolis, MD, 21401-1910",
-      "phone": "(410) 295-9497",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.37,
-      "openingHours": null,
-      "lat": 38.97886,
-      "lon": -76.4938,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 19,
       "id": "ov-5e8d3d3a-ffd7-4c49-810f-c1becf0c6e3a",
       "name": "Jackowski Plumbing Infrastructure ,LLC",
       "niche": "plumbing",
@@ -615,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1296403803564114",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

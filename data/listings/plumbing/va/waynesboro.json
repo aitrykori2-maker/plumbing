@@ -14,9 +14,9 @@
     "lon": -78.9014,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/342621975798173",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105256464368290",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-97a9a6f7-f3ba-4bf8-a5cc-f5e79e5ba9a8",
-      "name": "Plumb House Museum",
-      "niche": "plumbing",
-      "citySlug": "waynesboro",
-      "stateCode": "VA",
-      "address": "1012 W Main St, Waynesboro, VA, 22980",
-      "phone": "(540) 943-3943",
-      "email": null,
-      "website": "http://www.waynesboroheritagefoundation.com/plumb-house-museum",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57,
-      "openingHours": null,
-      "lat": 38.06986,
-      "lon": -78.89548,
-      "categories": [
-        "history_museum"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105636192803426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-9d8397ba-ab4e-4619-8ee6-130a1a09abc2",
       "name": "Earl W Hicks & Son Inc",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/469692899554502",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-3ee89ea3-648b-4cf2-8a14-0e8cb6fb81fb",
       "name": "Prestige Plumbing",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-510a9db9-0e43-4eee-bb39-f0cb7058578f",
-      "name": "Speedy Rooter Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "waynesboro",
-      "stateCode": "VA",
-      "address": "118 E Side Hwy, Waynesboro, VA, 22980-7012",
-      "phone": "(540) 943-0617",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.28,
-      "openingHours": null,
-      "lat": 38.09462,
-      "lon": -78.86436,
-      "categories": [
-        "hydro_jetting"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-e2ba0276-d3fb-4f4c-b37e-bee1475962e4",
       "name": "Poseidon Plumbing LLC",
       "niche": "plumbing",
@@ -207,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/469305799605013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

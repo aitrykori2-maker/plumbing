@@ -14,9 +14,9 @@
     "lon": -71.4368,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -28,10 +28,10 @@
       "address": "945 Concord St, Framingham, MA, 01701",
       "phone": "(508) 875-7586",
       "email": "info@caswellhomeservices.com",
-      "website": "https://www.yelp.com/biz/caswell-plumbing-and-heating-framingham-2",
+      "website": "https://caswellhomeservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.32,
+      "score": 70.32,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 42.30349,
       "lon": -71.40432,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/471709809542882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-9029d5f2-2e96-472e-bda4-4d3d0ea60f46",
+      "name": "Butler Drain Services",
+      "niche": "plumbing",
+      "citySlug": "framingham",
+      "stateCode": "MA",
+      "address": "63 Fountain St Ste 201, Framingham, MA, 01702",
+      "phone": "(508) 213-8400",
+      "email": "customerservice@butlerdrainservice.com",
+      "website": "http://www.butlerdrainservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.6,
+      "openingHours": null,
+      "lat": 42.27594,
+      "lon": -71.42624,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-ff2c584a-4f5d-4c80-ae1a-2798f8b114cb",
       "name": "Dr Faucet Plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111901813774737",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-ea39e9f8-b957-443d-9afe-377b91d9c826",
       "name": "Joseph Kaufman Plumbing & Heating",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141894322524013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-23f3fb6c-df50-41e8-99c1-c525b3817587",
       "name": "Botazzi Plumbing & Gas Fitting",
       "niche": "plumbing",
@@ -111,32 +135,8 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167426836603031",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-9029d5f2-2e96-472e-bda4-4d3d0ea60f46",
-      "name": "Butler Drain Services",
-      "niche": "plumbing",
-      "citySlug": "framingham",
-      "stateCode": "MA",
-      "address": "63 Fountain St Ste 201, Framingham, MA, 01702",
-      "phone": "(508) 213-8400",
-      "email": "customerservice@butlerdrainservice.com",
-      "website": "http://www.butlerdrainservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.22,
-      "openingHours": null,
-      "lat": 42.27594,
-      "lon": -71.42624,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-950136ce-2d0f-4dc7-a8aa-081331b5724f",
-      "name": "On Demand Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "framingham",
-      "stateCode": "MA",
-      "address": "63 Fountain St Ste 201A, Framingham, MA, 01702",
-      "phone": "(781) 285-2258",
-      "email": null,
-      "website": "http://www.tanklessma.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.6,
-      "openingHours": null,
-      "lat": 42.27566,
-      "lon": -71.42614,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-8ee292ec-292b-4fb4-8739-736fe7784e70",
       "name": "Pi Piper Inc.",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-e08cbf10-d185-4854-abe7-c0793e45486b",
       "name": "Polomarenko Plumbing & Heating Co.",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-ac88a270-fef3-413d-9c2b-81c51bcb3e6d",
       "name": "Flaherty Plumbing & Hvac",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-2fe991f5-b118-4242-835d-fc377c9846d6",
       "name": "Rooter-Man",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-5ba06842-0ec8-4657-b11e-5eca4cb795e9",
       "name": "Metro Boston Plumbing & Mechanical",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-b8a3a130-70a4-4ecb-bd50-8d579e211e9f",
       "name": "Regan Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-e00a2855-37d3-4dd3-801c-a7cff30bf3dd",
       "name": "Nicholson Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-6adda1e3-562a-4155-ac0c-5d5b8be06689",
       "name": "A & L Plumbing and Heating",
       "niche": "plumbing",
@@ -420,11 +396,11 @@
       "lat": 42.32825,
       "lon": -71.43479,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

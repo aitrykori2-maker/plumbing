@@ -14,9 +14,9 @@
     "lon": -121.0028,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 49,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 39,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1682174115361101",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-2d12b786-5693-454b-b863-7886902a2e03",
+      "name": "A1 Zuzu Plumbing Heating and Air",
+      "niche": "plumbing",
+      "citySlug": "modesto",
+      "stateCode": "CA",
+      "address": "617 W Granger Ave Unit #47, Modesto, CA, 95350",
+      "phone": "(209) 477-9722",
+      "email": "info@a1zuzuhvac.com",
+      "website": "https://a1zuzuhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.26,
+      "openingHours": null,
+      "lat": 37.66767,
+      "lon": -121.00277,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-b9a228c2-2e6c-4de2-81e9-873f778c53a2",
       "name": "Bruce's Plumbing Service",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123265064478361",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-bd38ec97-696d-4f07-ac98-e2a7c43329d3",
       "name": "City Water Conservation",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/838820869797058",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-5558816d-dd5f-4379-90e1-94cd01ba4b86",
       "name": "Count Conde's Plumbing",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118701305135636",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-678b1610-534b-43e0-ac37-7baa80b0f4aa",
       "name": "Discount Plumbing",
       "niche": "plumbing",
@@ -135,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/569721206381862",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-1778c755-5a83-47a9-be08-5b2a2c591c78",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "1136 N Carpenter Rd, Modesto, CA, 95351",
-      "phone": "(209) 341-0110",
-      "email": null,
-      "website": "https://www.rotorooter.com/modestoca/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.45,
-      "openingHours": null,
-      "lat": 37.65105,
-      "lon": -121.03057,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,35 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/873717509343821",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-2051d997-f6c4-42b3-a8b9-5f885786f038",
-      "name": "3D Green Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "2625F Coffee Rd Ste 169, Modesto, CA, 95355",
-      "phone": "(209) 395-0216",
-      "email": null,
-      "website": "http://www.3dgreenplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.1,
-      "openingHours": null,
-      "lat": 37.67917,
-      "lon": -120.97681,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-8149173f-0fa1-4611-8658-91320ea67873",
       "name": "Jet Electrical, Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -228,14 +204,14 @@
       "lat": 37.64467,
       "lon": -120.99622,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-25668ba5-60ad-46f1-8a19-10063543c4fd",
       "name": "Golden State Plumbing",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-d944e428-797a-4994-a412-323f55e96b2e",
-      "name": "ABP/All Bay Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "2632 Acapulco Way, Modesto, CA, 95355",
-      "phone": "(209) 551-4357",
-      "email": null,
-      "website": "http://www.allbayareaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.76,
-      "openingHours": null,
-      "lat": 37.67913,
-      "lon": -120.94618,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-e1d84ecc-fa7a-403e-b00b-cfa5b30236ae",
       "name": "Dehart Plumbing, Heating, And Air Inc.",
       "niche": "plumbing",
@@ -304,58 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-00209265-430a-418d-9677-e73d6d39db94",
-      "name": "Plumbers & Pipefitters Local Union 442",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "4842 Nutcracker Ln, Modesto, CA, 95356-9680",
-      "phone": "(209) 338-0758",
-      "email": null,
-      "website": "http://www.lu442.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.15,
-      "openingHours": null,
-      "lat": 37.70939,
-      "lon": -121.07395,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1014803808608441",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-62523693-16f7-4c28-b105-703a2c6fa721",
-      "name": "Motherflushers Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "931 10th St Ste 810, Modesto, CA, 95354",
-      "phone": "(760) 475-8132",
-      "email": null,
-      "website": "https://motherflushers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.56,
-      "openingHours": null,
-      "lat": 37.6401,
-      "lon": -120.99981,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-051cc649-6c53-414b-b75d-7ce7d283f5fd",
       "name": "Knights Plumbing and Drain",
       "niche": "plumbing",
@@ -376,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-7805f795-0eee-4b89-8e12-a77fb9600d19",
       "name": "Summit Plumbing & Mechanical",
       "niche": "plumbing",
@@ -400,10 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
+      "id": "ov-496c7200-11e4-4091-942a-803d39263540",
+      "name": "Johnson & Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "modesto",
+      "stateCode": "CA",
+      "address": "1025 Lone Palm Ave Ste 2j, Modesto, CA, 95351",
+      "phone": "(209) 527-5969",
+      "email": null,
+      "website": "https://www.stevesilvaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.37,
+      "openingHours": null,
+      "lat": 37.64906,
+      "lon": -121.02341,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 14,
       "id": "ov-7f5f8dc9-df6b-406a-ab00-ecb62ac66765",
       "name": "Noble Plumbing",
       "niche": "plumbing",
@@ -424,82 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-4d74ece6-8d61-4529-8d00-05450b96c41f",
-      "name": "Silva Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "1025 Lone Palm Ave Ste A, Modesto, CA, 95351-1572",
-      "phone": "(209) 577-5088",
-      "email": null,
-      "website": "https://www.stevesilvaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 37.64911,
-      "lon": -121.02384,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-160bd892-c882-4446-bc15-71e200c70a8f",
-      "name": "Standard Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "702 Kerney St, Modesto, CA, 95351",
-      "phone": "(209) 916-9597",
-      "email": null,
-      "website": "https://www.standardplumbing.com/locations/MD/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 37.65486,
-      "lon": -121.01626,
-      "categories": [
-        "home_improvement_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-2d12b786-5693-454b-b863-7886902a2e03",
-      "name": "A1 Zuzu Plumbing Heating and Air",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "617 W Granger Ave Unit #47, Modesto, CA, 95350",
-      "phone": "(209) 477-9722",
-      "email": null,
-      "website": "https://a1zuzuhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 37.66767,
-      "lon": -121.00277,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 15,
       "id": "ov-deb94b2f-e6b7-411e-87f1-e557998fd597",
       "name": "Herk's Plumbing Inc",
       "niche": "plumbing",
@@ -520,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 16,
       "id": "ov-773f9090-39fb-4449-8cf6-6b037d5ca19c",
       "name": "Tungsten Leak Detection & Rooter",
       "niche": "plumbing",
@@ -544,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 17,
       "id": "ov-c14cb56c-a9a6-4577-9dea-db6ffb9a6f11",
       "name": "A-1 Quality Plumbing",
       "niche": "plumbing",
@@ -568,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 18,
       "id": "ov-d0b69b66-58e1-4299-a524-1d1dcb457446",
       "name": "Apollo Drain & Rooter Services",
       "niche": "plumbing",
@@ -592,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 19,
       "id": "ov-5e94c977-a10c-4b05-99f7-00f671bf2416",
       "name": "Zip Appliance & Plumbing Repair Modesto",
       "niche": "plumbing",
@@ -612,14 +468,14 @@
       "lat": 37.68891,
       "lon": -120.97817,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 20,
       "id": "ov-19b06343-ef1b-4d59-bb40-1c90a8feef14",
       "name": "Preferred Plumbing & Drain",
       "niche": "plumbing",
@@ -640,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 21,
       "id": "ov-7b976b5f-021b-4cbb-9676-366bdc14acc7",
       "name": "Masellis Drilling",
       "niche": "plumbing",
@@ -664,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 22,
       "id": "ov-3f752ab8-a51d-4b71-9d4e-95a2b43d99dd",
       "name": "Plumbers 911 Modesto",
       "niche": "plumbing",
@@ -688,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
-      "id": "ov-cdc3047a-f798-413e-b219-3228fcbc6f14",
-      "name": "RC Solution Plumbing & Drain, Inc.",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "3829 Saguaro Circle, Modesto, CA, 95355",
-      "phone": "(209) 752-4413",
-      "email": null,
-      "website": "https://rcsolutionplumbinganddrainservicesinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.74,
-      "openingHours": null,
-      "lat": 37.66451,
-      "lon": -120.92385,
-      "categories": [
-        "garbage_collection_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 23,
       "id": "ov-f14249bb-c4a9-4608-a465-293643993e00",
       "name": "Trice Plumbing Service",
       "niche": "plumbing",
@@ -735,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/135287616523711",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 24,
       "id": "ov-3e09f0cc-60c8-4abd-b849-b50c0ce11393",
       "name": "Buttes/Center State Pipe & Supply Company",
       "niche": "plumbing",
@@ -759,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/578626755564602",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 25,
       "id": "ov-89366e58-16ba-412e-8533-dd247b7b224b",
       "name": "Elmore Quality Plumbing",
       "niche": "plumbing",
@@ -780,38 +612,14 @@
       "lat": 37.6673,
       "lon": -120.89621,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
-      "id": "ov-c3146651-45ce-4862-bf84-633b703a6735",
-      "name": "J & M Phillips Electric & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "924 Frazine Rd, Modesto, CA, 95357",
-      "phone": "(209) 544-9922",
-      "email": "info@getpowernow.net",
-      "website": "http://www.getpowernow.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.04,
-      "openingHours": null,
-      "lat": 37.65466,
-      "lon": -120.91119,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151424748372618",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
+      "rank": 26,
       "id": "ov-20ca5e97-acf5-4d27-8e16-ed015f939ba1",
       "name": "Innovation Plumbing Services Llc.",
       "niche": "plumbing",
@@ -832,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 27,
       "id": "ov-046b0f79-e923-4be9-bc10-2a0d9083e2b2",
       "name": "T & N Plumbing & Electrical",
       "niche": "plumbing",
@@ -852,38 +660,14 @@
       "lat": 37.64383,
       "lon": -121.00249,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-496c7200-11e4-4091-942a-803d39263540",
-      "name": "Johnson & Sons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "1025 Lone Palm Ave Ste 2j, Modesto, CA, 95351",
-      "phone": "(209) 527-5969",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.37,
-      "openingHours": null,
-      "lat": 37.64906,
-      "lon": -121.02341,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 28,
       "id": "ov-f458bef7-3bc1-4527-8d14-6c5581ee0798",
       "name": "Valley View Plumbing",
       "niche": "plumbing",
@@ -904,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 29,
       "id": "ov-7a66693b-97b1-45dd-a415-f98a52421881",
       "name": "Excellence Rooter And Plumbing Inc",
       "niche": "plumbing",
@@ -928,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 30,
       "id": "ov-1e4cccf6-cb13-4120-937a-e3f78fdb0ca4",
       "name": "ClearPath Plumbing & Drain",
       "niche": "plumbing",
@@ -951,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/135040709689113",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 31,
       "id": "ov-a2f69840-1434-4f64-9830-9265c35d5bf4",
       "name": "CAL Plumbing",
       "niche": "plumbing",
@@ -975,11 +759,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1013736015154608",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 32,
       "id": "ov-e314259f-79cc-4f3c-812c-8f87be26c794",
       "name": "Blue Collar Plumbing and Rooter",
       "niche": "plumbing",
@@ -999,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/656592251204625",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 33,
       "id": "ov-7b21078f-be47-47c9-b42f-233d03a479db",
       "name": "Action Plumbing and Rooter",
       "niche": "plumbing",
@@ -1024,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-82849f1c-9c55-458c-a45f-575806c60b03",
-      "name": "Bath Man Plumbing",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "1653 Victoria Dr, Modesto, CA, 95351",
-      "phone": "(510) 363-2567",
-      "email": "bathmanplumbing86@gmail.com",
-      "website": "https://www.youtube.com/@BATHMANPLUMBING-v1j",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.2,
-      "openingHours": null,
-      "lat": 37.61704,
-      "lon": -121.02995,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/956489670891892",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 34,
       "id": "ov-4634c47f-19f7-471f-ab29-3805b123622d",
       "name": "Rooter Pro Plumbing",
       "niche": "plumbing",
@@ -1072,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 35,
       "id": "ov-7917ca89-1c7c-4de4-a81b-1ceecd80d5eb",
       "name": "Climate Core Plumbing LLC",
       "niche": "plumbing",
@@ -1095,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1384583338066428",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 36,
       "id": "ov-b01956b1-16e9-463e-846a-d930ca4bdba2",
       "name": "Pinnacle Plumbing Service",
       "niche": "plumbing",
@@ -1120,34 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-2a16ff59-ffa6-4fe9-8f83-f95b7c195ba6",
-      "name": "Zuzu Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "modesto",
-      "stateCode": "CA",
-      "address": "1337 Lone Palm Ave, Modesto, CA, 95350",
-      "phone": "(209) 477-9722",
-      "email": "info@a1zuzuhvac.com",
-      "website": "https://a1zuzuhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.23,
-      "openingHours": null,
-      "lat": 37.65418,
-      "lon": -121.02508,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112006550169109",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
+      "rank": 37,
       "id": "ov-54fe8677-5e66-4dd8-b7d4-3d3f975238bb",
       "name": "Lingley Enterprises",
       "niche": "plumbing",
@@ -1168,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 38,
       "id": "ov-3d9c5be4-6d58-46f4-9c93-424538897f47",
       "name": "Roto-Rooter Modesto, CA",
       "niche": "plumbing",
@@ -1191,8 +927,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 39,
+      "id": "ov-82849f1c-9c55-458c-a45f-575806c60b03",
+      "name": "Bath Man Plumbing",
+      "niche": "plumbing",
+      "citySlug": "modesto",
+      "stateCode": "CA",
+      "address": "1653 Victoria Dr, Modesto, CA, 95351",
+      "phone": "(510) 363-2567",
+      "email": "bathmanplumbing86@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.2,
+      "openingHours": null,
+      "lat": 37.61704,
+      "lon": -121.02995,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

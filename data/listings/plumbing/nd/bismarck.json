@@ -14,36 +14,12 @@
     "lon": -100.7694,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-3feb5144-8849-4aa2-b6be-0a0ac5477a50",
-      "name": "Super Rooter Sewer & Drain Cleaning, Inc.",
-      "niche": "plumbing",
-      "citySlug": "bismarck",
-      "stateCode": "ND",
-      "address": "2900 E Broadway Ste 3, Bismarck, ND, 58504",
-      "phone": "(701) 222-3393",
-      "email": "superrooterme@live.com",
-      "website": "http://www.superrootersewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.41,
-      "openingHours": null,
-      "lat": 46.80658,
-      "lon": -100.74815,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-43347713-2535-4323-a511-c655496a77bc",
       "name": "Frontier Plumbing, Heating, & Excavating",
       "niche": "plumbing",
@@ -64,7 +40,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-3feb5144-8849-4aa2-b6be-0a0ac5477a50",
+      "name": "Super Rooter Sewer & Drain Cleaning, Inc.",
+      "niche": "plumbing",
+      "citySlug": "bismarck",
+      "stateCode": "ND",
+      "address": "2900 E Broadway Ste 3, Bismarck, ND, 58504",
+      "phone": "(701) 222-3393",
+      "email": null,
+      "website": "http://www.superrootersewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.41,
+      "openingHours": null,
+      "lat": 46.80658,
+      "lon": -100.74815,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-7c6f6a9b-4f2f-4805-9947-3c28b525e3de",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "bismarck",
-      "stateCode": "ND",
-      "address": "1949 Oregon Dr, Bismarck, ND, 58503",
-      "phone": "(701) 222-2653",
-      "email": null,
-      "website": "https://www.rotorooter.com/bismarcknd/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 46.84055,
-      "lon": -100.76212,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-e774bd33-240f-4f0e-bb76-30d3b93abf8c",
       "name": "Timber Ridge Plumbing And Heating",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-2a1ddd74-0092-42d4-99ad-9b88aaabd7b9",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-6d9c613f-32e4-42a9-8f65-8dc477470baf",
       "name": "Cofell's Plumbing Heating Inc",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-b6feffbd-6130-47df-9751-0c0172071ba5",
       "name": "Platinum Plumbing",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169797266716350",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f72d767c-c4a9-42a3-a281-e43b056334ab",
       "name": "Bauer Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-0bc291f8-18f4-43db-b72c-bc6365146859",
       "name": "Mike's Mobile Home Service & Home Repair",
       "niche": "plumbing",
@@ -303,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117649211629180",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -84.7065,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/none",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/626715433849787",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,67 +208,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-dd294005-5f36-44d8-a905-2e13d1aa2bc3",
-      "name": "A Plus Priority Plumbing",
-      "niche": "plumbing",
-      "citySlug": "douglasville",
-      "stateCode": "GA",
-      "address": "370 Paradise Dr, Douglasville, GA, 30134",
-      "phone": "(478) 219-2119",
-      "email": null,
-      "website": "https://emergencylocalplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.68,
-      "openingHours": null,
-      "lat": 33.79677,
-      "lon": -84.77623,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-55c363c1-a5e3-4658-a819-328f3d2ba619",
-      "name": "Burnum Grease",
-      "niche": "plumbing",
-      "citySlug": "douglasville",
-      "stateCode": "GA",
-      "address": "2112 Britt Rd Ste 18, Douglasville, GA, 30135",
-      "phone": "(770) 489-0056",
-      "email": null,
-      "website": "http://burnumgrease.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": null,
-      "lat": 33.69602,
-      "lon": -84.64626,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-6e8387a4-40b9-4413-b6d3-330438d7098d",
-      "name": "Dolphin Plumbing",
+      "id": "ov-bb2dbd16-a2a8-4c19-a93b-6fefb4753633",
+      "name": "Aquaserv Plumbing Inc.",
       "niche": "plumbing",
       "citySlug": "douglasville",
       "stateCode": "GA",
       "address": "8849 Highway 5, Douglasville, GA, 30134-1500",
-      "phone": "(770) 942-4664",
-      "email": "website@dolphinplumbing.com",
-      "website": "http://www.dolphinplumbing.com/",
+      "phone": "(770) 942-8900",
+      "email": "dolphinplumbing@bigpond.com.au",
+      "website": "http://aquaservplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 50.2,
@@ -279,35 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122521534489611",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-75d304b8-1da5-4529-b155-09d4c66a1e1c",
-      "name": "am/pm Plumbing",
-      "niche": "plumbing",
-      "citySlug": "douglasville",
-      "stateCode": "GA",
-      "address": "6620 Pine Knotch Dr, Douglasville, GA, 30135",
-      "phone": "(404) 425-8628",
-      "email": "acmepsi@gmail.com",
-      "website": "https://www.facebook.com/AmPmNow",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.15,
-      "openingHours": null,
-      "lat": 33.69453,
-      "lon": -84.79174,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/979807688539124",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-6f11fe8e-a50b-40b7-afff-67709b28a434",
       "name": "Derrick & Sons Plumbing",
       "niche": "plumbing",
@@ -327,35 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/966473099887674",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-bb2dbd16-a2a8-4c19-a93b-6fefb4753633",
-      "name": "Aquaserv Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "douglasville",
-      "stateCode": "GA",
-      "address": "8849 Highway 5, Douglasville, GA, 30134-1500",
-      "phone": "(770) 942-8900",
-      "email": "dolphinplumbing@bigpond.com.au",
-      "website": "http://aquaservplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.69,
-      "openingHours": null,
-      "lat": 33.74076,
-      "lon": -84.77663,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/296764497093829",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-ee68a55e-7c42-4e96-8f5f-b77641342e7e",
       "name": "Swiftstall Bathroom Accessories",
       "niche": "plumbing",
@@ -376,10 +280,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 12,
+      "id": "ov-75d304b8-1da5-4529-b155-09d4c66a1e1c",
+      "name": "am/pm Plumbing",
+      "niche": "plumbing",
+      "citySlug": "douglasville",
+      "stateCode": "GA",
+      "address": "6620 Pine Knotch Dr, Douglasville, GA, 30135",
+      "phone": "(404) 425-8628",
+      "email": "acmepsi@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.15,
+      "openingHours": null,
+      "lat": 33.69453,
+      "lon": -84.79174,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
       "id": "ov-3e207447-07e5-4a5e-9a17-0d26822f587d",
       "name": "Langley Brothers Plumbing L.L.L.P.",
       "niche": "plumbing",
@@ -399,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/266681519864163",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-8ac622d4-b086-45ed-91b9-23ab0439d340",
       "name": "Roto-Rooter Douglasville, GA",
       "niche": "plumbing",
@@ -423,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterDouglasvilleGA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-778aec5d-ef0e-4070-a3d6-b9764d869377",
       "name": "Pfists Enterprises",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "osm-node-5868796108",
       "name": "Plumbing Fountain Installation Specialist Inc.",
       "niche": "plumbing",
@@ -463,16 +391,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31,
+      "score": 31.9,
       "openingHours": null,
       "lat": 33.78346,
       "lon": -84.7019,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/5868796108",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

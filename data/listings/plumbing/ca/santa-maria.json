@@ -14,12 +14,36 @@
     "lon": -120.4432,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 24,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-5e00ae45-871f-4b97-b93b-d3c9bd65d70c",
+      "name": "Zierman Plumbing & Heating Company",
+      "niche": "plumbing",
+      "citySlug": "santa-maria",
+      "stateCode": "CA",
+      "address": "2341 Meredith Ln, Santa Maria, CA, 93455-1143",
+      "phone": "(805) 928-2511",
+      "email": "ziermanplumbing@verizon.net",
+      "website": "https://ziermanplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 72.79,
+      "openingHours": "24/7",
+      "lat": 34.91749,
+      "lon": -120.45045,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-81eeef74-76a6-4a59-b27d-ae18d89350fe",
       "name": "Organ & Sons Mechanical, Inc.",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106062585531288",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-32e1dc32-4f77-4bdb-b9e0-074cef399346",
       "name": "Honey Bee Husband For Hire Plumbing",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100687148324207",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "osm-node-8814507133",
-      "name": "Zierman - Santa Maria Plumbing & Heating Company",
-      "niche": "plumbing",
-      "citySlug": "santa-maria",
-      "stateCode": "CA",
-      "address": "2341 Meredith Lane, Santa Maria, CA 93455",
-      "phone": "(805) 928-2511",
-      "email": "ziermanplumbing@verizon.net",
-      "website": "https://www.ziermanplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.31,
-      "openingHours": "24/7",
-      "lat": 34.91741,
-      "lon": -120.45052,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/8814507133",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-5e00ae45-871f-4b97-b93b-d3c9bd65d70c",
-      "name": "Zierman Plumbing & Heating Company",
-      "niche": "plumbing",
-      "citySlug": "santa-maria",
-      "stateCode": "CA",
-      "address": "2341 Meredith Ln, Santa Maria, CA, 93455-1143",
-      "phone": "(805) 928-2511",
-      "email": null,
-      "website": "https://ziermanplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.79,
-      "openingHours": null,
-      "lat": 34.91749,
-      "lon": -120.45045,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-a380d5c4-cdd6-4929-aac0-f071bc727317",
       "name": "Jack's Plumbing Inc. Dba. Jack's All-american Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-77854731-8266-4522-b1fa-3e5065196c02",
       "name": "Jerry's Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b37234a3-3de7-4d31-83dd-d4bef9560bd4",
       "name": "Zeeks Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-3a2f2ae2-079e-4c90-8255-c49810b4c028",
       "name": "KCD Plumbing",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/436823576688883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-3557bc04-7d6e-4f81-b48a-c47d751bf8b4",
       "name": "Koehler Plumbing Inc",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-8f63ea62-57ba-44b9-bb31-8c82d954fcdd",
-      "name": "Water Fixers Plumbing & Filtration",
-      "niche": "plumbing",
-      "citySlug": "santa-maria",
-      "stateCode": "CA",
-      "address": "2893 Industrial Pkwy, Santa Maria, CA, 93455",
-      "phone": "(805) 928-6444",
-      "email": null,
-      "website": "http://waterfixers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.55,
-      "openingHours": null,
-      "lat": 34.90738,
-      "lon": -120.4474,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-177bb612-f1a4-4d71-9036-9469bbeeb446",
       "name": "Elite Rooter Plumbers",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-7f5e5237-fbac-443f-9c86-edd0a759865b",
       "name": "Larry's Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-71676fdd-9ccf-40ee-adf2-cc86f0b8e416",
       "name": "Arrow Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-970e2a8a-1708-4b10-a5c6-0b33ffe80c6b",
       "name": "Curt Lanini Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +328,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
+      "id": "ov-68c0c63d-c25b-4d15-8965-2a312195baf1",
+      "name": "Water Fixers",
+      "niche": "plumbing",
+      "citySlug": "santa-maria",
+      "stateCode": "CA",
+      "address": "2004 Preisker Ln Ste J, Santa Maria, CA, 93454",
+      "phone": "(805) 928-6444",
+      "email": null,
+      "website": "http://waterfixers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.34,
+      "openingHours": null,
+      "lat": 34.9779,
+      "lon": -120.43021,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
       "id": "ov-672b5eec-2050-426e-968c-4fa5eb704ff2",
       "name": "Griffin Plumbing, Inc.",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-e2ffc73e-4fe9-49f7-94b6-66b64f1f76bb",
       "name": "Nuflow Central Coast",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-9b4d35d0-abfa-4107-aabd-5f935a4f4aca",
       "name": "Flowrite Plumbing",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-68c0c63d-c25b-4d15-8965-2a312195baf1",
-      "name": "Water Fixers",
-      "niche": "plumbing",
-      "citySlug": "santa-maria",
-      "stateCode": "CA",
-      "address": "2004 Preisker Ln Ste J, Santa Maria, CA, 93454",
-      "phone": "(805) 928-6444",
-      "email": null,
-      "website": "http://waterfixers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 34.9779,
-      "lon": -120.43021,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-75ccc394-4859-4f56-ac8c-81ed427b1427",
       "name": "Mr. Backflow",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-0b1cdfe0-2066-4d63-b940-9be5a0bc338a",
       "name": "Jack's All American Plumbing",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-c94c35d4-f69f-4c82-8841-b83d44c8bcc4",
       "name": "Alvarado Plumbing",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-97d9f5c0-2b56-41b6-acdb-a31cd832e44d",
       "name": "Ldm Plumbing & Mechanical, Inc.",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-3ef97686-1a9a-40b1-aa8f-18c34554a5a9",
       "name": "Matts Plumbing",
       "niche": "plumbing",
@@ -588,14 +540,14 @@
       "lat": 34.96881,
       "lon": -120.44201,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-9d6dac05-d3ed-4429-aba2-af1e955b47cc",
       "name": "Barks Plumbing & Appliance Inc",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-49ffbd38-ac67-44dc-a723-88899168147e",
       "name": "Lanini's Plumbing & Heating Repairs",
       "niche": "plumbing",
@@ -640,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

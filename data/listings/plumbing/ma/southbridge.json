@@ -14,12 +14,36 @@
     "lon": -72.0338,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-877e3560-566b-49e4-b737-eb8a03b5bfdd",
+      "name": "Cecilie store",
+      "niche": "plumbing",
+      "citySlug": "southbridge",
+      "stateCode": "MA",
+      "address": "627 Eastford Rd, Southbridge, MA, 01550-3937",
+      "phone": "(508) 864-2875",
+      "email": "buccelliandsons@icloud.com",
+      "website": "http://southbridgeplumbingcontractor.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.44,
+      "openingHours": null,
+      "lat": 42.05513,
+      "lon": -72.05098,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-fe18e698-2302-4153-9545-48508ddd2abd",
       "name": "Blanchet Plumbing",
       "niche": "plumbing",
@@ -39,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/268762106300906",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-877e3560-566b-49e4-b737-eb8a03b5bfdd",
-      "name": "Cecilie store",
-      "niche": "plumbing",
-      "citySlug": "southbridge",
-      "stateCode": "MA",
-      "address": "627 Eastford Rd, Southbridge, MA, 01550-3937",
-      "phone": "(508) 864-2875",
-      "email": "buccelliandsons@icloud.com",
-      "website": "http://southbridgeplumbingcontractor.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.77,
-      "openingHours": null,
-      "lat": 42.05513,
-      "lon": -72.05098,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/275763992444352",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-fad1bb6b-c31a-4c1d-b987-37157589f3bc",
-      "name": "Buccelli & Sons Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "southbridge",
-      "stateCode": "MA",
-      "address": "627 Eastford Rd, Southbridge, MA, 01550",
-      "phone": "(508) 296-8858",
-      "email": null,
-      "website": "http://www.southbridgeplumbingcontractor.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 42.05536,
-      "lon": -72.05158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-18c12288-7089-4360-97aa-2d6a97715329",
       "name": "Pro Plumbing and Heating",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/680651068801140",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-cdbe5698-95b4-4518-8a87-5a86dc2f4473",
       "name": "Tasse Fuel",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1425204737706253",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-7f1b02fd-7ea3-4a2d-97e7-065738a0e8ef",
       "name": "Rovin Plumbing & Heating/vincent Oil",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

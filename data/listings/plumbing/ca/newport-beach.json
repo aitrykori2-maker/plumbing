@@ -14,9 +14,9 @@
     "lon": -117.8669,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-f0f4ded6-ecd2-48cd-bdc9-458495bbfd21",
-      "name": "MSR Plumbing Co.",
-      "niche": "plumbing",
-      "citySlug": "newport-beach",
-      "stateCode": "CA",
-      "address": "1815 Sherington Pl, Newport Beach, CA, 92663",
-      "phone": "(949) 413-3545",
-      "email": null,
-      "website": "http://www.msrplumbingco.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.32,
-      "openingHours": null,
-      "lat": 33.62564,
-      "lon": -117.90708,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-2c311d05-b016-4857-81e3-d575ef51a0a3",
       "name": "Service Quest Plumbing Llc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-f12e1365-707e-4bd5-948c-5ebc8a30abb4",
       "name": "Top Notch Newport Beach Plumber",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110070475451518",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-f5d2ad3c-ccf0-4a27-a2ef-bda72b8e9874",
       "name": "American West Services",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-b1e8aee6-d680-4276-a803-dda9faa2bf6b",
       "name": "Oc Royal Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-dedf711c-b812-4100-bc20-63330046039b",
       "name": "Signature Plumbing Solutions",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/590345524165468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-d56dc045-b3fe-4e36-bbab-ec37cf34cece",
       "name": "Speedy Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-02747c13-9149-4ff0-9288-cdd72b3cb9d9",
       "name": "Mr. Speedy Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-f40d905a-6c1f-4134-ab98-07d62264a14b",
       "name": "Kastle Plumbing",
       "niche": "plumbing",
@@ -256,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-203dd76d-314a-4f02-804f-c5969321add9",
-      "name": "Roto-Rooter Newport Beach, CA",
-      "niche": "plumbing",
-      "citySlug": "newport-beach",
-      "stateCode": "CA",
-      "address": "3848 Campus Dr, STE 220, Newport Beach, CA, 92660",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/newportbeachca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 33.60419,
-      "lon": -117.87385,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterNewportBeachCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

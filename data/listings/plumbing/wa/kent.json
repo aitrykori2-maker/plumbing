@@ -14,12 +14,36 @@
     "lon": -122.2129,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-8cbe8b55-3908-4690-bece-45f1630f240b",
+      "name": "Drain Pro Plumbing & Septic - Kent",
+      "niche": "plumbing",
+      "citySlug": "kent",
+      "stateCode": "WA",
+      "address": "600 Central Ave S, Kent, WA, 98032-6111",
+      "phone": "(206) 765-0105",
+      "email": "vortexplumbinginc@gmail.com",
+      "website": "https://www.drainproplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.31,
+      "openingHours": null,
+      "lat": 47.3763,
+      "lon": -122.22973,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-279a8301-29cb-4b4b-afec-2e1f5dd97490",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterKentWA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-03b32938-a073-45a2-ba54-07f7bc98afe0",
       "name": "CPR Rooter",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/322477544283309",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-175e8b02-e7e6-4e71-bebb-0ecc67887763",
       "name": "Water Heater Masterz",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/waterheater.masterz",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-19707899-53bd-4de6-abe2-900375d09bc6",
-      "name": "DEAR Services Heating, Air Conditioning, Plumbing, and Electrical Repair",
-      "niche": "plumbing",
-      "citySlug": "kent",
-      "stateCode": "WA",
-      "address": "26840 78th Ave S Ste R106, Kent, WA, 98032",
-      "phone": "(253) 265-5243",
-      "email": "david.hirst@dearelectricinc.com",
-      "website": "http://dearservices.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.58,
-      "openingHours": null,
-      "lat": 47.428,
-      "lon": -122.25014,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-8cbe8b55-3908-4690-bece-45f1630f240b",
-      "name": "Drain Pro Plumbing & Septic - Kent",
-      "niche": "plumbing",
-      "citySlug": "kent",
-      "stateCode": "WA",
-      "address": "600 Central Ave S, Kent, WA, 98032-6111",
-      "phone": "(206) 765-0105",
-      "email": null,
-      "website": "https://www.drainproplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.31,
-      "openingHours": null,
-      "lat": 47.3763,
-      "lon": -122.22973,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-327bdf7b-84cb-4792-8d74-1fe31e8b537e",
       "name": "365 Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-2b8304d7-e8a4-4010-968e-ace8564aceea",
       "name": "US Plumbers Home Service Kent",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-7dbe9f88-199c-4dd0-aada-e7d5438331fa",
       "name": "Pike Plumbing & Sewer",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-55d610ea-7b39-4881-bd77-c3b2ab8901a9",
       "name": "Rush Plumbing Inc",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-c58537a1-72f7-4bc8-8036-75f15e3f23cc",
       "name": "DEAR Services: Electrical, Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-f47538e0-f569-4446-b6b0-1b51f83e67b6",
       "name": "Kent Construction",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/abdussa88840644",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-2c9c88b2-e383-49e4-876a-9b540fe7d6d5",
       "name": "New Life Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-d0144a1c-cafb-4309-9af8-7039fafdba09",
       "name": "Western Mechanical Contractors, Inc.",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-5ae44c5b-a290-4714-89bc-7416c8122ee7",
       "name": "Full Throttle Plumbing",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-c61b7667-d144-4c90-9058-dddf4fdf3e99",
       "name": "Beard Construction remodeling specialist",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-42eee033-f7ff-4808-8dbf-a33b8e34832e",
       "name": "Another Plumber Inc",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-d77531d0-2d65-4bed-95f1-a6f536e5c52d",
-      "name": "Drain Pro Plumbing",
-      "niche": "plumbing",
-      "citySlug": "kent",
-      "stateCode": "WA",
-      "address": "9620 S 242nd Ct, Kent, WA, 98030-4843",
-      "phone": "(206) 765-0105",
-      "email": "vortexplumbinginc@gmail.com",
-      "website": "https://drainbeastservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.48,
-      "openingHours": null,
-      "lat": 47.3847,
-      "lon": -122.21187,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154814824563302",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-b12a933c-949d-4fbe-917f-a41ed6a85251",
       "name": "FloHawks",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-198d91dc-7886-47fe-b3a0-317ab6516612",
       "name": "Eaton Family Plumbing",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1090758417452744",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-c95dd090-ffd8-4a88-aeb5-464e14c6bff7",
       "name": "Roto-Rooter Kent, WA",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterKentWA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-a62c0c8a-8b59-4b9a-8fe1-27737693f04b",
       "name": "Aqualine Plumbing, Electrical & Heating",
       "niche": "plumbing",
@@ -567,8 +519,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/362379737917562",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

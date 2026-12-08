@@ -14,9 +14,9 @@
     "lon": -75.6058,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-c32b8f49-7023-481f-8493-b34131d3d7a0",
+      "name": "Hill Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "west-chester",
+      "stateCode": "PA",
+      "address": "523 Maple Ave, West Chester, PA, 19380",
+      "phone": "(610) 696-5629",
+      "email": "dhillplumbing@verizon.net",
+      "website": "https://www.hillplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 39.96927,
+      "lon": -75.59973,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-2c015829-417f-4322-80ca-e9c7036d36a2",
       "name": "Payne Plumbing & Heating",
       "niche": "plumbing",
@@ -63,35 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/303834419955761",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-453ff320-8aa1-4111-9158-16c977f39f9c",
-      "name": "Professional Backflow Solutions",
+      "rank": 4,
+      "id": "ov-041e134c-14fb-496b-9f41-eb4b79f7b3e3",
+      "name": "Professional Backflow Solutions LLC: Protecting Your Water Systems",
       "niche": "plumbing",
       "citySlug": "west-chester",
       "stateCode": "PA",
-      "address": "1627 Still Rd, West Chester, PA, 19380-6633",
+      "address": "1627 Still Rd, West Chester, PA, 19380",
       "phone": "(610) 348-0864",
       "email": "professionaloperation@gmail.com",
-      "website": "https://www.professionalbackflowsolutions.com/",
+      "website": "https://professionalbackflowsolutions.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.88,
+      "score": 65.78,
       "openingHours": null,
-      "lat": 39.9739,
-      "lon": -75.52361,
+      "lat": 39.97674,
+      "lon": -75.5125,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/423504410857390",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-021bd572-99e2-428e-94e0-df17407ae9b5",
       "name": "Timothy Off Heating, Air Conditioning & Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-72095c23-8ffe-4261-b568-8a9ca2a8834c",
       "name": "Christian Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -136,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-80bec325-bddb-4567-b6eb-b2e55f0eae6f",
-      "name": "Daniel Hill Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "523 Maple Alley, West Chester, PA, 19380",
-      "phone": "(610) 696-5629",
-      "email": "dhillplumbing@verizon.net",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.5,
-      "openingHours": null,
-      "lat": 39.95638,
-      "lon": -75.5959,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/758490150941378",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125642074175955",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-c32b8f49-7023-481f-8493-b34131d3d7a0",
-      "name": "Hill Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "523 Maple Ave, West Chester, PA, 19380",
-      "phone": "(610) 696-5629",
-      "email": null,
-      "website": "https://www.hillplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 39.96927,
-      "lon": -75.59973,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-5915a5a8-bc98-459d-bcac-2170083f68fd",
       "name": "Master Plumbing & Heating",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-3fafe0bd-7a37-41c4-85f1-ae027656a17f",
       "name": "West Chester Plumbing & Drain Pros",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-e3bc90e4-2639-48fd-8bf5-617eda7661a6",
       "name": "Battavio Plumbing Heating And Cooling",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-f03b07e9-6248-4159-ac53-1a22216a7eba",
       "name": "Peoples Plumbing INC",
       "niche": "plumbing",
@@ -352,82 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-c13c461b-b20d-41ef-9d66-c2d6c5cbaa5e",
-      "name": "MoreVent Heating Cooling Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "1041 Andrew Dr, West Chester, PA, 19380",
-      "phone": "(610) 444-3333",
-      "email": null,
-      "website": "http://www.moreventservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 39.98687,
-      "lon": -75.59135,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "osm-node-12146933027",
-      "name": "Ferguson Plumbing/PVF",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "317 Westtown Road, West Chester, PA 19382",
-      "phone": "(610) 918-3801",
-      "email": null,
-      "website": "https://www.ferguson.com/store/pa/west+chester/plumbingpvf-2707",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": "Mo-Fr 07:00-17:00; Sa-Su off",
-      "lat": 39.96218,
-      "lon": -75.58619,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12146933027",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-041e134c-14fb-496b-9f41-eb4b79f7b3e3",
-      "name": "Professional Backflow Solutions LLC: Protecting Your Water Systems",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "1627 Still Rd, West Chester, PA, 19380",
-      "phone": "(610) 348-0864",
-      "email": null,
-      "website": "https://professionalbackflowsolutions.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.28,
-      "openingHours": null,
-      "lat": 39.97674,
-      "lon": -75.5125,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-0a1ce873-c1b2-4cbd-9406-77c70e9c5164",
       "name": "Mr. Rooter Plumbing",
       "niche": "plumbing",
@@ -447,35 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100140648476804",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-ae88b1aa-b453-4475-a466-f3a4300bc260",
-      "name": "People's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": "705 E Nields St, West Chester, PA, 19382-4935",
-      "phone": "(610) 696-8902",
-      "email": null,
-      "website": "http://peoplesplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.36,
-      "openingHours": null,
-      "lat": 39.95857,
-      "lon": -75.58952,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 15,
       "id": "ov-1e8d1a16-4712-4ad9-9db7-e0d39bc6cd29",
       "name": "Service Today",
       "niche": "plumbing",
@@ -496,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 16,
       "id": "ov-a6a08d5f-98c7-4e64-9666-0a3128fa1cf1",
       "name": "Flow Plumbing Contractors",
       "niche": "plumbing",
@@ -519,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100797619425090",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 17,
       "id": "ov-16d24cbc-2f7f-4642-a576-5b7a993609d0",
       "name": "Liberator",
       "niche": "plumbing",
@@ -543,32 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108219578819797",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-bef049ad-ff5c-4ad1-b139-db4997e90209",
-      "name": "Liberator Plumbing and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "west-chester",
-      "stateCode": "PA",
-      "address": null,
-      "phone": "(267) 328-5235",
-      "email": "admin@liberatorco.us",
-      "website": "http://www.liberatorco.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.74,
-      "openingHours": null,
-      "lat": 39.9586,
-      "lon": -75.605,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108219578819797",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -104.79,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 21,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "http://www.alphaplumbingcheyenne.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.25,
+      "score": 70.25,
       "openingHours": "24/7",
       "lat": 41.16316,
       "lon": -104.77238,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/974383442674499",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/SilverSpurPlumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100813859392822",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-8b46ad1b-58bf-44f2-b484-a1fcb74b346b",
+      "name": "Bull Ridge Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "cheyenne",
+      "stateCode": "WY",
+      "address": "5150 Columbia Dr, Cheyenne, WY, 82009-3196",
+      "phone": "(307) 421-7877",
+      "email": "bullridgeplumbing@hotmail.com",
+      "website": "http://www.brp307.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.93,
+      "openingHours": null,
+      "lat": 41.18562,
+      "lon": -104.74792,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-1d47b085-dea3-457f-8960-eb5aebbb974e",
       "name": "Marv's Plumbing & Heating",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-0bf13372-e0ac-4e93-8fcd-cff3af4895bc",
-      "name": "Roto-rooter",
-      "niche": "plumbing",
-      "citySlug": "cheyenne",
-      "stateCode": "WY",
-      "address": "1515 Logan Ave, Cheyenne, WY, 82001-5137",
-      "phone": "(307) 213-8344",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 41.13977,
-      "lon": -104.79578,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-14094afd-69de-40f4-b785-58ba96f5ee71",
-      "name": "Bull Ridge Plumbing & Heating, Inc",
-      "niche": "plumbing",
-      "citySlug": "cheyenne",
-      "stateCode": "WY",
-      "address": "1703 E Allison Rd, Cheyenne, WY, 82007",
-      "phone": "(307) 421-7877",
-      "email": null,
-      "website": "https://brp307.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 41.10997,
-      "lon": -104.78086,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-d211fe4c-91a2-4215-91d2-c59d580fe93f",
       "name": "Brent's Plumbing & Heating",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b832c941-ace9-49de-adfd-7d9848395aed",
       "name": "Walter Plumbing & Heating",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-b7bf9fa0-b4be-49e1-b102-abdd18d0a585",
       "name": "All Around Plumbing & Heating",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-b51ebe97-55a6-47d3-ac0c-81f52c89584a",
       "name": "Merritt Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-4621c386-6b80-409d-98e7-fd291095ba48",
       "name": "Martinez Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-ce412a22-7506-4d60-9928-b6f2a5487ca4",
       "name": "Eagle Mechanical & Plumbing, LLC",
       "niche": "plumbing",
@@ -300,38 +276,14 @@
       "lat": 41.12607,
       "lon": -104.75861,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-8b46ad1b-58bf-44f2-b484-a1fcb74b346b",
-      "name": "Bull Ridge Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "cheyenne",
-      "stateCode": "WY",
-      "address": "5150 Columbia Dr, Cheyenne, WY, 82009-3196",
-      "phone": "(307) 421-7877",
-      "email": "bullridgeplumbing@hotmail.com",
-      "website": "http://www.brp307.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.74,
-      "openingHours": null,
-      "lat": 41.18562,
-      "lon": -104.74792,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/287603738332182",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-011304c9-725d-4e35-a936-620392943a20",
       "name": "L W Plumbing & Heating Llc",
       "niche": "plumbing",
@@ -352,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-054313be-7bbf-4e14-b1c5-6eeee4ef1267",
-      "name": "Ua Local 192 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "cheyenne",
-      "stateCode": "WY",
-      "address": "411 W 5th St, Cheyenne, WY, 82007-1350",
-      "phone": "(307) 634-5837",
-      "email": null,
-      "website": "https://plumbers192.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.26,
-      "openingHours": null,
-      "lat": 41.12152,
-      "lon": -104.8116,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-e8d1a081-db6f-4244-9d08-76c528361215",
       "name": "Jackalope Plumbing",
       "niche": "plumbing",
@@ -399,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/348996263297",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-c180e8cb-0d5f-4bae-b69e-09148e0cd206",
       "name": "WyoCraft Mechanical",
       "niche": "plumbing",
@@ -423,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1274278509098482",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-fbc2e3a4-afe2-4abb-921c-b93bd4d760ec",
       "name": "Msi",
       "niche": "plumbing",
@@ -448,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-de93bf43-7d98-42b8-bcbb-6cdd2f6211e0",
-      "name": "Roto-Rooter Cheyenne, WY",
-      "niche": "plumbing",
-      "citySlug": "cheyenne",
-      "stateCode": "WY",
-      "address": "1515 Logan Avenue, Cheyenne, WY, 82001",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/cheyennewy/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.74,
-      "openingHours": null,
-      "lat": 41.13474,
-      "lon": -104.8212,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 16,
       "id": "ov-8d411ea3-f139-4dd4-a393-832a88248dd2",
       "name": "Accent Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -496,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-ea39d231-96d2-4faf-a4b3-426baaab48fc",
       "name": "L.k. Plumbing & Heating",
       "niche": "plumbing",
@@ -520,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

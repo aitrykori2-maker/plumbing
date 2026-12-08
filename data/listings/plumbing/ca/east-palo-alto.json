@@ -14,33 +14,33 @@
     "lon": -122.1352,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-fb9108e1-2eba-43d9-89d5-0153a73eee0f",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-dcb77ee5-0116-4816-990f-4227f999ca59",
+      "name": "Roto-Rooter East Palo Alto, CA",
       "niche": "plumbing",
       "citySlug": "east-palo-alto",
       "stateCode": "CA",
-      "address": "220 Demeter St, East Palo Alto, CA, 94303-1303",
+      "address": "220 Demeter St, East Palo Alto, CA, 94303",
       "phone": "(650) 235-1202",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/eastpaloaltoca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.91,
+      "score": 58.94,
       "openingHours": null,
-      "lat": 37.47505,
-      "lon": -122.13383,
+      "lat": 37.46883,
+      "lon": -122.14107,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-dc459292-9faa-4272-97d4-71ff980080ce",
-      "name": "Apollo Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "east-palo-alto",
-      "stateCode": "CA",
-      "address": "450 Bell St, East Palo Alto, CA, 94303",
-      "phone": "(650) 646-8095",
-      "email": null,
-      "website": "https://apollo.plumbing/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 37.46578,
-      "lon": -122.14457,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-d42b3829-edde-43f9-8380-edf4122c874b",
       "name": "Palo Alto Plumbing Heating & Air",
       "niche": "plumbing",
@@ -112,34 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-dcb77ee5-0116-4816-990f-4227f999ca59",
-      "name": "Roto-Rooter East Palo Alto, CA",
+      "rank": 4,
+      "id": "ov-dc459292-9faa-4272-97d4-71ff980080ce",
+      "name": "Apollo Plumbing Services",
       "niche": "plumbing",
       "citySlug": "east-palo-alto",
       "stateCode": "CA",
-      "address": "220 Demeter St, East Palo Alto, CA, 94303",
-      "phone": null,
+      "address": "450 Bell St, East Palo Alto, CA, 94303",
+      "phone": "(650) 646-8095",
       "email": null,
-      "website": "https://www.rotorooter.com/eastpaloaltoca/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 40.94,
+      "score": 48.51,
       "openingHours": null,
-      "lat": 37.46883,
-      "lon": -122.14107,
+      "lat": 37.46578,
+      "lon": -122.14457,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterEastPaloAlto/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-7dc4e73a-0cbc-4673-99db-960ba7b6787c",
       "name": "Quality Plumbing",
       "niche": "plumbing",
@@ -160,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

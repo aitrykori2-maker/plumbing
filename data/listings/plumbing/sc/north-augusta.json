@@ -14,9 +14,9 @@
     "lon": -81.9547,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/766864290115938",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-6491e84b-0d5b-49a4-843b-8c7def349a20",
-      "name": "Benjamin Franklin Plumbing Of Augusta",
+      "id": "ov-acbe934a-6eee-47d0-8118-0b81e0364dc7",
+      "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
       "citySlug": "north-augusta",
       "stateCode": "SC",
-      "address": "10985 Atomic Rd, North Augusta, SC, 29841-4497",
-      "phone": "(706) 869-8889",
+      "address": "10985 Atomic Rd, North Augusta, SC, 29841",
+      "phone": "(803) 279-2883",
       "email": null,
-      "website": "https://www.benjaminfranklinplumbing.com/franchise",
+      "website": "http://www.benjaminfranklinplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.21,
+      "score": 56.3,
       "openingHours": null,
-      "lat": 33.49307,
-      "lon": -81.92983,
+      "lat": 33.49531,
+      "lon": -81.94605,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-acbe934a-6eee-47d0-8118-0b81e0364dc7",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "north-augusta",
-      "stateCode": "SC",
-      "address": "10985 Atomic Rd, North Augusta, SC, 29841",
-      "phone": "(803) 279-2883",
-      "email": null,
-      "website": "http://www.benjaminfranklinplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.2,
-      "openingHours": null,
-      "lat": 33.49531,
-      "lon": -81.94605,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -122.2659,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-3e818e46-c17b-4845-8881-b9beb15c1720",
-      "name": "Dinelli Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "foster-city",
-      "stateCode": "CA",
-      "address": "1160 Chess Dr Ste 5, Foster City, CA, 94404-1142",
-      "phone": "(650) 372-9456",
-      "email": null,
-      "website": "https://www.dinelliplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.36,
-      "openingHours": null,
-      "lat": 37.56674,
-      "lon": -122.27296,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-e9abcf0b-c90d-4d86-bea3-5e6b0df9a473",
       "name": "Mr. Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-706635d6-47b2-4ab8-a92a-0dabf2601951",
       "name": "Mr. Drain Plumbing of Foster City",
       "niche": "plumbing",
@@ -132,11 +108,11 @@
       "lat": 37.54471,
       "lon": -122.27173,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -116.9766,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2344417875796624",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/627619650996045",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/274169235956176",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-1f2aec32-1044-45ba-95fe-a99502df0c07",
+      "name": "Drain Rooter Plumbing SD",
+      "niche": "plumbing",
+      "citySlug": "spring-valley",
+      "stateCode": "CA",
+      "address": "3865 Helix St, Spring Valley, CA, 91977",
+      "phone": "(619) 280-7000",
+      "email": "drainrooterusa@hotmail.com",
+      "website": "https://www.drainrooterplumbingsd.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.22,
+      "openingHours": null,
+      "lat": 32.74906,
+      "lon": -116.99823,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-3e68bb0c-e5ad-40be-a469-46ccf8aea35a",
       "name": "John Ciampoli Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-8b08a977-d781-4af4-ab00-b5a2f96fa76c",
       "name": "First Rate Plumbing Inc",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/882068851816878",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-130ae816-9f03-4e6c-bf80-185507a06d41",
       "name": "Touchdown Plumbing & Drains Inc.",
       "niche": "plumbing",
@@ -160,19 +184,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-668aa065-106b-4412-ad21-540d14daef55",
-      "name": "Jl Martinez Plumbing Inc.",
+      "rank": 8,
+      "id": "ov-e25c1c62-022e-4f2c-acfd-21a59d73ece0",
+      "name": "All United Plumbing",
       "niche": "plumbing",
       "citySlug": "spring-valley",
       "stateCode": "CA",
-      "address": "2731 Via Orange Way Ste 102, Spring Valley, CA, 91978-1747",
-      "phone": "(619) 750-4257",
+      "address": "2731 Via Orange Way Ste 108, Spring Valley, CA, 91978-1747",
+      "phone": "(619) 660-1286",
       "email": null,
-      "website": "https://www.jlmartinezplumbing.com/",
+      "website": "https://www.unitedplumbinginc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.52,
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-69cc98c9-be81-4351-a1b4-bc006101dd18",
       "name": "Victor Lee Plumbing",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-56053605-bd33-4949-9d42-74f1c86de6ac",
       "name": "Village Plumbing - San Diego Plumbing & Heating",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-a0ab6bea-2ee2-4d41-8f4c-8ff0d7f02a8f",
       "name": "XM Plumbing",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/526114460922773",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-c76f23ee-17ff-4be0-b89d-8696710efaa5",
       "name": "Repipe 1",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-b42efab4-4cb9-46fe-a871-a9a74ad96ec3",
       "name": "San Diego Plumbing Repair",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-48cbaef5-b800-4e6a-9466-8f9cdec1b82e",
       "name": "All in a Day Plumbing",
       "niche": "plumbing",
@@ -324,35 +348,11 @@
       "lat": 32.73416,
       "lon": -116.96918,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-1f2aec32-1044-45ba-95fe-a99502df0c07",
-      "name": "Drain Rooter Plumbing SD",
-      "niche": "plumbing",
-      "citySlug": "spring-valley",
-      "stateCode": "CA",
-      "address": "3865 Helix St, Spring Valley, CA, 91977",
-      "phone": "(619) 280-7000",
-      "email": null,
-      "website": "https://www.drainrooterplumbingsd.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.22,
-      "openingHours": null,
-      "lat": 32.74906,
-      "lon": -116.99823,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,35 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2362277637429958",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "osm-node-9203987420",
-      "name": "Ciampoli Plumbing",
-      "niche": "plumbing",
-      "citySlug": "spring-valley",
-      "stateCode": "CA",
-      "address": "2739 Via Orange Way, Spring Valley, CA 91978",
-      "phone": "(619) 439-7153",
-      "email": null,
-      "website": "https://www.ciampoliplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.42,
-      "openingHours": null,
-      "lat": 32.73018,
-      "lon": -116.96851,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9203987420",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-a587b83f-2a12-4bac-ac5a-cf0b0e0bea99",
       "name": "Dave's D&r Plumbing Inc.",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-74d17226-0e0b-4c1c-b4d2-f85345dbaf97",
       "name": "Total Plumbing Air Electric",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1447962238394535",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-49d91429-1412-4e94-9901-f29ecd54d670",
       "name": "Priority Plumbing Service",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-ed52c5d1-b660-43f9-9f40-11ce0eea6777",
       "name": "Home Service",
       "niche": "plumbing",
@@ -495,35 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/407151885982899",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-f5706323-cfe7-4357-918f-a34f53a1b918",
-      "name": "Mossy Plumbing & Drains Inc",
-      "niche": "plumbing",
-      "citySlug": "spring-valley",
-      "stateCode": "CA",
-      "address": "4044 N Bonita St, Spring Valley, CA, 91977",
-      "phone": "(619) 855-3430",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.37,
-      "openingHours": null,
-      "lat": 32.75094,
-      "lon": -116.98356,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-6e82805d-7137-4ce6-b055-31af581b05d2",
       "name": "Cooper's Plumbing & Heating",
       "niche": "plumbing",
@@ -544,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-87feae65-9571-479d-8341-358f336545a6",
-      "name": "Drain Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "spring-valley",
-      "stateCode": "CA",
-      "address": "3911 N Cordoba Ave, Spring Valley, CA, 91977-1614",
-      "phone": "(619) 280-7000",
-      "email": "drainrooterusa@hotmail.com",
-      "website": "https://drainrooterusa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48,
-      "openingHours": null,
-      "lat": 32.74847,
-      "lon": -116.97993,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111766687220280",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "ov-e25c1c62-022e-4f2c-acfd-21a59d73ece0",
-      "name": "All United Plumbing",
-      "niche": "plumbing",
-      "citySlug": "spring-valley",
-      "stateCode": "CA",
-      "address": "2731 Via Orange Way Ste 108, Spring Valley, CA, 91978-1747",
-      "phone": "(619) 660-1286",
-      "email": null,
-      "website": "https://www.unitedplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.42,
-      "openingHours": null,
-      "lat": 32.7301,
-      "lon": -116.96803,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-45532c1b-f124-4913-b80d-6f1e0f08c809",
       "name": "Don Martin Plumbing",
       "niche": "plumbing",
@@ -616,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

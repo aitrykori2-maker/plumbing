@@ -14,9 +14,9 @@
     "lon": -93.7805,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-eb4757b3-68c5-4c23-a2b3-b8ce493e877c",
-      "name": "AM PM Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-des-moines",
-      "stateCode": "IA",
-      "address": "701 Railroad Ave, West Des Moines, IA, 50265",
-      "phone": "(515) 297-6584",
-      "email": null,
-      "website": "http://ampmplumbingdsm.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.99,
-      "openingHours": null,
-      "lat": 41.56966,
-      "lon": -93.71198,
-      "categories": [
-        "backflow_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-b16d35ce-fa33-4b25-870d-8b39ce8fc318",
       "name": "Holt Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-9a3ffbd5-0e26-4ba9-b24d-652b6ce11b1f",
-      "name": "Plumbing, Heating, Cooling Contractors Of Iowa",
-      "niche": "plumbing",
-      "citySlug": "west-des-moines",
-      "stateCode": "IA",
-      "address": "6919 Vista Dr, West Des Moines, IA, 50266-9309",
-      "phone": "(515) 282-8192",
-      "email": null,
-      "website": "https://phccia.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.29,
-      "openingHours": null,
-      "lat": 41.59082,
-      "lon": -93.80289,
-      "categories": [
-        "civic_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-2e761039-7284-4419-b121-b8214b054b7e",
       "name": "Leaky Pipes Plumbing",
       "niche": "plumbing",
@@ -159,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/239083759789416",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-6e9250b4-8e67-4cae-ba86-014652b0c417",
       "name": "Roto-rooter Corporation",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-a95aefa1-f0a9-4bc1-8359-eed298789e3c",
       "name": "Halsey Plumbing, Heating, Cooling & Electric",
       "niche": "plumbing",
@@ -204,14 +156,14 @@
       "lat": 41.58209,
       "lon": -93.71311,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-5681a6f2-2c96-4869-b466-59521126f705",
       "name": "Mccuddin Plumbing Llc",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

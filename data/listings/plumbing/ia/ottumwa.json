@@ -14,60 +14,36 @@
     "lon": -92.4186,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-60db25bc-1981-4b5c-bb3b-83dc57846237",
-      "name": "Plumb Supply Company",
+      "id": "ov-4d8849e7-dd41-4c98-bfd1-da8e41cfd97f",
+      "name": "Roto-Rooter Ottumwa, IA",
       "niche": "plumbing",
       "citySlug": "ottumwa",
       "stateCode": "IA",
-      "address": "420 Gateway Dr, Ottumwa, IA, 52501",
-      "phone": "(641) 682-8357",
-      "email": "sanshutz@plumbsupply.com",
-      "website": "http://www.plumbsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.59,
-      "openingHours": null,
-      "lat": 41.02005,
-      "lon": -92.41879,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/453132905460869",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-d95ea74a-6c77-42a9-86e0-725429488e90",
-      "name": "Roto-rooter",
-      "niche": "plumbing",
-      "citySlug": "ottumwa",
-      "stateCode": "IA",
-      "address": "735 Gateway Dr, Ottumwa, IA, 52501-2205",
+      "address": "735 Gateway Drive, Ottumwa, IA, 52501",
       "phone": "(641) 682-5157",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/ottumwaia/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.89,
+      "score": 58.85,
       "openingHours": null,
-      "lat": 41.02376,
-      "lon": -92.42281,
+      "lat": 41.01603,
+      "lon": -92.4083,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-b53e71de-b9c1-449f-8110-8f7e96d92293",
       "name": "D.p. Plumbing Plus Llc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-435c153f-7b94-4469-af41-2d213abd5c2f",
       "name": "The Other Guys Sewer & Drain",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/528456527328792",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-4b8a081d-afd4-47d6-9a30-faeba1fb1d57",
       "name": "Southeast Iowa Elite Plumbing",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 41.02161,
       "lon": -92.41821,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-320e6f4d-b6bf-4233-a45c-e05256b050f6",
       "name": "Alig Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-998092ca-626f-407a-a66c-777389656024",
       "name": "A+ Services Plumbing, Heating and Air Conditioning",
       "niche": "plumbing",
@@ -184,34 +160,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-4d8849e7-dd41-4c98-bfd1-da8e41cfd97f",
-      "name": "Roto-Rooter Ottumwa, IA",
+      "rank": 7,
+      "id": "osm-way-489484582",
+      "name": "Plumb Supply Company",
       "niche": "plumbing",
       "citySlug": "ottumwa",
       "stateCode": "IA",
-      "address": "735 Gateway Drive, Ottumwa, IA, 52501",
+      "address": "420 Gateway Drive, Ottumwa, IA 52501",
       "phone": null,
       "email": null,
-      "website": "https://www.rotorooter.com/ottumwaia/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 40.9,
+      "score": 32.4,
       "openingHours": null,
-      "lat": 41.01603,
-      "lon": -92.4083,
+      "lat": 41.0198,
+      "lon": -92.41857,
       "categories": [
         "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/489484582",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "osm-way-534404925",
       "name": "D.P. Plumbing",
       "niche": "plumbing",
@@ -223,16 +199,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 30.98,
+      "score": 31.88,
       "openingHours": null,
       "lat": 41.06611,
       "lon": -92.41082,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/534404925",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

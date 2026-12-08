@@ -14,9 +14,9 @@
     "lon": -121.8486,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 168,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.goallstar.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.51,
+      "score": 72.51,
       "openingHours": "Mo-Su 00:00-24:00",
       "lat": 37.31395,
       "lon": -121.86453,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://www.gogorooter.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.4,
+      "score": 70.4,
       "openingHours": "24/7",
       "lat": 37.314,
       "lon": -121.86457,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -79,7 +79,7 @@
       "website": "https://www.crownplumbingsanjose.com/?utm_source=organic&utm_medium=gbp_listing.",
       "rating": null,
       "reviewCount": 0,
-      "score": 69.05,
+      "score": 70.05,
       "openingHours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00",
       "lat": 37.31863,
       "lon": -121.90688,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100066387169918",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-87309099-1c1f-4882-beac-cfe74e0565e1",
+      "name": "Ribbs Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2912 Daylight Way, San Jose, CA, 95111-3102",
+      "phone": "(408) 912-7674",
+      "email": "service@ribbspremierservices.com",
+      "website": "https://www.ribbspremierservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.85,
+      "openingHours": null,
+      "lat": 37.2898,
+      "lon": -121.84906,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-e55136ec-6c6b-4b74-924f-fc5974d04b04",
       "name": "Integrity Plumbing & Drain Service",
       "niche": "plumbing",
@@ -111,11 +135,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114712240279833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "id": "ov-31771ed0-325e-4d36-827e-1bd04259d80b",
+      "name": "Advanced Quality Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "7052 Santa Teresa Blvd Unit 77, San Jose, CA, 95139",
+      "phone": "(408) 418-6017",
+      "email": "saeplumbing@outlook.com",
+      "website": "http://www.advancedqualityplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.79,
+      "openingHours": null,
+      "lat": 37.22767,
+      "lon": -121.77497,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
+      "id": "ov-c57b7e40-7359-4476-84b5-af744b386ec2",
+      "name": "Chandlers Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2230 Will Wool Dr Ste 109, San Jose, CA, 95112-2605",
+      "phone": "(408) 449-3443",
+      "email": "chandlersplumbing@gmail.com",
+      "website": "https://dicarlo-group.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.47,
+      "openingHours": null,
+      "lat": 37.31335,
+      "lon": -121.84776,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-64b9f7de-cd4d-41de-a5b0-2f91d1e234fe",
       "name": "Drain And Water",
       "niche": "plumbing",
@@ -135,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101711112885012",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "id": "ov-9b78f518-9734-4542-baa4-cfa7e1e10138",
       "name": "Water Quality Plumbing",
       "niche": "plumbing",
@@ -159,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/844701652266149",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "id": "ov-8e56f6b2-6a35-4f71-ae62-85226cf671e0",
       "name": "SPS Plumbers",
       "niche": "plumbing",
@@ -183,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105471251289348",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "id": "ov-f37fdd98-09dd-46ae-b0c2-0e91bf97e1c5",
       "name": "Marti's Plumbing",
       "niche": "plumbing",
@@ -207,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105517889541390",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "id": "ov-dca8b265-7f17-4ea4-b9f1-798cc187b004",
       "name": "Jack's Plumbing",
       "niche": "plumbing",
@@ -232,34 +304,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-b316fb30-89d8-4183-ae74-0056407184cb",
-      "name": "Plumbing Pros Supply Warehouse",
+      "rank": 13,
+      "id": "ov-b6bc46e3-73f0-4660-a0dc-be14d721a6d2",
+      "name": "Superior Plumbing & Drain Cleaning Services - San Jose",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
-      "address": "2296 Quimby Rd, San Jose, CA, 95122-1356",
-      "phone": "(408) 850-9855",
-      "email": "service@sjplumbingpros.com",
-      "website": "https://sjplumbingpros.com/",
+      "address": "1430 Tully Rd #405, San Jose, CA, 95121",
+      "phone": "(408) 709-7370",
+      "email": "superiorplumbingsan@outlook.com",
+      "website": "https://superiorplumbing.net/service-areas/san-jose-plumber/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.18,
-      "openingHours": null,
-      "lat": 37.32285,
-      "lon": -121.80956,
+      "score": 66.19,
+      "openingHours": "24/7",
+      "lat": 37.31588,
+      "lon": -121.83236,
       "categories": [
-        "warehouse_club_store"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115103454529258",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "id": "ov-5cf780ee-2d32-498a-b294-72272e6dc604",
       "name": "Young's Plumbing Co.",
       "niche": "plumbing",
@@ -280,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 15,
       "id": "ov-4352dae8-23f0-4780-8aee-d5eb12631761",
       "name": "Evo Water Heating and Plumbing",
       "niche": "plumbing",
@@ -303,59 +375,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/314253952718729",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-c96aa68f-2435-4477-9c84-6b3c94c009e4",
-      "name": "Value Rooter Corp",
+      "rank": 16,
+      "id": "ov-7637b763-fd9d-4f7a-8195-6454d95fa546",
+      "name": "Go-mez Sewer and Drain",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
-      "address": "3043 Meridian Ave, San Jose, CA, 95124-2455",
-      "phone": "(669) 209-3397",
-      "email": "info@valuerooterplumbing.com",
-      "website": "http://www.valuerooterplumbing.com/",
+      "address": "255 Sunol St, San Jose, CA, 95126",
+      "phone": "(408) 849-7292",
+      "email": "info@gomezseweranddrain.com",
+      "website": "http://www.gomezplumbingsanjose.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.98,
+      "score": 66.03,
       "openingHours": null,
-      "lat": 37.26917,
-      "lon": -121.90559,
+      "lat": 37.325,
+      "lon": -121.90612,
       "categories": [
-        "outdoor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183652918860254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-fc566924-df03-4387-bec6-2c37f19931f3",
-      "name": "Chandler's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "383 Stockton Ave, San Jose, CA, 95126",
-      "phone": "(408) 449-3443",
-      "email": "chandlersplumbing@gmail.com",
-      "website": "http://www.chandlersplumbing.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.96,
-      "openingHours": null,
-      "lat": 37.3345,
-      "lon": -121.90799,
-      "categories": [
-        "home_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-bd605cdb-5cbf-4a2d-9590-33b5b15a6d4e",
       "name": "Castle Pumping & Plumbing Services",
       "niche": "plumbing",
@@ -376,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "id": "ov-addc1588-fc83-400c-97ed-2fff2a8b8ebc",
       "name": "Americas Finest Plumbing",
       "niche": "plumbing",
@@ -400,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "id": "ov-9adc9148-1feb-46a7-a9e4-fc9c0be1f189",
       "name": "On Demand Water Heaters",
       "niche": "plumbing",
@@ -423,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213234375775662",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "id": "ov-cb076d34-5eec-4b51-aef9-70551b2feab3",
       "name": "Plumb One Plumbing",
       "niche": "plumbing",
@@ -447,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1126995904001145",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 21,
       "id": "ov-e83fb248-976a-435f-a70d-2f69f7941db0",
       "name": "Dependable Rooter and Plumbing",
       "niche": "plumbing",
@@ -472,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 22,
       "id": "ov-1c191d97-5977-4c8a-80df-79cdea576fcd",
       "name": "The Plumbing Guys",
       "niche": "plumbing",
@@ -495,35 +543,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1128643253913719",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-cf9e1b27-f6cf-4baa-8bf5-d4317a7195fe",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "rank": 23,
+      "id": "ov-54e12aa8-2af1-42ae-a844-20769f086dd2",
+      "name": "Roto-Rooter",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
-      "address": "175 Bernal Road, San Jose, CA, 95119",
+      "address": "175 Bernal Rd, San Jose, CA, 95119-1343",
       "phone": "(408) 340-6199",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/sanjoseca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "email": "rrmarketing@rrsc.com",
+      "website": "https://www.rotorooter.com/sanjoseca/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.56,
       "openingHours": null,
-      "lat": 37.22769,
-      "lon": -121.77689,
+      "lat": 37.22768,
+      "lon": -121.77688,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 24,
       "id": "ov-603ce3c8-80e8-4d44-8634-5ca912b447a3",
       "name": "KDS Plumbing Inc",
       "niche": "plumbing",
@@ -543,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166128436731851",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 25,
       "id": "ov-e9a2dddb-1d2b-4cf0-ac48-b57d5d8b6a11",
       "name": "Handyman & Plumbing Service",
       "niche": "plumbing",
@@ -568,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 26,
       "id": "ov-1f4bc5e8-1ec3-4a45-ac00-0db08d28c4f4",
       "name": "All Temperature Service Air Conditioning",
       "niche": "plumbing",
@@ -591,35 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125853790497458",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-b6bc46e3-73f0-4660-a0dc-be14d721a6d2",
-      "name": "Superior Plumbing & Drain Cleaning Services - San Jose",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "1430 Tully Rd #405, San Jose, CA, 95121",
-      "phone": "(408) 709-7370",
-      "email": "superiorplumbingsan@outlook.com",
-      "website": "https://superiorplumbing.net/service-areas/san-jose-plumber/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.29,
-      "openingHours": "24/7",
-      "lat": 37.31588,
-      "lon": -121.83236,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/604591179413371",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-5c219b8b-b5ce-45ad-b68b-a984f78de7cd",
       "name": "Shark Plumbing Services",
       "niche": "plumbing",
@@ -636,62 +660,62 @@
       "lat": 37.36522,
       "lon": -121.82745,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-8302b8b8-3461-490b-a792-160dfeaef177",
-      "name": "R.P.S Ribbs Premier Services Plumbing Rooter and Underground",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "2912 Daylight Way, San Jose, CA, 95111",
-      "phone": "(408) 916-1120",
-      "email": "service@ribbspremierservices.com",
-      "website": "https://ribbspremierservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.96,
-      "openingHours": null,
-      "lat": 37.28974,
-      "lon": -121.84932,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
-      "id": "ov-eee9a007-0ab5-459d-9785-1bcbf6c083ea",
-      "name": "Gomez Plumbing Sewer and Drain",
+      "id": "ov-06ca427d-0d77-4318-9605-cd2eae701e93",
+      "name": "Moor Plumbing Solutions Inc.",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
-      "address": "255 Sunol Ave, San Jose, CA, 95126",
-      "phone": "(408) 849-7292",
-      "email": "info@gomezseweranddrain.com",
-      "website": "http://www.gomezplumbingsanjose.com/",
+      "address": "4170 Camden Ave, San Jose, CA, 95124",
+      "phone": "(510) 755-8934",
+      "email": "plumbingservices.fs@gmail.con",
+      "website": "https://moorplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.53,
+      "score": 63.72,
       "openingHours": null,
-      "lat": 37.32498,
-      "lon": -121.90643,
+      "lat": 37.25723,
+      "lon": -121.91588,
       "categories": [
-        "home_service"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1886651721627001",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
+      "id": "ov-0c37e6fd-111f-4756-a7b4-55388f749e4e",
+      "name": "Genmor Plumbers - San Jose",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "75 Phelan Ave Ste 4, San Jose, CA, 95112-6120",
+      "phone": "(408) 215-4612",
+      "email": "info@budgetplumbingandsewer.com",
+      "website": "http://genmorplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.29,
+      "openingHours": null,
+      "lat": 37.31225,
+      "lon": -121.86823,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 30,
       "id": "ov-d18986a3-ace6-48db-99a4-5075683ba7a8",
       "name": "RankMeTop | Plumbing & HVAC Internet Marketing Agency",
       "niche": "plumbing",
@@ -708,14 +732,14 @@
       "lat": 37.322,
       "lon": -121.94555,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "ov-944817fa-5705-4067-97a0-0dca54221031",
       "name": "IRBIS Air, Plumbing & Electrical / IRBIS HVAC",
       "niche": "plumbing",
@@ -735,56 +759,32 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/523460654765390",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 31,
-      "id": "ov-87309099-1c1f-4882-beac-cfe74e0565e1",
-      "name": "Ribbs Plumbing & Sewer",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "2912 Daylight Way, San Jose, CA, 95111-3102",
-      "phone": "(408) 912-7674",
-      "email": null,
-      "website": "https://www.ribbspremierservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.85,
-      "openingHours": null,
-      "lat": 37.2898,
-      "lon": -121.84906,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
-      "id": "ov-644da5b0-3532-4645-b8b1-dc5e79834de6",
-      "name": "Consolidated Plumbing Inc.",
+      "id": "ov-0cbeb4bc-5070-40c7-8a71-866f5aae0e0d",
+      "name": "CPI Service, Plumbing, Heating & Cooling",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
-      "address": "3732-D Charter Park Dr, San Jose, CA, 95136",
+      "address": "2880 Aiello Dr, San Jose, CA, 95111",
       "phone": "(408) 978-3093",
       "email": null,
-      "website": "http://www.cpiplumb.com/",
+      "website": "https://www.cpiservice.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.27,
+      "score": 58.43,
       "openingHours": null,
-      "lat": 37.27803,
-      "lon": -121.85091,
+      "lat": 37.2931,
+      "lon": -121.84575,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -808,7 +808,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,7 +832,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
@@ -856,34 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 36,
-      "id": "ov-db2d17c4-c054-46ba-a40b-5e62ae1570c1",
-      "name": "Universal Plumbing & Rooter",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "2662 Kendrick Circle, San Jose, CA, 95121",
-      "phone": "(408) 630-5462",
-      "email": null,
-      "website": "https://www.universalplumbingrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.81,
-      "openingHours": null,
-      "lat": 37.3091,
-      "lon": -121.83361,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 37,
       "id": "ov-269d2fe5-f942-4c0a-a20d-7b6b0d9ffd50",
       "name": "Irbis Air Plumbing Electrical",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-2b29ba41-a7d4-45be-9ee2-8267514b9f09",
       "name": "CAL-STEAM",
       "niche": "plumbing",
@@ -928,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "ov-ab635d7c-eff0-4d73-85b4-b1f658b3b8d5",
       "name": "Owen Plumbing",
       "niche": "plumbing",
@@ -951,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108559389228906",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "ov-66d58517-7aed-4208-982a-a63df699b124",
       "name": "Affordable Plumbing Solutions",
       "niche": "plumbing",
@@ -975,35 +951,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191490950883082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
-      "id": "ov-6fd330fd-4c9e-4163-af3b-a373e57ea946",
-      "name": "Rescue Rooter of Bay Area South",
+      "rank": 40,
+      "id": "ov-7ffec7ca-ca7e-482d-849d-811620508707",
+      "name": "ARS and Rescue Rooter Plumbing Sewer Drains",
       "niche": "plumbing",
       "citySlug": "san-jose",
       "stateCode": "CA",
       "address": "2305 Paragon Dr, San Jose, CA, 95131",
-      "phone": "(408) 272-1156",
+      "phone": "(408) 620-3458",
       "email": null,
-      "website": "https://www.ars.com/bay-area-south",
+      "website": "https://atlastrillo.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.41,
       "openingHours": null,
-      "lat": 37.3904,
-      "lon": -121.90916,
+      "lat": 37.39049,
+      "lon": -121.90897,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "ov-55d651b0-dc23-435a-b759-1d3d5241ef0c",
       "name": "Abco Plumbing",
       "niche": "plumbing",
@@ -1024,34 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-31771ed0-325e-4d36-827e-1bd04259d80b",
-      "name": "Advanced Quality Plumbing & Rooter",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "7052 Santa Teresa Blvd Unit 77, San Jose, CA, 95139",
-      "phone": "(408) 418-6017",
-      "email": null,
-      "website": "http://www.advancedqualityplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.79,
-      "openingHours": null,
-      "lat": 37.22767,
-      "lon": -121.77497,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-46e16154-d4b8-447a-b8d0-af3519d5afbb",
       "name": "Fuse HVAC, Refrigeration, Electrical & Plumbing",
       "niche": "plumbing",
@@ -1072,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "id": "ov-88e7e101-ad00-467e-858a-e2afef0fb381",
       "name": "Elite Rooter",
       "niche": "plumbing",
@@ -1096,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 44,
       "id": "ov-b4e913bd-aa59-4d71-8204-221c31a7455d",
       "name": "All Pro Repipes Inc",
       "niche": "plumbing",
@@ -1120,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 45,
       "id": "ov-384ad8ef-aef4-4ed2-a345-9302c1e8e478",
       "name": "Rooter Hero Plumbing & Air Of San Jose",
       "niche": "plumbing",
@@ -1144,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 46,
       "id": "ov-6b40a009-30b7-45d1-92c5-adfcfa8cca16",
       "name": "Plumb Perfect, Inc.",
       "niche": "plumbing",
@@ -1168,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 47,
       "id": "ov-86e1ae0c-7884-48dc-93fc-f1a9b1b3dcb6",
       "name": "Plumbing Tech Repipe Specialists Inc",
       "niche": "plumbing",
@@ -1192,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "id": "ov-47e3ccba-54cc-41ce-a017-5a204027eca0",
       "name": "SJ Handyman Plumbers",
       "niche": "plumbing",
@@ -1216,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 49,
       "id": "ov-aaea6eb7-3452-4939-9e89-015fdacb7056",
       "name": "Bay Area Plumbing and Rooter",
       "niche": "plumbing",
@@ -1240,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 50,
       "id": "ov-100c45f6-457c-453a-8305-97a908d25ab2",
       "name": "joaquin plopez",
       "niche": "plumbing",
@@ -1264,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 51,
       "id": "ov-2533d108-9524-4739-aa95-5aaa886c1a4d",
       "name": "Legacy Plumbing & Rooter, Inc.",
       "niche": "plumbing",
@@ -1288,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-a4266d3c-cd36-4c04-a829-e74bd15e3471",
       "name": "Plumbing Tech",
       "niche": "plumbing",
@@ -1312,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 53,
       "id": "ov-486c06ac-6ea4-4e49-b13b-a2b055261538",
       "name": "Cardinal Plumbing Solutions",
       "niche": "plumbing",
@@ -1336,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 54,
       "id": "ov-e618c7e9-5705-4e9f-912d-63d9de11c9d5",
       "name": "$15 Sewer & Drain Service",
       "niche": "plumbing",
@@ -1360,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 55,
       "id": "ov-a7099f77-895d-4bbc-8155-fcf9ad2b59e7",
       "name": "Fuse HVAC, Electrical and Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 56,
       "id": "ov-451aa622-05f7-4791-a204-110895584722",
       "name": "SWAGS Plumbing and Rooter",
       "niche": "plumbing",
@@ -1408,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 57,
       "id": "ov-a6804b30-5c2e-4565-a08b-ce7a238cebd1",
       "name": "All Go Plumbing and Rooter",
       "niche": "plumbing",
@@ -1432,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 58,
       "id": "ov-8845844a-a884-4f55-984d-d21083eeb0bb",
       "name": "Simon's Plumbing",
       "niche": "plumbing",
@@ -1456,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
-      "id": "ov-97ff9939-42ea-4e08-8f04-c301f4f06a6f",
-      "name": "MCP Plumbing & Rooter Inc.",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "453 W San Carlos St Ste 110, San Jose, CA, 95110",
-      "phone": "(408) 916-4420",
-      "email": null,
-      "website": "https://www.mycleanpipes.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.09,
-      "openingHours": null,
-      "lat": 37.3269,
-      "lon": -121.89703,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
+      "rank": 59,
       "id": "ov-71d5d073-300a-4a6d-941c-7572c5b30e77",
       "name": "Mike Counsil Plumbing LLC",
       "niche": "plumbing",
@@ -1504,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 60,
       "id": "ov-579446f4-16b2-40f8-ba72-021c0acd687f",
       "name": "Moomau Plumbing",
       "niche": "plumbing",
@@ -1528,10 +1456,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 61,
+      "id": "ov-5810f3ff-b30a-4abb-a3aa-4ce208cc1073",
+      "name": "Arroyo Plumbing and Drain",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "650 Lincoln Ave, SAN JOSE, CA, 95126",
+      "phone": "(408) 278-0170",
+      "email": null,
+      "website": "https://callfalcone.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.05,
+      "openingHours": null,
+      "lat": 37.31764,
+      "lon": -121.90765,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 62,
       "id": "ov-78cb4eda-3190-4372-8d51-4f2374243e2b",
       "name": "Bueno Plumbing And Rooter",
       "niche": "plumbing",
@@ -1552,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 63,
       "id": "ov-301ad46c-3217-445d-8408-7e18b05b5e8c",
       "name": "Water Heater Specialists",
       "niche": "plumbing",
@@ -1576,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 64,
       "id": "ov-def8f788-fd38-4b40-b454-1ae8d33bfdc7",
       "name": "Golden State Plumber & Rooter",
       "niche": "plumbing",
@@ -1600,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 65,
       "id": "ov-cfca5735-346d-4add-a85f-2788ab29c87e",
       "name": "Alpha Omega Plumbing Inc.",
       "niche": "plumbing",
@@ -1624,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 66,
       "id": "ov-336d6e25-9f81-4dc2-9fed-5c5937528d93",
       "name": "One Day Complete Repipe",
       "niche": "plumbing",
@@ -1648,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 67,
       "id": "ov-51c6d4a0-d808-4e71-aaa9-ffedb9a9cd6a",
       "name": "JT Plumbing",
       "niche": "plumbing",
@@ -1672,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 68,
       "id": "ov-972bdeeb-9e39-466f-889f-48bd65d25281",
       "name": "Ab-jdd Plumbing & Heating",
       "niche": "plumbing",
@@ -1696,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 69,
       "id": "ov-7e303b44-66d2-4ef7-9463-173f25d51871",
       "name": "Rayne Plumbing & Sewer Service, Inc.",
       "niche": "plumbing",
@@ -1720,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 70,
       "id": "ov-847bfd58-4c2b-49fd-806d-00623ed2f90d",
       "name": "A.M Plumbing",
       "niche": "plumbing",
@@ -1744,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 71,
       "id": "ov-1b107fd9-0662-4c55-aa73-bc10682bd810",
       "name": "Freedom Underground Plumbing",
       "niche": "plumbing",
@@ -1768,34 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
-      "id": "ov-b03586c3-21b7-4894-a368-b0659136d907",
-      "name": "Super Brothers Plumbing, Heating and Air - San Jose",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "915 Coleman Ave, San Jose, CA, 95110",
-      "phone": "(408) 351-1994",
-      "email": null,
-      "website": "https://superbrothers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.82,
-      "openingHours": null,
-      "lat": 37.34643,
-      "lon": -121.91599,
-      "categories": [
-        "motel"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
+      "rank": 72,
       "id": "ov-2b468212-f57b-410e-ac78-9a1ba1fb209b",
       "name": "Lyons Brothers Plumbing",
       "niche": "plumbing",
@@ -1816,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 73,
       "id": "ov-835f4ab6-d72c-4af8-90b2-8cc81f747769",
       "name": "1 Hour Drain",
       "niche": "plumbing",
@@ -1840,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 74,
       "id": "ov-7f5e986c-51e1-4148-9416-c20bc04ca626",
       "name": "Drain Doctor",
       "niche": "plumbing",
@@ -1864,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 75,
       "id": "ov-42858869-36d3-4a99-9220-e6edc5ff618c",
       "name": "Lucky rooter & Plumbing",
       "niche": "plumbing",
@@ -1888,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 76,
       "id": "ov-df2b6154-10f0-43d3-a057-7096aacdb22a",
       "name": "Cupertino Plumbing",
       "niche": "plumbing",
@@ -1912,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 77,
       "id": "ov-5aaa8c6a-c5cd-485c-bfb8-983260419ec3",
       "name": "Rooter Service",
       "niche": "plumbing",
@@ -1936,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 78,
       "id": "ov-39d13c29-c6e5-4eac-b98a-aa612174a1d9",
       "name": "Miracle Plumbing Inc.",
       "niche": "plumbing",
@@ -1960,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 79,
       "id": "ov-380bc63a-af3d-4ebf-9abc-6caacbaa18e2",
       "name": "Elite Rooter San Jose",
       "niche": "plumbing",
@@ -1984,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 80,
       "id": "ov-e7825564-51d4-45a1-ad27-476b177d9e0c",
       "name": "Flow City Plumbing",
       "niche": "plumbing",
@@ -2007,11 +1935,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/454445104412503",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 81,
+      "id": "ov-ef43148f-adc9-41fc-a469-e8009803291e",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "3031 Tisch Way # 1045, San Jose, CA, 95128",
+      "phone": "(408) 572-6300",
+      "email": null,
+      "website": "https://www.rotorooter.com/sanjoseca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.7,
+      "openingHours": null,
+      "lat": 37.31775,
+      "lon": -121.94775,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 82,
       "id": "ov-a0b2c779-c02f-48e2-9de4-fa9898b3e2db",
       "name": "George's Plumbing Service INC",
       "niche": "plumbing",
@@ -2032,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 83,
       "id": "ov-f2d47f29-564e-4507-9164-17d4d370c830",
       "name": "Best Bay Plumbing And Rooter",
       "niche": "plumbing",
@@ -2056,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 84,
       "id": "ov-5ec002b3-5bd2-4d58-9715-ed8070bc98a0",
       "name": "Terry Mechanical, Inc.",
       "niche": "plumbing",
@@ -2080,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 85,
       "id": "ov-03ef33ac-bffd-41be-98f0-a5b16e89802f",
       "name": "Water Heaters Only, Inc",
       "niche": "plumbing",
@@ -2104,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 86,
       "id": "ov-a0f307db-c8a6-4db3-b4b0-350d12000a94",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -2128,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 87,
       "id": "ov-13b0c03f-0d48-4273-8166-299c45880c11",
       "name": "Mr. Drain Plumbing of San Jose",
       "niche": "plumbing",
@@ -2152,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
+      "rank": 88,
       "id": "ov-dce3ac19-0ee4-4755-9d88-efdaf8ccaa90",
       "name": "Alert Plumbing, Inc",
       "niche": "plumbing",
@@ -2176,10 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 89,
       "id": "ov-ba1da433-b79b-4fb3-9f35-728d83d2bbdf",
       "name": "Plumbtree Plumbing & Rooter",
       "niche": "plumbing",
@@ -2200,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 90,
       "id": "ov-c70765fd-a545-4294-94c0-c1da1e7a41a2",
       "name": "Rooter Solutions Plumbers",
       "niche": "plumbing",
@@ -2224,10 +2176,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 91,
       "id": "ov-58f9c1a3-2510-4551-b306-b0a51fa18c5a",
       "name": "Aqualine Piping",
       "niche": "plumbing",
@@ -2247,11 +2199,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1156144084437656",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 92,
       "id": "ov-54c3d940-b24d-4fe4-b72e-a5374eb57443",
       "name": "Counsil Plumbing",
       "niche": "plumbing",
@@ -2272,34 +2224,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
-      "id": "ov-0cbeb4bc-5070-40c7-8a71-866f5aae0e0d",
-      "name": "CPI Service, Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "san-jose",
-      "stateCode": "CA",
-      "address": "2880 Aiello Dr, San Jose, CA, 95111",
-      "phone": "(408) 978-3093",
-      "email": null,
-      "website": "https://www.cpiservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.54,
-      "openingHours": null,
-      "lat": 37.2931,
-      "lon": -121.84575,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 96,
+      "rank": 93,
       "id": "ov-abdb1ed5-2e06-4d16-b76a-9bb2b70f66b1",
       "name": "HR Silicon Valley Plumbers",
       "niche": "plumbing",
@@ -2320,10 +2248,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 94,
       "id": "ov-e0bd29d0-f388-46ca-be4c-6d9569091f7e",
       "name": "Master Plumbing & Sewer",
       "niche": "plumbing",
@@ -2344,10 +2272,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 95,
       "id": "ov-0deea859-002e-40d2-a20a-7dea745cfdf4",
       "name": "Genmor Plumbing, Inc.",
       "niche": "plumbing",
@@ -2368,10 +2296,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
+      "rank": 96,
       "id": "ov-83c329fc-e761-4977-8311-6ae81139788a",
       "name": "JB Rooter and Plumbing Inc",
       "niche": "plumbing",
@@ -2392,10 +2320,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 97,
       "id": "ov-572115c8-3b5d-46d6-a48e-c4a2415512e2",
       "name": "Superior Plumbing",
       "niche": "plumbing",
@@ -2416,7 +2344,1711 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-25635b67-dca0-4aeb-b5ac-b1080ec13203",
+      "name": "Bay Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "3637 Snell Ave, San Jose, CA, 95136-1313",
+      "phone": "(408) 449-1794",
+      "email": "bayplumbingsj@gmail.com",
+      "website": "http://www.bayplumbinginc.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.08,
+      "openingHours": null,
+      "lat": 37.27787,
+      "lon": -121.8467,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-9eedf28c-d66e-4faf-88fc-9cbb94d5c1f7",
+      "name": "Mr. Rescue Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "120 Oakland Ave, San Jose, CA, 95116-2520",
+      "phone": "(408) 608-0124",
+      "email": "info@mrdrain.net",
+      "website": "http://www.mrplumbingdraincleaning.com/ca/sanjose.php",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.95,
+      "openingHours": null,
+      "lat": 37.35121,
+      "lon": -121.85189,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-9645e908-f660-4fec-a84b-7df66fbd569a",
+      "name": "Aqua Flow Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "565 N 6th St Ste F, San Jose, CA, 95112-3248",
+      "phone": "(408) 277-0677",
+      "email": "aquaflowplumbingsj@gmail.com",
+      "website": "https://www.aquaflowplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.85,
+      "openingHours": null,
+      "lat": 37.34841,
+      "lon": -121.89294,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-20178a39-9b9d-4999-871a-f57e518ce0af",
+      "name": "Enriquez Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "4122 San Miguel Way, San Jose, CA, 95111-3532",
+      "phone": "(408) 713-1019",
+      "email": "enriquezplumbing@yahoo.com",
+      "website": "http://plumbercontractorssanjose.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.52,
+      "openingHours": null,
+      "lat": 37.28129,
+      "lon": -121.82591,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-359acf9c-1e3c-40c0-bfdb-5af304c164c8",
+      "name": "Plumbing point, Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1820 Virginia, San jose, CA, 95116",
+      "phone": "(408) 831-8950",
+      "email": null,
+      "website": "https://www.caplumbingpointinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.01,
+      "openingHours": null,
+      "lat": 37.34597,
+      "lon": -121.84616,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-bd90b4b2-ccd1-487b-98e8-36472eed6ddf",
+      "name": "Henry's Plumbing, Drywall, and Painting Services",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "5803 El Dori Dr, San Jose, CA, 95123",
+      "phone": "(408) 417-5638",
+      "email": null,
+      "website": "https://henrys-plumbing-drywall-and-painting-services.business.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.88,
+      "openingHours": null,
+      "lat": 37.24762,
+      "lon": -121.86349,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-6d879ab3-39e4-4fb4-aecd-e0fe120f6a5c",
+      "name": "Next Level Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "44 Pickford Ave, San Jose, CA, 95127",
+      "phone": "(650) 651-6347",
+      "email": null,
+      "website": "https://www.nextlevelplumbingservices.com/san-jose-plumbing-services/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.72,
+      "openingHours": null,
+      "lat": 37.36959,
+      "lon": -121.8263,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-a8a872d5-d525-4968-baf7-579c533a2a6f",
+      "name": "The Plumbing Company and Rooter Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "14874 Acton Dr, San Jose, CA, 95124",
+      "phone": "(408) 539-5831",
+      "email": null,
+      "website": "https://theplumbingcompanyinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.64,
+      "openingHours": null,
+      "lat": 37.25259,
+      "lon": -121.9232,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-49ac0724-b200-42f7-817a-8fc1973646b2",
+      "name": "San Jose Plumbing Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "19970 Mckean Rd, San Jose, CA, 95120",
+      "phone": "(408) 296-1820",
+      "email": null,
+      "website": "http://sanjoseplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.35,
+      "openingHours": null,
+      "lat": 37.20064,
+      "lon": -121.82358,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-3e833858-9616-4141-915e-ad1f21ee3da5",
+      "name": "Evergreen Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "659 Oldham Way, San Jose, CA, 95111-1132",
+      "phone": "(408) 826-9747",
+      "email": "evregreenplumbing99@yahoo.com",
+      "website": "http://www.evergreenplumbing-sv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.2,
+      "openingHours": null,
+      "lat": 37.30064,
+      "lon": -121.8382,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-55b1d39d-c7c0-4fe7-94c8-0c63a0d4ba04",
+      "name": "Hoang's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "332 Ezie St, San Jose, CA, 95111-2408",
+      "phone": "(408) 667-4471",
+      "email": "kingkongc42@gmail.com",
+      "website": "http://www.kingkongplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.92,
+      "openingHours": null,
+      "lat": 37.28434,
+      "lon": -121.83093,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-fc05cd42-7c9e-405d-8c4d-c70e2b28f1c5",
+      "name": "Fix-it plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "15201 Camelot Dr, San Jose, CA, 95132-3023",
+      "phone": "(408) 509-2772",
+      "email": "fix-itplumbing@hotmail.com",
+      "website": "http://fixitplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.82,
+      "openingHours": null,
+      "lat": 37.40261,
+      "lon": -121.83599,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-f7244c1f-29cf-4fa0-9d3a-2716b6255821",
+      "name": "Jahn Plumbing, Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "317 Piercy Rd, San Jose, CA, 95138-1403",
+      "phone": "(408) 842-9351",
+      "email": null,
+      "website": "https://www.jahninc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.64,
+      "openingHours": null,
+      "lat": 37.2573,
+      "lon": -121.78384,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-7a8a38c0-8370-421b-9695-5f1d26842ca4",
+      "name": "MR Plumber San Jose Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "3131 S Bascom Ave ste 43, San Jose, CA, 95124",
+      "phone": "(408) 688-5931",
+      "email": null,
+      "website": "https://mrplumber9.com/San-Jose",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.51,
+      "openingHours": null,
+      "lat": 37.33945,
+      "lon": -121.89562,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-7702e168-7550-47d1-a08a-8de498fe43f9",
+      "name": "Mekanika Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "5529 Walnut Blossom Dr, San Jose, CA, 95123-2242",
+      "phone": "(408) 821-6664",
+      "email": "mekanikaplumbing@gmail.com",
+      "website": "http://www.plumbingservicessanjose.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.56,
+      "openingHours": null,
+      "lat": 37.25327,
+      "lon": -121.81471,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-33bc1503-c585-4de7-b6bf-dac0397a031d",
+      "name": "Gladiator Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "541 W Capitol Expy Ste 10-223, San Jose, CA, 95136",
+      "phone": "(408) 825-4847",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.42,
+      "openingHours": null,
+      "lat": 37.27573,
+      "lon": -121.85362,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-9650db30-7402-4cad-a369-81a35ded8be2",
+      "name": "Charleys Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1315 Piedmont Rd Ste 32692, San Jose, CA, 95132-2424",
+      "phone": "(408) 835-7229",
+      "email": null,
+      "website": "http://www.charleysplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.41,
+      "openingHours": null,
+      "lat": 37.40033,
+      "lon": -121.8482,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-e1764e59-2154-40ee-aa28-0512d7b48b44",
+      "name": "ACH Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "328 Mayellen Ave, San Jose, CA, 95126",
+      "phone": "(408) 250-7853",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.29,
+      "openingHours": null,
+      "lat": 37.32281,
+      "lon": -121.92052,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-f3e34ba6-5b1a-4b7d-a9cc-6dc0c6639315",
+      "name": "Local Rooter And Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1811 Mclaughlin Ave, San Jose, CA, 95122",
+      "phone": "(408) 239-6011",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.35,
+      "openingHours": null,
+      "lat": 37.3242,
+      "lon": -121.84545,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-2825ba23-1cf7-47be-854e-d23b049fac7d",
+      "name": "S & S Tile Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1720 Angela St, San Jose, CA, 95125",
+      "phone": "(408) 658-9772",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.35,
+      "openingHours": null,
+      "lat": 37.30496,
+      "lon": -121.87754,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-7c4011eb-7a4f-40ea-97b8-5d33bec967e7",
+      "name": "All-phase Plumbing Llc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1445 Foxworthy Ave Ste 50, San Jose, CA, 95118-1162",
+      "phone": "(408) 265-6603",
+      "email": null,
+      "website": "https://all-phase-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.01,
+      "openingHours": null,
+      "lat": 37.27516,
+      "lon": -121.89299,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "ov-669d45ee-3b37-4e84-b3a0-8ea63d9aef45",
+      "name": "JDrains Rooter Service",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1854 Almaden Rd, San Jose, CA, 95125-1929",
+      "phone": "(408) 979-9247",
+      "email": "jdrains1972@gmail.com",
+      "website": "http://www.jdrains.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.88,
+      "openingHours": null,
+      "lat": 37.30039,
+      "lon": -121.87898,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-e6b93487-31c8-45f4-b7c6-87781eaf757a",
+      "name": "Pros Plumbing And Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1250 Campbell Ave, San Jose, CA, 95126-1006",
+      "phone": "(408) 409-4701",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.7,
+      "openingHours": null,
+      "lat": 37.34926,
+      "lon": -121.93048,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-e442336d-edee-4143-889f-321356328b86",
+      "name": "Bar Services",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "464 Reynolds Cir, San Jose, CA, 95112-1121",
+      "phone": "(408) 971-1678",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.67,
+      "openingHours": null,
+      "lat": 37.37079,
+      "lon": -121.90696,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-beccc595-e79a-4322-9793-838a5cc6f70c",
+      "name": "Blossom Valley Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1206 Olive Branch Ln, San Jose, CA, 95120",
+      "phone": "(408) 478-6679",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.56,
+      "openingHours": null,
+      "lat": 37.20971,
+      "lon": -121.86227,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-781b608b-1e73-42e6-b06d-86161fbd0596",
+      "name": "New Air Plumbing & Drain",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "658 Springwood Dr, San Jose, CA, 95129",
+      "phone": "(408) 234-8485",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.35,
+      "openingHours": null,
+      "lat": 37.31484,
+      "lon": -121.98833,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-7dd0c61d-4d91-44c1-ade5-903deda47bb8",
+      "name": "Valle'S Plumbing And Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "4937 Ruttner Pl, San Jose, CA, 95111",
+      "phone": "(408) 840-5932",
+      "email": "valle862@gmail.com",
+      "website": "https://vallesplumbingandrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.22,
+      "openingHours": null,
+      "lat": 37.27437,
+      "lon": -121.80197,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-f5623a44-f3f6-4b3b-916c-c04aa2ffb825",
+      "name": "Castillo's Plumbing & Design Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1720 Hester Ave, San Jose, CA, 95128-5219",
+      "phone": "(408) 823-3157",
+      "email": "dancastillosplumbing@live.com",
+      "website": "http://dcastilloplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.06,
+      "openingHours": null,
+      "lat": 37.32544,
+      "lon": -121.92427,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-20a59258-456b-4f1f-836c-d43dbce3a08f",
+      "name": "Design Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2598 Meridian Ave, San Jose, CA, 95124-1747",
+      "phone": "(408) 269-9914",
+      "email": "shannon@designplumbing.net",
+      "website": "http://www.designplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.03,
+      "openingHours": null,
+      "lat": 37.27642,
+      "lon": -121.90923,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 127,
+      "id": "ov-c515f085-726a-47a6-a897-c07cb13b69c4",
+      "name": "Mana Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2151 Oakland Rd, San Jose, CA, 95131-1503",
+      "phone": "(408) 769-0282",
+      "email": "manaplumbing777@manaplumbing.org",
+      "website": "http://manaplumbing.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.93,
+      "openingHours": null,
+      "lat": 37.3975,
+      "lon": -121.90199,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 128,
+      "id": "ov-499c3a51-8d1b-4d98-a40c-c49a2c24a73a",
+      "name": "Plumbers San Jose",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "72 S Second St, San Jose, CA, 95113",
+      "phone": "(408) 361-8102",
+      "email": "plumbersinsanjose@gmail.com",
+      "website": "http://www.san-jose-plumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.89,
+      "openingHours": null,
+      "lat": 37.33562,
+      "lon": -121.88706,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 129,
+      "id": "ov-ca882dd5-c8e3-4fca-b3dd-3af61fd3ff53",
+      "name": "TrenchFree",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1941 Stone Ave, San Jose, CA, 95125",
+      "phone": "(408) 726-7926",
+      "email": "service@trenchfree.com",
+      "website": "http://www.trenchfree.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.74,
+      "openingHours": null,
+      "lat": 37.30992,
+      "lon": -121.85977,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 130,
+      "id": "ov-1ca0bfd1-5214-4cf6-8876-a10fc3c2ad70",
+      "name": "Charlies Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "5930 Clydesdale Ave, San Jose, CA, 95123-4212",
+      "phone": "(408) 694-7402",
+      "email": "callcharliesplumbing@gmail.com",
+      "website": "https://nextdoor.com/page/charlies-plumbing-repair?share_platform=10&utm_campaign=1790288524034&share_action_id=7e42b721-503b-4b10-9afb-59040ea98c1a",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.62,
+      "openingHours": null,
+      "lat": 37.24122,
+      "lon": -121.82397,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 131,
+      "id": "ov-11f4e89d-3caf-4aa6-b56b-46bba315cfce",
+      "name": "The Drain King",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1135 S 1st St, San Jose, CA, 95110-3427",
+      "phone": "(408) 569-8093",
+      "email": "the.drain.king.320@gmail.com",
+      "website": "http://thebayareadrainking.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.2,
+      "openingHours": null,
+      "lat": 37.31941,
+      "lon": -121.87724,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 132,
+      "id": "ov-9958b809-7621-473a-a351-22ac45d35619",
+      "name": "TN Maintenance & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1440 Essex Way, San Jose, CA, 95117-3724",
+      "phone": "(408) 510-4692",
+      "email": "info@topnotchbayarea.com",
+      "website": "http://topnotchbayarea.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.15,
+      "openingHours": null,
+      "lat": 37.29799,
+      "lon": -121.95628,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 133,
+      "id": "ov-cb9f714d-5cc1-4568-8a8f-2fbad45a10df",
+      "name": "24 hour plumber Near Me",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "123 N 3rd St#, San Jose, CA, 95154",
+      "phone": "(844) 623-0663",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.95,
+      "openingHours": null,
+      "lat": 37.33901,
+      "lon": -121.88995,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 134,
+      "id": "ov-c3efc5fe-27a7-41a3-8ada-64b5eb1cebce",
+      "name": "Superior Rooter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2487 Alum Rock Ave, San Jose, CA, 95116",
+      "phone": "(408) 512-2708",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.85,
+      "openingHours": null,
+      "lat": 37.36042,
+      "lon": -121.84023,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 135,
+      "id": "ov-40da11ad-2cd0-427a-84f2-cf491a90ba95",
+      "name": "Venture Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "228 San Jose Ave, San Jose, CA, 95125",
+      "phone": "(408) 560-2832",
+      "email": "info@ventureplumbinginc.net",
+      "website": "https://www.ventureplumbinginc.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.82,
+      "openingHours": null,
+      "lat": 37.30906,
+      "lon": -121.87495,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 136,
+      "id": "ov-ea4441d5-5722-4427-b2b5-4f584145ae7c",
+      "name": "Lee Addison Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "316 S Monroe St, San Jose, CA, 95128-5122",
+      "phone": "(408) 404-8430",
+      "email": "laddisonplumbing@gmail.com",
+      "website": "https://www.leeaddisonplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.77,
+      "openingHours": null,
+      "lat": 37.32276,
+      "lon": -121.94296,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 137,
+      "id": "ov-e66db89f-a055-4276-b994-75b13a5c5340",
+      "name": "Bay Area pro plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "San Jose, San Jose, CA, 95008",
+      "phone": "(408) 422-7977",
+      "email": "bayarea.proplumbing@gmail.com",
+      "website": "https://share.google/IXq3astsYGeIAkUOP",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.68,
+      "openingHours": null,
+      "lat": 37.27036,
+      "lon": -121.93977,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 138,
+      "id": "ov-fa8d2cca-2b60-4eca-b70f-22cd0f997f4e",
+      "name": "Soliz Plumbing Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "3045 Kentridge Dr, San Jose, CA, 95133",
+      "phone": "(408) 799-5337",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.67,
+      "openingHours": null,
+      "lat": 37.37613,
+      "lon": -121.83785,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 139,
+      "id": "ov-348d4467-6205-408f-883b-a8786563cd0e",
+      "name": "Drain & Plumbing Solutions LLC",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1130 starbird Circle Ste 20, San Jose, CA, 95117",
+      "phone": "(669) 500-6030",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.47,
+      "openingHours": null,
+      "lat": 37.30573,
+      "lon": -121.96471,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 140,
+      "id": "ov-2605ae08-3f38-478c-81b4-9d541cae40d6",
+      "name": "Economy Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "4589 Hamilton Ave, San Jose, CA, 95130",
+      "phone": "(408) 866-9511",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.3,
+      "openingHours": null,
+      "lat": 37.29327,
+      "lon": -121.98353,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 141,
+      "id": "ov-18525954-ece6-49b3-9f2b-44c6772278bf",
+      "name": "Bc Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1838 Stone Ave, San Jose, CA, 95125-1306",
+      "phone": "(408) 295-9064",
+      "email": null,
+      "website": "http://www.bcplumbinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.28,
+      "openingHours": null,
+      "lat": 37.30451,
+      "lon": -121.87331,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 142,
+      "id": "ov-96119b79-c429-435e-8599-f6f6c3ba151b",
+      "name": "Castle Plumbing Don't Hassle Call Castle",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2012 Junewood Ave, San Jose, CA, 95132",
+      "phone": "(408) 528-1331",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.28,
+      "openingHours": null,
+      "lat": 37.40933,
+      "lon": -121.8755,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 143,
+      "id": "ov-11139ecd-1854-4189-b431-f8f04fa32bc6",
+      "name": "City Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "210 San Jose Ave Ste 14, San Jose, CA, 95125-1033",
+      "phone": "(408) 800-3091",
+      "email": null,
+      "website": "https://www.cityplumbing.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.25,
+      "openingHours": null,
+      "lat": 37.30907,
+      "lon": -121.8748,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 144,
+      "id": "ov-e7ed2402-0c2f-4e31-8016-1e257fae7d74",
+      "name": "Crk Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "350 Barack Obama Blvd Ste 40, San Jose, CA, 95126-3647",
+      "phone": "(408) 475-6991",
+      "email": null,
+      "website": "https://www.crkplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.98,
+      "openingHours": null,
+      "lat": 37.32452,
+      "lon": -121.89973,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 145,
+      "id": "ov-8b08c1b9-fb13-41dd-9766-2c14630fb69a",
+      "name": "Quick Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "41 Post St, San Jose, CA, 95113-2411",
+      "phone": "(408) 727-1556",
+      "email": null,
+      "website": "https://quickplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.98,
+      "openingHours": null,
+      "lat": 37.33515,
+      "lon": -121.89056,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 146,
+      "id": "ov-887dfc63-4c28-407f-baf1-bb3c5c8a89a6",
+      "name": "Silicon Valley Plumbers",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "105 N 1st St, San Jose, CA, 95113-1001",
+      "phone": "(888) 874-5682",
+      "email": null,
+      "website": "https://www.siliconvalleyplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.94,
+      "openingHours": null,
+      "lat": 37.33778,
+      "lon": -121.89253,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 147,
+      "id": "ov-d6ed29f5-3690-48f9-b0a2-d4e4954cfa77",
+      "name": "Emergency Plumber San Jose",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "111 N Market St, San Jose, CA, 95113-1100",
+      "phone": "(408) 275-2575",
+      "email": null,
+      "website": "http://www.emergencyplumbersanjose.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.93,
+      "openingHours": null,
+      "lat": 37.3378,
+      "lon": -121.89423,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 148,
+      "id": "ov-e931cbe2-3771-49dc-9fe1-ad78016e4e13",
+      "name": "Unlimited Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "5655 Silver Creek Valley Rd PMB 711, San Jose, CA, 95138-2473",
+      "phone": "(408) 528-8577",
+      "email": null,
+      "website": "http://www.ulps.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.89,
+      "openingHours": null,
+      "lat": 37.28895,
+      "lon": -121.78188,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 149,
+      "id": "ov-78bde59b-da00-4047-85ac-c75ded782ec9",
+      "name": "Rsgm Construction",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "876 Chestnut St, San Jose, CA, 95110-1809",
+      "phone": "(408) 599-1550",
+      "email": null,
+      "website": "http://www.rsgmconstruction.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.74,
+      "openingHours": null,
+      "lat": 37.345,
+      "lon": -121.91563,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 150,
+      "id": "ov-6c6622b3-da11-4542-8cf8-7f5f08753070",
+      "name": "South County Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1685 Branham Ln Ste 237, San Jose, CA, 95118-5211",
+      "phone": "(408) 686-9411",
+      "email": null,
+      "website": "https://southcountyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.74,
+      "openingHours": null,
+      "lat": 37.25276,
+      "lon": -121.90881,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 151,
+      "id": "ov-06e7c679-ddd8-4395-acae-db3551b2837f",
+      "name": "Champion Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2059 Camden Ave PMB 277, San Jose, CA, 95124-2024",
+      "phone": "(408) 437-1507",
+      "email": null,
+      "website": "https://www.championplumbingproinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.63,
+      "openingHours": null,
+      "lat": 37.26262,
+      "lon": -121.9339,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 152,
+      "id": "ov-ad4e79d6-0c91-4c6b-b1e4-3a01475da6e6",
+      "name": "Roto-Rooter San Jose, CA",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "175 Bernal Rd #100, San Jose, CA, 95119",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/sanjoseca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.48,
+      "openingHours": null,
+      "lat": 37.33874,
+      "lon": -121.88525,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 153,
+      "id": "ov-60663bd4-aa76-4046-ba2c-9df8378db983",
+      "name": "AAA Plumbing & Construction, Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2203 Thayer Ct, San Jose, CA, 95122-3047",
+      "phone": "(408) 561-7379",
+      "email": "aaaplumbingconstructioninc@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.55,
+      "openingHours": null,
+      "lat": 37.32149,
+      "lon": -121.83703,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 154,
+      "id": "ov-4b4c2631-b27f-4a6e-af6c-1b9f79460ff3",
+      "name": "Giant Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2111 Dry Creek Rd, San Jose, CA, 95124-1215",
+      "phone": "(408) 445-8507",
+      "email": null,
+      "website": "http://giantplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.17,
+      "openingHours": null,
+      "lat": 37.28646,
+      "lon": -121.91463,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 155,
+      "id": "ov-fd240644-7539-43b1-8404-213e4c062072",
+      "name": "Mike Counsil Plumbing And Electric",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1915 Otoole Way, San Jose, CA, 95131-2238",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.65,
+      "openingHours": null,
+      "lat": 37.38523,
+      "lon": -121.90641,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 156,
+      "id": "ov-a3ff15be-8d2e-4f63-bfb0-a71a443ac7bc",
+      "name": "Lances Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "2910 MacIntyre Dr, San Jose, CA, 95136",
+      "phone": "(408) 509-7489",
+      "email": "lancesplumbingtech@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.55,
+      "openingHours": null,
+      "lat": 37.28477,
+      "lon": -121.86565,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 157,
+      "id": "ov-23a8368b-03ed-4910-9705-27f3c5c2b2f5",
+      "name": "San Jose Plumbing Guys",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "979 Story Rd Unit 7082, San Jose, CA, 95122-4615",
+      "phone": "(408) 872-8601",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.17,
+      "openingHours": null,
+      "lat": 37.33142,
+      "lon": -121.8559,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 158,
+      "id": "ov-e67c8091-74a4-406e-8f8b-dd58d47ccbc3",
+      "name": "Great Western Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "6017 Snell Ave Ste 336, San Jose, CA, 95123-4127",
+      "phone": "(408) 241-8084",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.77,
+      "openingHours": null,
+      "lat": 37.23805,
+      "lon": -121.83122,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 159,
+      "id": "ov-33082444-540a-4ae9-9316-eb604c96388e",
+      "name": "Advanced Plumbing Techniques",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "660 Commercial St, San Jose, CA, 95112-1406",
+      "phone": "(408) 509-3935",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.71,
+      "openingHours": null,
+      "lat": 37.36396,
+      "lon": -121.89294,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 160,
+      "id": "ov-95600f7c-3025-4c51-aa76-785a3104331d",
+      "name": "Ciari Plumbing & Heating.",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1054 Elm St, San Jose, CA, 95126-1014",
+      "phone": "(408) 296-6010",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.67,
+      "openingHours": null,
+      "lat": 37.3465,
+      "lon": -121.9232,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 161,
+      "id": "ov-224b74c4-4780-42d9-8be0-f82bbae9a49d",
+      "name": "Sonic Rooter Inc",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1701 Rogers Ave Ste 80, San Jose, CA, 95112-1132",
+      "phone": "(408) 766-4255",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.56,
+      "openingHours": null,
+      "lat": 37.37199,
+      "lon": -121.90707,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 162,
+      "id": "ov-1cb25712-ed98-4bc7-9e2d-5f87f5db2f1e",
+      "name": "Dwc Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "6288 San Ignacio Ave Ste F, San Jose, CA, 95119-1386",
+      "phone": "(408) 691-1122",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.55,
+      "openingHours": null,
+      "lat": 37.23549,
+      "lon": -121.78035,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 163,
+      "id": "ov-0ea53a0b-ab8a-4c26-97f2-968237b316a4",
+      "name": "Chasson Plumbing West",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1723 Rogers Ave, San Jose, CA, 95112-1124",
+      "phone": "(408) 441-6887",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.53,
+      "openingHours": null,
+      "lat": 37.37472,
+      "lon": -121.90943,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 164,
+      "id": "ov-bf065a28-de08-4b6d-8349-352d4402864e",
+      "name": "Honest Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "535 W Capitol Expy, San Jose, CA, 95136-3914",
+      "phone": null,
+      "email": null,
+      "website": "https://www.lakeforestcaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.2,
+      "openingHours": null,
+      "lat": 37.2749,
+      "lon": -121.85254,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 165,
+      "id": "ov-a97cd58b-dbbe-485c-a5bd-ab6dae98ed1e",
+      "name": "Plumeria",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "925 Blossom Hill Rd, San Jose, CA, 95123-1230",
+      "phone": null,
+      "email": null,
+      "website": "https://www.plumeria.io/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.93,
+      "openingHours": null,
+      "lat": 37.2523,
+      "lon": -121.86311,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 166,
+      "id": "osm-way-202352423",
+      "name": "Burr Plumbing and Pumping",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "1639 Almaden Road, San Jose, CA 95125",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.13,
+      "openingHours": null,
+      "lat": 37.30633,
+      "lon": -121.87906,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/202352423",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 167,
+      "id": "osm-node-8663868292",
+      "name": "Consolidated Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "3732 Charter Park Drive, San Jose, CA 95136",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.13,
+      "openingHours": null,
+      "lat": 37.27783,
+      "lon": -121.85046,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/8663868292",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 168,
+      "id": "osm-way-371622217",
+      "name": "Bruce Barton Pump Service",
+      "niche": "plumbing",
+      "citySlug": "san-jose",
+      "stateCode": "CA",
+      "address": "940 South 1st Street, San Jose, CA 95110",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.05,
+      "openingHours": null,
+      "lat": 37.32217,
+      "lon": -121.87929,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/way/371622217",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

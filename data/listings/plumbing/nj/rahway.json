@@ -15,32 +15,32 @@
     "timezone": "America/New_York"
   },
   "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-bab32c3e-0161-41b3-99f8-8e6dff408099",
+      "id": "ov-3ce8b0f3-8aa1-45d0-8a0f-c2fb8ff72c78",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
       "citySlug": "rahway",
       "stateCode": "NJ",
-      "address": "1600 St Georges Ave Ste 215, Rahway, NJ, 07065",
-      "phone": "(908) 795-1300",
+      "address": "1600 Saint Georges Avenue, Rahway, NJ, 07065",
+      "phone": "(732) 955-9900",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/rahwaynj/",
+      "website": "https://www.rotorooter.com/rahwaynj/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.58,
+      "score": 66.5,
       "openingHours": null,
-      "lat": 40.6087,
-      "lon": -74.2819,
+      "lat": 40.61545,
+      "lon": -74.28605,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/750967321752348",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157413127777960",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-8099fe1c-434b-4a90-8632-08ac958a0ca6",
+      "name": "Roto-Rooter Rahway, NJ",
+      "niche": "plumbing",
+      "citySlug": "rahway",
+      "stateCode": "NJ",
+      "address": "1600 St Georges Ave, Ste 215, Rahway, NJ, 07065",
+      "phone": "(908) 795-1300",
+      "email": null,
+      "website": "https://www.rotorooter.com/rahwaynj/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.43,
+      "openingHours": null,
+      "lat": 40.60577,
+      "lon": -74.28873,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-d3893158-eadd-486d-b465-9ab8b2bf05e4",
       "name": "Wilkas Plumbing Corp",
       "niche": "plumbing",
@@ -132,35 +156,11 @@
       "lat": 40.61714,
       "lon": -74.26854,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-8099fe1c-434b-4a90-8632-08ac958a0ca6",
-      "name": "Roto-Rooter Rahway, NJ",
-      "niche": "plumbing",
-      "citySlug": "rahway",
-      "stateCode": "NJ",
-      "address": "1600 St Georges Ave, Ste 215, Rahway, NJ, 07065",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/rahwaynj/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 40.60577,
-      "lon": -74.28873,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRahwayNJ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

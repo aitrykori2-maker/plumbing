@@ -14,36 +14,12 @@
     "lon": -80.1637,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-a03d2662-567f-4a40-bba6-cc989bda60c0",
-      "name": "Dakota Plumbing Products",
-      "niche": "plumbing",
-      "citySlug": "dania-beach",
-      "stateCode": "FL",
-      "address": "3226 SW 30th Ave, Dania Beach, FL, 33312",
-      "phone": "(954) 987-3430",
-      "email": "info@dakotasinks.com",
-      "website": "http://www.dakotasinks.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.35,
-      "openingHours": null,
-      "lat": 26.08244,
-      "lon": -80.17979,
-      "categories": [
-        "manufacturer"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1605374166160754",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-0538b36e-32c2-4fb0-86b0-5645c98f9250",
       "name": "Plumber on Wheels Inc",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1711493262212370",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-eda22d55-c55a-49f6-a6fe-95ef7ae1697b",
       "name": "South Florida Plumber",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-4ed454a6-31d6-4315-92e5-99f4233f22b0",
       "name": "A Tip Top Septic Tank and Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122656124457448",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-2936b33f-0861-46d8-8758-77bd185e5757",
       "name": "Designers Plumbing Studio",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-78ba8461-fd8c-43b8-8dc1-4f3669d5e3e3",
       "name": "911 Home Experts",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-8c7f4f4b-9ee2-4bd9-8456-ed7a0febeca8",
       "name": "Florida Plumbing Service",
       "niche": "plumbing",
@@ -184,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

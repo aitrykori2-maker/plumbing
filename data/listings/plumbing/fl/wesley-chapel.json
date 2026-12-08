@@ -14,9 +14,9 @@
     "lon": -82.3238,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2177076735894092",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/589511617576668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1632061446919417",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112401607562320",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -180,62 +180,14 @@
       "lat": 28.18571,
       "lon": -82.36605,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-b8e004c5-c81e-4c50-94d0-966c5e1903f4",
-      "name": "The Plumbusters",
-      "niche": "plumbing",
-      "citySlug": "wesley-chapel",
-      "stateCode": "FL",
-      "address": "7343 Pop Dr, Wesley Chapel, FL, 33545",
-      "phone": "(813) 360-8439",
-      "email": null,
-      "website": "https://theplumbusters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.89,
-      "openingHours": null,
-      "lat": 28.26451,
-      "lon": -82.31171,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-4413ffc5-ab48-4ec9-bc8a-11573604dc81",
-      "name": "ALCA Plumbing",
-      "niche": "plumbing",
-      "citySlug": "wesley-chapel",
-      "stateCode": "FL",
-      "address": "3613 Foxwood Blvd, Wesley Chapel, FL, 33543-5160",
-      "phone": "(813) 780-2222",
-      "email": "alcaplumbing@verizon.net",
-      "website": "https://www.yelp.com/biz/alca-plumbing-wesley-chapel",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.47,
-      "openingHours": null,
-      "lat": 28.2097,
-      "lon": -82.29218,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/349838112294715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-c4ea421f-3689-4ef7-8960-506418ffe9d2",
       "name": "Watershed Plumbing Services",
       "niche": "plumbing",
@@ -256,7 +208,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-4413ffc5-ab48-4ec9-bc8a-11573604dc81",
+      "name": "ALCA Plumbing",
+      "niche": "plumbing",
+      "citySlug": "wesley-chapel",
+      "stateCode": "FL",
+      "address": "3613 Foxwood Blvd, Wesley Chapel, FL, 33543-5160",
+      "phone": "(813) 780-2222",
+      "email": "alcaplumbing@verizon.net",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.47,
+      "openingHours": null,
+      "lat": 28.2097,
+      "lon": -82.29218,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

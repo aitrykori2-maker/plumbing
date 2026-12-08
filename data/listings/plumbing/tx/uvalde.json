@@ -14,9 +14,9 @@
     "lon": -99.7782,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/153101598064673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-41a641af-9261-4681-b3a7-acf5e467247f",
-      "name": "Sena Plumbing",
-      "niche": "plumbing",
-      "citySlug": "uvalde",
-      "stateCode": "TX",
-      "address": "914 N Camp St, Uvalde, TX, 78801-4236",
-      "phone": "(830) 591-6385",
-      "email": "senaplumbing@yahoo.com",
-      "website": "https://www.senaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.46,
-      "openingHours": null,
-      "lat": 29.22361,
-      "lon": -99.78931,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/845861471942615",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-c5152f80-4bd3-4878-bfa3-85d97d12cf46",
       "name": "Joe's Plumbing",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-2a4ae5f2-617c-44c6-a3ab-271cb18a1f02",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "uvalde",
-      "stateCode": "TX",
-      "address": "91 Fm 3447, Uvalde, TX, 78801",
-      "phone": "(830) 275-4800",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.17,
-      "openingHours": null,
-      "lat": 29.24236,
-      "lon": -99.76511,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-61929bce-fecf-4f83-9480-e90117901c57",
       "name": "Action Plumbing",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-ff792c2f-13da-49cd-92c1-a7ea6174092a",
       "name": "Countryside Excavating",
       "niche": "plumbing",
@@ -160,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

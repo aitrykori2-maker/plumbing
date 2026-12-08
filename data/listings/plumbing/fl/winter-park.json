@@ -14,9 +14,9 @@
     "lon": -81.3438,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/149710135166562",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-4a358040-c75f-4738-a7c4-3fe0c94301c3",
-      "name": "Encore Plumbing Contractors, Inc.",
-      "niche": "plumbing",
-      "citySlug": "winter-park",
-      "stateCode": "FL",
-      "address": "3500 Aloma Ave Ste C6, Winter Park, FL, 32792",
-      "phone": "(407) 394-6489",
-      "email": null,
-      "website": "http://encoreplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 28.60476,
-      "lon": -81.30148,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-213ce787-29e7-4396-afe7-449d62a66856",
       "name": "Holland Plumbing, Inc.",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-20adde87-4a83-416f-acb2-c72909d97017",
-      "name": "Servicemaster Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "winter-park",
-      "stateCode": "FL",
-      "address": "3500 Aloma Ave, Winter Park, FL, 32792-4007",
-      "phone": "(407) 671-6494",
-      "email": null,
-      "website": "http://www.servicemasterplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.18,
-      "openingHours": null,
-      "lat": 28.60501,
-      "lon": -81.30169,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-ed0991a5-b570-466c-ac02-e8f90a9b32b7",
       "name": "Mr. Rooter Plumbing of Winter Park",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-4f27857f-0219-4f1f-9f54-746471f384a5",
       "name": "Pro-Tech Air Conditioning & Plumbing Service",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-96c72e13-bd18-452d-9f84-e5f9919e0263",
       "name": "Stronghold Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-c59182f9-4fa6-4877-a0f2-0069a91a44a3",
       "name": "Double Discount Plumbing",
       "niche": "plumbing",
@@ -280,17 +232,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-7ee82a60-30b9-40c9-b82b-babad6c9c39b",
-      "name": "Omg Leaks",
+      "rank": 10,
+      "id": "ov-f9996ac1-0812-4dc9-b766-b21468ffd55c",
+      "name": "Legacy Plumbing And Gas",
       "niche": "plumbing",
       "citySlug": "winter-park",
       "stateCode": "FL",
-      "address": "875 Jackson Ave, Winter Park, FL, 32789-4610",
-      "phone": "(407) 576-6484",
+      "address": "875 Jackson Ave Ste 110, Winter Park, FL, 32789-4778",
+      "phone": "(407) 413-5293",
       "email": null,
       "website": null,
       "rating": null,
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-cdca73ba-6f90-4651-b8e7-7caa6b2a4c2d",
       "name": "Integrity Plumbing & Drain Services",
       "niche": "plumbing",
@@ -328,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-f9996ac1-0812-4dc9-b766-b21468ffd55c",
-      "name": "Legacy Plumbing And Gas",
-      "niche": "plumbing",
-      "citySlug": "winter-park",
-      "stateCode": "FL",
-      "address": "875 Jackson Ave Ste 110, Winter Park, FL, 32789-4778",
-      "phone": "(407) 413-5293",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.22,
-      "openingHours": null,
-      "lat": 28.5905,
-      "lon": -81.37099,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-07815f18-935e-49d8-9b79-83eec2950d70",
       "name": "24/7 Construction Plumbing",
       "niche": "plumbing",
@@ -376,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -86.8064,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/130849210273985",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-acf4d39f-70d7-4f69-8f58-1d4c0a3665b1",
-      "name": "Plumb Design Studio",
-      "niche": "plumbing",
-      "citySlug": "hoover",
-      "stateCode": "AL",
-      "address": "1957 Hoover Ct, Hoover, AL, 35226",
-      "phone": "(205) 565-5771",
-      "email": "david@plumbdesign.studio",
-      "website": "http://pumbdesign.studio/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.17,
-      "openingHours": null,
-      "lat": 33.40022,
-      "lon": -86.8071,
-      "categories": [
-        "interior_design"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108723273989617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "osm-node-13535570853",
       "name": "OnTime Service",
       "niche": "plumbing",
@@ -151,19 +127,19 @@
       "website": "https://ontime59.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 50.99,
+      "score": 51.89,
       "openingHours": null,
       "lat": 33.4023,
       "lon": -86.76237,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/13535570853",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c4732541-95db-4c2e-a10a-4759d4ae5e40",
       "name": "Cahaba Valley Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-f55a6a61-b2c0-4234-873a-0c98cd5ec095",
       "name": "Jack's Sewer & Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-c91cebe3-7b5a-4f1e-888c-82dd5364681f",
       "name": "American Plumbing Services",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/574900382608796",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-3ddcc514-18f5-48ea-9a38-3eda58647f46",
       "name": "Roto-Rooter Hoover, AL",
       "niche": "plumbing",
@@ -255,32 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterHooverAL",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-b1e78a9d-1037-4ef2-9987-bf5faa7889e0",
-      "name": "Pledge Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "hoover",
-      "stateCode": "AL",
-      "address": "3572 Lorna Ridge Dr, Hoover, AL, 35216-5247",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.27,
-      "openingHours": null,
-      "lat": 33.39267,
-      "lon": -86.79268,
-      "categories": [
-        "accountant"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

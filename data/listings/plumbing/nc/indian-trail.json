@@ -14,33 +14,33 @@
     "lon": -80.6457,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-a0fcbfa6-0385-4ee7-b636-087af3d4c0b6",
-      "name": "Parks Heating Cooling Plumbing And Electrical",
+      "id": "ov-9e7b6a5f-18cb-4040-9325-27990b9d7c08",
+      "name": "Parks Heating Cooling Plumbing and Electrical",
       "niche": "plumbing",
       "citySlug": "indian-trail",
       "stateCode": "NC",
-      "address": "1069 Van Buren Ave, Indian Trail, NC, 28079-5541",
-      "phone": "(980) 357-5448",
+      "address": "222 Unionville Indian Trail Rd W, Indian Trail, NC, 28079",
+      "phone": "(704) 596-8200",
       "email": "info@parkshpce.com",
       "website": "https://www.parkshvac.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.59,
+      "score": 66.41,
       "openingHours": null,
-      "lat": 35.09228,
-      "lon": -80.65854,
+      "lat": 35.07659,
+      "lon": -80.66427,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108340761324026",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-3e35c5bb-4b3e-4925-8de3-a9115faa8029",
+      "name": "South End Plumbing Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "indian-trail",
+      "stateCode": "NC",
+      "address": "1069 Van Buren Ave, Indian Trail, NC, 28079",
+      "phone": "(704) 610-0476",
+      "email": null,
+      "website": "https://southendplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.54,
+      "openingHours": null,
+      "lat": 35.08348,
+      "lon": -80.67765,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-72dec505-d611-445e-bc53-41bf5631d576",
       "name": "JMG Mechanical Corp",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100412654930050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-d8adf050-75d7-4514-8ebe-0fa7d877a3c5",
       "name": "Yaro Plumbing Inc.",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-3e35c5bb-4b3e-4925-8de3-a9115faa8029",
-      "name": "South End Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "indian-trail",
-      "stateCode": "NC",
-      "address": "1069 Van Buren Ave, Indian Trail, NC, 28079",
-      "phone": "(704) 610-0476",
-      "email": null,
-      "website": "https://southendplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 35.08348,
-      "lon": -80.67765,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/308988409754111",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -276,38 +276,14 @@
       "lat": 35.07701,
       "lon": -80.66143,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-5d99f070-83cc-4182-8fbd-9c2bae625e27",
-      "name": "Roto-Rooter Indian Trail, NC",
-      "niche": "plumbing",
-      "citySlug": "indian-trail",
-      "stateCode": "NC",
-      "address": "115 Unionville - Indian Trail Rd W, B5, Indian Trail, NC, 28079",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/indiantrailnc/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.77,
-      "openingHours": null,
-      "lat": 35.07681,
-      "lon": -80.66923,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterIndianTrailNC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-ab5b8210-e5a8-47c1-9091-26a3db29d952",
       "name": "Lathe Plumbing, Llc",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-2d11043e-f3a2-4079-9ff9-a1ae89655b31",
       "name": "Discount Plumbing & Drain",
       "niche": "plumbing",
@@ -352,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

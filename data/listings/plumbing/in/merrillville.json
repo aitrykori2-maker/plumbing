@@ -14,9 +14,9 @@
     "lon": -87.3197,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111920147828577",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMerrillvilleIN/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-b2982b0c-f185-40a6-80e5-03c22bb0ea3e",
-      "name": "Plumb Tuckett & Associates Inc.",
-      "niche": "plumbing",
-      "citySlug": "merrillville",
-      "stateCode": "IN",
-      "address": "64 W 67th Pl, Merrillville, IN, 46410-3401",
-      "phone": "(219) 736-0555",
-      "email": null,
-      "website": "https://plumbtuckett.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.2,
-      "openingHours": null,
-      "lat": 41.49652,
-      "lon": -87.33728,
-      "categories": [
-        "land_surveying"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-9253a837-1633-4ebd-a10f-4ad31fe8ef4a",
       "name": "Keough Mechanical Corp",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-e495b086-da75-4f0b-8592-0d17d91952e0",
       "name": "Plumbers Local 433",
       "niche": "plumbing",
@@ -159,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/311186748924570",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-7333f0ca-ac5b-4c40-a766-b098ab574d75",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "merrillville",
-      "stateCode": "IN",
-      "address": "8183 Grand Blvd, Merrillville, IN, 46410",
-      "phone": "(219) 942-3014",
-      "email": null,
-      "website": "http://www.benjaminfranklinmerrillville.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.99,
-      "openingHours": null,
-      "lat": 41.46941,
-      "lon": -87.25836,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-b9e22a3c-8b1b-4641-8756-3d209bb759e6",
       "name": "AAA Services",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/185789048573670",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-8132676a-da16-490d-ad2b-284b3ad04a91",
       "name": "Gronendyke Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/345807068866762",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-60969dd1-5b5c-4fd2-83fe-64e0592192af",
       "name": "Arctic Engineering Co Inc",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-b5755e20-0dec-4d4c-adcc-bbfe0337ad5f",
       "name": "Terry's Sewer Service Concrete & Construction",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-c60d8b15-7b2a-458e-bb89-ac685a7c5082",
       "name": "Roto-Rooter Merrillville, IN",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMerrillvilleIN/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-c2514ff8-79fe-4024-9081-365b18d83f2e",
       "name": "Summers Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -328,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

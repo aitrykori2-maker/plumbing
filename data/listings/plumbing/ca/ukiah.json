@@ -14,33 +14,33 @@
     "lon": -123.2105,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-702f4f52-4db1-4e95-b21f-b845d3e93f30",
-      "name": "Roto Rooter Of Mendocino",
+      "id": "ov-bed76dd1-24f4-4c24-a9e8-92d8706db658",
+      "name": "Roto-Rooter Ukiah, CA",
       "niche": "plumbing",
       "citySlug": "ukiah",
       "stateCode": "CA",
-      "address": "65 Ford Rd, Ukiah, CA, 95482-3401",
+      "address": "65 Ford Road, Ukiah, CA, 95482",
       "phone": "(707) 462-4012",
       "email": "rrolc@att.net",
-      "website": "http://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/ukiahca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.25,
+      "score": 66.55,
       "openingHours": null,
-      "lat": 39.16723,
-      "lon": -123.20833,
+      "lat": 39.15017,
+      "lon": -123.20778,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/549879938699812",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,58 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-dea16e6d-fa6b-43fb-a3c9-27f6a91ec300",
-      "name": "Roto-Rooter",
+      "id": "ov-5ca4421f-c942-4488-b524-1318ca7e640d",
+      "name": "D C Carpenter Plumbing Sales",
       "niche": "plumbing",
       "citySlug": "ukiah",
       "stateCode": "CA",
-      "address": "65 Ford Rd, Ukiah, CA, 95482",
-      "phone": "(707) 462-4012",
-      "email": null,
-      "website": "https://www.rotorooter.com/ukiahca/",
+      "address": "150 Blue Bonnet Dr, Ukiah, CA, 95482",
+      "phone": "(707) 462-0188",
+      "email": "dccarpenterplumbing@yahoo.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 56.36,
+      "score": 56.21,
       "openingHours": null,
-      "lat": 39.16723,
-      "lon": -123.20834,
+      "lat": 39.12072,
+      "lon": -123.20158,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-44db848c-6641-4a47-86e1-d63e3452817d",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "ukiah",
-      "stateCode": "CA",
-      "address": "65 Ford Rd, Ukiah, CA, 95482",
-      "phone": "(707) 462-4012",
-      "email": null,
-      "website": "https://www.rotorooter.com/ukiahca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.41,
-      "openingHours": null,
-      "lat": 39.15353,
-      "lon": -123.20727,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-963e590f-d0a4-451c-9e97-40ae352c7fa7",
       "name": "AAA Organized Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-2a8f6543-d69c-47c7-b272-4b60031e1738",
       "name": "Albert's Plumbing",
       "niche": "plumbing",
@@ -160,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-dec21722-f2f5-4a47-a8a9-1bc312c47dc4",
-      "name": "Cesar Muniz Plumbing",
-      "niche": "plumbing",
-      "citySlug": "ukiah",
-      "stateCode": "CA",
-      "address": "150 Blue Bonnet Dr, Ukiah, CA, 95482",
-      "phone": "(707) 462-0188",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.2,
-      "openingHours": null,
-      "lat": 39.12063,
-      "lon": -123.20158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-bed76dd1-24f4-4c24-a9e8-92d8706db658",
-      "name": "Roto-Rooter Ukiah, CA",
-      "niche": "plumbing",
-      "citySlug": "ukiah",
-      "stateCode": "CA",
-      "address": "65 Ford Road, Ukiah, CA, 95482",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/ukiahca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.95,
-      "openingHours": null,
-      "lat": 39.15017,
-      "lon": -123.20778,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-023a6575-ba03-4233-bfad-e1ed23d0ad50",
       "name": "Northern Plumbing",
       "niche": "plumbing",
@@ -231,32 +159,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/505022359366982",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-5ca4421f-c942-4488-b524-1318ca7e640d",
-      "name": "D C Carpenter Plumbing Sales",
-      "niche": "plumbing",
-      "citySlug": "ukiah",
-      "stateCode": "CA",
-      "address": "150 Blue Bonnet Dr, Ukiah, CA, 95482",
-      "phone": "(707) 462-0188",
-      "email": "dccarpenterplumbing@yahoo.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.78,
-      "openingHours": null,
-      "lat": 39.12072,
-      "lon": -123.20158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151551478231578",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

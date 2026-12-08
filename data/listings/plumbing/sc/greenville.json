@@ -14,9 +14,9 @@
     "lon": -82.3647,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 58,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 52,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/659341737270142",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102283798555047",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/974996102363798",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/277695112101935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2160273474231615",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/211273486266434",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -175,19 +175,43 @@
       "website": "https://h2flowplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.18,
+      "score": 62.08,
       "openingHours": null,
       "lat": 34.85948,
       "lon": -82.34656,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/5413463361",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
+      "id": "ov-56919b38-9700-40ab-8bdb-4aae929ffcb7",
+      "name": "Dipple Plumbing & Drains",
+      "niche": "plumbing",
+      "citySlug": "greenville",
+      "stateCode": "SC",
+      "address": "951 West Blue Ridge Drive, Greenville, SC, 29609",
+      "phone": "(864) 319-3682",
+      "email": null,
+      "website": "https://dippleservices.com/locations/951-w-blue-ridge-drive-greenville-sc-29609/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.75,
+      "openingHours": "24/7",
+      "lat": 34.87998,
+      "lon": -82.42601,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-bc0a1b80-b247-44d9-b715-9ab7c0201b3c",
       "name": "Chisholm Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -199,7 +223,7 @@
       "website": "https://callchisholm.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.11,
+      "score": 60.11,
       "openingHours": "Mo-Su 07:00-22:00",
       "lat": 34.8429,
       "lon": -82.41686,
@@ -208,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "id": "ov-a5be55c1-c928-45e9-9705-2feb08777439",
+      "name": "Roto-Rooter Greenville, SC",
+      "niche": "plumbing",
+      "citySlug": "greenville",
+      "stateCode": "SC",
+      "address": "136 Tanner Road, Greenville, SC, 29607",
+      "phone": "(864) 508-7686",
+      "email": null,
+      "website": "https://www.rotorooter.com/greenville/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.64,
+      "openingHours": null,
+      "lat": 34.8485,
+      "lon": -82.40001,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-c7dbd6d6-90d5-48e8-8a3d-37b34eaee920",
       "name": "Gateway Supply Company",
       "niche": "plumbing",
@@ -232,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-88757df8-6a97-46eb-995c-390e28398b74",
-      "name": "Roto-rooter Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "136 Tanner Rd, Greenville, SC, 29607-5917",
-      "phone": "(864) 508-7686",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.15,
-      "openingHours": null,
-      "lat": 34.81627,
-      "lon": -82.27546,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-3d03cf4c-e078-4ffc-854c-bf7b4b23e444",
       "name": "Affordable Plumbing",
       "niche": "plumbing",
@@ -279,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/657309187657859",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-2794b478-912e-4fda-8a0f-531d83206558",
       "name": "GS Plumbing, Inc",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-b04e423b-ff74-47a7-bbe2-20e9c4781941",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-59915fbb-7318-4492-b930-b45c6a8ec086",
       "name": "Corley Plumbing Air Electric",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-69a50172-ad0a-4898-8d73-6ab06f5c8f99",
       "name": "The Plumbing Experts",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-c46bac4c-848a-48c2-bc2c-4bdb699307d4",
       "name": "Budget Plumbing Inc",
       "niche": "plumbing",
@@ -400,58 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-56919b38-9700-40ab-8bdb-4aae929ffcb7",
-      "name": "Dipple Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "951 West Blue Ridge Drive, Greenville, SC, 29609",
-      "phone": "(864) 319-3682",
-      "email": null,
-      "website": "https://dippleservices.com/locations/951-w-blue-ridge-drive-greenville-sc-29609/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.75,
-      "openingHours": null,
-      "lat": 34.87998,
-      "lon": -82.42601,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
-      "id": "ov-cf8a1a71-a5a3-4e82-839f-946c98408b35",
-      "name": "Precision Carpentry & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "28 Scarlett St, Greenville, SC, 29607",
-      "phone": "(864) 350-3735",
-      "email": null,
-      "website": "https://www.precisioncarpentryplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.57,
-      "openingHours": null,
-      "lat": 34.83364,
-      "lon": -82.36681,
-      "categories": [
-        "altering_and_remodeling_contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
       "id": "ov-af14158a-c237-4b1e-8977-b3906f52d111",
       "name": "Dipple Plumbing, Electrical, Heating & Air",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-3c748a6c-5096-48ba-b0dc-0131c32ef6de",
       "name": "H & H Representatives",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-4f262967-e07c-4693-bca2-d367e597518f",
       "name": "One Call Plumbing",
       "niche": "plumbing",
@@ -520,34 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-d86f2573-b74e-4090-a6a6-aa236312c81f",
-      "name": "Plumber Marketing Firm",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "101 N Main St #302, Greenville, SC, 29601",
-      "phone": "(864) 626-6113",
-      "email": null,
-      "website": "https://www.plumbermarketingfirm.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 34.85179,
-      "lon": -82.39986,
-      "categories": [
-        "marketing_agency"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-1df61fc3-68b4-486f-bc5c-5c7c5545eda2",
       "name": "Tri-State Plumbing & Septic",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-d8049e24-dc78-4807-9840-8ba54b231b67",
       "name": "Greenville Plumbing Pros",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-81279ef2-ad76-4466-8d1b-99cc2ccf0cea",
       "name": "Mr. Rooter Plumbing of Greenville",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-562795b7-0eb5-4848-af4c-f9c8687a5417",
       "name": "Plumbing In Pink, Llc",
       "niche": "plumbing",
@@ -640,34 +592,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-6e595cce-7884-40d6-864b-ad5ba5436d38",
-      "name": "Commercial Industrial Plumbing",
+      "rank": 25,
+      "id": "ov-983a8053-198b-4cd6-8fa3-3d1f431c1195",
+      "name": "Commercial Industrial Plumbing Inc",
       "niche": "plumbing",
       "citySlug": "greenville",
       "stateCode": "SC",
-      "address": "3115 White Horse Rd, Greenville, SC, 29611-7303",
+      "address": "43 Templewood Dr, Greenville, SC, 29611",
       "phone": "(864) 269-8833",
       "email": null,
       "website": "https://commercialindustrialplumbinginc.localsearch.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.86,
+      "score": 55.89,
       "openingHours": null,
-      "lat": 34.81595,
-      "lon": -82.44227,
+      "lat": 34.82679,
+      "lon": -82.44165,
       "categories": [
-        "real_estate_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-6c872916-32ee-4cb4-879e-dcdf31ee3a3d",
       "name": "Preferred Home Services",
       "niche": "plumbing",
@@ -687,35 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100322242291189",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-71dd00fa-66f7-4a30-b561-aa9ea5b27308",
-      "name": "TWH Plumbing and Electric",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "125 Lenore Ave, Greenville, SC, 29617",
-      "phone": "(864) 306-4905",
-      "email": null,
-      "website": "http://plumbing-services-greenville.carolina-biz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.8,
-      "openingHours": null,
-      "lat": 34.89454,
-      "lon": -82.41462,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-a9036654-1d67-42a2-bcf9-2c78e8ff78cf",
       "name": "Ken's Plumbing",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-4d43675d-9adc-49f9-81ad-07609e5e7171",
       "name": "Provident Plumbing",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-b04457a8-db95-41ce-af70-dc5e60d1c24f",
       "name": "Platinum Plumbing",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-2da22126-7daa-486b-a590-c90ca8fb17bf",
       "name": "Local Rooter Greenville Plumbing and Drain Service",
       "niche": "plumbing",
@@ -804,14 +732,14 @@
       "lat": 34.84549,
       "lon": -82.36646,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-c2549cf1-5c60-4f41-b248-2385af44d0fe",
       "name": "Easy Air + Heat + Plumbing",
       "niche": "plumbing",
@@ -832,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "osm-node-14070296455",
-      "name": "Dipple Heating, Cooling, Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "951 West Blue Ridge Drive, Greenville, SC 29609",
-      "phone": "(864) 319-3682",
-      "email": null,
-      "website": "https://dippleservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.75,
-      "openingHours": "24/7",
-      "lat": 34.88055,
-      "lon": -82.42543,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14070296455",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-25d54868-505a-43b4-92eb-575b62bbae42",
       "name": "Teleios Plumbing & Electrical",
       "niche": "plumbing",
@@ -876,14 +780,14 @@
       "lat": 34.80781,
       "lon": -82.28638,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-985589ac-8a38-495f-a9f2-cf94126f5064",
       "name": "A &A Plumbing and HVAC",
       "niche": "plumbing",
@@ -903,11 +807,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/170454316299100",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-2808bdd3-6de3-43e6-b89c-466f21734a04",
       "name": "Sc Plumbing Services Llc",
       "niche": "plumbing",
@@ -928,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-693d45e3-eb5f-4ea8-a419-e82a050f4ab3",
       "name": "Mastermind Plumbing",
       "niche": "plumbing",
@@ -951,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/327492943783580",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-1ef8ba04-bc4b-4ac5-b40e-fdbbe61c8b43",
       "name": "City Plumbing & Heating Co",
       "niche": "plumbing",
@@ -976,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-f2c1cd5a-d46a-4276-9b90-cb458ea8cfd3",
       "name": "Elemental Plumbing",
       "niche": "plumbing",
@@ -1000,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-be07e0ab-90ee-4d24-9ea3-8df778d80c0f",
       "name": "Edwards Plumbing",
       "niche": "plumbing",
@@ -1024,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 39,
       "id": "ov-6e9b9652-82c6-4b1e-bff7-ec65fd61da77",
       "name": "Sams Plumbing Service LLC",
       "niche": "plumbing",
@@ -1047,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2048987938662668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 40,
       "id": "ov-d886c13e-71a3-4bbd-8b86-7f57673740ba",
       "name": "Tubs & More Llc",
       "niche": "plumbing",
@@ -1071,35 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/367539013614324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
-      "id": "ov-70bb0a42-cb81-4d54-9a6a-319ef73d3efc",
-      "name": "Eppes & Plumblee, P.a",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "1225 S Church St, Greenville, SC, 29605-3811",
-      "phone": null,
-      "email": null,
-      "website": "https://www.eppesandplumblee.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.65,
-      "openingHours": null,
-      "lat": 34.83469,
-      "lon": -82.40206,
-      "categories": [
-        "legal_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 41,
       "id": "ov-836b265d-de89-4abb-a905-2951d6df4cb5",
       "name": "Johnson Brothers Plumbing",
       "niche": "plumbing",
@@ -1119,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103178795856797",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 42,
       "id": "ov-34a7c043-2794-4adb-998d-347ac0fca032",
       "name": "Quik Plumbing Sewer and Drains",
       "niche": "plumbing",
@@ -1143,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1231014326755005",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-9953b3b2-8026-45c0-82aa-90b53587eeca",
       "name": "Ogre And Above",
       "niche": "plumbing",
@@ -1167,11 +1047,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/671883989352034",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-f83d2166-85eb-44be-b5b6-431892c83e08",
       "name": "Superior Plumbing Services",
       "niche": "plumbing",
@@ -1191,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1720737151318939",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-9b8aadf1-311c-4264-8387-7cce880ab83b",
       "name": "Gibson Professional Service",
       "niche": "plumbing",
@@ -1216,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-c9dbd7a1-1c7a-4170-a4e0-783c99c6825c",
       "name": "All About Plumbing SC",
       "niche": "plumbing",
@@ -1239,11 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/493466217436813",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-9ec3ff48-48a6-453c-bac7-76121717094c",
       "name": "A Better Plumbing and Remodel",
       "niche": "plumbing",
@@ -1263,35 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/310833338790624",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
-      "id": "ov-a5be55c1-c928-45e9-9705-2feb08777439",
-      "name": "Roto-Rooter Greenville, SC",
-      "niche": "plumbing",
-      "citySlug": "greenville",
-      "stateCode": "SC",
-      "address": "136 Tanner Road, Greenville, SC, 29607",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/greenville/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.65,
-      "openingHours": null,
-      "lat": 34.8485,
-      "lon": -82.40001,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/GreenvillePlumbers/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 54,
+      "rank": 48,
       "id": "ov-5af3a720-dc71-4075-a4c4-62f1c4c9ff6d",
       "name": "Johnson Plumbing",
       "niche": "plumbing",
@@ -1312,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 49,
       "id": "ov-6b5abcf0-179a-408f-8a99-498ebeeaffc1",
       "name": "W and D Plumbing Llc",
       "niche": "plumbing",
@@ -1335,11 +1191,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/718696861329300",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 50,
       "id": "ov-38042cdf-801b-44a1-80e2-37091af7829f",
       "name": "Zoom Drain Greenville",
       "niche": "plumbing",
@@ -1359,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1119778164544268",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 51,
       "id": "ov-f1aca9f7-6262-47bf-a4cc-6c8e222163c5",
       "name": "Mechanical Design Plumbing",
       "niche": "plumbing",
@@ -1383,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162054933813854",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 52,
       "id": "ov-222a7b55-7824-482b-8392-cc0d3830bea4",
       "name": "JB Plumbing Services, LLC",
       "niche": "plumbing",
@@ -1407,8 +1263,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114729751599327",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

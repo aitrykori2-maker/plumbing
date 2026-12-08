@@ -14,9 +14,9 @@
     "lon": -111.6457,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-05466cbc-c77f-46fa-9025-7e64b7ee078e",
-      "name": "Benjamin Franklin Plumbing",
-      "niche": "plumbing",
-      "citySlug": "provo",
-      "stateCode": "UT",
-      "address": "100 E Center St, Provo, UT, 84606",
-      "phone": "(801) 734-9075",
-      "email": "plumbingprovoutah@yahoo.com",
-      "website": "http://www.benjaminfranklinplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.93,
-      "openingHours": null,
-      "lat": 40.23326,
-      "lon": -111.65727,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-b3ebf0d8-bb0a-49cf-b3fd-0f67437597ba",
       "name": "Bernie's Plumbing & Heating Co",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-ce6e206f-ab34-4367-899f-a613b309282e",
       "name": "YES! Air Conditioning, Heating, Plumbing and Electric",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-974795c5-5bd5-4944-8747-6568033a1609",
       "name": "My Buddy The Plumber, Electric, Heating & Air",
       "niche": "plumbing",
@@ -136,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-70bf22d5-3aab-4507-ba4f-f32d94a15062",
-      "name": "Linford Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "provo",
-      "stateCode": "UT",
-      "address": "260 S 500 W, Provo, UT, 84601",
-      "phone": "(801) 360-7970",
-      "email": null,
-      "website": "https://www.facebook.com/Linford-Plumbing-Heating-476107602769537",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 40.23029,
-      "lon": -111.66808,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-a87aa978-7ce2-42e1-ad43-22f1d47314dc",
       "name": "Kelly's Rescue Plumbing",
       "niche": "plumbing",
@@ -184,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-a762c437-4fe1-47b2-8872-28fbcd03ccad",
       "name": "Drain Surgeons",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-2634b92c-36bc-4f5e-b5e7-aec95cfa38b4",
       "name": "Admiral Plumbing Heating and Cooling",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-3016285f-f6e8-4332-83cb-ba90e420ad14",
       "name": "Water Services Inc.",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-ffdd0730-b409-4c0c-8a1a-68cc58f68000",
       "name": "American Plumbing Services",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-d8550422-b2c4-42bf-ac5b-80272cbb8232",
       "name": "Aloha Plumbing, Sewers & Drains",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-cffd94cb-7716-4fe3-a17d-088df86bfac8",
       "name": "AAA Action Quick Response Plumbing",
       "niche": "plumbing",
@@ -324,14 +276,14 @@
       "lat": 40.20257,
       "lon": -111.62485,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-543404b6-30c2-4e7e-922a-e4e4f44e11e3",
       "name": "All Utah Plumbing, Heating And Air",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-2cc6f0cb-30a8-44ff-a95a-7de0721b7047",
       "name": "Skyline Plumbing And Mechanical, Inc.",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-c8d98544-e6fc-4b0d-bca3-ca9d38e4800c",
       "name": "Plumbing Pros of Provo",
       "niche": "plumbing",
@@ -399,11 +351,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118653427842426",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
+      "id": "ov-70bf22d5-3aab-4507-ba4f-f32d94a15062",
+      "name": "Linford Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "provo",
+      "stateCode": "UT",
+      "address": "260 S 500 W, Provo, UT, 84601",
+      "phone": "(801) 360-7970",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.34,
+      "openingHours": null,
+      "lat": 40.23029,
+      "lon": -111.66808,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 16,
       "id": "ov-204ac4c4-f9f4-457d-aed2-5f10be2788c0",
       "name": "Expert Services - Plumbing, Heating, Air & Electrical",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-e1aaf039-e18d-455f-a443-9db84bd6aeb2",
       "name": "Roto-Rooter Provo, UT",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterProvoUT/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-bade0ddd-c5f0-4648-90e8-cdca273b810f",
       "name": "Mr. Rooter Plumbing of Provo-Orem",
       "niche": "plumbing",
@@ -471,32 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/759701820565474",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-24fdc266-61a3-48df-a7f9-694d4b0a4343",
-      "name": "Ben's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "provo",
-      "stateCode": "UT",
-      "address": "100 E Center St, Provo, UT, 84606-3106",
-      "phone": "(801) 850-9087",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.33,
-      "openingHours": null,
-      "lat": 40.2331,
-      "lon": -111.65689,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

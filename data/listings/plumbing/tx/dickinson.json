@@ -14,12 +14,36 @@
     "lon": -95.0583,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-3af28030-b3ad-4354-856c-7d597521c397",
+      "name": "Lanco Plumbing",
+      "niche": "plumbing",
+      "citySlug": "dickinson",
+      "stateCode": "TX",
+      "address": "3624 Highway 3, Dickinson, TX, 77539",
+      "phone": "(281) 337-3703",
+      "email": "info@lonestarwaterheaters.com",
+      "website": "http://www.lancoplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.77,
+      "openingHours": null,
+      "lat": 29.46435,
+      "lon": -95.0555,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-1edba2f6-ed86-41d2-a1f4-a1088f922a23",
       "name": "Plumbing Service Dickinson",
       "niche": "plumbing",
@@ -40,31 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-3af28030-b3ad-4354-856c-7d597521c397",
-      "name": "Lanco Plumbing",
-      "niche": "plumbing",
-      "citySlug": "dickinson",
-      "stateCode": "TX",
-      "address": "3624 Highway 3, Dickinson, TX, 77539",
-      "phone": "(281) 337-3703",
-      "email": null,
-      "website": "http://www.lancoplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.77,
-      "openingHours": null,
-      "lat": 29.46435,
-      "lon": -95.0555,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-fde24e7e-b2a5-4060-9e97-4f67fd7d675d",
-      "name": "Lone Star Water Heaters",
-      "niche": "plumbing",
-      "citySlug": "dickinson",
-      "stateCode": "TX",
-      "address": "3624 Highway 3, Dickinson, TX, 77539-5155",
-      "phone": "(281) 337-3703",
-      "email": "info@lonestarwaterheaters.com",
-      "website": "http://www.lonestarwaterheaters.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.18,
-      "openingHours": null,
-      "lat": 29.46436,
-      "lon": -95.0555,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/764739513660071",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-9f063712-14ae-418f-be08-e343e9b0264b",
       "name": "SOS Water Heater Dickinson",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-7a57b43c-65cd-478b-bd11-2aebb236439d",
       "name": "Water Heater Repair Dickinson TX",
       "niche": "plumbing",
@@ -256,31 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-4660811a-89e6-4838-b929-554398a86aa6",
-      "name": "J&A Plumbers LLC",
-      "niche": "plumbing",
-      "citySlug": "dickinson",
-      "stateCode": "TX",
-      "address": "Fm 517 w, Dickinson, TX, 77539",
-      "phone": "(832) 531-9861",
-      "email": "jandaplumbersllc@gmail.com",
-      "website": "https://tsbpe.texas.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.74,
-      "openingHours": null,
-      "lat": 29.44124,
-      "lon": -95.09316,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1008007962393944",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

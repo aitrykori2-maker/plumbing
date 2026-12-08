@@ -14,12 +14,36 @@
     "lon": -122.339,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-9dd4c100-ff81-4284-8c2a-40709d01d4a4",
+      "name": "Roto-Rooter Richmond, CA",
+      "niche": "plumbing",
+      "citySlug": "richmond",
+      "stateCode": "CA",
+      "address": "1160 Brickyard Cove Rd, Ste 200-11, Richmond, CA, 94801",
+      "phone": "(510) 621-1486",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/richmondca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 37.93747,
+      "lon": -122.34328,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-44331a9d-f223-47e7-992b-2358383527b6",
       "name": "Honrath & Stacey Plumbing & Heating",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/646060448846890",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-2e983058-2510-4150-8d9e-c50e60bdee6b",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "richmond",
-      "stateCode": "CA",
-      "address": "1160 Brickyard Cove Road, Richmond, CA, 94801",
-      "phone": "(510) 621-1486",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/richmondca/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.06,
-      "openingHours": null,
-      "lat": 37.91067,
-      "lon": -122.37858,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRichmondCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,32 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105041019190181",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-dc647097-f727-42dc-b3c8-986407c7f32d",
-      "name": "Superior Plumbing & Drain Cleaning Services",
+      "id": "ov-758c1831-8cdb-4961-a30e-2b9e2ad2e5e5",
+      "name": "Sewer & Drain Masters",
       "niche": "plumbing",
       "citySlug": "richmond",
       "stateCode": "CA",
-      "address": "1000 13th, Richmond, CA, 94801",
-      "phone": "(510) 222-7608",
+      "address": "1000 13th St, Richmond, CA, 94801",
+      "phone": "(510) 275-4428",
       "email": null,
       "website": "https://superiorplumbinganddrain.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.44,
+      "score": 60.44,
       "openingHours": "24/7",
       "lat": 37.94768,
       "lon": -122.35706,
       "categories": [
-        "hydraulic_equipment_supplier"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/736863773026961",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 37.98017,
       "lon": -122.32387,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -252,11 +252,11 @@
       "lat": 37.9435,
       "lon": -122.36112,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,35 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/576832162174589",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-758c1831-8cdb-4961-a30e-2b9e2ad2e5e5",
-      "name": "Sewer & Drain Masters",
-      "niche": "plumbing",
-      "citySlug": "richmond",
-      "stateCode": "CA",
-      "address": "1000 13th St, Richmond, CA, 94801",
-      "phone": "(510) 275-4428",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.44,
-      "openingHours": null,
-      "lat": 37.94768,
-      "lon": -122.35706,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-bcf63273-73a7-46bb-b369-6566b7db1823",
       "name": "Val Betti Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-19452d1f-e447-45bc-abf1-b9e9f25079d0",
       "name": "Bayworks Plumbing",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-2504560c-0727-44bb-8f1a-9c5feb6e776e",
       "name": "Alansi's Plumbing",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-dadefa85-a9b1-4f22-9258-de1066b3452c",
       "name": "Gto Plumbings And Rooter",
       "niche": "plumbing",
@@ -400,31 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-9dd4c100-ff81-4284-8c2a-40709d01d4a4",
-      "name": "Roto-Rooter Richmond, CA",
-      "niche": "plumbing",
-      "citySlug": "richmond",
-      "stateCode": "CA",
-      "address": "1160 Brickyard Cove Rd, Ste 200-11, Richmond, CA, 94801",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/richmondca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.88,
-      "openingHours": null,
-      "lat": 37.93747,
-      "lon": -122.34328,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRichmondCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

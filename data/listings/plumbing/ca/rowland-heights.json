@@ -14,9 +14,9 @@
     "lon": -117.8911,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/284962011634315",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-a70aa113-f88e-40c0-bb87-174bfa92feb8",
-      "name": "Rowland Heights Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rowland-heights",
-      "stateCode": "CA",
-      "address": "17800 Castleton St Ste 62, Rowland Heights, CA, 91748",
-      "phone": "(626) 225-0427",
-      "email": null,
-      "website": "https://voxservices.net/plumbing/rowlandheights/ca/1000/rowlandheightsplumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 33.99282,
-      "lon": -117.91527,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-5a330796-b706-48df-9538-ffcdf6d376a0",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-99123508-4dfb-4bf6-bdb3-5f99032784dd",
       "name": "Ray Ray Rooter & Plumbing",
       "niche": "plumbing",
@@ -156,14 +132,14 @@
       "lat": 33.97886,
       "lon": -117.90652,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-f80a4f8d-1a3b-42ed-abaa-554fb6e37c26",
       "name": "TC Plumbing & Rooter",
       "niche": "plumbing",
@@ -180,35 +156,11 @@
       "lat": 33.99104,
       "lon": -117.90688,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-91229356-405b-46a6-921e-90cf410ec210",
-      "name": "Roto-Rooter Rowland Heights, CA",
-      "niche": "plumbing",
-      "citySlug": "rowland-heights",
-      "stateCode": "CA",
-      "address": "18633 E Gale Ave, Ste 105, Rowland Heights, CA, 91748",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/rowlandheightsca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 33.97612,
-      "lon": -117.90533,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRowlandHeightsCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -111.5351,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-dd2b5255-e4ca-4aff-9257-0736300a8cff",
-      "name": "East Valley Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "apache-junction",
-      "stateCode": "AZ",
-      "address": "2205 S Cactus Rd, Apache Junction, AZ, 85119-3831",
-      "phone": "(480) 255-7325",
-      "email": "bret@evplumbing.net",
-      "website": "https://www.instagram.com/eastvalleyplumbingrepair/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.56,
-      "openingHours": null,
-      "lat": 33.39522,
-      "lon": -111.53342,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1820330658181074",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-da85616f-1028-40b2-be9a-7638564dda13",
       "name": "The Plumbing Authority",
       "niche": "plumbing",
@@ -64,7 +40,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-dd2b5255-e4ca-4aff-9257-0736300a8cff",
+      "name": "East Valley Plumbing, LLC",
+      "niche": "plumbing",
+      "citySlug": "apache-junction",
+      "stateCode": "AZ",
+      "address": "2205 S Cactus Rd, Apache Junction, AZ, 85119-3831",
+      "phone": "(480) 255-7325",
+      "email": "bret@evplumbing.net",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.56,
+      "openingHours": null,
+      "lat": 33.39522,
+      "lon": -111.53342,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-d75acfd2-f98e-4aab-bbd5-41d1c116a542",
-      "name": "Sak Electric Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "apache-junction",
-      "stateCode": "AZ",
-      "address": "56 S Meridian Rd, Apache Junction, AZ, 85120-6450",
-      "phone": "(480) 986-3036",
-      "email": null,
-      "website": "https://www.sakepcaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.04,
-      "openingHours": null,
-      "lat": 33.41396,
-      "lon": -111.58158,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-d0d5a848-1407-4563-8f0f-2891a2ccc0b1",
       "name": "Mike Davis Plumbing",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-f072b678-fb3a-4d95-a677-87686b652be5",
       "name": "Prospector Plumbing And Septic Pumping , Apache Junction Az85119",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-9236a3f6-5529-48cd-8c11-0fcf061abbac",
       "name": "Davis Plumbing & Drain",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-c9f1e37d-7c71-4722-b14e-860a2c4f2a33",
       "name": "Mountain View Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-8af41258-5cfe-41df-bf90-8eba39863151",
       "name": "Star Plumbing",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-372aa82a-4e3c-463f-abde-004f2109f4bb",
-      "name": "1UP Plumbing",
-      "niche": "plumbing",
-      "citySlug": "apache-junction",
-      "stateCode": "AZ",
-      "address": "315 S Stardust Lane, Apache Junction, AZ, 85120",
-      "phone": "(602) 860-6007",
-      "email": null,
-      "website": "https://www.1upplumbingaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 33.41246,
-      "lon": -111.5662,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-b0602008-33f3-4f86-8c09-e1089763da0a",
       "name": "Guardian Plumbing",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-df7bcce1-3d97-47e6-b1b0-9b3c36e23313",
       "name": "AC and Plumbing Pro",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-ec60d2cf-20c2-46c1-87bd-b84235f9e5e3",
       "name": "Hindsight Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-08bd1446-3cd8-4ed2-b0d6-6a6a04964c3b",
       "name": "Golden Rule Plumbing, Llc",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-a6d5716c-f275-4cb0-8d7d-2500f41ce42c",
       "name": "Rescue Plumbing Services",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-ef7d2d51-2d03-43d7-9adc-b16358939aca",
       "name": "Mountain Vista Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-5fdf413e-0a4d-4bdf-88bf-b7384e1cf26d",
       "name": "4Fathers Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-9a72b4a5-7f24-4c67-bbf9-2acd622c2eb2",
       "name": "Lighthouse Plumbing, LLC",
       "niche": "plumbing",
@@ -447,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/196664464010240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

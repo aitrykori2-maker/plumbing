@@ -14,12 +14,36 @@
     "lon": -89.8265,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-7eaa71ed-a9c4-472c-8ddd-2dd49c062158",
+      "name": "Steve's Plumbing & Heating Inc., Wisconsin",
+      "niche": "plumbing",
+      "citySlug": "wisconsin-rapids",
+      "stateCode": "WI",
+      "address": "A1 Services, 4340 80th St S, Wisconsin Rapids, WI, 54494-8089",
+      "phone": "(715) 421-1800",
+      "email": "brendakar@wctc.net",
+      "website": "http://www.stevesplumbingandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.17,
+      "openingHours": null,
+      "lat": 44.39523,
+      "lon": -89.82811,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-6379cddb-985b-426f-8370-a4016bdbc188",
       "name": "Tri-City Services",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108196536944",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-203a4869-242f-4ba8-9154-b77790f00d41",
-      "name": "Steve's Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "wisconsin-rapids",
-      "stateCode": "WI",
-      "address": "1138 6th St S, Wisconsin Rapids, WI, 54494",
-      "phone": "(715) 421-1800",
-      "email": null,
-      "website": "http://stevesplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.06,
-      "openingHours": null,
-      "lat": 44.3811,
-      "lon": -89.81999,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111728691936374",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-b3c90f97-0a01-4639-878a-c44d627c0300",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "wisconsin-rapids",
-      "stateCode": "WI",
-      "address": "1121 21st Ave N, Wisconsin Rapids, WI, 54495",
-      "phone": "(715) 421-5300",
-      "email": null,
-      "website": "https://www.ferguson.com/store/wi/wisconsin+rapids/plumbingpvf-1678",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 44.40516,
-      "lon": -89.85033,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-d03550d8-4e71-4997-8e06-fdf40b6df867",
       "name": "Powell Plumbing & Pumps Inc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-7bc81531-4264-4a6a-bfc1-a2de98bbed62",
       "name": "Wayne's Drains",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-eaa5d9b5-9811-4b98-8bde-c94542c547bb",
       "name": "ComfortAire Heating Cooling Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-a251b6c6-abc9-44ac-ba1b-d9544d023058",
       "name": "Williams Plumbing & Heating",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/330154007076160",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-9c5a613e-1d31-4e36-b150-3a32d7e4fcb1",
       "name": "JM Plumbing and Heating, Inc.",
       "niche": "plumbing",
@@ -256,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-7eaa71ed-a9c4-472c-8ddd-2dd49c062158",
-      "name": "Steve's Plumbing & Heating Inc., Wisconsin",
-      "niche": "plumbing",
-      "citySlug": "wisconsin-rapids",
-      "stateCode": "WI",
-      "address": "A1 Services, 4340 80th St S, Wisconsin Rapids, WI, 54494-8089",
-      "phone": "(715) 421-1800",
-      "email": "brendakar@wctc.net",
-      "website": "http://www.stevesplumbingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.69,
-      "openingHours": null,
-      "lat": 44.39523,
-      "lon": -89.82811,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156027644425538",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-1e3e239a-81b7-4108-9a87-a3c8d75f33b0",
       "name": "Mancl Plumbing LLC",
       "niche": "plumbing",
@@ -303,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1016742191531828",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

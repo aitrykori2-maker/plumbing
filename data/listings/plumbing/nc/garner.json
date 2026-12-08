@@ -14,9 +14,9 @@
     "lon": -78.6196,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 23,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104675949597529",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-70c2cf4b-db3c-4d59-8e92-cb7ea0c491c9",
+      "name": "Arbor Plumbing & Backflow",
+      "niche": "plumbing",
+      "citySlug": "garner",
+      "stateCode": "NC",
+      "address": "1002 Vandora Springs Rd Ste 111, Garner, NC, 27529",
+      "phone": "(919) 395-7576",
+      "email": "info@arborplumbing.com",
+      "website": "https://arborplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.23,
+      "openingHours": "Mo-Fr 09:00-17:00",
+      "lat": 35.70748,
+      "lon": -78.62617,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-900297ee-a5b1-4d22-860e-fb7fc502d53c",
       "name": "Sola Plumbing",
       "niche": "plumbing",
@@ -60,14 +84,14 @@
       "lat": 35.67086,
       "lon": -78.58899,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-6618fd43-18a9-4cd6-ba87-5d605ef2b188",
       "name": "K W Boykin Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236834046798639",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-1eb54491-6400-4dd2-b928-4862d6fd1e3c",
       "name": "DH Plumbing of the Triangle",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/321194631413324",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-5108fc01-47b5-4eb7-81ec-68ba53078e5d",
       "name": "American Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-a2db5539-b577-4aaf-8f29-2ccddb01ce8c",
       "name": "Basic Plumbing Inc",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-41c74045-2a9c-4294-9440-9f9426c150b5",
       "name": "Mac Pass",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-c7741cc5-99b0-4c78-b87f-db20fb255026",
       "name": "Evans Plumbing Inc",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-51f65858-1240-4b90-af58-5a96229426a5",
       "name": "Carolina Plumbing & Repair",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-7b35b52e-0143-4ac4-a788-acdd9f8b9af7",
       "name": "Jim Cannady Plumbing, Inc.",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-c60148f1-2c8f-4c54-8b7e-4461fbd53407",
       "name": "Mr. Rooter Plumbing Of Wake County",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-3f60eed2-5529-438b-a2b6-f0457f72de0d",
       "name": "Blanton's Air, Plumbing, & Electric",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-3411e4ee-d215-4b27-9f08-22783ef21991",
       "name": "Poole's Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-7284cf71-f370-4a27-98ed-803475163776",
       "name": "2AM Plumbing",
       "niche": "plumbing",
@@ -352,58 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-f88a69c6-a338-478d-8e1f-e9989e4f68d8",
-      "name": "Certified Plumbing",
-      "niche": "plumbing",
-      "citySlug": "garner",
-      "stateCode": "NC",
-      "address": "4212 Hicks Rd, Garner, NC, 27529",
-      "phone": "(919) 340-6040",
-      "email": null,
-      "website": "https://www.certifiedplumbing4212.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.84,
-      "openingHours": null,
-      "lat": 35.66051,
-      "lon": -78.55769,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "osm-way-614923962",
-      "name": "Arbor Plumbing & NC Backflow",
-      "niche": "plumbing",
-      "citySlug": "garner",
-      "stateCode": "NC",
-      "address": "1002 Vandora Springs Road, Garner, NC 27529",
-      "phone": "(984) 295-8378",
-      "email": null,
-      "website": "https://arborplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.33,
-      "openingHours": "Mo-Fr 09:00-17:00",
-      "lat": 35.70748,
-      "lon": -78.62618,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/614923962",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-864fdcae-1f0a-4a7a-8f98-858d29b363e5",
       "name": "Ryno's Plumbing and Backflow Inc",
       "niche": "plumbing",
@@ -420,14 +396,14 @@
       "lat": 35.65712,
       "lon": -78.55877,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-92468687-09fe-4936-8fba-1a6b2bb6540b",
       "name": "Proven Professional Construction Services Llc",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-6564a691-2587-431a-9f5c-3e001e1411d3",
       "name": "Executive Plumbing Company",
       "niche": "plumbing",
@@ -471,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1000335950109212",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-c5abc22f-2876-44c3-b180-652ed0b5682b",
       "name": "A&M Heating, Air conditioning, and Plumbing",
       "niche": "plumbing",
@@ -495,11 +471,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/241425796247330",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-b7956ab8-0121-4358-bf11-47bedaf4cadd",
       "name": "Buss Plumbing",
       "niche": "plumbing",
@@ -520,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-70c2cf4b-db3c-4d59-8e92-cb7ea0c491c9",
-      "name": "Arbor Plumbing & Backflow",
-      "niche": "plumbing",
-      "citySlug": "garner",
-      "stateCode": "NC",
-      "address": "1002 Vandora Springs Rd Ste 111, Garner, NC, 27529",
-      "phone": "(919) 395-7576",
-      "email": "info@arborplumbing.com",
-      "website": "https://arborplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.71,
-      "openingHours": null,
-      "lat": 35.70748,
-      "lon": -78.62617,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1151981178004981",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "osm-way-817661825",
-      "name": "Evan’s Plumbing",
-      "niche": "plumbing",
-      "citySlug": "garner",
-      "stateCode": "NC",
-      "address": "102 Sigma Drive, Garner, NC 27529",
-      "phone": "(919) 772-9133",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.86,
-      "openingHours": null,
-      "lat": 35.6777,
-      "lon": -78.5518,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/817661825",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-1f1bd75d-2017-4c83-bfdd-32c1302e6606",
       "name": "Foxhound Plumbing",
       "niche": "plumbing",
@@ -591,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/966598926525271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-7aeb4792-a775-4589-9c87-6b25e7736b74",
       "name": "Leak Locators",
       "niche": "plumbing",
@@ -615,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/316936951736303",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-4f247d12-a1ae-4763-b7de-212e165e9a79",
       "name": "Gamble Plumbing Heating and Air Conditioning",
       "niche": "plumbing",
@@ -639,8 +567,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110235071164540",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

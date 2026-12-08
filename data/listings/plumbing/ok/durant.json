@@ -14,60 +14,12 @@
     "lon": -96.3938,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-d11086e2-f05a-4e0f-9b0d-e7dac8731c28",
-      "name": "Sooner Rooter Drain Cleaning, LLC",
-      "niche": "plumbing",
-      "citySlug": "durant",
-      "stateCode": "OK",
-      "address": "517 N 5th Ave, Durant, OK, 74701",
-      "phone": "(580) 740-3393",
-      "email": "soonerrooterok@gmail.com",
-      "website": "https://soonerrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.47,
-      "openingHours": null,
-      "lat": 33.99662,
-      "lon": -96.37956,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100183198110235",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-3bc67441-f434-4c8d-99be-c95710bb4e92",
-      "name": "Imran Plumb, MD",
-      "niche": "plumbing",
-      "citySlug": "durant",
-      "stateCode": "OK",
-      "address": "1610 W University Blvd, Durant, OK, 74701",
-      "phone": "(580) 924-3400",
-      "email": null,
-      "website": "https://www.alliancehealthdurantmadilldocs.com/doctors-providers/plumb-imran-md-5279?utm_source=Bing&utm_campaign=biz-listings&utm_medium=homepage",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 34.00581,
-      "lon": -96.39301,
-      "categories": [
-        "internal_medicine"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-5675d208-e6b0-45ff-8196-6b771bbbd065",
       "name": "Titan Plumbing LLC",
       "niche": "plumbing",
@@ -75,11 +27,11 @@
       "stateCode": "OK",
       "address": "517 N 5th Ave, Durant, OK, 74701",
       "phone": "(580) 740-6000",
-      "email": null,
+      "email": "soonerrooterok@gmail.com",
       "website": "https://titanplumbingok.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.47,
+      "score": 66.47,
       "openingHours": null,
       "lat": 33.99659,
       "lon": -96.37955,
@@ -88,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "id": "ov-f1592053-60f3-4a1f-8b38-ab3555cb5fda",
       "name": "Blackburn Plumbing, Air & Electric",
       "niche": "plumbing",
@@ -112,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-a3518567-1169-44bb-8951-355cf6135407",
       "name": "Wilkey Plumbing",
       "niche": "plumbing",
@@ -136,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-3a3f2330-79f1-44c9-ae81-59618c42f12f",
       "name": "Hunter Super Techs: HVAC, Plumbing and Electrical Services in Durant OK",
       "niche": "plumbing",
@@ -160,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-57ee47a3-c4ff-4ae9-b5fe-9f7b9d34ba96",
-      "name": "Blackburn Plumbing",
-      "niche": "plumbing",
-      "citySlug": "durant",
-      "stateCode": "OK",
-      "address": "4912 SE 3rd Ave, Durant, OK, 74701-6753",
-      "phone": "(580) 775-1779",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48,
-      "openingHours": null,
-      "lat": 33.9455,
-      "lon": -96.37217,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

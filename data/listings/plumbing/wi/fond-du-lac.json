@@ -14,36 +14,12 @@
     "lon": -88.4396,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-b9fc90d8-a82d-4311-ac80-fe2fd020b18f",
-      "name": "Mand Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "fond-du-lac",
-      "stateCode": "WI",
-      "address": "214 Satterlee St, Fond du Lac, WI, 54935-3322",
-      "phone": "(920) 924-4575",
-      "email": "mandplumbing@att.net",
-      "website": "https://mandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.39,
-      "openingHours": null,
-      "lat": 43.78468,
-      "lon": -88.45822,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-cfcb8425-7c26-4a97-807c-2e18db89114c",
       "name": "Mies Rooter & Plumbing",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/425552091264531",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-3b967ea7-befe-434b-a541-957c4f1213a8",
       "name": "Sabel Mechanical LLC",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/375231476017063",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-0a60d84f-4ab2-4cdf-851e-27ec8ba9899d",
       "name": "Ahern Gross Plumbing Contractors",
       "niche": "plumbing",
@@ -112,34 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-d7bdca3c-df1b-4589-b44f-111fcc7129e2",
-      "name": "Roto-Rooter Plumbing & Drain Services",
+      "rank": 4,
+      "id": "ov-b9fc90d8-a82d-4311-ac80-fe2fd020b18f",
+      "name": "Mand Plumbing Llc",
       "niche": "plumbing",
       "citySlug": "fond-du-lac",
       "stateCode": "WI",
-      "address": "528 N Main St, Fond Du Lac, WI, 54935",
-      "phone": "(920) 922-9002",
+      "address": "214 Satterlee St, Fond du Lac, WI, 54935-3322",
+      "phone": "(920) 924-4575",
       "email": null,
-      "website": "https://www.rotorooter.com/fonddulacwi/",
+      "website": "https://mandplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.35,
+      "score": 56.39,
       "openingHours": null,
-      "lat": 43.79365,
-      "lon": -88.44717,
+      "lat": 43.78468,
+      "lon": -88.45822,
       "categories": [
-        "backflow_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-c4bf78cd-fe1b-4b6c-a1c5-23b050366228",
       "name": "Duitman Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-d43d3193-248a-445b-838e-1f76c87e2435",
       "name": "Fenner Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b223c685-7068-4ce5-a07e-28393354dd9e",
       "name": "Strong's Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -208,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

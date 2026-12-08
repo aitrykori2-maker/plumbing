@@ -14,9 +14,9 @@
     "lon": -74.1282,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/370011069536406",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102436531287570",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-b9b0cf7d-c21c-4574-a6dc-4e83e1d9edf9",
-      "name": "Delgado Brothers Plumbing & Heating, LLC",
-      "niche": "plumbing",
-      "citySlug": "passaic",
-      "stateCode": "NJ",
-      "address": "241 Hope Ave, Passaic, NJ, 07055-6827",
-      "phone": "(973) 779-5562",
-      "email": "info@delgadosplumbingheating.com",
-      "website": "http://www.delgadosplumbingheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.65,
-      "openingHours": null,
-      "lat": 40.87146,
-      "lon": -74.1257,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110232011253044",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-da64b839-93cd-46ab-9ca3-b533ba70018f",
       "name": "Mestre Max Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -123,11 +99,11 @@
       "stateCode": "NJ",
       "address": "41 Krueger Pl, Passaic, NJ, 07055-2293",
       "phone": "(973) 779-5562",
-      "email": null,
+      "email": "info@delgadosplumbingheating.com",
       "website": "https://www.remax.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 45.38,
+      "score": 55.38,
       "openingHours": null,
       "lat": 40.86483,
       "lon": -74.13835,
@@ -136,34 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-329d949c-b0a0-49ec-91bc-5e39a47e0d46",
-      "name": "Roto-Rooter Passaic, NJ",
-      "niche": "plumbing",
-      "citySlug": "passaic",
-      "stateCode": "NJ",
-      "address": "625 Main Ave, Ste 504, Passaic, NJ, 07055",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/passaicnj/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.99,
-      "openingHours": null,
-      "lat": 40.85666,
-      "lon": -74.12888,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterPassaicNJ",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-33593ec7-4147-4d1b-a598-87013f296319",
       "name": "A & M Sewing Services Llc",
       "niche": "plumbing",
@@ -184,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

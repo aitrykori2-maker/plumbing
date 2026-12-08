@@ -14,36 +14,12 @@
     "lon": -106.7892,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-ad7d7964-8843-47c7-aa92-1cf3cabac836",
-      "name": "Sun City Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "3479 W Picacho Ave, Las Cruces, NM, 88007-4758",
-      "phone": "(575) 526-9758",
-      "email": "jason@suncitylc.com",
-      "website": "https://suncitylc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.69,
-      "openingHours": null,
-      "lat": 32.31058,
-      "lon": -106.82592,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-35159c01-5faa-4853-bfab-6ce0548ec98f",
       "name": "Air Mechanical LLC",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113065099406992",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-549f5331-fb90-46da-8be2-b57f9ce9e017",
       "name": "One Call Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1002501373202099",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-2bd25ca1-4ac9-4e07-b2b1-9bc00a0f60ce",
       "name": "Maddox Plumbing Inc",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/215801958930740",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-99aaef1e-9b7c-42bf-a5b2-7ee2d80025da",
       "name": "Las Cruces Plumbing & Gas Llc",
       "niche": "plumbing",
@@ -136,7 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-d5db7b7c-a19d-4bd1-9ba7-1d11de7260c6",
+      "name": "Roto-Rooter Las Cruces, NM",
+      "niche": "plumbing",
+      "citySlug": "las-cruces",
+      "stateCode": "NM",
+      "address": "1811 Copper Loop, Ste A, Las Cruces, NM, 88006",
+      "phone": "(575) 524-1911",
+      "email": "rrmarketing@rrsc.com",
+      "website": "https://www.rotorooter.com/lascrucesnm/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 62.84,
+      "openingHours": null,
+      "lat": 32.31425,
+      "lon": -106.77975,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,11 +159,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/262916397690245",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-ad7d7964-8843-47c7-aa92-1cf3cabac836",
+      "name": "Sun City Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "las-cruces",
+      "stateCode": "NM",
+      "address": "3479 W Picacho Ave, Las Cruces, NM, 88007-4758",
+      "phone": "(575) 526-9758",
+      "email": null,
+      "website": "https://suncitylc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.69,
+      "openingHours": null,
+      "lat": 32.31058,
+      "lon": -106.82592,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-d8baf3f7-da1f-4fa7-9734-456477d0f7aa",
       "name": "US Plumbers Home Service Las Cruces",
       "niche": "plumbing",
@@ -184,82 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-df63441e-656e-4b75-8c56-609f6234be69",
-      "name": "Affordable Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "1595 W Amador Ave, Las Cruces, NM, 88005",
-      "phone": "(575) 527-4699",
-      "email": null,
-      "website": "https://affordableplumbingnm.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.32,
-      "openingHours": null,
-      "lat": 32.3029,
-      "lon": -106.79779,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-c0cef5dd-56aa-41bb-8e79-8f8080e3f510",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "291 N 17th St, Las Cruces, NM, 88005",
-      "phone": "(575) 525-2555",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 32.30339,
-      "lon": -106.80251,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-b737dfdf-03a2-477d-ac03-e6cea45bbc09",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "1811 Copper Loop, Ste A, Las Cruces, NM, 88006",
-      "phone": "(575) 524-1911",
-      "email": null,
-      "website": "https://www.rotorooter.com/lascrucesnm/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 32.30504,
-      "lon": -106.80526,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-65b0b662-7077-4f8c-92ce-51c9e6b5f113",
       "name": "Winsupply of Las Cruces",
       "niche": "plumbing",
@@ -280,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-340d5980-b289-47c4-87a6-2c116e484652",
-      "name": "LC Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "1811 Copper Loop, Las Cruces, NM, 88005",
-      "phone": "(575) 524-1911",
-      "email": "rrmarketing@rrsc.com",
-      "website": "https://www.rotorooter.com/lascrucesnm/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54,
-      "openingHours": null,
-      "lat": 32.30485,
-      "lon": -106.80566,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/282740152147637",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-9e77af6c-3073-489e-b6d8-3ea7a08a3e28",
       "name": "A To Z Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-ecbffa5d-303d-47f8-a596-f8203e790b81",
       "name": "Hartford Plumbing",
       "niche": "plumbing",
@@ -351,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/195806887899584",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-e5ea8938-8b1b-4156-8cf6-15f68698ad5a",
       "name": "Morrison Showroom - Las Cruces",
       "niche": "plumbing",
@@ -376,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "osm-way-799467928",
-      "name": "Morrison Supply Company",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "291 South 17th Street, Las Cruces, NM 88005",
-      "phone": "(575) 525-2555",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.2,
-      "openingHours": null,
-      "lat": 32.3019,
-      "lon": -106.80105,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/799467928",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 13,
       "id": "osm-way-929426667",
       "name": "Pronto Plumbers Inc",
       "niche": "plumbing",
@@ -415,19 +319,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 42.9,
+      "score": 43.8,
       "openingHours": null,
       "lat": 32.27644,
       "lon": -106.76672,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/929426667",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-bf1dd87b-d367-419c-a1b4-0f1cb6f19f3b",
       "name": "Snell's Air Conditioning, Heating, and Plumbing",
       "niche": "plumbing",
@@ -447,35 +351,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108793470737045",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-d5db7b7c-a19d-4bd1-9ba7-1d11de7260c6",
-      "name": "Roto-Rooter Las Cruces, NM",
-      "niche": "plumbing",
-      "citySlug": "las-cruces",
-      "stateCode": "NM",
-      "address": "1811 Copper Loop, Ste A, Las Cruces, NM, 88006",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/lascrucesnm/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 32.31425,
-      "lon": -106.77975,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 15,
       "id": "ov-456ad1c7-af3d-4198-abde-73c657f055b6",
       "name": "Pro Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -496,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

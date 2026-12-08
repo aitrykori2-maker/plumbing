@@ -14,9 +14,9 @@
     "lon": -121.1535,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221719564507177",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-8ed93d37-d6d5-4c07-b912-1409d426b8cb",
-      "name": "Discount Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "patterson",
-      "stateCode": "CA",
-      "address": "25 S El Circulo Ave, Patterson, CA, 95363-2528",
-      "phone": "(209) 892-6125",
-      "email": null,
-      "website": "https://www.discountplumbing24hr.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.3,
-      "openingHours": null,
-      "lat": 37.47019,
-      "lon": -121.13203,
-      "categories": [
-        "water_purification_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-9b5a69e5-2145-46f5-8958-349e3058e220",
       "name": "Mr. Drain Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

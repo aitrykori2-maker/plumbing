@@ -14,9 +14,9 @@
     "lon": -76.6144,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 71,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 67,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105561992863271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/433350106763795",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155784701112600",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/667641879772883",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/563879240360924",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,10 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
+      "id": "osm-node-12973763776",
+      "name": "Supreme Service Today",
+      "niche": "plumbing",
+      "citySlug": "baltimore",
+      "stateCode": "MD",
+      "address": "4401 Eastern Ave, Baltimore, MD 21224",
+      "phone": "(410) 788-1114",
+      "email": "kougianosdenny@outlook.com",
+      "website": "https://www.supremeservicetoday.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.86,
+      "openingHours": "Mo-Su 08:00-20:00",
+      "lat": 39.28314,
+      "lon": -76.55878,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/12973763776",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 12,
       "id": "ov-394b5375-7eeb-4458-95e8-c4a9fe00e01d",
       "name": "Jim Bush Plumbing",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-11a280cc-60ca-41ff-8e80-9be1f3616e7b",
       "name": "L J Butler Plumbing & Heating",
       "niche": "plumbing",
@@ -303,11 +327,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121515807863683",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-af631162-61a2-4fae-a77c-ba24289d7543",
       "name": "Pappas Plumbing LLC",
       "niche": "plumbing",
@@ -327,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117195766351668",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-88ef8c18-3c6b-4373-a285-6ac4df1bd72f",
       "name": "B-More Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -351,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100682748246256",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-463c4639-2a83-45a1-ae52-b93d9d6dddfb",
       "name": "Action Plumbing Sewer & Drain Cleaning Inc",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-737e9d4f-6ba8-4736-93cd-024fc2f5a5ab",
       "name": "Jim's Plumbing and Heating",
       "niche": "plumbing",
@@ -400,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-465a9a48-4aef-4a37-9293-bf3528d9dda1",
       "name": "Bryan Plumbing Heating Waterproofing",
       "niche": "plumbing",
@@ -423,32 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123804764658855",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "osm-node-12973763776",
-      "name": "Supreme Service Today",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "4401 Eastern Ave, Baltimore, MD 21224",
-      "phone": "(410) 788-1114",
-      "email": "kougianosdenny@outlook.com",
-      "website": "https://www.supremeservicetoday.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.96,
-      "openingHours": "Mo-Su 08:00-20:00",
-      "lat": 39.28314,
-      "lon": -76.55878,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12973763776",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,34 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
-      "id": "ov-caac6ef8-f323-4332-a422-565dd4aa0d70",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "516 N Charles St Ste 407, Baltimore, MD, 21201-5044",
-      "phone": "(410) 864-3030",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 39.29574,
-      "lon": -76.61579,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
       "id": "ov-ea5e2c7a-ce1f-4809-9538-098b5f359e8e",
       "name": "Baltimore Sewer Service.com LLC",
       "niche": "plumbing",
@@ -568,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-a77b734d-1747-4a9d-820a-a3e2dc36e8c9",
       "name": "Empire Plumbing and Heating LLC",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-b56ae879-72b1-4b9c-aa9c-0d24025b7d05",
       "name": "Fj Falkenhan Plumbing-heating",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-41ae5c59-4994-42fc-816a-8956b6481050",
       "name": "Millennium Plumbing & Heating",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-5a56f80c-55f8-4116-87e8-13b64b74acd4",
       "name": "Nice Flow Plumbing And Heating Contracting Inc",
       "niche": "plumbing",
@@ -663,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/374293516110340",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-a698774d-ce55-472a-aa70-9078f17d7514",
       "name": "24/7 Plumbers",
       "niche": "plumbing",
@@ -687,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/528517297328688",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-dacd1e1d-19cf-46ec-bab6-3a595e33a5e2",
       "name": "Saffer Plumbing, Heating & Electrical",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-e0497332-30d4-4c4f-af6a-2b110aa361cf",
       "name": "East Coast Plumbers-Baltimore",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-7e25fb0e-ce42-47ca-8697-ed6bf684a648",
       "name": "Benjamin Franklin Plumbing of Baltimore",
       "niche": "plumbing",
@@ -760,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "id": "ov-367ac106-7f04-48a3-a742-79702db3daec",
       "name": "Mcguire Plumbing & Heating",
       "niche": "plumbing",
@@ -784,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": "ov-2e0a9b1d-1d83-4144-bae3-97dba7a5a37f",
       "name": "ABC Plumbing and Heating Co.",
       "niche": "plumbing",
@@ -808,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": "ov-c9c665b6-9b7e-46d3-aa2a-931c1f5119aa",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -832,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "id": "ov-dd90d215-a8ed-4275-b0f3-65a92245d076",
       "name": "Ayates Plumbing & Mechanical",
       "niche": "plumbing",
@@ -852,14 +828,14 @@
       "lat": 39.34598,
       "lon": -76.5421,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-8989d1d8-ba4a-48f8-8afa-c9665dfd0ce2",
       "name": "Jetblast Inc. Water Blasting Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -880,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-91732e98-3e6b-47d2-ba31-95f4b60ed61a",
       "name": "Atlantic Mechanical",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-4b5564a0-530e-4f40-bed3-35b5190c0627",
       "name": "Mahon Plumbing",
       "niche": "plumbing",
@@ -928,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
-      "id": "ov-30aa9b49-befd-4810-9972-76d8dd55fc48",
-      "name": "Lawver Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "3807 S Hanover St, Baltimore, MD, 21225-1708",
-      "phone": "(410) 355-8326",
-      "email": null,
-      "website": "https://lawver-plumbing-company-llc.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.13,
-      "openingHours": null,
-      "lat": 39.23616,
-      "lon": -76.6105,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-c787a5f3-523a-46be-8a48-200ad39f6a19",
       "name": "Best Mechanical Inc.",
       "niche": "plumbing",
@@ -975,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118404531678350",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-e1264746-f618-4ced-b6ab-96cd297d053b",
       "name": "Ralph's Plumbing & Heating",
       "niche": "plumbing",
@@ -1000,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-34e741f7-dbbd-4b60-9b53-735fd3330c76",
       "name": "Catons Plumbing, Drains & Water Cleanup",
       "niche": "plumbing",
@@ -1024,34 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-c6b2d7c6-6303-4a01-8aef-5b1fea5cb902",
-      "name": "Stilwell Electrical",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "6905 Proctman Ave, Baltimore, MD, 21237",
-      "phone": "(443) 516-8727",
-      "email": null,
-      "website": "https://www.stilwellelectrical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.17,
-      "openingHours": null,
-      "lat": 39.30933,
-      "lon": -76.53545,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-1df92cc4-6f6f-49ec-9ce0-b50da4822612",
       "name": "Nine Eleven Restoration-2nd Chance Restoration",
       "niche": "plumbing",
@@ -1071,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1682835078629996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-c187826c-2014-4d54-8de0-aeeaf5a9cc64",
       "name": "DNA Mechanical",
       "niche": "plumbing",
@@ -1095,11 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105331408964378",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "ov-23b889cf-2add-41d5-a065-ab9c7853452d",
       "name": "Noonan Brothers",
       "niche": "plumbing",
@@ -1120,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 44,
       "id": "ov-539c7c5b-816c-41c1-9877-63a5b86c14c9",
       "name": "Horton Mechanical Plumbing & Heating",
       "niche": "plumbing",
@@ -1144,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 45,
       "id": "ov-ff11f801-90ad-4259-a909-99a27266c3cd",
       "name": "Mr. Rooter Plumbing Of Greater Baltimore",
       "niche": "plumbing",
@@ -1168,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 46,
       "id": "ov-6a7a9806-358a-4699-9c7b-227964b0bd57",
       "name": "Johnny Rooter Services",
       "niche": "plumbing",
@@ -1192,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 47,
       "id": "ov-7c06aa33-19ac-4967-b959-33b7e3116c46",
       "name": "Mr. Rooter Plumbing Of Suburban Maryland",
       "niche": "plumbing",
@@ -1216,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-b17f6d23-4150-4e7c-8901-70da34aafd80",
       "name": "Jensen Plumbing Service",
       "niche": "plumbing",
@@ -1239,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114862398559171",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "ov-e8dff8ed-b65b-4dac-af56-ec5a7d14b926",
       "name": "Worldwide Corporation",
       "niche": "plumbing",
@@ -1264,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "ov-d6470b8c-8d0e-45e5-9815-c613598d229d",
       "name": "Ashby's Plumbing & Heating",
       "niche": "plumbing",
@@ -1288,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-bfa7dc15-ba3a-4072-9803-cfac589d8668",
       "name": "Calvert Plumbing & Heating",
       "niche": "plumbing",
@@ -1312,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-8cd471e6-61c7-49dc-b935-67243f8b1684",
       "name": "Amendt Plumbing & Heating",
       "niche": "plumbing",
@@ -1336,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-74065b82-8903-4ac4-9601-2d07d063d95a",
       "name": "A-1 Plumbing of Baltimore LLC",
       "niche": "plumbing",
@@ -1360,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 54,
       "id": "ov-14c3ffff-f1f1-4a56-94ac-af6884473182",
       "name": "The Drain Cleaner",
       "niche": "plumbing",
@@ -1384,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 55,
       "id": "ov-631aa8d8-25c7-430b-8a66-369a50c26c45",
       "name": "Baltimore Plumbing Services",
       "niche": "plumbing",
@@ -1408,34 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
-      "id": "ov-fbfb0c96-3e70-4bbc-af41-9644de5f1d56",
-      "name": "American Plumbing Academy",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "3030 Greenmount Ave, Baltimore, MD, 21218",
-      "phone": "(301) 277-8778",
-      "email": "info@americanplumbingacademy.com",
-      "website": "https://www.skool.com/american-plumbing-academy/about",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.19,
-      "openingHours": null,
-      "lat": 39.32554,
-      "lon": -76.60961,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/552164994653088",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 56,
       "id": "ov-40a96cfc-5070-4a16-b1b4-5052bf1670f6",
       "name": "Mitchell Plumbing & Heating",
       "niche": "plumbing",
@@ -1456,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 57,
       "id": "ov-9bcb9f59-d516-4988-b153-f81cd713979c",
       "name": "Aqua Plumbing And Heating Co.",
       "niche": "plumbing",
@@ -1480,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 58,
       "id": "ov-a614576a-4d9f-487b-816f-c661bf0d74c1",
       "name": "Bulls Plumbing",
       "niche": "plumbing",
@@ -1503,11 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1026298894101003",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 59,
       "id": "ov-c10a3c5a-7122-4d8c-b700-a1d2d0b20a82",
       "name": "Roto-Rooter Baltimore, MD",
       "niche": "plumbing",
@@ -1527,11 +1431,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterBaltimore/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 60,
       "id": "ov-f16f9000-03a3-4832-b616-4b6b81e1e79d",
       "name": "Horton Plumbing & Heating",
       "niche": "plumbing",
@@ -1552,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 61,
       "id": "ov-eecd807e-acd1-40c6-a32f-43b6074fa375",
       "name": "Aztec Plumbing & Heating Llc",
       "niche": "plumbing",
@@ -1576,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 62,
       "id": "ov-4e1c5345-98e5-4090-86ae-63c9617015dc",
       "name": "R E Harrington Plumbing & Heating",
       "niche": "plumbing",
@@ -1600,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 63,
       "id": "ov-87c15d33-84de-481e-bed4-10295b7b1f55",
       "name": "Flanagan Enterprise",
       "niche": "plumbing",
@@ -1624,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 64,
       "id": "ov-d9d04d6c-4064-453b-82bc-a5124d22380b",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -1648,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 65,
       "id": "ov-6b3ece75-1bcf-4f25-9361-b7127caecfc7",
       "name": "Jerry C Plumbing and Drain Services",
       "niche": "plumbing",
@@ -1671,11 +1575,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/315141525800095",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 66,
+      "id": "osm-node-6357053796",
+      "name": "Theiss Wm J & Son - Plumbing",
+      "niche": "plumbing",
+      "citySlug": "baltimore",
+      "stateCode": "MD",
+      "address": "5251 Harford Road, Baltimore, MD 21214",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.89,
+      "openingHours": null,
+      "lat": 39.33821,
+      "lon": -76.57367,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/6357053796",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 67,
       "id": "ov-74343954-5b30-4eab-b214-24a9dedf841e",
       "name": "RLB Plumbing",
       "niche": "plumbing",
@@ -1695,32 +1623,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/666469556819703",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 71,
-      "id": "osm-node-6357053796",
-      "name": "Theiss Wm J & Son - Plumbing",
-      "niche": "plumbing",
-      "citySlug": "baltimore",
-      "stateCode": "MD",
-      "address": "5251 Harford Road, Baltimore, MD 21214",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.99,
-      "openingHours": null,
-      "lat": 39.33821,
-      "lon": -76.57367,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/6357053796",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -79.4087,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-11fe78dd-2a56-45ee-825c-3d5d9c935fc9",
+      "name": "Roto-Rooter Danville, VA",
+      "niche": "plumbing",
+      "citySlug": "danville",
+      "stateCode": "VA",
+      "address": "742 Memorial Dr, Danville, VA, 24541",
+      "phone": "(434) 299-8297",
+      "email": "rrmarketing@rrsc.com",
+      "website": "https://www.rotorooter.com/danvilleva/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.47,
+      "openingHours": null,
+      "lat": 36.58597,
+      "lon": -79.39503,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-310c5208-cfcb-46fd-9958-ca056c6ec097",
       "name": "Southside Mechanical Services",
       "niche": "plumbing",
@@ -40,34 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
-      "id": "ov-5e7fe90c-14a4-4a6e-9510-bd7e3ad8fed6",
-      "name": "Roto-Rooter Plumbing and Drain Cleaning Services",
+      "rank": 3,
+      "id": "ov-e98bbe58-11ad-40cf-b0f6-24a0cb7876c2",
+      "name": "E & W Maintenance",
       "niche": "plumbing",
       "citySlug": "danville",
       "stateCode": "VA",
-      "address": "742 Memorial Dr, Danville, VA, 24541",
-      "phone": "(434) 299-8297",
-      "email": "rrmarketing@rrsc.com",
-      "website": "https://www.rotorooter.com/danvilleva/",
+      "address": "148 Ireson St, Danville, VA, 24541",
+      "phone": "(434) 425-4933",
+      "email": "info@ewmaintenance.com",
+      "website": "http://ewmaintenance.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.2,
-      "openingHours": null,
-      "lat": 36.59249,
-      "lon": -79.40396,
+      "score": 65.83,
+      "openingHours": "Mo-Su 24/7",
+      "lat": 36.56305,
+      "lon": -79.46746,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/396891917460615",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-15ab730f-722f-44d3-accb-999c49ea99e8",
       "name": "R B Williams Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/184515651642847",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-8b8d1e6b-29d5-4849-80ca-5638a92d43ac",
       "name": "KC Plumbing Heating & AC",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-7abdc499-3bcc-4480-82b6-abe6a6d80d4c",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "danville",
-      "stateCode": "VA",
-      "address": "742 Memorial Dr, Danville, VA, 24541",
-      "phone": "(434) 793-7557",
-      "email": null,
-      "website": "https://www.rotorooter.com/danvilleva/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 36.59256,
-      "lon": -79.40401,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "osm-node-14137979616",
-      "name": "Pro-Flo Plumbing & Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "danville",
-      "stateCode": "VA",
-      "address": "6 Old Halifax Road, Danville, VA 24540",
-      "phone": "(434) 425-4933",
-      "email": null,
-      "website": "https://pro-floplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": "Mo-Su 24/7",
-      "lat": 36.58823,
-      "lon": -79.37649,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14137979616",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-0c37b54f-b6c6-44e5-a385-c0e8cbd85309",
       "name": "Dameron Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -208,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-e98bbe58-11ad-40cf-b0f6-24a0cb7876c2",
-      "name": "E & W Maintenance",
-      "niche": "plumbing",
-      "citySlug": "danville",
-      "stateCode": "VA",
-      "address": "148 Ireson St, Danville, VA, 24541",
-      "phone": "(434) 425-4933",
-      "email": "info@ewmaintenance.com",
-      "website": "http://ewmaintenance.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.44,
-      "openingHours": null,
-      "lat": 36.56305,
-      "lon": -79.46746,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115864973155380",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-a93a9b1f-c199-4bd4-b750-e36e5dce5915",
       "name": "Unique Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-e99e66bf-90ca-4255-9e22-7483ce5f11af",
       "name": "Roto Rooter Plumbers",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-05bff5fd-42ec-4799-ab79-cde7e92405c1",
       "name": "J-rock Plumbing",
       "niche": "plumbing",
@@ -304,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-11fe78dd-2a56-45ee-825c-3d5d9c935fc9",
-      "name": "Roto-Rooter Danville, VA",
-      "niche": "plumbing",
-      "citySlug": "danville",
-      "stateCode": "VA",
-      "address": "742 Memorial Dr, Danville, VA, 24541",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/danvilleva/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.87,
-      "openingHours": null,
-      "lat": 36.58597,
-      "lon": -79.39503,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-1d60c38c-265f-4b95-875d-06cebc296eaf",
       "name": "Malcolm Lewis Plumbing & Heating",
       "niche": "plumbing",
@@ -352,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

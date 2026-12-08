@@ -14,12 +14,36 @@
     "lon": -76.7315,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-3dc4e29b-2420-4fd0-9eee-cad0b247edf5",
+      "name": "Regal Plumbing, Heating and A/C",
+      "niche": "plumbing",
+      "citySlug": "york",
+      "stateCode": "PA",
+      "address": "149 S Tremont St, York, PA, 17403",
+      "phone": "(717) 843-7027",
+      "email": "regal.mike@comcast.net",
+      "website": "http://www.regalofyork.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.61,
+      "openingHours": null,
+      "lat": 39.96697,
+      "lon": -76.70813,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-21e6c232-2aa1-45fe-a245-dbc37a46a62f",
       "name": "F.W. Behler",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103413007958289",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-cb4aa3f4-faf9-446c-a799-d7d9be32c859",
       "name": "RE Sanders Inc",
       "niche": "plumbing",
@@ -63,32 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/297927663700085",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-ba090227-86e6-47e2-825b-99d6106be450",
-      "name": "Regal Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "711 McKenzie St, York, PA, 17401",
-      "phone": "(717) 843-7027",
-      "email": "regal.mike@comcast.net",
-      "website": "http://www.regalplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.44,
-      "openingHours": null,
-      "lat": 39.95377,
-      "lon": -76.71976,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/484184655089688",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107447432628710",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/209299075850950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-3dc4e29b-2420-4fd0-9eee-cad0b247edf5",
-      "name": "Regal Plumbing, Heating and A/C",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "149 S Tremont St, York, PA, 17403",
-      "phone": "(717) 843-7027",
-      "email": null,
-      "website": "http://www.regalofyork.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.61,
-      "openingHours": null,
-      "lat": 39.96697,
-      "lon": -76.70813,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-e1456f45-8498-43ab-9437-d1ed652051f8",
       "name": "R D Heller Plumbing Heating A/C-Electrical",
       "niche": "plumbing",
@@ -175,7 +151,7 @@
       "website": "http://www.rdhellerinc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.14,
+      "score": 61.99,
       "openingHours": null,
       "lat": 39.95085,
       "lon": -76.776,
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138927619639450",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b3ac094b-973e-4882-9b8f-f96770be5d7a",
       "name": "1A Bruce's Plumbing, HVAC, & Remodeling",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-f805277c-3b75-4488-b795-ee6dc89e9895",
       "name": "Wilbur Henry Plumbing Heating and AC",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-e4de3c1c-adda-418f-998c-15779d30cbba",
       "name": "Advanced Heating Cooling & Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-c33710e5-6355-4cc5-8b72-885bc82af50c",
       "name": "Foundation Plumbing & Heating",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-fe9160c7-7f6d-41f7-b2dc-5bf072f7db9b",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "1821 Monroe St, York, PA, 17404",
-      "phone": "(717) 751-4447",
-      "email": null,
-      "website": "https://www.rotorooter.com/yorkpa/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.26,
-      "openingHours": null,
-      "lat": 39.95181,
-      "lon": -76.76738,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-6324f4a2-9659-4d0c-9c76-37fd4871ea45",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-d2041eee-6dd9-4f45-ad3e-f1ee53a3f07c",
       "name": "Water Place",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-2dae7585-1436-47af-9996-787a13c84515",
       "name": "York Plumbing-Heating-Cooling & Drain Cleaning",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-7f542db0-b306-4daf-885e-9b0c8c5be871",
       "name": "Ron Bollman Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
+      "id": "osm-node-5994747905",
+      "name": "Emergency Rooter Services",
+      "niche": "plumbing",
+      "citySlug": "york",
+      "stateCode": "PA",
+      "address": "2972 Harford Circle, York, PA 17404",
+      "phone": "(717) 600-6548",
+      "email": null,
+      "website": "https://24emergencyrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.81,
+      "openingHours": "24/7",
+      "lat": 40.01257,
+      "lon": -76.7626,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/5994747905",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 16,
       "id": "ov-df5644c7-743a-4704-ad9c-876603cb29f0",
       "name": "R S Bortner Inc Plumbing",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-042aedeb-28ba-4d41-b119-462180354a53",
       "name": "Rehm Plumbing, Heating, HVAC, Air Conditioning & Electrical",
       "niche": "plumbing",
@@ -444,62 +420,14 @@
       "lat": 39.98018,
       "lon": -76.74695,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-012f80a5-4f5b-4635-a3ff-f17d9c46f34d",
-      "name": "Roto-Rooter Sewer & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "1821 Monroe St, York, PA, 17404",
-      "phone": "(717) 751-4447",
-      "email": null,
-      "website": "http://www.rotorooteryork.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": null,
-      "lat": 39.95205,
-      "lon": -76.76071,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "osm-node-5994747905",
-      "name": "Emergency Rooter Services",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "2972 Harford Circle, York, PA 17404",
-      "phone": "(717) 600-6548",
-      "email": null,
-      "website": "https://24emergencyrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.91,
-      "openingHours": "24/7",
-      "lat": 40.01257,
-      "lon": -76.7626,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/5994747905",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-12505b80-b67b-45f1-9ee7-186de40bc1cb",
       "name": "Drain King Plumbing",
       "niche": "plumbing",
@@ -520,58 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-2f4a438d-0d60-48a2-b042-638302d2c4ff",
-      "name": "Roto Rooter - York",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "1732 W King St, York, PA, 17404-5619",
-      "phone": "(717) 751-4447",
-      "email": null,
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.16,
-      "openingHours": null,
-      "lat": 39.94758,
-      "lon": -76.76467,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "osm-way-1536597933",
-      "name": "R.D. Heller Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "york",
-      "stateCode": "PA",
-      "address": "2390 West Market Street, York, PA 17404",
-      "phone": "(717) 764-9485",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.09,
-      "openingHours": null,
-      "lat": 39.95083,
-      "lon": -76.776,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/1536597933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 19,
       "id": "ov-737fed93-a164-4485-a751-cbb1a12259ca",
       "name": "Roto-Rooter York, PA",
       "niche": "plumbing",
@@ -591,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 20,
       "id": "ov-349c971e-9d25-467c-9276-fa453186f215",
       "name": "West End Plumbing & Heating",
       "niche": "plumbing",
@@ -616,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-985b7237-5ed9-4b69-9eb8-1650b470d08b",
       "name": "M&M Plumbing and HVAC LLC",
       "niche": "plumbing",
@@ -639,8 +519,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100680249050844",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

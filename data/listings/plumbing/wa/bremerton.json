@@ -14,9 +14,9 @@
     "lon": -122.7122,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107172256007165",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/377383525720723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,19 +136,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-b8b20019-c14e-4260-b06f-4087ce167b05",
-      "name": "Kitsap Plumbers Group",
+      "id": "ov-ccdc5e8e-544d-486b-9ac6-aa53393b2b7e",
+      "name": "Belfair Plumbing & Drain Service",
       "niche": "plumbing",
       "citySlug": "bremerton",
       "stateCode": "WA",
-      "address": "3121 Chico Way Nw Ste A, Bremerton, WA, 98312-1351",
-      "phone": "(360) 373-2859",
+      "address": "3121 Chico Way NW, Bremerton, WA, 98312-1351",
+      "phone": "(360) 275-0203",
       "email": null,
-      "website": "https://kitsaphba.com/",
+      "website": "https://www.robisonplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.06,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-51ce9903-1583-4924-88b9-e12012b9b6e5",
-      "name": "Robison Mechanical",
-      "niche": "plumbing",
-      "citySlug": "bremerton",
-      "stateCode": "WA",
-      "address": "3121 Chico Way Nw Ste A, Bremerton, WA, 98312-1351",
-      "phone": "(360) 405-6740",
-      "email": null,
-      "website": "https://robison-mechanical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.06,
-      "openingHours": null,
-      "lat": 47.592,
-      "lon": -122.71049,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-3072f88f-3d83-4c04-bddc-c66c73cddbde",
       "name": "Service Plumbing Group",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 47.50719,
       "lon": -122.74745,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-c307223f-923e-473a-ae92-7b53cec86bca",
       "name": "Randklev Plumbing",
       "niche": "plumbing",
@@ -231,56 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/560264527176962",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-ccdc5e8e-544d-486b-9ac6-aa53393b2b7e",
-      "name": "Belfair Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "bremerton",
-      "stateCode": "WA",
-      "address": "3121 Chico Way NW, Bremerton, WA, 98312-1351",
-      "phone": "(360) 275-0203",
-      "email": null,
-      "website": "https://www.robisonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.96,
-      "openingHours": null,
-      "lat": 47.592,
-      "lon": -122.71049,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-0c923db7-a51d-4816-bdad-a2fb4d5e09c5",
-      "name": "Plumbers & Fitters Apprentice",
-      "niche": "plumbing",
-      "citySlug": "bremerton",
-      "stateCode": "WA",
-      "address": "7715 Eldorado Blvd NW, Bremerton, WA, 98312-1106",
-      "phone": "(360) 698-5893",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 33.87,
-      "openingHours": null,
-      "lat": 47.6335,
-      "lon": -122.72581,
-      "categories": [
-        "education"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154481144589158",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

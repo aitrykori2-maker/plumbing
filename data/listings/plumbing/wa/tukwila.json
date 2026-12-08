@@ -14,36 +14,12 @@
     "lon": -122.2727,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-6063bca4-02cb-414a-8fa2-89debc8b168a",
-      "name": "Chipper Plumbing and Radiant",
-      "niche": "plumbing",
-      "citySlug": "tukwila",
-      "stateCode": "WA",
-      "address": "617 Industry Dr, Tukwila, WA, 98188",
-      "phone": "(425) 333-2754",
-      "email": "chipper@callchipper.com",
-      "website": "https://chipperplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.29,
-      "openingHours": null,
-      "lat": 47.45295,
-      "lon": -122.24774,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/145037156112073",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-f11593da-57af-4910-b1f7-7ce3195326f7",
       "name": "Harts Plumbers, Electricians, & HVAC Technicians",
       "niche": "plumbing",
@@ -51,11 +27,11 @@
       "stateCode": "WA",
       "address": "617 Industry Dr, Tukwila, WA, 98188",
       "phone": "(425) 358-8260",
-      "email": null,
+      "email": "chipper@callchipper.com",
       "website": "https://hartsservices.com/locations/renton/?utm_source=yext&utm_medium=listing&utm_campaign=napu_renton",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.66,
+      "score": 67.66,
       "openingHours": null,
       "lat": 47.45274,
       "lon": -122.24773,
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-e98dc7c0-6aa9-4bf9-ac75-7298b695ca41",
       "name": "Zoltan The Plumber",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-2312548a-4b59-4304-b653-acaac5e2daf2",
       "name": "All Phase Plumbing",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-9e112439-ff7f-4590-836d-5da658095a8a",
       "name": "Aqualine Plumbing, Electrical and Heating LLC",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d0b50712-97c4-499d-85b7-9c3d2b0db821",
       "name": "Ocean Park Mechanical Inc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-f60724e5-e049-42d3-8764-2687ce5005da",
       "name": "State Mechanical Company",
       "niche": "plumbing",
@@ -184,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-41e2a843-6c63-453c-bf13-8db84778e1e0",
-      "name": "Garys Pipelining & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "tukwila",
-      "stateCode": "WA",
-      "address": "14101 Interurban Ave S Unit 78-B, Tukwila, WA, 98168-4647",
-      "phone": "(206) 535-8460",
-      "email": null,
-      "website": "https://garyspipelining.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.15,
-      "openingHours": null,
-      "lat": 47.47644,
-      "lon": -122.26001,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-5c480203-693b-47fa-a3fc-00b1a7ee6e3b",
       "name": "Joe The Pro Plumbing, Septic, Sewer, Heating & Air",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-bd7ed98b-7ca7-4249-bd51-ca7366b40057",
       "name": "Repipe Specialists",
       "niche": "plumbing",
@@ -255,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108157102379617",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-f6745789-092a-45c2-91f8-2740bbf7df89",
       "name": "True Blue Plumbing Northwest",
       "niche": "plumbing",
@@ -276,14 +228,14 @@
       "lat": 47.45469,
       "lon": -122.24575,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-dcd70085-f4c4-4d5d-8f3b-9436feb2efe6",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -303,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1301290446568248",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-2765c7d6-a373-4be5-bbec-131c47b2ff33",
       "name": "Joe's 2 Sons Plumbing",
       "niche": "plumbing",
@@ -328,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

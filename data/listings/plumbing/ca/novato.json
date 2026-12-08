@@ -14,9 +14,9 @@
     "lon": -122.5576,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 24,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/867914449959563",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/521894477841759",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113563235360160",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-3f2e2690-61b5-485b-a05f-a6c321475138",
+      "name": "Zaragoza Plumbing",
+      "niche": "plumbing",
+      "citySlug": "novato",
+      "stateCode": "CA",
+      "address": "28 Pamaron Way, Novato, CA, 94949-6219",
+      "phone": "(415) 883-7168",
+      "email": null,
+      "website": "https://zaragozaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.13,
+      "openingHours": null,
+      "lat": 38.06575,
+      "lon": -122.53136,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-45fde9e8-b0b2-408f-9859-1784ad554429",
       "name": "Zaragoza Plumbing Team Inc",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-531036f5-1122-4f91-a1f9-15c84b4bc156",
       "name": "Kelly Plumbing & Heating",
       "niche": "plumbing",
@@ -136,10 +160,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "id": "ov-d1e2b2ce-adb9-42bb-9f6e-84b865d307e6",
+      "name": "Roto-Rooter",
+      "niche": "plumbing",
+      "citySlug": "novato",
+      "stateCode": "CA",
+      "address": "885 Olive Ave Ste D, Novato, CA, 94945",
+      "phone": "(415) 898-2700",
+      "email": null,
+      "website": "https://www.rotorooter.com/novatoca/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.4,
+      "openingHours": null,
+      "lat": 38.10742,
+      "lon": -122.56971,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-af723f55-7008-478c-a951-070a4535cc69",
       "name": "Plumbing Repair Specialists",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-f5de1ce0-1d43-4867-92ed-16b7ec7fa2c3",
       "name": "Bragg Cooling, Heating & Plumbing",
       "niche": "plumbing",
@@ -184,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/braggplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-efa1ae9a-1b39-46d1-b6da-4ada6c565526",
       "name": "Benjamin Franklin Plumbing Novato",
       "niche": "plumbing",
@@ -208,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-b1609429-9548-44ce-890e-2c80bac5ace1",
       "name": "Peter Levi Plumbing, Heating, Cooling, Drains",
       "niche": "plumbing",
@@ -232,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-9c89e3e8-ec12-4086-a096-250e27d9fc9d",
       "name": "Gene Burch Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -256,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-fac9b817-b389-4e23-9db6-8857c08c1b45",
-      "name": "S Waters Plumbing",
-      "niche": "plumbing",
-      "citySlug": "novato",
-      "stateCode": "CA",
-      "address": "28 Pamaron Way Ste D, Novato, CA, 94949-6219",
-      "phone": "(415) 883-7168",
-      "email": null,
-      "website": "https://swatersplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 38.06575,
-      "lon": -122.53136,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-1dc9898d-0f5c-469e-973b-797aa770d1a7",
       "name": "J. Pontes Plumbing",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-cc155aaf-c066-4426-b4e9-72de57559d77",
       "name": "John's Plumbing & Sewer Service",
       "niche": "plumbing",
@@ -328,31 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-d1e2b2ce-adb9-42bb-9f6e-84b865d307e6",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "novato",
-      "stateCode": "CA",
-      "address": "885 Olive Ave Ste D, Novato, CA, 94945",
-      "phone": "(415) 898-2700",
-      "email": null,
-      "website": "https://www.rotorooter.com/novatoca/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.3,
-      "openingHours": null,
-      "lat": 38.10742,
-      "lon": -122.56971,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/708070859060465",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -399,35 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1808285352814823",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-904c10b0-0a7d-4839-908e-26a2944bfd4a",
-      "name": "Marin Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "novato",
-      "stateCode": "CA",
-      "address": "885 Olive Ave Ste D, Novato, CA, 94945",
-      "phone": "(415) 898-2700",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.37,
-      "openingHours": null,
-      "lat": 38.1111,
-      "lon": -122.56797,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-ed3bea57-efe3-477b-9194-7ccc8016c3c0",
       "name": "Marin H2o",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1292747513911504",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-082bbb5f-0ef5-4402-bd0a-9f6e710bfb05",
       "name": "Driptech Plumbing Solutions",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-890073f6-6098-4649-bc88-dd11344c498a",
       "name": "Blackstone Daniel L",
       "niche": "plumbing",
@@ -496,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-3f2e2690-61b5-485b-a05f-a6c321475138",
-      "name": "Zaragoza Plumbing",
-      "niche": "plumbing",
-      "citySlug": "novato",
-      "stateCode": "CA",
-      "address": "28 Pamaron Way, Novato, CA, 94949-6219",
-      "phone": null,
-      "email": null,
-      "website": "https://zaragozaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.13,
-      "openingHours": null,
-      "lat": 38.06575,
-      "lon": -122.53136,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-a076c620-7555-4ca1-b2ef-981edba81a35",
       "name": "Bill Johnson Plumbing",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/312190598894987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-40ffb470-e937-4ff9-a86e-e88d7bf2eef3",
       "name": "United V I Plumbing",
       "niche": "plumbing",
@@ -567,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100140986142518",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-0ec2dc99-a80c-414f-99f6-edc6e7596622",
       "name": "Clear Flow Plumbing",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-46bbb4b0-729f-489a-ad38-ead07d8adb89",
       "name": "Mr. Drain Plumbing",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-2ee057be-5c44-46e7-a890-414fbfb0b3f8",
       "name": "Hard Working American Plumbing",
       "niche": "plumbing",
@@ -640,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

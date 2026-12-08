@@ -14,36 +14,12 @@
     "lon": -72.2531,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "osm-way-425984457",
-      "name": "The Granite Group",
-      "niche": "plumbing",
-      "citySlug": "lebanon",
-      "stateCode": "NH",
-      "address": "266 Mechanic Street, Lebanon, NH 03766",
-      "phone": "(603) 442-6490",
-      "email": "lebanonsales@thegranitegroup.com",
-      "website": "https://www.thegranitegroup.com/Locations/new-hampshire/lebanon",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.29,
-      "openingHours": "Mo-Fr 07:00-16:30",
-      "lat": 43.63822,
-      "lon": -72.27846,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/425984457",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-a05c7eb7-271a-469c-8b6e-b256f7368dab",
       "name": "M E Pierce Plumbing and Heating",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1159341124234436",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-0d98caf0-5de9-4cd4-9b39-899313a574b2",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -88,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "osm-way-934511862",
-      "name": "Stateline Sports",
-      "niche": "plumbing",
-      "citySlug": "lebanon",
-      "stateCode": "NH",
-      "address": "179 Mechanic Street, Lebanon, NH",
-      "phone": "(603) 298-8090",
-      "email": null,
-      "website": "https://statelinesports.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.37,
-      "openingHours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00",
-      "lat": 43.63821,
-      "lon": -72.26818,
-      "categories": [
-        "sports"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/934511862",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-8a426e3e-4d14-425e-853d-e4988cdb90b0",
       "name": "Jerm's Home Services",
       "niche": "plumbing",
@@ -135,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/679973365463162",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

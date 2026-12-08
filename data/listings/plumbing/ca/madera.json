@@ -15,35 +15,11 @@
     "timezone": "America/Los_Angeles"
   },
   "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-07ce9e63-b3f2-4e5b-be93-ddc509771ce1",
-      "name": "All Weather Air Conditioning Heating Refrigeration & Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "madera",
-      "stateCode": "CA",
-      "address": "115 W Central Ave, Madera, CA, 93637",
-      "phone": "(559) 395-4704",
-      "email": null,
-      "website": "http://www.allweatherca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.49,
-      "openingHours": null,
-      "lat": 36.96779,
-      "lon": -120.06812,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-f790db39-769e-43ce-920f-c00cd6d1e612",
       "name": "Boxer Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-e2fdad46-0b4b-473d-b612-2593f1a0fa02",
       "name": "Lee's Air, Plumbing, & Heating",
       "niche": "plumbing",
@@ -88,7 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-f5d29efa-6836-43c8-a59a-c2a3d4df5b2a",
+      "name": "All Weather Air Conditioning Heating Refrigeration & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "madera",
+      "stateCode": "CA",
+      "address": "2370 W Cleveland Ave Ste 133, Madera, CA, 93637",
+      "phone": "(559) 871-9533",
+      "email": null,
+      "website": "https://allweatherairconditioningheatingrefrigeration.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.35,
+      "openingHours": null,
+      "lat": 36.97431,
+      "lon": -120.0866,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/967845546420018",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/625189794018673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

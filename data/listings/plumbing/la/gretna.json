@@ -14,12 +14,36 @@
     "lon": -90.0515,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-b822d0c9-1e04-46bf-9d7e-af394956c200",
+      "name": "West Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "gretna",
+      "stateCode": "LA",
+      "address": "1415 Hancock St, Gretna, LA, 70053",
+      "phone": "(504) 382-0973",
+      "email": "wp@westservicesllc.com",
+      "website": "https://www.westplumbing.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.43,
+      "openingHours": null,
+      "lat": 29.92472,
+      "lon": -90.04864,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-0d137692-7b4b-4fcd-a0e5-f11cf41a8955",
       "name": "Noel's Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/662474117212214",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-4aee6995-ead0-4ec3-9bc9-9b6889f1a0d8",
       "name": "Advance Plumbing & Heating",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/519299098205088",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-cdcf06b6-a431-4ad3-94f4-6ec3cc3c32e5",
       "name": "Anywhere Plumbing Repair Inc",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-b822d0c9-1e04-46bf-9d7e-af394956c200",
-      "name": "West Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "gretna",
-      "stateCode": "LA",
-      "address": "1415 Hancock St, Gretna, LA, 70053",
-      "phone": "(504) 382-0973",
-      "email": null,
-      "website": "https://www.westplumbing.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.43,
-      "openingHours": null,
-      "lat": 29.92472,
-      "lon": -90.04864,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-e43229d4-42bf-43f7-804c-a78c32a8d807",
-      "name": "West Services LLC",
-      "niche": "plumbing",
-      "citySlug": "gretna",
-      "stateCode": "LA",
-      "address": "1415 Hancock St, Gretna, LA, 70053-3234",
-      "phone": "(504) 382-0973",
-      "email": "wp@westservicesllc.com",
-      "website": "https://www.westplumbing.biz/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.74,
-      "openingHours": null,
-      "lat": 29.92474,
-      "lon": -90.04846,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/251471345041207",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-df6bcb86-709b-4c14-8da0-ebdd0da649f0",
       "name": "Byrd's Mechanical & Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-1f1b5223-8122-410f-a2a8-35120b5f12f8",
       "name": "Boudreaux's Plumbing Inc",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-ecff9190-b83d-40a1-858d-d061095d134a",
       "name": "High Class Plumbing LLC",
       "niche": "plumbing",
@@ -220,10 +196,10 @@
       "address": "2761 Highland Dr N, Gretna, LA, 70056-7712",
       "phone": "(504) 215-3918",
       "email": "mattdiesel85@gmail.com",
-      "website": "https://www.bbb.org/en/us/code-of-business-practices/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 47.14,
+      "score": 39.14,
       "openingHours": null,
       "lat": 29.87377,
       "lon": -90.03159,
@@ -231,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/706453382540692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -84.4224,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 101,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-58f27945-baed-49a8-8e09-368563f67a10",
+      "name": "Plumbing Express",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "3050 Presidential Dr Ste 202, Atlanta, GA, 30340-3916",
+      "phone": "(404) 236-6535",
+      "email": "info@plumbingexpress.com",
+      "website": "https://www.plumbingexpress.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 70.94,
+      "openingHours": "Mo-Fr 07:00-20:00, Sa 07:00-17:00",
+      "lat": 33.88816,
+      "lon": -84.26226,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-8837dc32-5c99-409e-b182-3e9258b6fd69",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-cb4c4589-fa41-4dfd-a58a-c9e64a758160",
       "name": "Atlanta's Best Price Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-ac74999b-f243-44f1-8827-f9977fc7ab79",
       "name": "Zippy Plumber",
       "niche": "plumbing",
@@ -88,34 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-0229100b-31ca-46f2-aaa1-2bcffdcd4ed9",
-      "name": "Atlantis Plumbing",
+      "rank": 5,
+      "id": "ov-69485bde-f26a-49fb-9dff-e266b675e6a9",
+      "name": "Atlantis Plumbing & Leak Detection",
       "niche": "plumbing",
       "citySlug": "atlanta",
       "stateCode": "GA",
-      "address": "30 Clifton St NE, Atlanta, GA, 30317",
+      "address": "691 John Wesley Dobbs Ave NE Unit W, Atlanta, GA, 30312",
       "phone": "(770) 505-8570",
       "email": "mikewhitma@aol.com",
-      "website": "http://www.atlantisplumbing.com/",
+      "website": "https://www.atlantisplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.76,
+      "score": 66.06,
       "openingHours": null,
-      "lat": 33.75429,
-      "lon": -84.3321,
+      "lat": 33.75943,
+      "lon": -84.3648,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-5a0190e1-4d98-4fcd-903d-52dc0d53021f",
       "name": "J.R. Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-54e186d8-9404-431d-be79-36af8e70ba9b",
       "name": "Fix & Flow Plumbing Co.",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/fixandflow",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-6005105c-cf85-4f52-be36-d6db0c87ce53",
       "name": "A Town Septic",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-679cf308-a3ac-42a8-b054-921e5de7cc2e",
       "name": "HydroTech",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134309920602489",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-6d1ed61a-3d80-4f57-9b20-3cd60567afd9",
       "name": "Pipedreamz Plumbing",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/583469901817878",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-fcab08d7-e895-40ad-bf23-f7a4a52da9c5",
       "name": "Five Star Cooling",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1445877195705917",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-1958e705-ea91-4e0a-96d8-33fd754128ab",
       "name": "Rocket Plumbing, LLC",
       "niche": "plumbing",
@@ -279,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106993054416974",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-74206472-568f-4831-9729-80d5c01d042b",
       "name": "Ansley Park Plumbing",
       "niche": "plumbing",
@@ -303,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151815798194180",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-7c15b587-ba7b-4bc1-b68e-2e053df05f4b",
       "name": "Parker Plumbing Co.",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-e4ed7192-6cc1-44fd-ac44-270bae89a74d",
       "name": "D Best Electrical And Plumbing Services",
       "niche": "plumbing",
@@ -351,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/516430815421978",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-87d2ee3f-12b6-41d5-a1fd-12e1df1ab885",
       "name": "Fix It Quick Plumbing and Sewer Service",
       "niche": "plumbing",
@@ -376,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-85af58f0-dc8a-42e8-ad03-53b6bbcc50d2",
       "name": "Cowan Supply",
       "niche": "plumbing",
@@ -399,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/141256942625569",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-85a38941-7829-4395-af00-956272dd3a0f",
       "name": "The Dunwoody Plumber",
       "niche": "plumbing",
@@ -423,32 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/229340677437830",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-d4d08a0b-fae9-4ff4-9d36-92c8660b4ac2",
-      "name": "Zoom Plumbing",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "2828 Christopher Ct, Atlanta, GA, 30360",
-      "phone": "(770) 551-1111",
-      "email": "zoomplumbing@gmail.com",
-      "website": "http://www.zoomplumbingatlanta.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.14,
-      "openingHours": null,
-      "lat": 33.95089,
-      "lon": -84.28347,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/zoomplumbing01",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -471,35 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/932141140265977",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
-      "id": "osm-node-14395073433",
-      "name": "Plumbing Express - Atlanta Repipe Specialists",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "3050 Presidential Drive, Atlanta, GA 30340",
-      "phone": "(404) 236-6535",
-      "email": "info@plumbingexpress.com",
-      "website": "https://plumbingexpress.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 62.49,
-      "openingHours": "Mo-Fr 07:00-20:00, Sa 07:00-17:00",
-      "lat": 33.88701,
-      "lon": -84.26378,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14395073433",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
       "id": "ov-5b5c0ac2-6644-43e5-b2ff-99121fb151f0",
       "name": "Toto USA Lakewood Office",
       "niche": "plumbing",
@@ -519,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162689053758740",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-cffaabb5-ccd1-4593-9465-e7d60c7e80ac",
       "name": "Kohler Signature Store",
       "niche": "plumbing",
@@ -543,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191669864831914",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-ad29f8b9-c72c-47ac-aec8-bcf62fd265e4",
       "name": "Head's Plumbing Sales & Service, Inc.",
       "niche": "plumbing",
@@ -568,34 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-7d36a531-27b6-4dc6-a219-d5a0a59b9884",
-      "name": "Plumbing Express",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "3731 Northcrest Rd Ste 19, Atlanta, GA, 30340",
-      "phone": "(770) 452-8636",
-      "email": null,
-      "website": "https://www.plumbingexpress.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.79,
-      "openingHours": null,
-      "lat": 33.89989,
-      "lon": -84.25256,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-a216be51-9a73-4c31-b8aa-105b89492e98",
       "name": "J W Ayers Plumbing Inc",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-243ed6a9-ae8c-468b-bf50-60a385414567",
       "name": "Tuxedo Mechanical and Plumbing",
       "niche": "plumbing",
@@ -639,11 +591,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197091987670",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
+      "id": "ov-efb6521f-f306-42d7-ba75-3bd8532051b0",
+      "name": "Pv Heating, Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "3605 Clearview Pkwy, Atlanta, GA, 30340-2114",
+      "phone": "(470) 223-6782",
+      "email": null,
+      "website": "http://www.pvhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.58,
+      "openingHours": null,
+      "lat": 33.88103,
+      "lon": -84.27,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 26,
       "id": "ov-a1a01d98-ac87-4560-b82d-eb2be6799398",
       "name": "Royal Flush Plumbing of Doraville",
       "niche": "plumbing",
@@ -664,34 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbing_royal",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-fd765422-8ff2-4d9f-a4c5-3d5f989796ea",
-      "name": "PV Heating, Cooling and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "3605 Clearview Pkwy, Atlanta, GA, 30340",
-      "phone": "(404) 798-9672",
-      "email": null,
-      "website": "http://www.pvhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 33.8975,
-      "lon": -84.26802,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-0fca4815-8fdc-48b2-9369-fab1222d0579",
       "name": "Ridgeway Plumbing Atlanta",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-9264d426-20fd-44cd-868b-8353ac0633c6",
       "name": "Rooter Rooter",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-c465a1c1-beea-4f3e-a276-7a05bd281cb3",
       "name": "Assured Comfort Heating, Air, Plumbing",
       "niche": "plumbing",
@@ -760,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-5cda49b5-a908-46d0-9f73-8f1f4b192e29",
       "name": "McAtee Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -784,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-ea4cfff5-fabf-4d03-834d-02dc17d514e2",
       "name": "Acapx, Llc",
       "niche": "plumbing",
@@ -808,58 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-69485bde-f26a-49fb-9dff-e266b675e6a9",
-      "name": "Atlantis Plumbing & Leak Detection",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "691 John Wesley Dobbs Ave NE Unit W, Atlanta, GA, 30312",
-      "phone": "(770) 505-8570",
-      "email": null,
-      "website": "https://www.atlantisplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.06,
-      "openingHours": null,
-      "lat": 33.75943,
-      "lon": -84.3648,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-b4ab1631-bc1a-4ee6-bbb2-55f2bd9e8f9f",
-      "name": "Ciot Atlanta Showroom | Wood, Marble, Porcelain, Mosaics, Ceramic Tile, Plumbing",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "2060 Defoor Hills Rd NW, Atlanta, GA, 30318-2205",
-      "phone": "(404) 941-7420",
-      "email": null,
-      "website": "https://ciot.com/detroit_en",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 33.8126,
-      "lon": -84.43168,
-      "categories": [
-        "tile_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-60ad1f6b-c86b-4409-8f17-5e9d5d4d1c7e",
       "name": "M & S Plumbing Services",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-49044b63-02a8-4349-bd87-332706c2556d",
       "name": "Atlanta Affordable Plumbers",
       "niche": "plumbing",
@@ -904,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-35437c28-1345-4d2e-99b8-c24b9758e252",
       "name": "Master Air",
       "niche": "plumbing",
@@ -928,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-829f074b-3892-49ec-af5a-7b7cdef218d3",
       "name": "Atlanta Plumbing & Drain CO",
       "niche": "plumbing",
@@ -948,14 +852,14 @@
       "lat": 33.76692,
       "lon": -84.34906,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-8daaf08f-a2c9-4218-a544-d34af3ae1b05",
       "name": "Earth Care",
       "niche": "plumbing",
@@ -976,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-188123ba-286b-4a45-af00-6bf779336992",
       "name": "Atlanta Water Heaters",
       "niche": "plumbing",
@@ -1000,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 38,
       "id": "ov-df30acdb-0c6b-4049-8e39-982e0aebf1bf",
       "name": "ClearDrain Atlanta Plumber",
       "niche": "plumbing",
@@ -1023,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/203842809489628",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 39,
       "id": "ov-ca01425b-a12b-45bc-81a5-f0027f4f58e7",
       "name": "Ridgeway Mechanical",
       "niche": "plumbing",
@@ -1048,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 40,
       "id": "ov-03ff5ac4-bdb7-4eaf-a40a-7d0caf476e71",
       "name": "Morningside Plumbing",
       "niche": "plumbing",
@@ -1072,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-a0505075-6438-4ab6-b745-f24d40bb9366",
       "name": "Outdoor Irrigation Services of Atlanta",
       "niche": "plumbing",
@@ -1096,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 42,
       "id": "ov-63018b5e-4e2b-477d-9bee-c41db8c5e827",
       "name": "24/7 Emergency Plumber Atlanta",
       "niche": "plumbing",
@@ -1120,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-7e2586cd-5ad8-420d-8844-c1ebcf9fef56",
       "name": "Blueprint Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-399eed31-d9c7-4e43-833c-e54985e7c667",
       "name": "Aames Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/thepinkplumber",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-b36a968a-6d3f-48f6-afec-7fb19664e469",
       "name": "Seagraves Plumbing",
       "niche": "plumbing",
@@ -1192,34 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-efb6521f-f306-42d7-ba75-3bd8532051b0",
-      "name": "Pv Heating, Cooling & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "3605 Clearview Pkwy, Atlanta, GA, 30340-2114",
-      "phone": "(470) 223-6782",
-      "email": null,
-      "website": "http://www.pvhvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.57,
-      "openingHours": null,
-      "lat": 33.88103,
-      "lon": -84.27,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-3441bed9-3de4-473b-b011-6d902c235a1b",
       "name": "Buckhead Plumbing & HVAC",
       "niche": "plumbing",
@@ -1236,14 +1116,14 @@
       "lat": 33.8503,
       "lon": -84.37039,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-92c99f8c-cf53-4ade-af48-e178ef2ff6b4",
       "name": "A. T. L. Drain - A - Way",
       "niche": "plumbing",
@@ -1264,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-0e8708ed-41b8-4a56-8b68-86effc0e5082",
       "name": "Bluefrog Plumbing + Drain of Sandy Springs",
       "niche": "plumbing",
@@ -1288,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "ov-2efc0fdb-0076-4f0b-b699-cd5420338114",
       "name": "The Plumber Atlanta",
       "niche": "plumbing",
@@ -1312,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "ov-6bec78d6-414f-4287-878f-d42b734dd400",
       "name": "Atlanta Plumbing Experts",
       "niche": "plumbing",
@@ -1336,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-b4a72d7c-47d0-4d07-86b6-863bb8e8ae74",
       "name": "Peach Plumbing & Drain",
       "niche": "plumbing",
@@ -1356,14 +1236,14 @@
       "lat": 33.80704,
       "lon": -84.42544,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-a4ddaace-2420-4665-bf30-bf1a3d247f45",
       "name": "Tapp Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 53,
       "id": "ov-7da47e57-f6ae-4e09-ad3b-33157e345d4c",
       "name": "Brown's Plumbing",
       "niche": "plumbing",
@@ -1407,11 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/933832960059110",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-d23dd677-eab7-499d-bcae-359b71857759",
       "name": "Plumb Works Inc.",
       "niche": "plumbing",
@@ -1432,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 55,
       "id": "ov-d9db9b8c-416b-4b4c-96a5-ce1b54e87a02",
       "name": "Rw Plumbing",
       "niche": "plumbing",
@@ -1455,11 +1335,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/124698021499125",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-a96a1ed3-fe86-477a-ba1a-9f396686e9bc",
       "name": "Atlanta Plumbing Repair & Plumbers",
       "niche": "plumbing",
@@ -1480,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-0ec15439-273f-43da-a9db-e75015aa10dd",
       "name": "Atlanta Plumbing",
       "niche": "plumbing",
@@ -1504,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 58,
       "id": "ov-e60b7179-1c84-4586-b9c7-6f9b3568d4a8",
       "name": "Plumbing & Mechanical Consultants Inc",
       "niche": "plumbing",
@@ -1528,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 59,
       "id": "ov-b8f5d56a-c637-4a18-bb04-414ba1ddf01f",
       "name": "Georgia Plumbing Company",
       "niche": "plumbing",
@@ -1552,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 60,
       "id": "ov-455d6bf1-5751-45e2-aa49-39ad13d9de90",
       "name": "SERVICE PRO PLUMBING",
       "niche": "plumbing",
@@ -1576,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 61,
       "id": "ov-85b9a95e-7676-495f-95f1-2dc8f18cc35c",
       "name": "Just Plumbing",
       "niche": "plumbing",
@@ -1600,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 62,
       "id": "ov-a402f748-dd06-4d64-b5cd-a08e67d91036",
       "name": "Plumbers Atlanta Metro Services",
       "niche": "plumbing",
@@ -1620,14 +1500,14 @@
       "lat": 33.76003,
       "lon": -84.38403,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 63,
       "id": "ov-6afa5613-358f-4aff-a167-ff3e393dcbb5",
       "name": "Big Daddy Plumbing",
       "niche": "plumbing",
@@ -1644,14 +1524,14 @@
       "lat": 33.77995,
       "lon": -84.38401,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 64,
       "id": "ov-2951cae9-4bb4-4e29-8ba1-156f7b1ed4c5",
       "name": "Davis Plumbing Atlanta",
       "niche": "plumbing",
@@ -1668,14 +1548,14 @@
       "lat": 33.80912,
       "lon": -84.42099,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 65,
       "id": "ov-9805d2e6-97a9-451e-a9b2-9e26ea428052",
       "name": "Hotter Water Plumbing",
       "niche": "plumbing",
@@ -1692,14 +1572,38 @@
       "lat": 33.7204,
       "lon": -84.39339,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 66,
+      "id": "ov-fe45746d-3630-4d3d-988c-c4f820a22a09",
+      "name": "Atlanta's Best Price Plumbing & Drain Cleaning Services",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "3781 Presidential Pkwy, Atlanta, GA, 30340-3700",
+      "phone": "(404) 662-6582",
+      "email": "atlantasbestpriceplumbing@gmail.com",
+      "website": "http://atlantasbestpriceplumbingndrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.51,
+      "openingHours": null,
+      "lat": 33.8862,
+      "lon": -84.26579,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 67,
       "id": "ov-f43cff1a-90ee-48d9-93e1-253b84120e8e",
       "name": "Clarke Plumbing Atlanta",
       "niche": "plumbing",
@@ -1720,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 68,
       "id": "ov-bd578ae6-9d4e-44ff-a5f3-6d1d0604103f",
       "name": "Zippy Drain",
       "niche": "plumbing",
@@ -1744,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 69,
       "id": "ov-f1659169-49aa-4584-9fc8-527f7591ead8",
       "name": "Ridgeway Mechanical Plumbing",
       "niche": "plumbing",
@@ -1768,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 70,
       "id": "ov-41c224f5-a173-4fd0-ae17-8d16afcee864",
       "name": "24 HR Emergency Plumber Atlanta",
       "niche": "plumbing",
@@ -1792,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 71,
       "id": "ov-1642d6d5-b799-4805-aa20-86650ad772af",
       "name": "Reece Plumbing",
       "niche": "plumbing",
@@ -1816,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 72,
       "id": "ov-183bf505-0660-4437-8e1f-98bfd79ee045",
       "name": "Talon Plumbing",
       "niche": "plumbing",
@@ -1840,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 73,
       "id": "ov-50944028-9e1e-4eae-82c9-b0d05985e2ad",
       "name": "SUPPLY.com",
       "niche": "plumbing",
@@ -1864,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 74,
       "id": "ov-5ea2b8db-38e4-40d5-890d-70140dea9f57",
       "name": "Burns Valuation Consulting, Llc",
       "niche": "plumbing",
@@ -1888,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 75,
       "id": "ov-e9739796-8042-4661-8eac-6fa35ca1df61",
       "name": "Ashmel's Plumbing Co., Llc",
       "niche": "plumbing",
@@ -1912,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 76,
       "id": "ov-86cf63d5-a35a-4b32-8a55-ab40481ca7eb",
       "name": "ProXpress Plumbing Atlanta & Drain Cleaning",
       "niche": "plumbing",
@@ -1936,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 77,
       "id": "ov-8496f089-33b0-4613-8828-2e14e49f9540",
       "name": "F & S Mechanical & Plumbing Services, Inc.",
       "niche": "plumbing",
@@ -1960,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 78,
       "id": "ov-2c31b2f3-8522-420b-a0ac-fed1585e18e0",
       "name": "Plumb-it-co. Inc",
       "niche": "plumbing",
@@ -1984,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 79,
       "id": "ov-1d3725ed-321d-4366-88f4-9b64b1d16247",
       "name": "Jlr Plumbing",
       "niche": "plumbing",
@@ -2008,19 +1912,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
-      "id": "ov-84ad6356-36f7-44f2-8fed-6a6496f1e014",
-      "name": "Legwork Plumbing Solutions",
+      "rank": 80,
+      "id": "ov-c0e2a9ca-d124-49d3-af69-2b5419428e45",
+      "name": "Heating And Air",
       "niche": "plumbing",
       "citySlug": "atlanta",
       "stateCode": "GA",
       "address": "201 17th St Nw Ste 300, Atlanta, GA, 30363-1191",
-      "phone": "(404) 917-7128",
+      "phone": "(678) 837-2501",
       "email": null,
-      "website": "http://www.legworkplumbing.com/",
+      "website": "https://mooreheatingair.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 48.09,
@@ -2028,38 +1932,14 @@
       "lat": 33.79161,
       "lon": -84.39459,
       "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 85,
-      "id": "ov-fe45746d-3630-4d3d-988c-c4f820a22a09",
-      "name": "Atlanta's Best Price Plumbing & Drain Cleaning Services",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "3781 Presidential Pkwy, Atlanta, GA, 30340-3700",
-      "phone": "(404) 662-6582",
-      "email": "atlantasbestpriceplumbing@gmail.com",
-      "website": "http://atlantasbestpriceplumbingndrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.9,
-      "openingHours": null,
-      "lat": 33.8862,
-      "lon": -84.26579,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/229374368084",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 81,
       "id": "ov-07b9c52a-dd7a-4568-9932-0a59a38e0c2c",
       "name": "D BEST Plumbing",
       "niche": "plumbing",
@@ -2079,11 +1959,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/145981827324618",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 82,
       "id": "ov-a852f759-88f5-4221-925b-d6cfe1027813",
       "name": "Dark Electrical 2.0",
       "niche": "plumbing",
@@ -2104,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 83,
       "id": "ov-479e5f1d-0369-47ff-8e49-de742452025a",
       "name": "Straight Up Plumbing & Renovations",
       "niche": "plumbing",
@@ -2127,35 +2007,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/405961672593558",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
-      "id": "ov-9fc48ab7-de4b-4844-8f1c-abe3aa83e6e7",
-      "name": "Georgia Plumbing Careers",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "374 Maynard Ter SE, Atlanta, GA, 30316-1700",
-      "phone": "(404) 373-5778",
-      "email": "jwade@ua72.org",
-      "website": "https://www.georgiaplumbingcareers.com/join-us",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.63,
-      "openingHours": null,
-      "lat": 33.74372,
-      "lon": -84.33408,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105026271861293",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 90,
+      "rank": 84,
       "id": "ov-b308ca84-f8e1-40aa-bea4-9b722d71ae95",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -2175,11 +2031,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1189993474189522",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 85,
       "id": "ov-5dd11091-2fc2-40df-8ab2-fa79cc349324",
       "name": "Hldobbinsservices",
       "niche": "plumbing",
@@ -2199,11 +2055,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/785820964625162",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 86,
       "id": "ov-f5898dff-1ebb-480a-bbae-7622a83f06b5",
       "name": "Joe the Atlanta Plumber",
       "niche": "plumbing",
@@ -2220,38 +2076,14 @@
       "lat": 33.66391,
       "lon": -84.51331,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 93,
-      "id": "ov-c0e2a9ca-d124-49d3-af69-2b5419428e45",
-      "name": "Heating And Air",
-      "niche": "plumbing",
-      "citySlug": "atlanta",
-      "stateCode": "GA",
-      "address": "201 17th St Nw Ste 300, Atlanta, GA, 30363-1191",
-      "phone": "(678) 837-2501",
-      "email": null,
-      "website": "https://mooreheatingair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.09,
-      "openingHours": null,
-      "lat": 33.79161,
-      "lon": -84.39459,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 87,
       "id": "ov-aa235f8d-2ba2-42e0-9a3a-0bfc77748cb7",
       "name": "Palette Plumbing",
       "niche": "plumbing",
@@ -2272,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 88,
       "id": "ov-6321d526-760e-4dc8-8b5e-ffa63351ffc8",
       "name": "Express Plumbers",
       "niche": "plumbing",
@@ -2292,14 +2124,14 @@
       "lat": 33.61445,
       "lon": -84.43925,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 89,
       "id": "ov-b3ab92ff-9831-40ee-b24a-f9422fa6b56a",
       "name": "Fulton Services",
       "niche": "plumbing",
@@ -2320,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 90,
       "id": "ov-44a1b7d7-bd06-4fa8-b992-c0f519be65b2",
       "name": "Mr. Ed's Plumbing Company",
       "niche": "plumbing",
@@ -2344,10 +2176,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 91,
       "id": "ov-55d5cd79-8f49-4fca-b482-2d6c36c417ef",
       "name": "Roberts Engineering Corp",
       "niche": "plumbing",
@@ -2368,10 +2200,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
+      "rank": 92,
       "id": "ov-5f049caa-e993-4fb7-a6f9-94039bd90b14",
       "name": "New World Solutions",
       "niche": "plumbing",
@@ -2392,31 +2224,223 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
-      "id": "ov-19aebb71-8883-4931-a5e3-611e2e567696",
-      "name": "Allgood Plumbing, Electric, Heating & Cooling",
+      "rank": 93,
+      "id": "ov-0c7967ad-d927-492d-a3e7-347d40bc0980",
+      "name": "Hvac Guyz & Plumbing",
       "niche": "plumbing",
       "citySlug": "atlanta",
       "stateCode": "GA",
-      "address": "3781 Presidential Pkwy Ste 13, Atlanta, GA, 30340-3702",
-      "phone": "(404) 602-0492",
+      "address": "1579 Monroe Dr Ne Ste 419, Atlanta, GA, 30324-5039",
+      "phone": "(470) 255-4535",
       "email": null,
-      "website": "http://agp.plumbing/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 43.5,
+      "score": 42.12,
       "openingHours": null,
-      "lat": 33.88613,
-      "lon": -84.26565,
+      "lat": 33.79791,
+      "lon": -84.36918,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-5f9a43fb-3eca-4ec5-a570-7ba0e686d7ee",
+      "name": "Roto-Rooter Atlanta, GA",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "1465 Northside Dr NW, #221, Atlanta, GA, 30318",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/atlanta/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.66,
+      "openingHours": null,
+      "lat": 33.75013,
+      "lon": -84.38853,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-86bfb5ee-6c9f-460f-b97a-de2689e4d884",
+      "name": "Quik Action Plumbing",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "1960 Woodland Hills Ave NW, Atlanta, GA, 30318-3066",
+      "phone": "(404) 351-1959",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.99,
+      "openingHours": null,
+      "lat": 33.80852,
+      "lon": -84.41927,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-916b02fe-eedc-42f5-a8b7-b3ea39267bb7",
+      "name": "Topp Quality Sewer & Drain",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "3800 Wendell Dr Sw Ste 303, Atlanta, GA, 30336-1746",
+      "phone": "(404) 344-5555",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.62,
+      "openingHours": null,
+      "lat": 33.7662,
+      "lon": -84.51714,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-89bf4591-9c3a-459b-82cf-a9fb2ebb1a4b",
+      "name": "Stg Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "2090 Dunwoody Club Dr, Atlanta, GA, 30350-5434",
+      "phone": "(678) 852-0860",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.03,
+      "openingHours": null,
+      "lat": 33.96044,
+      "lon": -84.30096,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-b457525e-7375-4dd5-830f-03331ad12508",
+      "name": "Mark Garzon Plumbing",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "662 Memorial Dr SE, Atlanta, GA, 30312-2314",
+      "phone": "(404) 588-9295",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.95,
+      "openingHours": null,
+      "lat": 33.74685,
+      "lon": -84.36584,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-8c7e6e03-9866-47db-9e5b-ca1f4a1358b4",
+      "name": "Morning Side Plumbers",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "1764 Cheshire Bridge Rd NE, Atlanta, GA, 30324-4922",
+      "phone": "(712) 274-1738",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.76,
+      "openingHours": null,
+      "lat": 33.80852,
+      "lon": -84.36498,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-740186ff-ec54-4dd0-b950-fca668023465",
+      "name": "Zoom Drain",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "5020 S Atlanta Rd Se Ste 8, Atlanta, GA, 30339-1562",
+      "phone": "(470) 285-7191",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.67,
+      "openingHours": null,
+      "lat": 33.83053,
+      "lon": -84.46064,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-0a386aa7-fe90-4849-b656-d9c513156cee",
+      "name": "DeVore & Johnson",
+      "niche": "plumbing",
+      "citySlug": "atlanta",
+      "stateCode": "GA",
+      "address": "7585 Ponce de Leon Cir NW, Atlanta, GA, 30340-3119",
+      "phone": "(470) 880-5811",
+      "email": null,
+      "website": "https://devoreandjohnson.reece.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.61,
+      "openingHours": null,
+      "lat": 33.90852,
+      "lon": -84.23976,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -117.705,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111060814936237",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-767a97c6-f283-4d43-b587-a8760e124b73",
-      "name": "Majestic",
+      "id": "ov-0f73a48d-3dc1-4038-a64d-7eadf9077b74",
+      "name": "SoCal Repipes",
       "niche": "plumbing",
       "citySlug": "laguna-niguel",
       "stateCode": "CA",
-      "address": "27324 Camino Capistrano Suite 111, Laguna Niguel, CA, 92677",
-      "phone": "(949) 348-1766",
-      "email": "info@call4cleanloors.com",
-      "website": "http://www.thegreencleanco.com/",
+      "address": "28202 Cabot Rd Ste 300, Laguna Niguel, CA, 92677",
+      "phone": "(949) 444-1109",
+      "email": "info@lagunaplumbing.com",
+      "website": "http://www.socalrepipes.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.07,
+      "score": 66.22,
       "openingHours": null,
-      "lat": 33.56698,
-      "lon": -117.67364,
+      "lat": 33.5531,
+      "lon": -117.67817,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/251471561662026",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-572c7e9b-2b7d-44c3-b4b0-a296ea775573",
+      "name": "A Plus Plumbing & Rooter",
+      "niche": "plumbing",
+      "citySlug": "laguna-niguel",
+      "stateCode": "CA",
+      "address": "27324 Camino Capistrano Ste 103, Laguna Niguel, CA, 92677-1119",
+      "phone": "(949) 582-2814",
+      "email": "info@call4cleanloors.com",
+      "website": "https://www.aplusplumbingoc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.05,
+      "openingHours": null,
+      "lat": 33.56893,
+      "lon": -117.67315,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-fdba9a32-45cb-46fc-bc23-4dec06bac35d",
       "name": "All Star Plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/216953948366399",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-d9623d2c-ce88-43a4-9bcb-3678fd86c33b",
       "name": "Triton Air & Plumbing",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/triton-air/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-8843c463-2d7b-4af9-abda-9252e93015b2",
       "name": "Emergency Response Plumbers in Orange County",
       "niche": "plumbing",
@@ -132,14 +156,14 @@
       "lat": 33.52644,
       "lon": -117.69421,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-49924b25-6a47-4d97-b5a4-86f3db2ae97f",
       "name": "Pro Star Plumbing",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-0f73a48d-3dc1-4038-a64d-7eadf9077b74",
-      "name": "SoCal Repipes",
-      "niche": "plumbing",
-      "citySlug": "laguna-niguel",
-      "stateCode": "CA",
-      "address": "28202 Cabot Rd Ste 300, Laguna Niguel, CA, 92677",
-      "phone": "(949) 444-1109",
-      "email": null,
-      "website": "http://www.socalrepipes.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.22,
-      "openingHours": null,
-      "lat": 33.5531,
-      "lon": -117.67817,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-d96d99ce-4d7f-4583-93d6-dd76490c1c0e",
-      "name": "Murphy And Son's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "laguna-niguel",
-      "stateCode": "CA",
-      "address": "28202 Cabot Rd Ste 300, Laguna Niguel, CA, 92677-1249",
-      "phone": "(949) 461-0430",
-      "email": null,
-      "website": "https://murphyandsonsplumbing.com/plumbers-in-placentia",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.1,
-      "openingHours": null,
-      "lat": 33.55328,
-      "lon": -117.67789,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-572c7e9b-2b7d-44c3-b4b0-a296ea775573",
-      "name": "A Plus Plumbing & Rooter",
-      "niche": "plumbing",
-      "citySlug": "laguna-niguel",
-      "stateCode": "CA",
-      "address": "27324 Camino Capistrano Ste 103, Laguna Niguel, CA, 92677-1119",
-      "phone": "(949) 582-2814",
-      "email": null,
-      "website": "https://www.aplusplumbingoc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.95,
-      "openingHours": null,
-      "lat": 33.56893,
-      "lon": -117.67315,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-f04e5f6b-7bef-4024-a0f1-1907e86b22ee",
       "name": "Laguna Niguel Plumbing Guys",
       "niche": "plumbing",
@@ -279,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1099688026571063",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-9c5ab879-98ff-43da-884a-c232e2016a57",
       "name": "Above And Beyond Plumbing & Drain",
       "niche": "plumbing",
@@ -300,38 +252,14 @@
       "lat": 33.52588,
       "lon": -117.69807,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-c9a95bb5-a3d4-463b-acf3-6436f031c1f8",
-      "name": "Swell Plumbing Laguna",
-      "niche": "plumbing",
-      "citySlug": "laguna-niguel",
-      "stateCode": "CA",
-      "address": "28202 Cabot Rd, Laguna Niguel, CA, 92677-1202",
-      "phone": "(949) 226-6141",
-      "email": "info@lagunaplumbing.com",
-      "website": "http://www.lagunaplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.68,
-      "openingHours": null,
-      "lat": 33.55303,
-      "lon": -117.67835,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/256665797770106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-740ab69f-5d89-43e8-b59c-6928576dddef",
       "name": "Kastle Plumbing",
       "niche": "plumbing",
@@ -352,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-f100c24d-65b7-43e9-8e96-f668cb045f06",
-      "name": "Emergency Response Plumbing",
-      "niche": "plumbing",
-      "citySlug": "laguna-niguel",
-      "stateCode": "CA",
-      "address": "24982 Hidden Hills Rd, Laguna Niguel, CA, 92677-8865",
-      "phone": "(949) 545-9802",
-      "email": null,
-      "website": "http://www.emergencyresponseplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.84,
-      "openingHours": null,
-      "lat": 33.52609,
-      "lon": -117.69389,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/185370081325315",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-59f612e7-d3df-42fc-ad65-32a0eeaaf7b5",
       "name": "Bec Complete Plumbing Services, Inc.",
       "niche": "plumbing",
@@ -400,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-7d120d95-17f8-4e88-9e1d-f8c27eaae248",
       "name": "Efficient Plumbing",
       "niche": "plumbing",
@@ -424,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-11178544-b03e-42a2-bf31-1fe772f503d6",
       "name": "Mr. Drain Plumbing Of Laguna Niguel",
       "niche": "plumbing",
@@ -448,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 15,
       "id": "ov-098a19c3-1b72-4927-95eb-42d166b4c3a1",
       "name": "The Plumbing Source",
       "niche": "plumbing",
@@ -472,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

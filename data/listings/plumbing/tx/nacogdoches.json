@@ -14,33 +14,33 @@
     "lon": -94.6528,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-c51fb33f-3218-4325-8447-591f609a48b1",
-      "name": "Nacogdoches Sheet Metal, Plumbing & Air Conditioning, Ltd",
+      "id": "ov-9628aab7-3338-405e-a12d-12eac70d9c12",
+      "name": "McWilliams Heating Cooling Plumbing",
       "niche": "plumbing",
       "citySlug": "nacogdoches",
       "stateCode": "TX",
-      "address": "3804 NW Stallings Dr, Nacogdoches, TX, 75964-1412",
-      "phone": "(936) 205-1066",
+      "address": "3804 NW Stallings Dr, Nacogdoches, TX, 75964",
+      "phone": "(936) 571-1651",
       "email": null,
-      "website": "https://nachvac.com/",
+      "website": "https://www.mcwilliamsandson.com/nacogdoches/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.59,
+      "score": 58.58,
       "openingHours": null,
-      "lat": 31.6366,
-      "lon": -94.68288,
+      "lat": 31.63665,
+      "lon": -94.68352,
       "categories": [
         "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-9628aab7-3338-405e-a12d-12eac70d9c12",
-      "name": "McWilliams Heating Cooling Plumbing",
-      "niche": "plumbing",
-      "citySlug": "nacogdoches",
-      "stateCode": "TX",
-      "address": "3804 NW Stallings Dr, Nacogdoches, TX, 75964",
-      "phone": "(936) 571-1651",
-      "email": null,
-      "website": "https://www.mcwilliamsandson.com/nacogdoches/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 31.63665,
-      "lon": -94.68352,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-7e36d475-e1a1-44c4-94aa-207ed0789b70",
       "name": "Penney's Plumbing Co.",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162439143780768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-83a723b8-4182-43e8-a0e6-e4af2f35d450",
       "name": "Crawford Plumbing, HVAC and Sheet Metal",
       "niche": "plumbing",
@@ -135,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104386941678768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-fa85af21-3346-4cc6-bf47-4a0ff34b8eb6",
       "name": "Alligator Annie's",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1470438006603751",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-12c4a63b-f682-4db6-a695-629a17042f8b",
       "name": "Peace of Mind Plumbing",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104568919023523",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

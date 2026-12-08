@@ -14,9 +14,9 @@
     "lon": -122.3122,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 30,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 26,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -79,7 +79,7 @@
       "website": "https://caprieng.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.44,
+      "score": 60.44,
       "openingHours": "24/7",
       "lat": 37.53955,
       "lon": -122.30381,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,10 +208,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
+      "id": "ov-5278eabe-86de-4e31-b1e1-aecb9849f233",
+      "name": "Tremors Plumbing & Sewer",
+      "niche": "plumbing",
+      "citySlug": "san-mateo",
+      "stateCode": "CA",
+      "address": "1611 Lodi Ave, San Mateo, CA, 94401",
+      "phone": "(650) 218-4085",
+      "email": null,
+      "website": "https://www.tremorsplumbingsewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.42,
+      "openingHours": null,
+      "lat": 37.56352,
+      "lon": -122.29769,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-b1d062d8-df96-4701-8953-4d50059770e5",
       "name": "Elite Rooter Of The Peninsula",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-5f7d5363-bbb3-4d59-a146-f032a6fd770e",
       "name": "All Pro Plumbing and Rooter",
       "niche": "plumbing",
@@ -256,31 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-c6af9255-3768-480e-9071-990b30812622",
-      "name": "Roto-Rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": "428 Peninsula Ave Ste 3, San Mateo, CA, 94401",
-      "phone": "(650) 349-3005",
-      "email": null,
-      "website": "http://www.rotorooter.com/sanmateoca",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 37.57897,
-      "lon": -122.33662,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -300,35 +300,35 @@
       "lat": 37.56873,
       "lon": -122.32436,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-5278eabe-86de-4e31-b1e1-aecb9849f233",
-      "name": "Tremors Plumbing & Sewer",
+      "id": "ov-a30ae74b-3d39-4d47-8291-b371cfd03ada",
+      "name": "Lindstrom Company",
       "niche": "plumbing",
       "citySlug": "san-mateo",
       "stateCode": "CA",
-      "address": "1611 Lodi Ave, San Mateo, CA, 94401",
-      "phone": "(650) 218-4085",
+      "address": "1121 Bayswater Ave, San Mateo, CA, 94401-1110",
+      "phone": "(650) 343-4542",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 48.42,
+      "score": 49.09,
       "openingHours": null,
-      "lat": 37.56352,
-      "lon": -122.29769,
+      "lat": 37.58545,
+      "lon": -122.33096,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/431517480318847",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,17 +400,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-3386d321-dffa-4dd0-92dc-5a7a450c7c1e",
-      "name": "American Plumbing & Drain",
+      "id": "ov-42e138b5-d524-4b46-983e-285710e5f40d",
+      "name": "Plumbing & Sewer Solutions",
       "niche": "plumbing",
       "citySlug": "san-mateo",
       "stateCode": "CA",
       "address": "7 41st Ave # Pmb, San Mateo, CA, 94403-5105",
-      "phone": "(650) 465-3887",
+      "phone": "(650) 485-0024",
       "email": null,
       "website": "http://www.americanplumbingba.com/",
       "rating": null,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -447,59 +447,11 @@
         "building_or_construction_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1324736774045847",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "ov-a30ae74b-3d39-4d47-8291-b371cfd03ada",
-      "name": "Lindstrom Company",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": "1121 Bayswater Ave, San Mateo, CA, 94401-1110",
-      "phone": "(650) 343-4542",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.09,
-      "openingHours": null,
-      "lat": 37.58545,
-      "lon": -122.33096,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-a3174939-5ec1-42d4-bcb1-d1ee5b5e7207",
-      "name": "Tremors Plumbing And Sewer Inc.",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": "1206 S Amphlett Blvd Ste 1, San Mateo, CA, 94402-1985",
-      "phone": "(650) 218-4085",
-      "email": null,
-      "website": "https://www.tremorsplumbingsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.37,
-      "openingHours": null,
-      "lat": 37.56335,
-      "lon": -122.30663,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
       "id": "ov-602ccf96-6159-45ce-9dba-5de7bea5f16a",
       "name": "Roto-Rooter San Mateo, CA",
       "niche": "plumbing",
@@ -519,35 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSanMateo/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-a3ede604-3207-4ba2-a2dc-8671474c4616",
-      "name": "Maverick Water Heaters & plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": null,
-      "phone": "(650) 400-2459",
-      "email": "maverickwaterheaters@gmail.com",
-      "website": "https://www.yelp.com/biz/maverick-water-heaters-san-mateo#location-and-hours",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.22,
-      "openingHours": null,
-      "lat": 37.55005,
-      "lon": -122.31216,
-      "categories": [
-        "water_heater_installation_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1018702274650885",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-0ba0fde8-ad76-4cea-9cba-07dc1fadcfb8",
       "name": "Stan Flow Plumbing",
       "niche": "plumbing",
@@ -567,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/801316506403359",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-b27290d7-dd64-4326-a721-eec3b664f201",
       "name": "Dennco Plumbing",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-b111695f-bee0-47ca-ba41-6381adc46ead",
       "name": "Mr. Rescue Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-19ce5be1-8ec4-411b-a2ef-c23887107b4f",
       "name": "Csnake plumbing",
       "niche": "plumbing",
@@ -639,11 +567,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/270292269651845",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-0fcbc120-d8a1-4ee3-8407-9ce30a6cb81f",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -664,58 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-42e138b5-d524-4b46-983e-285710e5f40d",
-      "name": "Plumbing & Sewer Solutions",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": "7 41st Ave # Pmb, San Mateo, CA, 94403-5105",
-      "phone": "(650) 485-0024",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.19,
-      "openingHours": null,
-      "lat": 37.53046,
-      "lon": -122.29065,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-bc04f644-c011-4106-85e6-3745ff3bae31",
-      "name": "Lindstrom Plumbing Co",
-      "niche": "plumbing",
-      "citySlug": "san-mateo",
-      "stateCode": "CA",
-      "address": "1121 Bayswater Ave, San Mateo, CA, 94401-1110",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.09,
-      "openingHours": null,
-      "lat": 37.58545,
-      "lon": -122.33096,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-68c4259c-3beb-4b63-abf2-136317686a12",
       "name": "Athens Plumbing & Heating",
       "niche": "plumbing",
@@ -735,8 +615,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167605853296413",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 26,
+      "id": "ov-a3ede604-3207-4ba2-a2dc-8671474c4616",
+      "name": "Maverick Water Heaters & plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-mateo",
+      "stateCode": "CA",
+      "address": null,
+      "phone": "(650) 400-2459",
+      "email": "maverickwaterheaters@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 32.22,
+      "openingHours": null,
+      "lat": 37.55005,
+      "lon": -122.31216,
+      "categories": [
+        "water_heater_installation_repair"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,33 +14,33 @@
     "lon": -115.5586,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-404be345-28a0-4904-a8e5-8b388e396e25",
-      "name": "Roto-Rooter",
+      "id": "ov-e2a88207-aecd-483f-b511-3af036c8ddb3",
+      "name": "Roto-Rooter El Centro, CA",
       "niche": "plumbing",
       "citySlug": "el-centro",
       "stateCode": "CA",
-      "address": "1202 Mccullom St, El Centro, CA, 92243",
+      "address": "1202 McCullom, El Centro, CA, 92243",
       "phone": "(760) 352-6789",
       "email": null,
       "website": "https://www.rotorooter.com/elcentroca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.34,
+      "score": 58.46,
       "openingHours": null,
-      "lat": 32.78181,
-      "lon": -115.53806,
+      "lat": 32.792,
+      "lon": -115.56306,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,59 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106940605993151",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "osm-node-9907964739",
-      "name": "Imperial Pipe and Steel Supply",
-      "niche": "plumbing",
-      "citySlug": "el-centro",
-      "stateCode": "CA",
-      "address": "264 West Main Street, El Centro, CA 92243",
-      "phone": "(760) 693-5700",
-      "email": null,
-      "website": "https://www.imperialpipeandsteelsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.38,
-      "openingHours": null,
-      "lat": 32.7931,
-      "lon": -115.54802,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/9907964739",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "osm-way-962064285",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "el-centro",
-      "stateCode": "CA",
-      "address": "1290 South Dogwood Road, El Centro, CA 92243",
-      "phone": "(760) 353-9100",
-      "email": null,
-      "website": "https://www.ferguson.com/branch/el-centro-ca-plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.28,
-      "openingHours": null,
-      "lat": 32.78195,
-      "lon": -115.53606,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/962064285",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-c8d1ba63-07da-4f44-b39d-e64c280e6b53",
       "name": "Original Sid Blackman Plumbing",
       "niche": "plumbing",
@@ -136,58 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-e35afd11-a890-4b21-926b-068872e23b23",
-      "name": "Master Pro Restoration & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "el-centro",
-      "stateCode": "CA",
-      "address": "1003 Industry Way Ste F, El Centro, CA, 92243-4627",
-      "phone": "(760) 613-4930",
-      "email": null,
-      "website": "https://www.neighborlybrands.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.21,
-      "openingHours": null,
-      "lat": 32.78401,
-      "lon": -115.52741,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-e2a88207-aecd-483f-b511-3af036c8ddb3",
-      "name": "Roto-Rooter El Centro, CA",
-      "niche": "plumbing",
-      "citySlug": "el-centro",
-      "stateCode": "CA",
-      "address": "1202 McCullom, El Centro, CA, 92243",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/elcentroca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 32.792,
-      "lon": -115.56306,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 4,
       "id": "ov-c0d0a40f-3a6e-4eb5-b776-3f8586a8cc94",
       "name": "The Scurlock Service Group",
       "niche": "plumbing",
@@ -208,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

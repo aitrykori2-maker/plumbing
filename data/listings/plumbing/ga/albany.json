@@ -14,12 +14,36 @@
     "lon": -84.1762,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-794d70a6-6281-4ab9-8636-11c16e9093a1",
+      "name": "Mighty Rooter Plumbing Of Albany",
+      "niche": "plumbing",
+      "citySlug": "albany",
+      "stateCode": "GA",
+      "address": "511 S Slappey Blvd Ste A, Albany, GA, 31701-2670",
+      "phone": "(229) 432-5376",
+      "email": "info@septicsolutionsplumbing.com",
+      "website": "http://septicsolutionsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.51,
+      "openingHours": null,
+      "lat": 31.56986,
+      "lon": -84.17644,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a8f8ad61-c693-42a8-981f-0c186a983d44",
       "name": "Professional Plumbing",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110063791242",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-cc843827-b655-48fa-b1db-f6f54cf735e1",
       "name": "Albany Plumbing",
       "niche": "plumbing",
@@ -63,56 +87,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167598706587472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-25047709-db3f-4a42-a24e-4e0aa3801cc1",
-      "name": "Septic Solutions Plumbing",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "GA",
-      "address": "1937 Ledo Rd, Albany, GA, 31707",
-      "phone": "(229) 432-5376",
-      "email": "info@septicsolutionsplumbing.com",
-      "website": "http://septicsolutionsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.07,
-      "openingHours": null,
-      "lat": 31.62293,
-      "lon": -84.19342,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107666494965915",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-e324e2dc-9865-44c9-a548-0ee107aa77e9",
-      "name": "Roto-Rooter Albany GA",
+      "id": "ov-350d9ccc-050a-49b5-b53d-a605eedfeadb",
+      "name": "Roto-Rooter",
       "niche": "plumbing",
       "citySlug": "albany",
       "stateCode": "GA",
-      "address": "1224 E Broad Ave, Albany, GA, 31705-2239",
+      "address": "1224 E Broad Ave, Albany, GA, 31705",
       "phone": "(229) 432-5470",
       "email": "rotorooteralbany@gmail.com",
-      "website": "https://www.rotorooter.com/albanyga",
+      "website": "https://www.rotorooter.com/albanyga/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
       "rating": null,
       "reviewCount": 0,
-      "score": 62.88,
+      "score": 66.1,
       "openingHours": null,
-      "lat": 31.57847,
-      "lon": -84.1885,
+      "lat": 31.57612,
+      "lon": -84.12349,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/176923672336847",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -127,7 +127,7 @@
       "website": "https://sizemoreplumbingalbanyga.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.53,
+      "score": 60.53,
       "openingHours": "Mo-Fr 08:00-16:30",
       "lat": 31.58158,
       "lon": -84.17081,
@@ -136,31 +136,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-350d9ccc-050a-49b5-b53d-a605eedfeadb",
-      "name": "Roto-Rooter",
+      "id": "ov-1baffb4c-7e4a-42b9-b6e3-3642cff65043",
+      "name": "J&j Enterprises Llc Plumbing & Septic Service",
       "niche": "plumbing",
       "citySlug": "albany",
       "stateCode": "GA",
-      "address": "1224 E Broad Ave, Albany, GA, 31705",
-      "phone": "(229) 432-5470",
+      "address": "2815 Palmyra Rd Ste A, Albany, GA, 31707-2004",
+      "phone": "(229) 436-5177",
       "email": null,
-      "website": "https://www.rotorooter.com/albanyga/?utm_source=Bing&utm_medium=organic&utm_campaign=local&utm_content=website",
+      "website": "http://drrooterplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.1,
       "openingHours": null,
-      "lat": 31.57612,
-      "lon": -84.12349,
+      "lat": 31.6213,
+      "lon": -84.18739,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,82 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-1baffb4c-7e4a-42b9-b6e3-3642cff65043",
-      "name": "J&j Enterprises Llc Plumbing & Septic Service",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "GA",
-      "address": "2815 Palmyra Rd Ste A, Albany, GA, 31707-2004",
-      "phone": "(229) 436-5177",
-      "email": null,
-      "website": "http://drrooterplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.4,
-      "openingHours": null,
-      "lat": 31.6213,
-      "lon": -84.18739,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-794d70a6-6281-4ab9-8636-11c16e9093a1",
-      "name": "Mighty Rooter Plumbing Of Albany",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "GA",
-      "address": "511 S Slappey Blvd Ste A, Albany, GA, 31701-2670",
-      "phone": "(229) 432-5376",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.51,
-      "openingHours": null,
-      "lat": 31.56986,
-      "lon": -84.17644,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-99bf8459-ae16-4bd8-82bb-510c969416c3",
-      "name": "J&J Enterprises - Plumbing, Electrical, and Septic Services",
-      "niche": "plumbing",
-      "citySlug": "albany",
-      "stateCode": "GA",
-      "address": "114 Baldwin Dr, Albany, GA, 31707",
-      "phone": "(229) 436-5177",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.49,
-      "openingHours": null,
-      "lat": 31.57921,
-      "lon": -84.1871,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-707fc01a-23bf-4e5d-a0ff-10547fc339d3",
       "name": "CE Family",
       "niche": "plumbing",
@@ -279,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108341175600210",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-93c22a5d-0353-4c4f-899b-ce1673338e4c",
       "name": "J&J ENTERPRISES LLC.",
       "niche": "plumbing",
@@ -304,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
+      "id": "ov-c40bd340-026c-4fe8-b960-04238e1dd407",
+      "name": "Roto-Rooter Albany, GA",
+      "niche": "plumbing",
+      "citySlug": "albany",
+      "stateCode": "GA",
+      "address": "201 Baldwin Dr, Albany, GA, 31707",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/albanyga/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.76,
+      "openingHours": null,
+      "lat": 31.57847,
+      "lon": -84.15137,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-973fe8b8-cda9-42df-9300-50c438e3d1b5",
       "name": "A1 Action Rooter Plumbing",
       "niche": "plumbing",
@@ -328,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

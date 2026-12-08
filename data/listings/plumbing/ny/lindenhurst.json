@@ -14,12 +14,60 @@
     "lon": -73.371,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-fc28584a-f282-400e-842e-90af50fe6ce0",
+      "name": "L and J Plumbing and Heating Company",
+      "niche": "plumbing",
+      "citySlug": "lindenhurst",
+      "stateCode": "NY",
+      "address": "274 S 1st St, Lindenhurst, NY, 11757",
+      "phone": "(631) 957-5800",
+      "email": "service@ljplumbing.com",
+      "website": "http://ljplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.76,
+      "openingHours": null,
+      "lat": 40.68426,
+      "lon": -73.37171,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
+      "id": "ov-c5b1c813-3bc7-4299-b4fb-eda7dd31a90a",
+      "name": "Tommys Plumb Perfect inc.",
+      "niche": "plumbing",
+      "citySlug": "lindenhurst",
+      "stateCode": "NY",
+      "address": "142 N Indiana Ave, Lindenhurst, NY, 11757",
+      "phone": "(631) 592-1962",
+      "email": "tommysplumbperfect@gmail.com",
+      "website": "http://www.tommysplumbperfect.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.52,
+      "openingHours": null,
+      "lat": 40.6924,
+      "lon": -73.37347,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-13d04836-1d04-4179-9571-fe7a46b524dc",
       "name": "Long Island Plumbing & Heating",
       "niche": "plumbing",
@@ -40,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "id": "ov-12f8b2e0-b997-4e19-9dfb-a631fa05df3b",
       "name": "Vario plumbing and heating",
       "niche": "plumbing",
@@ -63,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/649685478228336",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "ov-c3559181-00fe-447d-95a8-d680849de7d7",
       "name": "New Island Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -88,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-7b070f9b-c1ca-49b8-a5a5-ab627a005d29",
-      "name": "Tommy's Plumb Perfect",
-      "niche": "plumbing",
-      "citySlug": "lindenhurst",
-      "stateCode": "NY",
-      "address": "142 N Indiana Ave, Lindenhurst, NY, 11757",
-      "phone": "(631) 592-1962",
-      "email": "tommysplumbperfect@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.49,
-      "openingHours": null,
-      "lat": 40.69275,
-      "lon": -73.36259,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117303561679359",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-76b56509-6bdf-4206-8f2a-0ddaea5f97af",
       "name": "Dowling Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-fec5eccc-594d-40e3-83e6-101b0c13887e",
       "name": "J & C Home Comfort, Inc.",
       "niche": "plumbing",
@@ -160,82 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-c5b1c813-3bc7-4299-b4fb-eda7dd31a90a",
-      "name": "Tommys Plumb Perfect inc.",
-      "niche": "plumbing",
-      "citySlug": "lindenhurst",
-      "stateCode": "NY",
-      "address": "142 N Indiana Ave, Lindenhurst, NY, 11757",
-      "phone": "(631) 592-1962",
-      "email": null,
-      "website": "http://www.tommysplumbperfect.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.42,
-      "openingHours": null,
-      "lat": 40.6924,
-      "lon": -73.37347,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-fc28584a-f282-400e-842e-90af50fe6ce0",
-      "name": "L and J Plumbing and Heating Company",
-      "niche": "plumbing",
-      "citySlug": "lindenhurst",
-      "stateCode": "NY",
-      "address": "274 S 1st St, Lindenhurst, NY, 11757",
-      "phone": "(631) 957-5800",
-      "email": "service@ljplumbing.com",
-      "website": "http://ljplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.11,
-      "openingHours": null,
-      "lat": 40.68426,
-      "lon": -73.37171,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138411979539849",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-54363df3-ecb1-4bef-9703-489e4debce08",
-      "name": "L & J Plumbing & Heating Co",
-      "niche": "plumbing",
-      "citySlug": "lindenhurst",
-      "stateCode": "NY",
-      "address": "274 S 1st St, Lindenhurst, NY, 11757-4917",
-      "phone": "(631) 957-5800",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.76,
-      "openingHours": null,
-      "lat": 40.68431,
-      "lon": -73.37157,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-edbc7d63-4f52-49b7-aaeb-72fd8ba74539",
       "name": "Jp Joyce Plumbing & Heating",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-71bff06d-812c-445a-a6e4-0d2bbbb9f3ff",
       "name": "Alj Plumbing & Heating",
       "niche": "plumbing",
@@ -276,11 +228,11 @@
       "lat": 40.67294,
       "lon": -73.34929,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

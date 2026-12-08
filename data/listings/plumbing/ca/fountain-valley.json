@@ -14,9 +14,9 @@
     "lon": -117.9514,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/657384104359402",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/829971717058016",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/123373666818",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,31 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-15c87170-93ec-4523-a715-8b00e5964546",
-      "name": "Professional Plumbing Inc",
+      "id": "ov-9629b5cc-389c-42c7-b2e2-d47d9823c6fc",
+      "name": "Carlson Plumbing",
       "niche": "plumbing",
       "citySlug": "fountain-valley",
       "stateCode": "CA",
-      "address": "17150 Newhope St Ste 401, Fountain Valley, CA, 92708-4268",
-      "phone": "(714) 964-3519",
+      "address": "17150 Newhope St Ste 301, Fountain Valley, CA, 92708",
+      "phone": "(714) 839-8566",
       "email": null,
-      "website": "https://profplumbinc.com/",
+      "website": "http://www.carlsonplumbingca.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.62,
       "openingHours": null,
-      "lat": 33.71368,
-      "lon": -117.92727,
+      "lat": 33.71391,
+      "lon": -117.92725,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-9629b5cc-389c-42c7-b2e2-d47d9823c6fc",
-      "name": "Carlson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fountain-valley",
-      "stateCode": "CA",
-      "address": "17150 Newhope St Ste 301, Fountain Valley, CA, 92708",
-      "phone": "(714) 839-8566",
-      "email": null,
-      "website": "http://www.carlsonplumbingca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 33.71391,
-      "lon": -117.92725,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-816db268-ee15-4e3b-95b6-5ea80d0f09fc",
       "name": "Fountain Valley Plumbing",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 33.73203,
       "lon": -117.92219,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "osm-node-14308619165",
       "name": "Kitchen Sink Experts",
       "niche": "plumbing",
@@ -223,43 +199,19 @@
       "website": "https://kitchensinkuncloggingalisoviejoca.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.31,
+      "score": 52.21,
       "openingHours": null,
       "lat": 33.69484,
       "lon": -117.94379,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/14308619165",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-0142d4b9-3241-444a-b1b4-f3f8350cb8ad",
-      "name": "Blue Island Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fountain-valley",
-      "stateCode": "CA",
-      "address": "17150 Newhope St, Fountain Valley, CA, 92708-4250",
-      "phone": "(714) 965-1565",
-      "email": null,
-      "website": "http://www.blueislandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.67,
-      "openingHours": null,
-      "lat": 33.71372,
-      "lon": -117.92726,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105363996259943",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-7f98b5ec-c25f-41a7-b7a0-1139afc3b7a6",
       "name": "Complete Comfort Plumbing Heating & Air",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-e0c41b42-5183-407a-aafe-dcb4e0602adc",
       "name": "Wisdom Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-f11a6342-38b7-4da4-84d1-3b0e2f1c17c1",
       "name": "Fountain Valley Plumbing Experts",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1216327071561265",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-7d2bb0e3-f3ac-4d17-8ea8-ee551c5c8fba",
       "name": "Hanson Plumbing & Repipe",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/944346805617905",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-06c62484-6a9d-4eba-9b51-163c6f909937",
       "name": "Spera Plumbing, LLC",
       "niche": "plumbing",
@@ -372,14 +324,14 @@
       "lat": 33.68715,
       "lon": -117.97516,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-c9372e21-e7f3-4640-9226-52591fe2eb0d",
       "name": "Op Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-08ae8727-81ac-4224-b040-d5dc67198e81",
       "name": "Quality Design Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-a4ea0b9a-2a88-49cd-b6ab-dd60a83af6b2",
       "name": "Network Rooter & Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-e5b73b81-faf7-4750-b2c2-ed3d5ffd6521",
       "name": "Drain Edge Rooter",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-7a611e72-c87b-479f-8fea-b485e6afa776",
       "name": "LifeSource Water Systems",
       "niche": "plumbing",
@@ -495,8 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158651684167180",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

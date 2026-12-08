@@ -14,9 +14,9 @@
     "lon": -122.2165,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 65,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 59,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/515628868301188",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-34f87d36-8bcc-44fc-9b94-afa2ce185cf5",
-      "name": "Piedmont Rooter Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "3721 Fruitvale Ave Apt C, Oakland, CA, 94602",
-      "phone": "(510) 530-0808",
-      "email": "info@bbbemail.org",
-      "website": "http://www.cslb.ca.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.45,
-      "openingHours": null,
-      "lat": 37.80328,
-      "lon": -122.21542,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-9ebcced0-1ca1-4f96-95d9-66331c1669f8",
       "name": "Elden Plumbing and Heating",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102059981435049",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-4c518fde-bd29-4c49-97c0-2366b423aa80",
       "name": "Z and Z Plumbing",
       "niche": "plumbing",
@@ -112,82 +88,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-57177b6d-75a2-42ba-9916-dde59d086ffc",
-      "name": "Mr Drain Plumbing",
+      "rank": 4,
+      "id": "ov-9f672059-fbb8-433b-8676-a3db602614bd",
+      "name": "Bay Area Sewers",
       "niche": "plumbing",
       "citySlug": "oakland",
       "stateCode": "CA",
-      "address": "4200 Park Blvd Ste 268, Oakland, CA, 94602",
-      "phone": "(510) 257-1248",
+      "address": "4200 Park Blvd, Oakland, CA, 94602-1312",
+      "phone": "(510) 601-1771",
       "email": "oakland@mrdrain.com",
-      "website": "http://oakland.mrdrain.com/",
+      "website": "http://www.bayareasewers.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.4,
       "openingHours": null,
-      "lat": 37.80713,
-      "lon": -122.22253,
+      "lat": 37.80705,
+      "lon": -122.2224,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-5e0a1962-64b1-4b1b-b236-c424e453a6a2",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "oakland",
+      "stateCode": "CA",
+      "address": "300 Frank H. Ogawa Plaza, Oakland, CA, 94612",
+      "phone": "(510) 564-1214",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/oakland/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.09,
+      "openingHours": null,
+      "lat": 37.80568,
+      "lon": -122.27116,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-7bc869f6-d6a7-4376-967f-9b82805f866c",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "1901 Harrison St Ste 1109, Oakland, CA, 94612-3574",
-      "phone": "(925) 223-5992",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.13,
-      "openingHours": null,
-      "lat": 37.80678,
-      "lon": -122.26565,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-c07cd2df-502c-404b-b4e5-a597614972cd",
-      "name": "Tague's Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "8714 MacArthur Blvd, Oakland, CA, 94605",
-      "phone": "(510) 638-4500",
-      "email": "ddsoliz@aol.com",
-      "website": "http://www.cslb.ca.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66,
-      "openingHours": null,
-      "lat": 37.75777,
-      "lon": -122.16203,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-3c548e96-7b48-4601-a842-2259ddedd9cf",
       "name": "Paul's Plumbing",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/709528058906157",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-44fe23e0-075a-4f1c-94c7-f56960f67ac1",
       "name": "California Discount Rooter & Plumbing",
       "niche": "plumbing",
@@ -231,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106521711504961",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "osm-node-8002886320",
       "name": "Drainline Plumbing Trenchless & Sewer Specialist",
       "niche": "plumbing",
@@ -247,19 +199,19 @@
       "website": "https://trenchlesssewerspecialist.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.75,
+      "score": 65.65,
       "openingHours": "Mo-Fr 08:30-18:00; Sa-Su 08:30-17:00",
       "lat": 37.72982,
       "lon": -122.1779,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/8002886320",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-15064378-63f7-4906-8c86-ace01d3d0b16",
       "name": "Ehret Co Plumbing & Heating",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-8845cce5-9e45-4769-b119-0543d9e2dca9",
       "name": "Peter Renoir Plumbing",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-70ea6b53-c838-4687-8160-2a4990d1ba26",
       "name": "Mallard Plumbing",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-79a9a6ae-2706-41d3-8d45-d2d204aaaefd",
       "name": "Plumbing For Less",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-7d4c3685-5af9-40d2-91b4-25d49ffb31a5",
       "name": "Lacayo-Colt Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-b680a3ad-18a9-440d-abb2-d70c4e71e5b6",
       "name": "Golden Coast Plumbing and Rooter Inc",
       "niche": "plumbing",
@@ -400,10 +352,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
+      "id": "ov-bbbfc94b-cf66-4aa8-8ae2-ddb2a343fd8d",
+      "name": "Thumbs Up Rooter And Plumbing",
+      "niche": "plumbing",
+      "citySlug": "oakland",
+      "stateCode": "CA",
+      "address": "2815 E 10th St, Oakland, CA, 94601-1420",
+      "phone": "(510) 575-3340",
+      "email": null,
+      "website": "http://thumbsuprooter.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.38,
+      "openingHours": null,
+      "lat": 37.77674,
+      "lon": -122.23373,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 16,
       "id": "ov-924afadc-26bf-4c31-9dfc-c975b35593dc",
       "name": "Albion Plumbing and Rooter, Inc.",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-c11e5432-cb36-4923-8bbf-36b37a0347a7",
       "name": "Crayton Plumbing",
       "niche": "plumbing",
@@ -447,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/139202489784106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-6f32ea5f-782c-4f1b-bc0b-07d71ce0f777",
       "name": "Mr. Drain Plumbing of Oakland",
       "niche": "plumbing",
@@ -472,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "ov-87c1e55e-17f6-4fa5-b020-2de0e8dd247b",
       "name": "Challenge Rooter",
       "niche": "plumbing",
@@ -496,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "id": "ov-a4b7f48d-0c9d-4fe4-9848-09b70690bce4",
       "name": "Oakland Plumbing Experts",
       "niche": "plumbing",
@@ -519,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/209210338946681",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "id": "ov-c88106fd-6aa0-4a9e-9bb2-18c69b88909b",
       "name": "Harry Clark Plumbing And Heating Inc",
       "niche": "plumbing",
@@ -544,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "ov-efe6b41e-603b-4846-b4b4-44d6e32cf37a",
       "name": "MR Plumber Oakland Inc",
       "niche": "plumbing",
@@ -568,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-6d3be7fd-ccc6-4986-ac58-90fa586f06fc",
       "name": "Mr Rescue Plumbing & Drains",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-d482b438-3b1f-4eb1-9504-f2376b1c8966",
       "name": "Walker's Plumbing Services",
       "niche": "plumbing",
@@ -616,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-4d943baa-f29e-4510-bd00-59d09bff6a8d",
-      "name": "Thumbs Up Rooter & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "689 24th St, Oakland, CA, 94612",
-      "phone": "(510) 575-3340",
-      "email": null,
-      "website": "http://www.thumbsuprooter.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.03,
-      "openingHours": null,
-      "lat": 37.81425,
-      "lon": -122.27361,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-c01a41d8-4201-46ea-9a44-c6fafc6ed4fe",
       "name": "The Oakland Plumber Emergency Plumbing Service",
       "niche": "plumbing",
@@ -664,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-cd255a64-8647-4be5-8fec-61d7f280fb5f",
       "name": "Deskins Plumbing",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/DeskinsPlumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-5578fe07-702b-4037-9343-f8bce8de7134",
       "name": "Mr. Rooter Plumbing of The Oakland-Berkeley Area",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-5ed131c9-6d85-4943-9b91-4e6ccd31c2d7",
       "name": "Sewer Master, A Private Sewer Lateral Contractor",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-0179b08b-b963-4609-b9df-481619646e73",
       "name": "California Plumbing & Radiant Heating Inc.",
       "niche": "plumbing",
@@ -760,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 30,
       "id": "ov-d92ae88f-df95-47d9-b346-9b3e87d718a1",
       "name": "Ace Bay Plumbing Inc",
       "niche": "plumbing",
@@ -784,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-fb3d5d68-2eb0-4941-8d18-598ac9a012eb",
       "name": "Universal Plumbing Inc.",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-a399e5eb-43f1-433e-a275-d8dfc9e752e1",
       "name": "Rooter & Plumbing Solutions",
       "niche": "plumbing",
@@ -831,35 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/336932759995811",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-bbbfc94b-cf66-4aa8-8ae2-ddb2a343fd8d",
-      "name": "Thumbs Up Rooter And Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "2815 E 10th St, Oakland, CA, 94601-1420",
-      "phone": "(510) 575-3340",
-      "email": null,
-      "website": "http://thumbsuprooter.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.29,
-      "openingHours": null,
-      "lat": 37.77674,
-      "lon": -122.23373,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 33,
       "id": "ov-c1434d72-eed7-4ed2-b916-3192ec439630",
       "name": "The Backflow Pro, Inc.",
       "niche": "plumbing",
@@ -880,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": "ov-85bae35e-1c4a-49bd-babc-36c2da6962ef",
       "name": "AVI Plumbing",
       "niche": "plumbing",
@@ -900,14 +828,14 @@
       "lat": 37.74215,
       "lon": -122.16287,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 35,
       "id": "ov-3855f65a-490e-41ee-93b5-7d2565f49b26",
       "name": "Aloha Plumbing Inc.",
       "niche": "plumbing",
@@ -924,14 +852,14 @@
       "lat": 37.84273,
       "lon": -122.27533,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 36,
       "id": "ov-594c4582-b7a1-41c0-92a6-c765829227eb",
       "name": "Economy Rooter and Plumbing",
       "niche": "plumbing",
@@ -951,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103873048151177",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 37,
       "id": "ov-f33e1573-f513-4172-8d99-af91211d516c",
       "name": "Warriors Plumbing",
       "niche": "plumbing",
@@ -975,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107517047546211",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 38,
       "id": "ov-d7e612bf-4a30-4351-a6c4-50721d8af0ae",
       "name": "Oakland Water Heater Fixteam",
       "niche": "plumbing",
@@ -1000,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/waterheaterfixt",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-f6eaaa5f-8f5b-4214-bd5f-5ae73707d313",
       "name": "Albertson Plumbing",
       "niche": "plumbing",
@@ -1023,11 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/193712027350205",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-09787fa2-f1c2-469e-a140-22366bd6788b",
       "name": "Rooter Hero Plumbing & Air Of San Leandro",
       "niche": "plumbing",
@@ -1048,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 41,
       "id": "ov-fc90b393-47fb-431f-a54c-7f5c59e477ed",
       "name": "Dumb Clogs Sewer & Drain",
       "niche": "plumbing",
@@ -1071,11 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/698741210259924",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 42,
       "id": "ov-ae6d3355-8b5b-41e5-85b4-ee3c382cd636",
       "name": "Zero Leaks Plumber",
       "niche": "plumbing",
@@ -1095,35 +1023,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/419217141569549",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
-      "id": "ov-c8de536c-00c8-486d-92cf-b29ce4241195",
-      "name": "Flowline Trenchless Rooter Specialist",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "520 Almanza Dr, Oakland, CA, 94603-3506",
-      "phone": "(510) 943-6631",
-      "email": "trenchlesssewertechs@gmail.com",
-      "website": "http://www.trenchlesssewerspecialists.com/sewer.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.82,
-      "openingHours": null,
-      "lat": 37.67994,
-      "lon": -122.0667,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/921215154399853",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 47,
+      "rank": 43,
       "id": "ov-853aee4d-3939-46cb-94fc-33cf332f61ef",
       "name": "Fazule And Sons Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 44,
       "id": "ov-1baa63fd-86b8-49f4-ac7f-2016fa10057b",
       "name": "Oakland Rooter and Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 45,
       "id": "ov-624818b0-7657-4274-a7a6-75f814e11394",
       "name": "Plumbing Heroes: Oakland",
       "niche": "plumbing",
@@ -1192,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 46,
       "id": "ov-4fd727a9-8161-49f0-b55c-5cbc9d02cede",
       "name": "Beyond Plumbing",
       "niche": "plumbing",
@@ -1216,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 47,
       "id": "ov-dc1532e4-b5a1-488d-8db6-b92096528320",
       "name": "Pipe Spy, Inc.",
       "niche": "plumbing",
@@ -1240,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 48,
       "id": "ov-60803975-39d1-4945-86ca-9e72c4ad38b9",
       "name": "Economy Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 49,
       "id": "ov-46c8fcec-d899-4c7c-8e1c-385115d7341f",
       "name": "Associated Contractors Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 50,
       "id": "ov-020249be-198b-49c0-b439-5c553a5d9fe1",
       "name": "Drainline Rooter and Plumbing Specialist Inc,.",
       "niche": "plumbing",
@@ -1311,11 +1215,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/583645871502955",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 51,
       "id": "ov-0b8ace60-ea59-456d-9703-87ab19427c64",
       "name": "Evenflow Plumbing",
       "niche": "plumbing",
@@ -1335,11 +1239,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/391428810981702",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 52,
       "id": "ov-5b8af879-5f48-422d-a35d-b6debe72a0b3",
       "name": "McLaren Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 53,
       "id": "ov-3727d006-1192-44f3-aaf7-6ad614d1280a",
       "name": "Comack Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 54,
       "id": "ov-07c2ad8d-6bb8-4640-9d53-52308b01adb7",
       "name": "Oakland Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 55,
       "id": "ov-2f9da2ee-6375-444e-8361-6bbd018ac3d2",
       "name": "H And R Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 56,
       "id": "ov-e69f98ff-4b19-4598-8b4d-70a4b6ac90de",
       "name": "Plumbers Supply",
       "niche": "plumbing",
@@ -1456,34 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
-      "id": "ov-13e992e2-579c-41dc-b11b-3fed56798995",
-      "name": "East Bay Sewer Inc",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "Oakland, Oakland, CA, 94603-2032",
-      "phone": "(510) 993-7875",
-      "email": "eastbaysewerinc@gmail.com",
-      "website": "http://eastbaysewerinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.78,
-      "openingHours": null,
-      "lat": 37.73156,
-      "lon": -122.18365,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1236978316169621",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-41b86926-cfb2-4917-8847-d8bdb642243d",
       "name": "Bay Area Plumbing & Construction, Inc.",
       "niche": "plumbing",
@@ -1504,34 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-9f672059-fbb8-433b-8676-a3db602614bd",
-      "name": "Bay Area Sewers",
-      "niche": "plumbing",
-      "citySlug": "oakland",
-      "stateCode": "CA",
-      "address": "4200 Park Blvd, Oakland, CA, 94602-1312",
-      "phone": "(510) 601-1771",
-      "email": null,
-      "website": "http://www.bayareasewers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.81,
-      "openingHours": null,
-      "lat": 37.80705,
-      "lon": -122.2224,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/499578066760846",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 58,
       "id": "ov-00bf2d1a-f10a-42a9-a00d-9b96a8c28503",
       "name": "Mr. Fix It Right Plumbing and Rooter",
       "niche": "plumbing",
@@ -1551,11 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/536211743163193",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 59,
       "id": "ov-d13eebef-3f0b-402f-95f1-248da3a5076e",
       "name": "Absolute Pro Plumbing Inc.",
       "niche": "plumbing",
@@ -1575,8 +1431,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114392784909938",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

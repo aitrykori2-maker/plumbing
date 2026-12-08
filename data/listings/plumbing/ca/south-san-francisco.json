@@ -14,9 +14,9 @@
     "lon": -122.4197,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 21,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110274854132724",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/201009003341479",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-69a4c0be-b199-422f-ae98-315d1cddc372",
+      "name": "West Peak Trenchless & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "south-san-francisco",
+      "stateCode": "CA",
+      "address": "436 S Airport Blvd, South San Francisco, CA, 94080",
+      "phone": "(650) 379-8166",
+      "email": "info@westpeak.biz",
+      "website": "http://westpeaktrenchlessandplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.4,
+      "openingHours": null,
+      "lat": 37.64183,
+      "lon": -122.40291,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-7d318566-8208-46a6-93b8-dd5f1babcb5b",
       "name": "Sugar Bear Plumbing Co.",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-113abb09-145b-431e-80a1-c67c092d50a9",
       "name": "VanGo Rooter",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-e1b47ed6-1155-4ea0-bbd3-029e33b67b8e",
       "name": "Dpw, Inc.",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-559d8f00-ca6b-4ed4-b911-62301a6efb35",
       "name": "Bayline Mechanical",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-1da517f7-a470-4aad-abb0-89bdc2bcda39",
       "name": "Fast Response Plumbing & Rooter",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-01dfb70d-1119-456e-98dc-29861375d389",
       "name": "Bellanti Plumbing Inc",
       "niche": "plumbing",
@@ -208,58 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-8679d41b-3716-410b-92fc-102fc0d0ee78",
-      "name": "Discover Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "6 S Linden Ave, South San Francisco, CA, 94080",
-      "phone": "(650) 699-6608",
-      "email": null,
-      "website": "https://discoverplumbingsanmateo.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.52,
-      "openingHours": null,
-      "lat": 37.6519,
-      "lon": -122.41125,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-c92bc7c1-ac20-4e14-ab71-91e420de4bfd",
-      "name": "Expert Rooter and Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "437 Constitution Way, South San Francisco, CA, 94080",
-      "phone": "(650) 515-1972",
-      "email": null,
-      "website": "https://www.expertrooterandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 37.64447,
-      "lon": -122.43375,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-6edc4eff-7b1a-4199-8bed-3252ff9ae55a",
       "name": "In & Out Plumbing and Construction",
       "niche": "plumbing",
@@ -280,58 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-99686380-715c-449c-92c1-748a88fbe9f5",
-      "name": "Smelly Mel's Plumbing Inc.",
+      "rank": 11,
+      "id": "ov-91cbc887-54ca-4d29-a293-0ec49f298a23",
+      "name": "Sewer Rat Plumbing, Inc.",
       "niche": "plumbing",
       "citySlug": "south-san-francisco",
       "stateCode": "CA",
-      "address": "300 Shaw Rd, South San Francisco, CA, 94080-6606",
-      "phone": "(415) 758-6237",
+      "address": "300 Shaw Rd, South San Francisco, CA, 94080",
+      "phone": "(650) 343-7575",
       "email": null,
-      "website": "https://smellymels.com/",
+      "website": "https://ogradyplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.41,
       "openingHours": null,
-      "lat": 37.6405,
-      "lon": -122.4069,
+      "lat": 37.64058,
+      "lon": -122.40692,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-69a4c0be-b199-422f-ae98-315d1cddc372",
-      "name": "West Peak Trenchless & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "436 S Airport Blvd, South San Francisco, CA, 94080",
-      "phone": "(650) 379-8166",
-      "email": null,
-      "website": "http://westpeaktrenchlessandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 37.64183,
-      "lon": -122.40291,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-871fc48a-6c77-4a0b-8557-92be4a24bc35",
       "name": "Performance Plumbing",
       "niche": "plumbing",
@@ -352,58 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-d75f8a3c-d96b-47ec-a31a-bd2ae2842240",
-      "name": "O'grady Plumbing",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "300 Shaw Rd, South San Francisco, CA, 94080-6606",
-      "phone": "(415) 830-9936",
-      "email": null,
-      "website": "https://ogradyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.32,
-      "openingHours": null,
-      "lat": 37.6405,
-      "lon": -122.4069,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
-      "id": "ov-b14d226b-d8ed-4006-96ef-cb71de0ff569",
-      "name": "West Peak Construction",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "436 S Airport Blvd, South San Francisco, CA, 94080-6908",
-      "phone": "(415) 650-9161",
-      "email": "info@westpeak.biz",
-      "website": "http://www.westpeaktrenchlessandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.16,
-      "openingHours": null,
-      "lat": 37.6417,
-      "lon": -122.40324,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101762058359739",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 13,
       "id": "ov-7ae628f8-8636-425e-a2ef-a8e5ee70be4d",
       "name": "SplashFix Plumbing",
       "niche": "plumbing",
@@ -424,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-91cbc887-54ca-4d29-a293-0ec49f298a23",
-      "name": "Sewer Rat Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "300 Shaw Rd, South San Francisco, CA, 94080",
-      "phone": "(650) 343-7575",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.32,
-      "openingHours": null,
-      "lat": 37.64058,
-      "lon": -122.40692,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 14,
       "id": "ov-3c57ce2a-c6ac-4d73-902f-e0cab88c937a",
       "name": "Mr. Drain Plumbing Of South San Francisco",
       "niche": "plumbing",
@@ -472,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "ov-3665c51f-3b5d-48d2-b159-d3727d96d503",
-      "name": "A Miracle Plumbing",
-      "niche": "plumbing",
-      "citySlug": "south-san-francisco",
-      "stateCode": "CA",
-      "address": "430 N Canal St Ste 12a, South San Francisco, CA, 94080-4665",
-      "phone": "(650) 296-5346",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.45,
-      "openingHours": null,
-      "lat": 37.65217,
-      "lon": -122.41394,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 15,
       "id": "ov-fa902011-7631-40e9-9c77-09f1c38295bc",
       "name": "Golden Gate Plumbing",
       "niche": "plumbing",
@@ -520,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

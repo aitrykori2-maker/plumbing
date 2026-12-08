@@ -14,33 +14,33 @@
     "lon": -73.0518,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-bd9bc7c2-2e22-4444-9e1a-a0bdadf98654",
-      "name": "Frank Fazzino Plumbing & Heating",
+      "id": "ov-9166f5a4-5741-4a18-a0ca-9e4fa149f5f9",
+      "name": "Fazzino Plumbing & Heating",
       "niche": "plumbing",
       "citySlug": "naugatuck",
       "stateCode": "CT",
-      "address": "485 Cherry St, Naugatuck, CT, 06770",
+      "address": "51 Elm St, Naugatuck, CT, 06770-4157",
       "phone": "(203) 729-1230",
       "email": "fazzinoplumbing@snet.net",
-      "website": "http://www.fazzinoplumbing.com/",
+      "website": "https://fazzinoplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.43,
+      "score": 66.54,
       "openingHours": null,
-      "lat": 41.47413,
-      "lon": -73.05575,
+      "lat": 41.48538,
+      "lon": -73.056,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,38 +132,14 @@
       "lat": 41.47969,
       "lon": -73.00965,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-9166f5a4-5741-4a18-a0ca-9e4fa149f5f9",
-      "name": "Fazzino Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "naugatuck",
-      "stateCode": "CT",
-      "address": "51 Elm St, Naugatuck, CT, 06770-4157",
-      "phone": "(203) 729-1230",
-      "email": null,
-      "website": "https://fazzinoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.45,
-      "openingHours": null,
-      "lat": 41.48538,
-      "lon": -73.056,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c4d1d560-e3e2-4210-9ffa-f9b016230359",
       "name": "Ct Drain Service",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-54ed49c4-5e4f-4a3a-822d-21921ce87ea2",
       "name": "Isabela malabanan excavation siphoning plumbing services 09466704046",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "septic_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104326397959105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

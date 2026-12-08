@@ -14,9 +14,9 @@
     "lon": -121.8921,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMilpitasCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-c25067e0-d1b9-40f4-82f1-d82fc3821a92",
-      "name": "Better Plumbing",
-      "niche": "plumbing",
-      "citySlug": "milpitas",
-      "stateCode": "CA",
-      "address": "628 Berryessa St, Milpitas, CA, 95035",
-      "phone": "(408) 263-8433",
-      "email": null,
-      "website": "http://arealplumber.blogspot.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.45,
-      "openingHours": null,
-      "lat": 37.43715,
-      "lon": -121.90806,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-af6f986f-3dfb-4e13-b4f1-d31d6d277d07",
       "name": "Fix-it Plumbing",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-d0fffb5d-98ca-40cf-9fd8-9e1d644d7fdb",
       "name": "C. Cruz Sub-surface Locators, Inc.",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-d867083f-604f-4b47-8d02-fa6cffd12976",
       "name": "Sonic Rooter and Plumbing",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 37.43506,
       "lon": -121.89864,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-4aaf0bf2-e64a-4f5a-a1ba-99ecdf2ca5a7",
       "name": "Boxers Plumbing",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-c92fd996-cf81-4fb0-a87f-97087959b9ae",
       "name": "The Magic Plumber Company",
       "niche": "plumbing",
@@ -183,32 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/768859136304301",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-20613c0d-2a73-4176-a6fd-4fe36afc8209",
-      "name": "Roto-Rooter Milpitas, CA",
-      "niche": "plumbing",
-      "citySlug": "milpitas",
-      "stateCode": "CA",
-      "address": "1780 Clear Lake Ave, Suite 230, Milpitas, CA, 95035",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/milpitasca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 37.43233,
-      "lon": -121.89957,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMilpitasCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -80.3382,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-50d9ff41-a0af-4d4e-9566-faf6109a19e7",
+      "name": "Roto-Rooter Pembroke Pines, FL",
+      "niche": "plumbing",
+      "citySlug": "pembroke-pines",
+      "stateCode": "FL",
+      "address": "6754 Pines Blvd, #202B, Pembroke Pines, FL, 33024",
+      "phone": "(954) 283-1255",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/pembrokepinesfl/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.57,
+      "openingHours": null,
+      "lat": 26.00777,
+      "lon": -80.29625,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-37748148-7e7e-4bbe-b6ee-5ed4703485dc",
       "name": "Kunes Plumbing",
       "niche": "plumbing",
@@ -36,35 +60,11 @@
       "lat": 26.05849,
       "lon": -80.27773,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-f312749e-3b10-47c9-9c4f-2fb7dce85111",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "pembroke-pines",
-      "stateCode": "FL",
-      "address": "6754 Pines Boulevard, Pembroke Pines, FL, 33024",
-      "phone": "(954) 283-1255",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/pembrokepinesfl/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 67.83,
-      "openingHours": null,
-      "lat": 26.00944,
-      "lon": -80.22241,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146112231916180",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,7 +103,7 @@
       "website": "https://paramountplumbingservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.68,
+      "score": 59.68,
       "openingHours": "Mo-Su 08:00-20:00",
       "lat": 26.01601,
       "lon": -80.43029,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108510288953960",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106553215206000",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/730693713450283",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-50d9ff41-a0af-4d4e-9566-faf6109a19e7",
-      "name": "Roto-Rooter Pembroke Pines, FL",
-      "niche": "plumbing",
-      "citySlug": "pembroke-pines",
-      "stateCode": "FL",
-      "address": "6754 Pines Blvd, #202B, Pembroke Pines, FL, 33024",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/pembrokepinesfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.58,
-      "openingHours": null,
-      "lat": 26.00777,
-      "lon": -80.29625,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterPembrokePinesFL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
       "id": "ov-a0bb983f-1e5e-46ad-9dde-e3b95438ab81",
       "name": "Plumbing Master Systems",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107135584068190",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-fdd3e8af-bfe1-4920-a6b8-eedff517fb13",
       "name": "MP Multiservice USA",
       "niche": "plumbing",
@@ -351,32 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1382196444970976",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-0e3fedb2-2984-4c28-9737-0b4fad7ef9cb",
-      "name": "Plumbing & HVAC SEO",
-      "niche": "plumbing",
-      "citySlug": "pembroke-pines",
-      "stateCode": "FL",
-      "address": "15800 Pines Blvd, Pembroke Pines, FL, 33027-1212",
-      "phone": null,
-      "email": "josh@plumberseo.net",
-      "website": "https://www.plumberseo.net/schedule",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 34.11,
-      "openingHours": null,
-      "lat": 26.00679,
-      "lon": -80.35601,
-      "categories": [
-        "marketing_agency"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/204400622925083",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

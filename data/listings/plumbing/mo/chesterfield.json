@@ -14,9 +14,9 @@
     "lon": -90.5804,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,32 +39,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104259009640882",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-05cd84d9-91f5-4b36-84e3-3c7973e84548",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-21b5d54f-510d-474a-bd0e-3a517aadb920",
+      "name": "Roto-Rooter Chesterfield, MO",
       "niche": "plumbing",
       "citySlug": "chesterfield",
       "stateCode": "MO",
-      "address": "13990 Olive Boulevard, Chesterfield, MO, 63017",
+      "address": "13990 Olive Blvd, 203 E, Chesterfield, MO, 63017",
       "phone": "(314) 471-0048",
       "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/chesterfieldmo/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/chesterfieldmo/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66,
+      "score": 66.54,
       "openingHours": null,
-      "lat": 38.68025,
-      "lon": -90.51686,
+      "lat": 38.66311,
+      "lon": -90.57707,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -156,11 +156,11 @@
       "lat": 38.66387,
       "lon": -90.64626,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-21b5d54f-510d-474a-bd0e-3a517aadb920",
-      "name": "Roto-Rooter Chesterfield, MO",
-      "niche": "plumbing",
-      "citySlug": "chesterfield",
-      "stateCode": "MO",
-      "address": "13990 Olive Blvd, 203 E, Chesterfield, MO, 63017",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/chesterfieldmo/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.94,
-      "openingHours": null,
-      "lat": 38.66311,
-      "lon": -90.57707,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterStLouisMO/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-61184345-2919-4efc-8fc0-c7995821830f",
       "name": "Paltem Systems",
       "niche": "plumbing",
@@ -231,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125120314208408",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

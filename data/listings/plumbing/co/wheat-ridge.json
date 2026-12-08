@@ -14,9 +14,9 @@
     "lon": -105.1029,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-5211a6ee-9917-42e7-b746-723468c43111",
-      "name": "Blue Sky Plumbing, Heating, Cooling & Electric",
-      "niche": "plumbing",
-      "citySlug": "wheat-ridge",
-      "stateCode": "CO",
-      "address": "9830 Interstate 70 Frontage Rd S, Wheat Ridge, CO, 80033",
-      "phone": "(303) 238-5900",
-      "email": null,
-      "website": "https://www.blueskyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 39.78336,
-      "lon": -105.10643,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-517f9b32-870f-4641-8b7c-1af3f3e7dac9",
       "name": "Payless Rooter",
       "niche": "plumbing",
@@ -88,58 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
-      "id": "ov-7a06ea18-f852-4ea6-94c4-8a68a67666f2",
-      "name": "Apex Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "wheat-ridge",
-      "stateCode": "CO",
-      "address": "12275 W 48th Ave, Wheat Ridge, CO, 80033",
-      "phone": "(303) 215-1348",
-      "email": null,
-      "website": "http://apexplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.29,
-      "openingHours": null,
-      "lat": 39.78382,
-      "lon": -105.13638,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-c468a368-b31b-4a57-875b-77ce9b5949e7",
-      "name": "Plumbline Pilates Inc",
-      "niche": "plumbing",
-      "citySlug": "wheat-ridge",
-      "stateCode": "CO",
-      "address": "5850 W 38th Ave, Wheat Ridge, CO, 80212-7127",
-      "phone": "(720) 938-7001",
-      "email": null,
-      "website": "https://www.plumblinepilates.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 39.76896,
-      "lon": -105.06093,
-      "categories": [
-        "pilates_studio"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "id": "ov-42f1d977-7d1e-499d-b166-44d9f0a5ff08",
       "name": "S & S Plumbing Services Inc",
       "niche": "plumbing",
@@ -160,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "id": "ov-d819687e-0622-470c-8855-9e96979ce73b",
       "name": "Cardom Plumbing and Heating",
       "niche": "plumbing",
@@ -184,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-3f3a617e-f06d-4960-82c8-844c3b797e17",
       "name": "K B Plumbing",
       "niche": "plumbing",
@@ -208,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-92513ae4-d1f2-45a4-bccd-64a15056383c",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -231,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107292372380546",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-a0ebf8a6-b361-42f2-a8f1-aef83bf91074",
       "name": "Evans Family Plumbing & HVAC",
       "niche": "plumbing",
@@ -255,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1427855370416537",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-87d7eb09-430d-4772-9b55-5ef606ccc274",
       "name": "Pipe Eyes Professional Drain Service",
       "niche": "plumbing",
@@ -279,8 +207,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/585242994674192",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-f79f8558-835a-4518-b928-92af75acee41",
+      "name": "Blue Sky Plumbing, Heating, Cooling, Electric",
+      "niche": "plumbing",
+      "citySlug": "wheat-ridge",
+      "stateCode": "CO",
+      "address": "9830 Interstate 70 Frontage Rd S, Wheat Ridge, CO, Wheat Ridge, CO 80033",
+      "phone": "(720) 594-5609",
+      "email": null,
+      "website": "http://www.blueskyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.78,
+      "openingHours": null,
+      "lat": 39.76964,
+      "lon": -105.08112,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

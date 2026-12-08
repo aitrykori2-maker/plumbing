@@ -14,9 +14,9 @@
     "lon": -70.9446,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-e4e07658-0f78-4bb4-bc40-d15f1607c7b0",
+      "name": "Whale Worth It Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "amesbury",
+      "stateCode": "MA",
+      "address": "110 Haverhill Rd, Amesbury, MA, 01913-2119",
+      "phone": "(978) 406-2653",
+      "email": "kyle@whaleworthit.com",
+      "website": "http://www.whaleworthit.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.98,
+      "openingHours": null,
+      "lat": 42.8334,
+      "lon": -71.0022,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-27286351-e7cb-4788-b7da-a9ce7b1a8cb4",
       "name": "A Antille Plumbing & Heating",
       "niche": "plumbing",
@@ -87,56 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122173337940933",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-edc26ded-8436-4c38-a61f-6ffc9ab577fd",
-      "name": "Main Stream Mechanical",
-      "niche": "plumbing",
-      "citySlug": "amesbury",
-      "stateCode": "MA",
-      "address": "110 Haverhill Rd Ste 390, Amesbury, MA, 01913-2124",
-      "phone": "(978) 834-0849",
-      "email": null,
-      "website": "https://www.mainstreammechanical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.32,
-      "openingHours": null,
-      "lat": 42.84233,
-      "lon": -70.96167,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-e4e07658-0f78-4bb4-bc40-d15f1607c7b0",
-      "name": "Whale Worth It Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "amesbury",
-      "stateCode": "MA",
-      "address": "110 Haverhill Rd, Amesbury, MA, 01913-2119",
-      "phone": "(978) 406-2653",
-      "email": "kyle@whaleworthit.com",
-      "website": "http://www.whaleworthit.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.63,
-      "openingHours": null,
-      "lat": 42.8334,
-      "lon": -71.0022,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110727108461103",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -73.921,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 11,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,31 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-24155334-e3ab-4286-ad5d-cee5082663c6",
-      "name": "Security Plumbing and Heating Supply",
+      "id": "ov-a0341a3e-7d9d-4f4d-be4e-3d0a07640b1e",
+      "name": "D. Rohde Heating Plumbing and AC",
       "niche": "plumbing",
       "citySlug": "poughkeepsie",
       "stateCode": "NY",
-      "address": "341 Mill St, Poughkeepsie, NY, 12601",
-      "phone": "(845) 471-7050",
-      "email": "hjrule@winsupply.com",
-      "website": "http://www.secsupply.com/",
+      "address": "131 Cannon St, Poughkeepsie, NY, 12601",
+      "phone": "(845) 453-9072",
+      "email": "drohdeheatingandplumbing@gmail.com",
+      "website": "https://drtotherescue.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.49,
+      "score": 66.53,
       "openingHours": null,
-      "lat": 41.70431,
-      "lon": -73.92292,
+      "lat": 41.70083,
+      "lon": -73.92214,
       "categories": [
-        "warehouse_club_store"
+        "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1120928068047553",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,82 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-a0341a3e-7d9d-4f4d-be4e-3d0a07640b1e",
-      "name": "D. Rohde Heating Plumbing and AC",
-      "niche": "plumbing",
-      "citySlug": "poughkeepsie",
-      "stateCode": "NY",
-      "address": "131 Cannon St, Poughkeepsie, NY, 12601",
-      "phone": "(845) 453-9072",
-      "email": null,
-      "website": "https://drtotherescue.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 41.70083,
-      "lon": -73.92214,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-ca14dc26-74fe-42b4-ac98-73b3819fb73a",
-      "name": "Mr. Rooter Plumbing of Poughkeepsie",
-      "niche": "plumbing",
-      "citySlug": "poughkeepsie",
-      "stateCode": "NY",
-      "address": "131 Cannon St, Poughkeepsie, NY, 12601",
-      "phone": "(845) 250-3966",
-      "email": null,
-      "website": "https://www.mrrooter.com/poughkeepsie/?cid=LSTL_MRR000199&utm_source=bpb&utm_campaign=local&utm_medium=organic",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.53,
-      "openingHours": null,
-      "lat": 41.70084,
-      "lon": -73.92212,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-95cf3030-2dc7-48ec-bcdc-fc2d3d280ac8",
-      "name": "David the Plumber",
-      "niche": "plumbing",
-      "citySlug": "poughkeepsie",
-      "stateCode": "NY",
-      "address": "64 Taylor Ave, Poughkeepsie, NY, 12601",
-      "phone": "(845) 702-2424",
-      "email": null,
-      "website": "http://www.davidtheplumberny.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 41.71342,
-      "lon": -73.92513,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-cfc72d68-a116-40be-bbb1-82c1bef69dd6",
       "name": "Lambert Plumbing & Heating",
       "niche": "plumbing",
@@ -208,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-6cf0708e-1b66-4f88-89a6-165a0e8ad302",
       "name": "Plass The Plumber",
       "niche": "plumbing",
@@ -232,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-eeaf97ac-7956-4488-8664-25416b9cda08",
       "name": "F & F Plumbing and Heating",
       "niche": "plumbing",
@@ -255,35 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/318075901694763",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-db1f5374-3198-45eb-bc77-7886e0cf29d5",
-      "name": "D. Rohde Home Services",
-      "niche": "plumbing",
-      "citySlug": "poughkeepsie",
-      "stateCode": "NY",
-      "address": "131 Cannon St, Poughkeepsie, NY, 12601",
-      "phone": null,
-      "email": "drohdeheatingandplumbing@gmail.com",
-      "website": "https://drtotherescue.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.63,
-      "openingHours": null,
-      "lat": 41.70081,
-      "lon": -73.92214,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120340804654329",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "id": "ov-1c46d78e-8122-4f7e-acdc-ce81aaaa03ee",
       "name": "Total Plumbing",
       "niche": "plumbing",
@@ -304,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-a3881328-1015-414d-9ebe-68974753ccec",
-      "name": "Roto-Rooter Poughkeepsie, NY",
-      "niche": "plumbing",
-      "citySlug": "poughkeepsie",
-      "stateCode": "NY",
-      "address": "488 Freedom Plains Rd, Ste 128, Poughkeepsie, NY, 12603",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/poughkeepsie/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.87,
-      "openingHours": null,
-      "lat": 41.70559,
-      "lon": -73.92839,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterPoughkeepsieNY",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 9,
       "id": "ov-35ada4e4-6487-46a5-9b9d-0b6c60647789",
       "name": "On The Level Plumbing",
       "niche": "plumbing",
@@ -351,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1080358608756768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 10,
       "id": "ov-30f05af9-07a2-40bb-8611-244b21c41815",
       "name": "K Etts Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 11,
       "id": "ov-af6f1089-c0b4-4a6e-9d4d-44061f8bb964",
       "name": "Dacc Adams Piping",
       "niche": "plumbing",
@@ -388,10 +268,10 @@
       "address": "94 Garden St, Poughkeepsie, NY, 12601-2454",
       "phone": "(845) 204-4462",
       "email": null,
-      "website": "http://www.homeadvisor.com/rated.DACCAdamsPiping.58172266.html?m=facebookpages",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 37.97,
+      "score": 29.97,
       "openingHours": null,
       "lat": 41.70762,
       "lon": -73.92574,
@@ -399,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/568603823348515",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

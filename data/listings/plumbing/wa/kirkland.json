@@ -14,9 +14,9 @@
     "lon": -122.2054,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/392462277292819",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108631307559035",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-bfec0a33-2150-4b04-ae96-67e5f627483b",
+      "name": "Aqualine Plumbing, Electrical & Heating",
+      "niche": "plumbing",
+      "citySlug": "kirkland",
+      "stateCode": "WA",
+      "address": "5400 Carillon Pt, Kirkland, WA, 98033",
+      "phone": "(425) 654-2505",
+      "email": "info@premierplumbingofwa.com",
+      "website": "https://www.aqualineplumberselectriciansheatingkirklandwa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.59,
+      "openingHours": null,
+      "lat": 47.65496,
+      "lon": -122.20593,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-78ad7e8c-3fc1-43f6-a091-84ca5211e399",
       "name": "Rooter-pal Plumbing, Llc",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-e93181af-b80c-47fb-bc25-9d5759874df1",
       "name": "Green House Plumbing and Heating in Kirkland",
       "niche": "plumbing",
@@ -132,35 +156,11 @@
       "lat": 47.70899,
       "lon": -122.20856,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-13b71b92-649a-4858-9306-2433d46e18cf",
-      "name": "Platinum Choice Plumbing, Llc",
-      "niche": "plumbing",
-      "citySlug": "kirkland",
-      "stateCode": "WA",
-      "address": "11335 Ne 122nd Way Ste 105, Kirkland, WA, 98034-6933",
-      "phone": "(877) 417-4737",
-      "email": null,
-      "website": "https://platinumchoiceplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.42,
-      "openingHours": null,
-      "lat": 47.70883,
-      "lon": -122.18927,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-48341b7f-04e2-49a3-9846-45f2493be2eb",
-      "name": "Precision Plumbing Kirkland",
-      "niche": "plumbing",
-      "citySlug": "kirkland",
-      "stateCode": "WA",
-      "address": "11335 NE 122nd Way Ste 145, Kirkland, WA, 98034",
-      "phone": "(425) 491-6327",
-      "email": null,
-      "website": "http://precisionplumbingkirkland.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.74,
-      "openingHours": null,
-      "lat": 47.70913,
-      "lon": -122.18862,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-ad23e120-90a5-4f50-b850-57e83dde87b1",
       "name": "Kirkland Rooter",
       "niche": "plumbing",
@@ -300,14 +276,14 @@
       "lat": 47.70708,
       "lon": -122.20874,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-7f103a0b-2889-47f3-8458-fcef31442b3b",
       "name": "Premier Plumbing and Mechanical, LLC",
       "niche": "plumbing",
@@ -328,34 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-4ae9ebe8-eab3-4814-b0b9-8ecd3464d53c",
-      "name": "Alligator Sewer And Drain",
-      "niche": "plumbing",
-      "citySlug": "kirkland",
-      "stateCode": "WA",
-      "address": "5400 Carillon Pt, Kirkland, WA, 98033-7357",
-      "phone": "(425) 786-2310",
-      "email": null,
-      "website": "https://alligatorsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.59,
-      "openingHours": null,
-      "lat": 47.65492,
-      "lon": -122.20595,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-c6530a40-24bf-41df-b95a-22496dfc65bb",
       "name": "Lakeridge Plumbing & Mech",
       "niche": "plumbing",
@@ -376,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-bfec0a33-2150-4b04-ae96-67e5f627483b",
-      "name": "Aqualine Plumbing, Electrical & Heating",
-      "niche": "plumbing",
-      "citySlug": "kirkland",
-      "stateCode": "WA",
-      "address": "5400 Carillon Pt, Kirkland, WA, 98033",
-      "phone": "(425) 654-2505",
-      "email": "info@premierplumbingofwa.com",
-      "website": "https://www.aqualineplumberselectriciansheatingkirklandwa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.65,
-      "openingHours": null,
-      "lat": 47.65496,
-      "lon": -122.20593,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2566692496690935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-6846db9e-a2ef-4ab0-a3b5-122e2aaac50d",
       "name": "R W Plumbing",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-84143ea1-c914-4a22-864d-2f333b4bb4f4",
       "name": "One Way Plumbing, Llc",
       "niche": "plumbing",
@@ -448,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

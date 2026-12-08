@@ -14,9 +14,9 @@
     "lon": -111.6406,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 15,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-e197677f-f7cd-4b19-864f-b444f99d16c1",
+      "name": "Spanish Fork Soft Water",
+      "niche": "plumbing",
+      "citySlug": "spanish-fork",
+      "stateCode": "UT",
+      "address": "1194 E 1060 N, Spanish Fork, UT, 84660",
+      "phone": "(385) 324-7514",
+      "email": "office@spanishforksoftwater.com",
+      "website": "http://www.spanishforksoftwater.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.44,
+      "openingHours": null,
+      "lat": 40.12346,
+      "lon": -111.63393,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-0a990830-6365-4ed0-a849-0c1a60174425",
       "name": "Grade Solutions",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/286999711766830",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-e22e84ff-e2ca-464f-a4e1-cee1868fa07c",
       "name": "Triple-t Plumbing, Heating & Air",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-27128f47-a463-4d51-a47c-cff5301a9c97",
-      "name": "Llewellyn Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "spanish-fork",
-      "stateCode": "UT",
-      "address": "1194 E 1060 N, Spanish Fork, UT, 84660",
-      "phone": "(801) 899-9431",
-      "email": null,
-      "website": "https://www.llewellynplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 40.12346,
-      "lon": -111.6339,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-e197677f-f7cd-4b19-864f-b444f99d16c1",
-      "name": "Spanish Fork Soft Water",
-      "niche": "plumbing",
-      "citySlug": "spanish-fork",
-      "stateCode": "UT",
-      "address": "1194 E 1060 N, Spanish Fork, UT, 84660",
-      "phone": "(385) 324-7514",
-      "email": "office@spanishforksoftwater.com",
-      "website": "http://www.spanishforksoftwater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.08,
-      "openingHours": null,
-      "lat": 40.12346,
-      "lon": -111.63393,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/693426890518378",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-7b63fcd8-1ea1-493f-a678-4e54e381e1d5",
       "name": "CCR Plumbing",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/703144302884959",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-a8b8bf5c-c5a1-44ff-bd19-e176ff4295a9",
       "name": "Blue Mountain Contractors LLC",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/680229125173850",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-ca9c8884-201d-4815-8ae7-5c25251641d1",
       "name": "Plumber Man Tankless, Heating And Air",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/689559827570785",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-b6dc9407-2654-42ac-9001-84605a5c72ac",
       "name": "Professional Plumbing Systems",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-736ecd29-37bc-4827-92a4-381d692f907a",
       "name": "One Way Home Services",
       "niche": "plumbing",
@@ -351,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/311019248761071",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-be142113-c458-44e6-9ea3-ef93795eeda1",
       "name": "E-Z Plumbing And Drain",
       "niche": "plumbing",
@@ -375,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100277554822848",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-7bd835f7-c923-45d6-a472-210e35639ad9",
       "name": "Busy River Plumbing",
       "niche": "plumbing",
@@ -399,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/147378475430673",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

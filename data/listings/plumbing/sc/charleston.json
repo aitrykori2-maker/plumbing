@@ -14,9 +14,9 @@
     "lon": -79.9628,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 28,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 25,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/309544692819827",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-70401384-252c-4d53-943f-7ebf512318b6",
+      "name": "Binder Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "charleston",
+      "stateCode": "SC",
+      "address": "2178B Savannah Hwy, Charleston, SC, 29414-5353",
+      "phone": "(843) 766-8887",
+      "email": "binderplumbingservice@gmail.com",
+      "website": "https://www.binderplumbingrepair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.84,
+      "openingHours": null,
+      "lat": 32.79181,
+      "lon": -80.03888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-42aef68b-21b6-429b-9beb-f8adc58e5153",
       "name": "Bishop and Sons Plumbing and Piping",
       "niche": "plumbing",
@@ -63,35 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158982740801450",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
-      "id": "ov-70401384-252c-4d53-943f-7ebf512318b6",
-      "name": "Binder Plumbing Repair",
+      "rank": 4,
+      "id": "ov-f99ebdd8-a6fc-4749-a684-b7ece7553bf8",
+      "name": "Palmetto Plumbing and Drain Cleaning",
       "niche": "plumbing",
       "citySlug": "charleston",
       "stateCode": "SC",
-      "address": "2178B Savannah Hwy, Charleston, SC, 29414-5353",
-      "phone": "(843) 766-8887",
-      "email": "binderplumbingservice@gmail.com",
-      "website": "https://www.binderplumbingrepair.com/",
+      "address": "835 Savannah Hwy, Charleston, SC, 29407-7215",
+      "phone": "(843) 738-1635",
+      "email": "info@callpalmettoplumbing.com",
+      "website": "https://callpalmettoplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.7,
+      "score": 64.07,
       "openingHours": null,
-      "lat": 32.79181,
-      "lon": -80.03888,
+      "lat": 32.782,
+      "lon": -79.9872,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-72e4038d-b980-463f-b7af-208797d75a1b",
       "name": "Rudd Plumbing, Heating, And Air",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-afa8b4e8-5846-4268-b5b5-119ebca38cc5",
       "name": "Blue Collars 24hr Plumbing & HVAC",
       "niche": "plumbing",
@@ -136,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-fd62fe82-8d36-48f7-b70f-85cb783c0201",
-      "name": "Palmetto Plumbing, Drain Cleaning & Water Heater Repair",
-      "niche": "plumbing",
-      "citySlug": "charleston",
-      "stateCode": "SC",
-      "address": "835 Savannah Highway Ste 209, Charleston, SC, 29407",
-      "phone": "(843) 738-1635",
-      "email": null,
-      "website": "https://callpalmettoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.07,
-      "openingHours": "24/7",
-      "lat": 32.782,
-      "lon": -79.9872,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,10 +208,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
+      "id": "osm-node-12883413532",
+      "name": "Palmetto Plumbing, Drain Cleaning & Water Heater Repair",
+      "niche": "plumbing",
+      "citySlug": "charleston",
+      "stateCode": "SC",
+      "address": "835 Savannah Highway, Charleston, SC 29407",
+      "phone": "(843) 919-4644",
+      "email": null,
+      "website": "https://callpalmettoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.97,
+      "openingHours": "24/7",
+      "lat": 32.78202,
+      "lon": -79.98721,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/12883413532",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
       "id": "ov-3d520715-6ffd-467c-af14-1ff60021c6b0",
       "name": "1st Choice AC, Heating, Plumbing and Gas",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100359978888561",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-c7133395-3468-4e34-a623-61abe0d3e176",
       "name": "Blitch Plumbing",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-ec67ff2d-14f9-4ec0-916d-aa7d10ae9268",
       "name": "Charleston Plumb Perfect",
       "niche": "plumbing",
@@ -280,55 +304,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-a98344c2-8e5a-41a1-944f-62debf58f16a",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "charleston",
-      "stateCode": "SC",
-      "address": "2509 Clements Ferry Rd, Charleston, SC, 29492",
-      "phone": "(843) 606-5457",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.64,
-      "openingHours": null,
-      "lat": 32.89429,
-      "lon": -79.9217,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
-      "id": "ov-0dba159b-7995-4e65-a37a-edadbbf81f63",
-      "name": "Rooter Man",
+      "id": "ov-60c5aa93-1a15-4a4b-84f0-ecc27e42d269",
+      "name": "Huggins Llc",
       "niche": "plumbing",
       "citySlug": "charleston",
       "stateCode": "SC",
-      "address": "2013 Bees Ferry Road, Charleston, SC, 29414",
-      "phone": "(843) 402-7799",
+      "address": "2013 Bees Ferry Rd, Charleston, SC, 29414-6603",
+      "phone": "(843) 225-9855",
       "email": null,
       "website": "https://www.rootermansc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.58,
       "openingHours": null,
-      "lat": 32.83139,
-      "lon": -80.06988,
+      "lat": 32.83138,
+      "lon": -80.0699,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -372,11 +372,11 @@
       "lat": 32.92187,
       "lon": -79.87421,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -447,8 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178081068900146",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -471,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/515776498287260",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,58 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
-      "id": "ov-b50ea0d0-1a99-4112-8208-7407094ebbe6",
-      "name": "Atta-boy Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "charleston",
-      "stateCode": "SC",
-      "address": "2178b Savannah Hwy Ste 10, Charleston, SC, 29414-5353",
-      "phone": "(843) 647-6330",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.84,
-      "openingHours": null,
-      "lat": 32.79181,
-      "lon": -80.03888,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "ov-f99ebdd8-a6fc-4749-a684-b7ece7553bf8",
-      "name": "Palmetto Plumbing and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "charleston",
-      "stateCode": "SC",
-      "address": "835 Savannah Hwy, Charleston, SC, 29407-7215",
-      "phone": "(843) 738-1635",
-      "email": "info@callpalmettoplumbing.com",
-      "website": "https://callpalmettoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.56,
-      "openingHours": null,
-      "lat": 32.782,
-      "lon": -79.9872,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/659675837232491",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
       "id": "ov-554b18de-05b2-472e-8997-1b292f508fa0",
       "name": "Roberts Supply Company Inc",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-ef740ffd-552e-41c1-9a64-c54e0254ed5f",
       "name": "Daniel Island Backflow",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101485741327382",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-60e20a15-872c-4b1e-9725-265d63f2d83e",
       "name": "Plumb Easy",
       "niche": "plumbing",
@@ -615,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108632387975303",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-99f7b971-942d-4205-acb3-954dcc2df423",
       "name": "Drip Doctor Plumbing",
       "niche": "plumbing",
@@ -639,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111127121363881",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-60c5aa93-1a15-4a4b-84f0-ecc27e42d269",
-      "name": "Huggins Llc",
-      "niche": "plumbing",
-      "citySlug": "charleston",
-      "stateCode": "SC",
-      "address": "2013 Bees Ferry Rd, Charleston, SC, 29414-6603",
-      "phone": "(843) 225-9855",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.48,
-      "openingHours": null,
-      "lat": 32.83138,
-      "lon": -80.0699,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-50497cd9-ac41-41b7-b0b1-c0567e0ae9ea",
       "name": "Liberty Plumbing & Sewer Services",
       "niche": "plumbing",
@@ -687,8 +615,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221528118214082",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

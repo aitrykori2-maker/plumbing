@@ -14,9 +14,9 @@
     "lon": -117.655,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 28,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 27,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1731197240461097",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/467268386480048",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168241589852853",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112806228412292",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -276,38 +276,14 @@
       "lat": 33.58732,
       "lon": -117.65844,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-2fb868a9-4d40-401f-a434-1ac191dab9fd",
-      "name": "Personal Plumbing Orange County",
-      "niche": "plumbing",
-      "citySlug": "mission-viejo",
-      "stateCode": "CA",
-      "address": "23881 Vía Fabricante Ste 524, Mission Viejo, CA, 92691",
-      "phone": "(949) 776-4469",
-      "email": null,
-      "website": "https://personalplumbingorangecounty.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.25,
-      "openingHours": null,
-      "lat": 33.61707,
-      "lon": -117.68074,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-8acf6d8f-6c30-4007-ac8c-05e57e9d06f8",
       "name": "Personal Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -328,7 +304,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 13,
+      "id": "osm-node-4688089920",
+      "name": "Integrity Repipe Inc",
+      "niche": "plumbing",
+      "citySlug": "mission-viejo",
+      "stateCode": "CA",
+      "address": "27281 Las Ramblas, Mission Viejo, CA 92691",
+      "phone": "(877) 473-7473",
+      "email": null,
+      "website": "https://integrityrepiping.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.9,
+      "openingHours": null,
+      "lat": 33.56608,
+      "lon": -117.66945,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/4688089920",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -351,8 +351,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/128104739871",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "osm-node-4688089920",
-      "name": "Integrity Repipe Inc",
-      "niche": "plumbing",
-      "citySlug": "mission-viejo",
-      "stateCode": "CA",
-      "address": "27281 Las Ramblas, Mission Viejo, CA 92691",
-      "phone": "(877) 473-7473",
-      "email": null,
-      "website": "https://integrityrepiping.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51,
-      "openingHours": null,
-      "lat": 33.56608,
-      "lon": -117.66945,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/4688089920",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
       "id": "ov-691a2638-657f-4c8d-be69-c3da448077fa",
       "name": "SPS Specialized Plumbing Services",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-72dec6dc-862f-4808-816d-97e1458954ad",
       "name": "Crackfree Plumbing",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-9bcc17fe-0705-4202-86b9-854afedfc9fb",
       "name": "Collins Plumbing",
       "niche": "plumbing",
@@ -468,38 +444,14 @@
       "lat": 33.66561,
       "lon": -117.62686,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-352f163c-d20c-46c6-8028-90ee40cf68f6",
-      "name": "AllClear Plumbing Pros",
-      "niche": "plumbing",
-      "citySlug": "mission-viejo",
-      "stateCode": "CA",
-      "address": "26941 Cabot Rd #134, Mission Viejo, CA, 92653",
-      "phone": "(949) 758-0203",
-      "email": "info@allclearplumbingpros.com",
-      "website": "https://www.yelp.com/biz/allclear-plumbing-pros-laguna-hills-2",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.45,
-      "openingHours": null,
-      "lat": 33.57141,
-      "lon": -117.67528,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1158221294030210",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-0e24b2e9-d5c9-465f-9c32-f2c6dfd5af00",
       "name": "Caron Plumbing & Drains",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-cd7047d6-57f5-4e84-8df1-5bf454a7b2eb",
       "name": "Pop's Family Plumbing",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-5c121906-4cbc-4c21-abfd-2770abf26f7e",
       "name": "Myguy Plumbing",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-84ca83a7-a4f1-4df9-9470-2c1c9c4325cd",
       "name": "MJF Plumbing",
       "niche": "plumbing",
@@ -591,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158451317575935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-42c81f71-b3b2-4a17-a5fd-8ef8ab84afd2",
       "name": "Payan Repipe Inc.",
       "niche": "plumbing",
@@ -616,10 +568,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
+      "id": "ov-352f163c-d20c-46c6-8028-90ee40cf68f6",
+      "name": "AllClear Plumbing Pros",
+      "niche": "plumbing",
+      "citySlug": "mission-viejo",
+      "stateCode": "CA",
+      "address": "26941 Cabot Rd #134, Mission Viejo, CA, 92653",
+      "phone": "(949) 758-0203",
+      "email": "info@allclearplumbingpros.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.45,
+      "openingHours": null,
+      "lat": 33.57141,
+      "lon": -117.67528,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 25,
       "id": "ov-fdd871b9-f2f0-4346-9747-405a4a13b7e9",
       "name": "Home Warranty Plumbing",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-d67eded8-5d56-4703-a706-d6ae2be5ad12",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-51da5d23-a11b-48c1-94b2-726a8bfa1b9b",
       "name": "Pro-1 M Viejo Air Conditioning Heating and Plumbing",
       "niche": "plumbing",
@@ -687,8 +663,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/144217525643261",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

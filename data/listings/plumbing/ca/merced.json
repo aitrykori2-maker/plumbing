@@ -14,9 +14,9 @@
     "lon": -120.4778,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 16,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/736867199742976",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,31 +64,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-d4f07d00-8d6a-4148-87f2-37ffb480bc21",
-      "name": "Roto-Rooter",
+      "id": "ov-6db602f1-ba14-4cda-8570-63dedf4c3579",
+      "name": "Roto-Rooter Merced, CA",
       "niche": "plumbing",
       "citySlug": "merced",
       "stateCode": "CA",
-      "address": "1716 Miles Ct, Merced, CA, 95348",
+      "address": "1716 Miles Court, Merced, CA, 95348",
       "phone": "(209) 722-1236",
       "email": null,
       "website": "https://www.rotorooter.com/mercedca/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.48,
+      "score": 58.68,
       "openingHours": null,
-      "lat": 37.31053,
-      "lon": -120.50652,
+      "lat": 37.30295,
+      "lon": -120.48426,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-33735c0d-7933-467a-83c0-4319e2e1385c",
-      "name": "MCM Plumbing",
-      "niche": "plumbing",
-      "citySlug": "merced",
-      "stateCode": "CA",
-      "address": "335 Grogan Ave Ste G, Merced, CA, 95341",
-      "phone": "(209) 261-2740",
-      "email": null,
-      "website": "https://mcmplumbing209.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 37.29197,
-      "lon": -120.51833,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-780007a5-29cd-47c2-817d-28a7a7863a4d",
       "name": "Valley Plumbing Pros",
       "niche": "plumbing",
@@ -208,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-66438296-91e3-4ae9-8a13-dc4aa2ff45b2",
-      "name": "Creative Plumbing",
-      "niche": "plumbing",
-      "citySlug": "merced",
-      "stateCode": "CA",
-      "address": "103 Heron Way, Merced, CA, 95341",
-      "phone": "(209) 384-2501",
-      "email": null,
-      "website": "http://www.cslb.ca.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.14,
-      "openingHours": null,
-      "lat": 37.28668,
-      "lon": -120.52331,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121346031270704",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-14ccde79-38e7-4917-b046-b12aad9bfa8e",
-      "name": "Allen's Plumbing and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "merced",
-      "stateCode": "CA",
-      "address": "1967 Belcher Ave, Merced, CA, 95348",
-      "phone": "(209) 723-4444",
-      "email": null,
-      "website": "http://www.allensplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.96,
-      "openingHours": null,
-      "lat": 37.33902,
-      "lon": -120.52189,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-e64450cd-6c99-4b04-b841-3efa7012d8c3",
       "name": "Cory's Plumbing",
       "niche": "plumbing",
@@ -279,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/129475080438661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-f6e12f3d-8653-4e65-9a43-d5c1869e2b90",
       "name": "Discount Plumbing Merced",
       "niche": "plumbing",
@@ -303,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/298949400223090",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-627fa3ea-e596-4bbc-99c0-73e8749034e0",
       "name": "Roto Rooter Plumbing & Restoration",
       "niche": "plumbing",
@@ -328,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-6db602f1-ba14-4cda-8570-63dedf4c3579",
-      "name": "Roto-Rooter Merced, CA",
-      "niche": "plumbing",
-      "citySlug": "merced",
-      "stateCode": "CA",
-      "address": "1716 Miles Court, Merced, CA, 95348",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/mercedca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.94,
-      "openingHours": null,
-      "lat": 37.30295,
-      "lon": -120.48426,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
+      "rank": 11,
       "id": "ov-a54f1246-b2a6-4251-8ed8-8a728043f2d8",
       "name": "Jbj Plumbing",
       "niche": "plumbing",
@@ -376,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 12,
       "id": "ov-a90842f1-1047-4c71-ae7c-30b8dc11457b",
       "name": "Top Notch Plumbing",
       "niche": "plumbing",
@@ -399,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114379162445568",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

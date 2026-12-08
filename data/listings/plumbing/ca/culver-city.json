@@ -14,9 +14,9 @@
     "lon": -118.3968,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 30,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 25,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168237653187477",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,8 +135,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/226754451364552",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,58 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-d5ebdfde-312c-4aeb-8d88-01703a859320",
-      "name": "Emergency Rooter",
-      "niche": "plumbing",
-      "citySlug": "culver-city",
-      "stateCode": "CA",
-      "address": "11027 Barman Ave, Culver City, CA, 90230",
-      "phone": "(424) 835-5808",
-      "email": null,
-      "website": "https://www.emergencyrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.52,
-      "openingHours": null,
-      "lat": 34.00662,
-      "lon": -118.40525,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-2438a73c-2772-4ecd-af79-66a85095b209",
-      "name": "Ford's Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "culver-city",
-      "stateCode": "CA",
-      "address": "4191 Commonwealth Ave, Culver City, CA, 90232",
-      "phone": "(310) 815-1515",
-      "email": null,
-      "website": "http://fordsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 34.00606,
-      "lon": -118.40991,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-490fc299-8ce3-4695-9689-26215d7c5b5d",
       "name": "Merco Plumbing Co., Inc.",
       "niche": "plumbing",
@@ -256,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-8e4802a3-bc73-4b2a-a342-9a84d8a6f0dd",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "culver-city",
-      "stateCode": "CA",
-      "address": "11244 Playa Ct, Culver City, CA, 90230",
-      "phone": "(310) 390-8060",
-      "email": null,
-      "website": "https://www.ferguson.com/store/ca/culver+city/plumbingpvf-2714",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.43,
-      "openingHours": null,
-      "lat": 33.99189,
-      "lon": -118.39129,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-4ba0af9b-8446-40c1-92f2-3515180f5112",
       "name": "A-1 Rooter & Plumbing Inc.",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-6b98734e-0976-4068-ac21-a8b2e8246a14",
       "name": "Mike Diamond Plumbing, Hvac & Electrical",
       "niche": "plumbing",
@@ -328,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-295710f0-4162-456c-a653-098fb7e7b6b2",
       "name": "Bobco Plumbing",
       "niche": "plumbing",
@@ -352,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "ov-83589665-b960-4096-9e7e-5870a4ab3f81",
       "name": "John White's Rooter Connection",
       "niche": "plumbing",
@@ -376,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-6978a11c-7a59-4ae8-be3e-5b4511ebbb96",
       "name": "Ford's Plumbing And Heating",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-a2af315e-4661-4e36-b210-04c8ee910c32",
       "name": "Ray Mendoza Plumbing",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-ca26bc56-f4f3-49f1-b584-abeb54cf2ce5",
       "name": "Rapid Plumbing Heating & Air-Los Angeles",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-fd6e5a32-29cb-4b8a-9b64-aa95617e7eb2",
       "name": "Craigs Plumbing",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/409837332759776",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-cbe3da1d-5ec4-436a-9e62-7951ed164d92",
       "name": "Joseph A.davidson Plumbing",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-e1a91a12-3095-4134-bc70-61fa0d73212e",
       "name": "Southland Plumbing and Heating",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-eae0f017-91ab-4c7c-804e-7cd71662fb92",
       "name": "Ray Blom Plumbing",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-80fa0eed-1ea9-4faf-9c12-7bce8b79acd1",
       "name": "All Maintenance",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-2355f050-5afe-4e04-becc-1fd497d5599a",
       "name": "Kendall Plumbing Company",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-0ce73454-881a-4b5b-a896-b7525f580f21",
       "name": "Mike Diamond Plumbing",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-25547c41-983d-451c-ba2d-896abc63531d",
       "name": "My Plumbing Doctor",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-1376d300-4f52-45f1-b6db-85cba0e71ab6",
       "name": "Jlg Plumbing",
       "niche": "plumbing",
@@ -664,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 25,
       "id": "ov-783507d3-0da6-40f2-ac58-f58389f14997",
       "name": "Roto-Rooter Culver City, CA",
       "niche": "plumbing",
@@ -687,56 +615,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterCulverCityCA/review/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
-      "id": "ov-8b2089f4-282e-4bf0-9a89-534588b74ede",
-      "name": "George Brazil Electric",
-      "niche": "plumbing",
-      "citySlug": "culver-city",
-      "stateCode": "CA",
-      "address": "9405 Jefferson Blvd, Culver City, CA, 90232-2915",
-      "phone": "(310) 639-9393",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.32,
-      "openingHours": null,
-      "lat": 34.01948,
-      "lon": -118.38623,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-fe209fa7-5fe5-497f-baf7-274f7e0e3aab",
-      "name": "Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "culver-city",
-      "stateCode": "CA",
-      "address": "11828 Jefferson Blvd, Culver City, CA, 90230-6310",
-      "phone": "(310) 390-3330",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.27,
-      "openingHours": null,
-      "lat": 33.98549,
-      "lon": -118.40192,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

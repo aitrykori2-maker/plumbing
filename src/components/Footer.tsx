@@ -1,15 +1,18 @@
 import Link from "next/link";
 import type { City } from "@/types/directory";
 import type { StateInfo } from "@/lib/data";
+import { fmt } from "@/lib/format";
 import { SITE } from "@/lib/site";
 import { Logo } from "./Navbar";
 
 interface Props {
   topCities: City[];
   states: StateInfo[];
+  cityCount: number;
+  businessCount: number;
 }
 
-export default function Footer({ topCities, states }: Props) {
+export default function Footer({ topCities, states, cityCount, businessCount }: Props) {
   const topStates = [...states].sort((a, b) => b.cityCount - a.cityCount).slice(0, 8);
 
   return (
@@ -18,8 +21,9 @@ export default function Footer({ topCities, states }: Props) {
         <div className="space-y-4">
           <Logo />
           <p className="max-w-sm text-sm leading-relaxed text-slate-500">
-            Strictly local plumbing directory covering 2,216 verified US cities — plus 25 plumbing
-            repair guides and 8 free calculators for contractors and homeowners.
+            Independent US directory of {fmt(businessCount)} strictly local plumbing companies
+            across {fmt(cityCount)} verified US cities — plus state licensing lookups, 25 repair
+            guides, and 8 free calculators.
           </p>
         </div>
 
@@ -29,7 +33,7 @@ export default function Footer({ topCities, states }: Props) {
               key={`${c.stateCode}-${c.slug}`}
               href={`/plumbing/${c.stateSlug}/${c.slug}/`}
             >
-              Plumbers in {c.city}, {c.stateCode}
+              Plumbing Companies in {c.city}, {c.stateCode}
             </FooterLink>
           ))}
         </FooterCol>
@@ -37,35 +41,41 @@ export default function Footer({ topCities, states }: Props) {
         <FooterCol title="Popular States">
           {topStates.map((s) => (
             <FooterLink key={s.stateSlug} href={`/plumbing/${s.stateSlug}/`}>
-              {s.state} Plumbers
+              {s.state} Plumbing Companies
             </FooterLink>
           ))}
         </FooterCol>
 
-        <FooterCol title="Plumbing Resources">
-          <FooterLink href="/plumbing/">Browse All US Cities</FooterLink>
+        <FooterCol title="Resources & Company">
+          <FooterLink href="/plumbing/">Browse All {fmt(cityCount)} Cities</FooterLink>
           <FooterLink href="/plumbing/services/">25 Plumbing Repair Guides</FooterLink>
           <FooterLink href="/calculators/">8 Free Plumbing Calculators</FooterLink>
-          <FooterLink href="/calculators/plumber-hourly-rate/">Plumber Hourly Rate Tool</FooterLink>
-          <FooterLink href="/calculators/plumbing-cost-estimator/">
-            Repair Cost Estimator
+          <FooterLink href="/reports/us-plumbing-industry-2026/">
+            2026 US Plumbing Data Report
           </FooterLink>
-          <FooterLink href="/plumbing/services/water-heater-leak-assessment/">
-            Water Heater Leak Guide
-          </FooterLink>
-          <FooterLink href="/plumbing/services/slab-leak-detection-and-repair/">
-            Slab Leak Detection Guide
-          </FooterLink>
-          <FooterLink href="/methodology/">How We Rank Plumbers</FooterLink>
+          <FooterLink href="/methodology/">Ranking Methodology</FooterLink>
+          <FooterLink href="/about/">About {SITE.fullName}</FooterLink>
+          <FooterLink href="/contact/">Contact &amp; Report Listing</FooterLink>
         </FooterCol>
       </div>
 
-      <div className="border-t border-slate-200">
-        <div className="shell flex flex-col gap-2 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <div className="border-t border-slate-200 bg-slate-100/70">
+        <div className="shell py-5 text-xs leading-relaxed text-slate-500">
           <p>
-            © {new Date().getFullYear()} {SITE.name} {SITE.suffix}. Listings compiled from public
-            sources; confirm licensing and pricing before hiring.
+            <strong className="font-semibold text-slate-700">Referral Service Disclaimer:</strong>{" "}
+            {SITE.fullName} is an independent online plumbing directory and lead-matching referral
+            service aimed at connecting homeowners with available local plumbing providers. We are
+            not a plumbing company or service provider and do not directly perform repairs, issue
+            work estimates, or employ any contractors listed or reached through our dispatch line.
+            All service providers are independent third-party businesses; please verify active state
+            licensing, insurance coverage, and written pricing before hiring.
           </p>
+        </div>
+      </div>
+
+      <div className="border-t border-slate-200">
+        <div className="shell flex flex-col gap-2 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} {SITE.fullName}. All rights reserved.</p>
           <p>Business data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation</p>
         </div>
       </div>

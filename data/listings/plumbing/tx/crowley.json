@@ -14,12 +14,36 @@
     "lon": -97.3585,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-97e29626-a11f-4694-a414-ae4c60cacfff",
+      "name": "Hildebrant's Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "crowley",
+      "stateCode": "TX",
+      "address": "110 S Hampton Rd, Crowley, TX, 76036-3210",
+      "phone": "(817) 713-7855",
+      "email": "hp_repair10@yahoo.com",
+      "website": "https://www.hildebrantsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.59,
+      "openingHours": null,
+      "lat": 32.57789,
+      "lon": -97.35892,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-eb2b500b-a7cf-4e31-9aa9-8bfff5bd8510",
       "name": "Citiview Plumbing & Air Conditioning",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/240442772677083",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-9da22582-ecba-46e9-bfca-f73cd81d16ea",
       "name": "Relentless Plumbing Solutions",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-97e29626-a11f-4694-a414-ae4c60cacfff",
-      "name": "Hildebrant's Plumbing Repair",
-      "niche": "plumbing",
-      "citySlug": "crowley",
-      "stateCode": "TX",
-      "address": "110 S Hampton Rd, Crowley, TX, 76036-3210",
-      "phone": "(817) 713-7855",
-      "email": null,
-      "website": "https://www.hildebrantsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.59,
-      "openingHours": null,
-      "lat": 32.57789,
-      "lon": -97.35892,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-dede594b-ea79-4741-ba67-7b2cf3bde7e3",
-      "name": "Hildebrant's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "crowley",
-      "stateCode": "TX",
-      "address": "313 Ferenz Ave, Crowley, TX, 76036-3601",
-      "phone": "(817) 713-7855",
-      "email": "hp_repair10@yahoo.com",
-      "website": "http://www.hildebrantsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.77,
-      "openingHours": null,
-      "lat": 32.57342,
-      "lon": -97.35715,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/317822101643672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

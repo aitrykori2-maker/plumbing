@@ -14,9 +14,9 @@
     "lon": -84.6715,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 22,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107327092657633",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-7d3133c7-27d2-48c0-9880-c3b667d46a91",
+      "name": "Peach Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "acworth",
+      "stateCode": "GA",
+      "address": "4656 Howell Farms Dr NW, Acworth, GA, 30101",
+      "phone": "(678) 761-0930",
+      "email": "service@peachplumbingga.com",
+      "website": "http://www.peachplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.12,
+      "openingHours": null,
+      "lat": 34.07037,
+      "lon": -84.62288,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-6c5f92f6-9531-4b6c-bc4c-503353d8eca8",
       "name": "My Plumber, LLC",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-96e5ceac-bc32-4986-9506-63227df43a37",
       "name": "Aquadoc Plumbing LLC",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/411782272176309",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-c6a9018d-07b2-425f-9b24-e628baba37f4",
       "name": "Eastridge Plumbing Co.",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-2aa6fdb7-28cd-4334-b35a-fd10389cfa24",
       "name": "Absolute Plumbing, Water Heaters, And Water Filtration",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-e80005cd-b8cc-4add-8865-70bcbcd2ef19",
       "name": "Serv'all Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-942c30ab-afdd-46e0-84ed-8e64f6ba6b6e",
       "name": "Tom Kris And Sons Plumbing",
       "niche": "plumbing",
@@ -208,10 +232,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "id": "ov-086beedf-6b15-4465-99e9-45f6e8168c0e",
+      "name": "The Professional Plumber",
+      "niche": "plumbing",
+      "citySlug": "acworth",
+      "stateCode": "GA",
+      "address": "3655 James Rd, Acworth, GA, 30102",
+      "phone": "(678) 403-8444",
+      "email": null,
+      "website": "https://yourprofessionalplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.37,
+      "openingHours": null,
+      "lat": 34.09577,
+      "lon": -84.65798,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 11,
       "id": "ov-c984509e-8a38-4d0e-a6e6-4a6f98680bad",
       "name": "CityWide Plumbing & Drain Service",
       "niche": "plumbing",
@@ -232,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-943854cf-e402-4b36-b8aa-3b1a69dda4b2",
       "name": "Dickinson Plumbing & Sewer Co",
       "niche": "plumbing",
@@ -256,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": "ov-5330ee7e-15d5-4016-82c2-934887194bf2",
       "name": "JMJ Plumbing - Georgia",
       "niche": "plumbing",
@@ -280,55 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-086beedf-6b15-4465-99e9-45f6e8168c0e",
-      "name": "The Professional Plumber",
-      "niche": "plumbing",
-      "citySlug": "acworth",
-      "stateCode": "GA",
-      "address": "3655 James Rd, Acworth, GA, 30102",
-      "phone": "(678) 403-8444",
-      "email": null,
-      "website": "https://yourprofessionalplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.14,
-      "openingHours": null,
-      "lat": 34.09577,
-      "lon": -84.65798,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-7d3133c7-27d2-48c0-9880-c3b667d46a91",
-      "name": "Peach Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "acworth",
-      "stateCode": "GA",
-      "address": "4656 Howell Farms Dr NW, Acworth, GA, 30101",
-      "phone": "(678) 761-0930",
-      "email": null,
-      "website": "http://www.peachplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.12,
-      "openingHours": null,
-      "lat": 34.07037,
-      "lon": -84.62288,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-c51f2276-1428-4e97-99e4-a33b50ecb787",
-      "name": "The Neighborly Plumber",
-      "niche": "plumbing",
-      "citySlug": "acworth",
-      "stateCode": "GA",
-      "address": "3655 James Rd Ste 100, Acworth, GA, 30102-7713",
-      "phone": "(470) 987-1303",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.38,
-      "openingHours": null,
-      "lat": 34.09428,
-      "lon": -84.65694,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-9e5b3f01-8f08-4ee7-b712-83bf66c8e96b",
       "name": "Plumbmasters of Atlanta",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-826ef1ef-7b62-4165-ab89-63399a40f9e2",
-      "name": "Peach Plumbing and Water Heater",
-      "niche": "plumbing",
-      "citySlug": "acworth",
-      "stateCode": "GA",
-      "address": "4357 Cobb Pkwy N, Acworth, GA, 30101",
-      "phone": "(678) 761-0930",
-      "email": "service@peachplumbingga.com",
-      "website": "https://peachplumbingga.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.33,
-      "openingHours": null,
-      "lat": 34.06038,
-      "lon": -84.7225,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1152623977937557",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-816cf2ba-c3d2-4fc1-906b-e1ba75879c67",
       "name": "BDS Plumbing Solutions Inc",
       "niche": "plumbing",
@@ -492,14 +444,14 @@
       "lat": 34.11162,
       "lon": -84.60609,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-95e5efbf-0d45-4272-86eb-263867a05b1d",
       "name": "Allatoona Plumbing",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/295763540296446",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-b0ee1702-ae5b-4f07-9725-c981cd6c2663",
       "name": "Argueta's Plumbing",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/959737303894743",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-2d1a7c23-78fe-4fc7-8aa1-2a37f828b93b",
       "name": "Litespeed Plumbing Co.",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-2b6169dd-a3a2-4e1f-8cf7-affbf9c10af0",
       "name": "A-1 Affordable Repair",
       "niche": "plumbing",
@@ -591,8 +543,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/735981506467513",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

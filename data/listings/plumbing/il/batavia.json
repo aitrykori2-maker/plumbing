@@ -14,9 +14,9 @@
     "lon": -88.311,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,20 +39,20 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1441683592776217",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-97e95626-e62d-4965-9f65-b2e582e1fca3",
-      "name": "A&p Grease Trappers, Inc",
+      "id": "ov-8a8fad00-abbf-490a-a0b9-0d47b7567067",
+      "name": "Blue Whale Backflow, Plumbing, & Excavating",
       "niche": "plumbing",
       "citySlug": "batavia",
       "stateCode": "IL",
-      "address": "801 N Raddant Rd, Batavia, IL, 60510-4217",
-      "phone": "(630) 216-8481",
+      "address": "801 N Raddant Rd, Batavia, IL, 60510",
+      "phone": "(630) 737-1250",
       "email": null,
-      "website": "https://apgreasetrappers.com/",
+      "website": "https://www.bluewhaleplumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 58.8,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,83 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1465612170169670",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-8fdcac42-4476-4286-b94d-24a3e3b34b6b",
-      "name": "A&p Plumbing And Sewer",
-      "niche": "plumbing",
-      "citySlug": "batavia",
-      "stateCode": "IL",
-      "address": "801 N Raddant Rd, Batavia, IL, 60510-4217",
-      "phone": "(630) 332-0807",
-      "email": null,
-      "website": "https://www.applumbingandsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 41.85853,
-      "lon": -88.29362,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-8a8fad00-abbf-490a-a0b9-0d47b7567067",
-      "name": "Blue Whale Backflow, Plumbing, & Excavating",
-      "niche": "plumbing",
-      "citySlug": "batavia",
-      "stateCode": "IL",
-      "address": "801 N Raddant Rd, Batavia, IL, 60510",
-      "phone": "(630) 737-1250",
-      "email": null,
-      "website": "https://www.bluewhaleplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 41.85853,
-      "lon": -88.29362,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-da5dda7e-1243-4acb-ba31-dccf61874d7b",
-      "name": "River City Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "batavia",
-      "stateCode": "IL",
-      "address": "1125 Paramount Pkwy Ste E, Batavia, IL, 60510",
-      "phone": "(630) 429-8704",
-      "email": null,
-      "website": "http://rivercityplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.24,
-      "openingHours": null,
-      "lat": 41.86288,
-      "lon": -88.27235,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-e64893b0-c2d6-4581-856b-2cb2528f7807",
       "name": "Mark's Plumbing Inc.",
       "niche": "plumbing",
@@ -208,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-f38df926-9fa6-4204-b079-3dd8ae6ca836",
       "name": "Rogers Pump Sales & Service",
       "niche": "plumbing",
@@ -232,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

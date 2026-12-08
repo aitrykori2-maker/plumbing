@@ -14,36 +14,12 @@
     "lon": -112.0454,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 4,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 3,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-5a450f40-f1a0-4650-b1fc-ca3ccaa4c0d7",
-      "name": "Standard Plumbing - Brigham Ci",
-      "niche": "plumbing",
-      "citySlug": "brigham-city",
-      "stateCode": "UT",
-      "address": "370 W 1175 S, Brigham City, UT, 84302",
-      "phone": "(435) 723-7744",
-      "email": null,
-      "website": "https://stores.truevalue.com/ut/brigham-city/21012",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.69,
-      "openingHours": null,
-      "lat": 41.48582,
-      "lon": -112.02203,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-9e53abe9-61db-4f9a-b255-a421fc1f381d",
       "name": "Val Kotter & Sons Inc",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-0332a9d9-3ea4-4822-ac75-e1cae3d0e3be",
       "name": "Rhino Rooter",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-199391d7-d13e-406e-9362-9664064d720f",
       "name": "Larsen Brothers Plumbing & Heating",
       "niche": "plumbing",
@@ -112,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

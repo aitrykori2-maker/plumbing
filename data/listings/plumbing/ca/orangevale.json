@@ -14,9 +14,9 @@
     "lon": -121.2209,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105114685966659",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1254070121388254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,59 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158540468106799",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-904d16df-a3ea-45b9-876d-7dfb227c7604",
-      "name": "Empire Leak Detection",
+      "id": "ov-83c2936a-9a9c-4c57-a15e-251b15e05deb",
+      "name": "Apollo Plumbing Company",
       "niche": "plumbing",
       "citySlug": "orangevale",
       "stateCode": "CA",
-      "address": "8863 Greenback Lane Ste 298, Orangevale, CA, 95662",
-      "phone": "(916) 318-5185",
+      "address": "8863 Greenback Ln Ste 169, Orangevale, CA, 95662",
+      "phone": "(916) 962-3555",
       "email": null,
       "website": "https://www.empireleak.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.49,
       "openingHours": null,
-      "lat": 38.67966,
-      "lon": -121.22717,
+      "lat": 38.67949,
+      "lon": -121.2269,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-c57d8354-5578-4f27-8879-7f819e9621bb",
-      "name": "Boyd Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "orangevale",
-      "stateCode": "CA",
-      "address": "6105 Main Ave Ste 3, Orangevale, CA, 95662-4966",
-      "phone": "(916) 710-8070",
-      "email": null,
-      "website": "https://www.boydplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 38.67676,
-      "lon": -121.20298,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-bc936584-260d-442c-a945-bc402c32ea9b",
       "name": "Rhino Rooter Plumbing Sewer & Drain Inc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-ae161eff-0956-4c2a-8b5d-d7b6bba6b014",
       "name": "Matt Williams Plumbing",
       "niche": "plumbing",
@@ -180,38 +156,14 @@
       "lat": 38.6836,
       "lon": -121.22311,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-83c2936a-9a9c-4c57-a15e-251b15e05deb",
-      "name": "Apollo Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "orangevale",
-      "stateCode": "CA",
-      "address": "8863 Greenback Ln Ste 169, Orangevale, CA, 95662",
-      "phone": "(916) 962-3555",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.49,
-      "openingHours": null,
-      "lat": 38.67949,
-      "lon": -121.2269,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-29f1ac75-90ac-4801-af1e-1851b6405a80",
       "name": "Williams Frank E",
       "niche": "plumbing",
@@ -232,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

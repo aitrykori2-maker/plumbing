@@ -14,12 +14,36 @@
     "lon": -96.5807,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-f5638e68-418d-4ff3-91b2-70be8acad39d",
+      "name": "Blackburn Plumbing, Air & Electric-Denison & Sherman TX",
+      "niche": "plumbing",
+      "citySlug": "denison",
+      "stateCode": "TX",
+      "address": "3030 S Eisenhower Pkwy, Denison, TX, 75020-7814",
+      "phone": "(903) 636-8782",
+      "email": "billy@goblackburn.com",
+      "website": "http://www.goblackburn.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.96,
+      "openingHours": null,
+      "lat": 33.72591,
+      "lon": -96.54411,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-94540ea3-0ac1-41fd-a130-3a322602daab",
       "name": "Select Plumbing Solutions",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105612537565261",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-d9ed9ad3-ebbd-480d-80fb-99d7e7282e5c",
       "name": "Plumber Denison",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-a7c59b3f-4ec3-4742-b666-30daaabaf260",
       "name": "Plumbing Denison",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-1dc0b3db-d34c-4125-86f4-0f9b21303deb",
-      "name": "Allen's Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "denison",
-      "stateCode": "TX",
-      "address": "3030 S Eisenhower Pkwy, Denison, TX, 75021",
-      "phone": "(903) 465-9272",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.97,
-      "openingHours": null,
-      "lat": 33.72608,
-      "lon": -96.54426,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-f5638e68-418d-4ff3-91b2-70be8acad39d",
-      "name": "Blackburn Plumbing, Air & Electric-Denison & Sherman TX",
-      "niche": "plumbing",
-      "citySlug": "denison",
-      "stateCode": "TX",
-      "address": "3030 S Eisenhower Pkwy, Denison, TX, 75020-7814",
-      "phone": "(903) 636-8782",
-      "email": "billy@goblackburn.com",
-      "website": "http://www.goblackburn.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.05,
-      "openingHours": null,
-      "lat": 33.72591,
-      "lon": -96.54411,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/233842696754587",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-26fde8e1-5ebd-4c44-9caa-467280078245",
       "name": "Windmill Plumbing, LLC",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-d3dd6fa8-8c4e-44da-9c47-a6a94e897160",
       "name": "Roto-Rooter North Texas",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-03266463-46b3-490d-8a19-63ea62294d3e",
       "name": "Action Plumbing and Services Inc.",
       "niche": "plumbing",
@@ -231,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/789681407554493",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-47067a8d-4ea7-46ce-b169-cee5c6332389",
-      "name": "Blackburn Plumbing, Air & Electric",
-      "niche": "plumbing",
-      "citySlug": "denison",
-      "stateCode": "TX",
-      "address": "3030 S Eisenhower Pkwy, Denison, TX, 75021",
-      "phone": "(580) 775-1779",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.35,
-      "openingHours": null,
-      "lat": 33.71972,
-      "lon": -96.52306,
-      "categories": [
-        "ambulance_or_ems_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/allenhvac",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "osm-way-852527819",
       "name": "Allen Plumbing & HVAC",
       "niche": "plumbing",
@@ -271,16 +223,16 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 30.93,
+      "score": 31.83,
       "openingHours": null,
       "lat": 33.72585,
       "lon": -96.54412,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/852527819",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

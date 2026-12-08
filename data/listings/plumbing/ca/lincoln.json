@@ -14,33 +14,33 @@
     "lon": -121.2916,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-89b8faf0-6b8a-4a70-bf0a-b66ae22af8e1",
-      "name": "Eagle Plumbing & Rooter",
+      "id": "ov-49386bd1-3224-4b0e-bd64-2e8be80596ca",
+      "name": "Signature Plumbing",
       "niche": "plumbing",
       "citySlug": "lincoln",
       "stateCode": "CA",
-      "address": "110 Flocchini Cir, Lincoln, CA, 95648",
-      "phone": "(916) 645-2500",
-      "email": "eagleplumbinglincoln@gmail.com",
-      "website": "http://www.eagleplumbingandrooter.com/",
+      "address": "110 Flocchini Cir Ste 300, Lincoln, CA, 95648",
+      "phone": "(916) 223-7179",
+      "email": "clancy@signature-plumbing.com",
+      "website": "http://www.signature-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 66.48,
+      "score": 66.49,
       "openingHours": null,
-      "lat": 38.88579,
-      "lon": -121.29493,
+      "lat": 38.88546,
+      "lon": -121.29508,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/435815019782542",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,34 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-49386bd1-3224-4b0e-bd64-2e8be80596ca",
-      "name": "Signature Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lincoln",
-      "stateCode": "CA",
-      "address": "110 Flocchini Cir Ste 300, Lincoln, CA, 95648",
-      "phone": "(916) 223-7179",
-      "email": "clancy@signature-plumbing.com",
-      "website": "http://www.signature-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.34,
-      "openingHours": null,
-      "lat": 38.88546,
-      "lon": -121.29508,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1130927430092917",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-2eb0a723-9f7c-401f-9c6f-c4e1a8ff3752",
       "name": "RightWay Plumbing Sewer & Drain",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/556190407575354",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-2462c97d-02cd-4813-89ad-73c2afc36116",
       "name": "Executive Plumbing",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191160307419863",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

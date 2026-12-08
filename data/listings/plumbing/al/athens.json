@@ -14,12 +14,36 @@
     "lon": -86.951,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-84bc6b87-d832-45c5-b702-6e11286c7d4d",
+      "name": "1A+ Plumber",
+      "niche": "plumbing",
+      "citySlug": "athens",
+      "stateCode": "AL",
+      "address": "26170 Capshaw Rd, Athens, AL, 35613",
+      "phone": "(256) 998-8760",
+      "email": "info@oneaplusplumber.com",
+      "website": "https://www.oneaplusplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.97,
+      "openingHours": null,
+      "lat": 34.77328,
+      "lon": -86.85625,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-3647b918-75bb-4b2f-8552-67ef259b993d",
       "name": "Baine Services",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178442625538870",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-79c768f8-f9ba-4477-a90c-9f57e46e644d",
       "name": "Midsouth Plumbing and Electric",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/683648161648465",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-2a33c2bc-ed67-4c99-905d-ea488c1c30c4",
       "name": "Stain Plumbing and Construction LLC",
       "niche": "plumbing",
@@ -87,32 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/348832445470898",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-23e967cb-f5df-41df-ac8d-6da30dc3668e",
-      "name": "Olympus Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "athens",
-      "stateCode": "AL",
-      "address": "Athens al, Athens, AL, 35613",
-      "phone": "(256) 384-8749",
-      "email": "alvaroboone@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.74,
-      "openingHours": null,
-      "lat": 34.77811,
-      "lon": -86.92556,
-      "categories": [
-        "family_practice"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118700481653852",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-584e2610-2af0-451f-867e-7cb0f914e8c7",
-      "name": "1 A+ Plumber",
-      "niche": "plumbing",
-      "citySlug": "athens",
-      "stateCode": "AL",
-      "address": "21215 Oakland Meadows, Athens, AL, 35613",
-      "phone": "(256) 998-8760",
-      "email": null,
-      "website": "https://www.oneaplusplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.58,
-      "openingHours": null,
-      "lat": 34.86417,
-      "lon": -86.85197,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-131e45f8-8cf2-402d-908f-459817400d8c",
-      "name": "Roto-Rooter Plumbing & Drain Service",
-      "niche": "plumbing",
-      "citySlug": "athens",
-      "stateCode": "AL",
-      "address": "21057 Highway, Athens, AL, 35614",
-      "phone": "(256) 232-0254",
-      "email": null,
-      "website": "https://www.rotorooter.com/athensal",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.81,
-      "openingHours": null,
-      "lat": 34.86495,
-      "lon": -87.0529,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-89e47e15-67e3-4981-9ca5-43ba59866879",
       "name": "Roto-Rooter Athens, AL",
       "niche": "plumbing",
@@ -279,35 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-84bc6b87-d832-45c5-b702-6e11286c7d4d",
-      "name": "1A+ Plumber",
-      "niche": "plumbing",
-      "citySlug": "athens",
-      "stateCode": "AL",
-      "address": "26170 Capshaw Rd, Athens, AL, 35613",
-      "phone": "(256) 998-8760",
-      "email": "info@oneaplusplumber.com",
-      "website": "https://www.oneaplusplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.29,
-      "openingHours": null,
-      "lat": 34.77328,
-      "lon": -86.85625,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/392526273939456",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-812194fe-b94c-4683-9e14-0c2a429f5a46",
       "name": "Blue Heron Plumbing LLC",
       "niche": "plumbing",
@@ -327,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1375216405671425",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

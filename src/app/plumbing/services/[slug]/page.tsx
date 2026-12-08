@@ -78,15 +78,28 @@ export default async function SymptomGuidePage({ params }: { params: Params }) {
     },
   ];
 
-  const serviceJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: guide.h1,
-    serviceType: guide.group,
-    areaServed: { "@type": "Country", name: "United States" },
-    description: guide.summary,
-    url: `${SITE.url}/plumbing/services/${guide.slug}/`,
-  };
+  const serviceJsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: guide.h1,
+      serviceType: guide.group,
+      areaServed: { "@type": "Country", name: "United States" },
+      description: guide.summary,
+      url: `${SITE.url}/plumbing/services/${guide.slug}/`,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      name: `What to do for ${guide.h1}`,
+      description: guide.summary,
+      step: guide.whatToDoNow.map((text, idx) => ({
+        "@type": "HowToStep",
+        position: idx + 1,
+        text,
+      })),
+    },
+  ];
 
   return (
     <>

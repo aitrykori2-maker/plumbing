@@ -14,9 +14,9 @@
     "lon": -80.1316,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 73,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 59,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.pipelt.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 70.96,
+      "score": 71.96,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 26.70051,
       "lon": -80.07752,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "http://www.customplumb.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.72,
+      "score": 69.72,
       "openingHours": "24/7",
       "lat": 26.68939,
       "lon": -80.07138,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/139366799456620",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121523900881561",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-0228779e-c62b-4968-a85b-2ac0c536e734",
+      "name": "Admiral Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "west-palm-beach",
+      "stateCode": "FL",
+      "address": "1400 Northpoint Pkwy Ste 20, West Palm Beach, FL, 33407-1976",
+      "phone": "(561) 746-1180",
+      "email": "34@serviceexperts.com",
+      "website": "https://theadmiralplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.22,
+      "openingHours": null,
+      "lat": 26.76311,
+      "lon": -80.09876,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-d9c5a0d6-5fe5-44f0-801a-e9f1b03494da",
       "name": "Budget Rooter",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-48e38d92-7cd3-4d64-97bd-a99d0b2d02c7",
       "name": "Hurricane Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-fecc01e3-2e22-4dbd-a415-39d572c19799",
       "name": "A1 Teddy Feldman Plumbing Company",
       "niche": "plumbing",
@@ -159,59 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197511830261680",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-0e81450e-7a0d-4917-8074-ad510b15231b",
-      "name": "G.E Feldman Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "4328 Lake Tahoe Cir, West Palm Beach, FL, 33409",
-      "phone": "(561) 526-6500",
-      "email": "geplum2020@gmail.com",
-      "website": "https://plumbro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.81,
-      "openingHours": null,
-      "lat": 26.73858,
-      "lon": -80.10408,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-7d8a9d62-cde1-4893-8c0a-37cc2619e2c1",
-      "name": "Service Experts West Palm Beach",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1400 Northpoint Pkwy, West Palm Beach, FL, 33407",
-      "phone": "(561) 464-2698",
-      "email": "34@serviceexperts.com",
-      "website": "https://www.serviceexperts.com/palm-beach-fl/?utm_source=facebook&utm_medium=organicsocial&utm_campaign=brand",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.22,
-      "openingHours": null,
-      "lat": 26.7631,
-      "lon": -80.09877,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/653898221398086",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-d1f39eb3-c6aa-4e47-b20a-f5119386bb10",
       "name": "Savnik Plumbing Llc",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-b577f341-9922-451a-87b7-57b075a4c4b0",
       "name": "Flamingo Plumbing & Backflow",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-c2a8afd5-0538-479a-98ab-9ab91aea27bd",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-4ee638e3-069b-40ae-a5a3-d0e51b8e7ce5",
       "name": "Hi-Tech Plumbing & Air, Inc.",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-fb0b8edf-2322-4c73-91bb-49da96c0736b",
-      "name": "UA Local Union 630 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1900 N Florida Mango Rd, West Palm Beach, FL, 33409",
-      "phone": "(561) 689-8400",
-      "email": "dhall@uanet.org",
-      "website": "http://www.lu630.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.08,
-      "openingHours": null,
-      "lat": 26.69723,
-      "lon": -80.07849,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101647482880715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-c8885ac2-3e8c-4284-968c-891158bd3fd8",
       "name": "Rapid-Rooter Plumbing & Drain Service",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-a3ad120d-b56f-4b28-a734-5bf419882496",
       "name": "Metro Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-17594ff1-0e32-4f76-9cc3-37efd2b6a045",
       "name": "Dimartino Plumbing Llc",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-82b3cc00-3d4a-4f82-96d8-bd8bfbee3b97",
       "name": "Hardenburgh Plumbing",
       "niche": "plumbing",
@@ -424,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-0228779e-c62b-4968-a85b-2ac0c536e734",
-      "name": "Admiral Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1400 Northpoint Pkwy Ste 20, West Palm Beach, FL, 33407-1976",
-      "phone": "(561) 746-1180",
-      "email": null,
-      "website": "https://theadmiralplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.22,
-      "openingHours": null,
-      "lat": 26.76311,
-      "lon": -80.09876,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-7d014376-d8ab-47f3-93f0-fa6543329886",
       "name": "Main Drain Plumbing",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-4bca673b-5d49-4692-a35d-c3af08466390",
       "name": "911 Plumbing Co. Llc",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-a2f1aba5-146a-486c-9172-609ad7b859d0",
       "name": "Royal Flush Plumbing Services",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-dbf245a3-d859-4a40-8dde-c76e49342e27",
       "name": "Speedy Rooter",
       "niche": "plumbing",
@@ -544,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-b917b872-14e2-42bc-a9f0-c0cb92b2a41c",
       "name": "Leading Plumbing Services, Llc",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-46c3bf8b-662e-43b1-b5bb-617f7725f1b5",
       "name": "Foster Plumbing",
       "niche": "plumbing",
@@ -592,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "id": "ov-6838c9cf-b7d0-491b-847b-c1aeb4929224",
       "name": "Xtra Mile Cooling, Plumbing and Electric",
       "niche": "plumbing",
@@ -616,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-929db1c6-a93e-4ca2-8ede-0c9c07e2a90c",
       "name": "24/7 Plumbers",
       "niche": "plumbing",
@@ -640,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 24,
       "id": "ov-9e3e3670-06fa-4382-8daf-121a0b1300c3",
       "name": "Randy's Plumbing",
       "niche": "plumbing",
@@ -664,34 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-13d1d81c-6929-4954-96a4-b41cc58cd183",
-      "name": "Service Ready Air Conditioning & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "3965 Investment Ln, STE A-11B, West Palm Beach, FL, 33404",
-      "phone": "(561) 316-3095",
-      "email": null,
-      "website": "https://serviceready.com/?utm_source=bing&utm_medium=organic&utm_campaign=bing%20places",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.93,
-      "openingHours": null,
-      "lat": 26.79811,
-      "lon": -80.0976,
-      "categories": [
-        "pest_control_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-9d49dca1-d68b-4085-b11d-7c71a4a0d9d5",
       "name": "Absolute Plumbing Llc",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-ca13e55f-5b97-4346-940c-7d4d1fe3108d",
       "name": "Ironman Plumbing",
       "niche": "plumbing",
@@ -736,58 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/ironmanplumbfl",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-5ce38d69-73af-40ad-b2c3-e0a1f7a7ff49",
-      "name": "Red Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1470 N Congress Ave Ste 104, West Palm Beach, FL, 33409-5311",
-      "phone": "(727) 245-0419",
-      "email": null,
-      "website": "https://www.redrooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.89,
-      "openingHours": null,
-      "lat": 26.69834,
-      "lon": -80.0857,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
-      "id": "ov-89d1c0f9-3240-4a46-be3d-95f2fd0c2800",
-      "name": "Seacoast Septic and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "766 Pike Rd Ste D, West Palm Beach, FL, 33411",
-      "phone": "(561) 220-2601",
-      "email": null,
-      "website": "https://www.seacoastsepticandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.87,
-      "openingHours": null,
-      "lat": 26.68854,
-      "lon": -80.16586,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-2c3b2dfb-d382-4e0e-95d3-213b95d4784f",
       "name": "Mickey's Plumbing",
       "niche": "plumbing",
@@ -808,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 28,
       "id": "ov-ccbdbdd8-3062-4e91-8b15-ce217a1507a6",
       "name": "Sonar Leak Detection",
       "niche": "plumbing",
@@ -832,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 29,
       "id": "ov-c8deba2c-154e-48a2-a5f4-468ccfb97749",
       "name": "Mister Plumber",
       "niche": "plumbing",
@@ -856,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-02fee3ca-129a-4bcf-a3cd-1e6d127d96fd",
       "name": "Clear Flow Plumbing",
       "niche": "plumbing",
@@ -880,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 31,
       "id": "ov-9220bd3d-05d5-4e80-8cd6-95a449622b2d",
       "name": "Integrity Plumbing And Drain, Inc.",
       "niche": "plumbing",
@@ -904,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 32,
       "id": "ov-5304207d-6c5c-4f51-be5a-bc4aaeaebcbf",
       "name": "Plumbers of Palm Beach",
       "niche": "plumbing",
@@ -928,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 33,
       "id": "ov-9bb49f28-5ef1-461f-ac3a-9ed4a4b65f4c",
       "name": "Benjamin Franklin Plumbing Of West Palm Beach",
       "niche": "plumbing",
@@ -952,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 34,
       "id": "ov-669a9061-e6d8-4580-a227-349b2adb505c",
       "name": "American Rescue Plumbing LLC",
       "niche": "plumbing",
@@ -976,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 35,
       "id": "ov-2f6a4671-494f-40b3-83d0-1e349b5334a2",
       "name": "Dee Maria Plumbing Inc",
       "niche": "plumbing",
@@ -1000,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 36,
       "id": "ov-a9c11158-e84f-41b6-8f80-1846118840bf",
       "name": "Paragon Plumbing",
       "niche": "plumbing",
@@ -1024,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 37,
       "id": "ov-1bdff6a2-4002-4b95-a4ae-4f6f6fc34d07",
       "name": "A Royal Flush By Cantrell",
       "niche": "plumbing",
@@ -1048,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-f446b763-0495-4cf5-bc55-cd3dfc2f876b",
       "name": "Equal Rooter Plumbing and Drain",
       "niche": "plumbing",
@@ -1068,14 +924,14 @@
       "lat": 26.71503,
       "lon": -80.20182,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-4a91d01f-26d2-4361-abe9-8099b858c708",
       "name": "All Star Plumbing & Air",
       "niche": "plumbing",
@@ -1095,83 +951,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/121452024545947",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-654529c8-98c3-48c6-9b6d-727f5b5d90ba",
-      "name": "Sun Septic Protection",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "801 Northpoint Pkwy Ste 76, West Palm Beach, FL, 33407",
-      "phone": "(844) 908-7363",
-      "email": null,
-      "website": "http://sunsepticproducts.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.69,
-      "openingHours": null,
-      "lat": 26.76308,
-      "lon": -80.09407,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
-      "id": "ov-4cab8088-17fe-4b74-9f30-e120b0f568f6",
-      "name": "PlumbTalk Productions",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "2701 Vista Pkwy, West Palm Beach, FL, 33411-2733",
-      "phone": "(561) 855-0764",
-      "email": "shelley@plumbtalkproductions.com",
-      "website": "https://www.plumbtalkproductions.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.56,
-      "openingHours": null,
-      "lat": 26.71817,
-      "lon": -80.13873,
-      "categories": [
-        "event_photography_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/345374738887270",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 48,
-      "id": "ov-7bfea4c5-ed25-48d6-bb60-95997c3a8fb1",
-      "name": "Kcl Plumbing",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "2800 Westgate Ave, West Palm Beach, FL, 33409-4809",
-      "phone": "(561) 318-5621",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.01,
-      "openingHours": null,
-      "lat": 26.70269,
-      "lon": -80.09826,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 49,
+      "rank": 40,
       "id": "ov-dea0ed4a-b1f4-48c0-924a-adda9480b26f",
       "name": "Marcum's Plumbing Inc.",
       "niche": "plumbing",
@@ -1191,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/581959971919108",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 41,
       "id": "ov-98e918f7-81da-42ad-8a85-e6a92adf4d3b",
       "name": "City Plumbing Corporation",
       "niche": "plumbing",
@@ -1216,34 +1000,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
-      "id": "ov-6a61f9f5-0ec8-4673-b003-c8201c7da9e2",
-      "name": "Anytime Companies Inc Plumbing and Gas",
+      "rank": 42,
+      "id": "ov-e9cb2cd9-d48c-4ac1-bf39-507e1a192b9e",
+      "name": "Anytime Plumbing And Gas Services",
       "niche": "plumbing",
       "citySlug": "west-palm-beach",
       "stateCode": "FL",
-      "address": "5520 Broadway, West Palm Beach, FL, 33407",
+      "address": "1436 10th Ct, West Palm Beach, FL, 33403-2007",
       "phone": "(561) 969-3996",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 47.83,
+      "score": 47.73,
       "openingHours": null,
-      "lat": 26.75981,
-      "lon": -80.05544,
+      "lat": 26.80648,
+      "lon": -80.07618,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 43,
       "id": "ov-12011afa-efcf-45d4-a532-d9fc6caabc6a",
       "name": "J.a. Adams, Inc.",
       "niche": "plumbing",
@@ -1264,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 44,
       "id": "ov-d61f4331-d6f8-430b-b64d-6d33f3c45734",
       "name": "Hebert Plumbing Contractors",
       "niche": "plumbing",
@@ -1287,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/683898168465790",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 45,
       "id": "ov-0d4977ee-5478-40a8-8a00-ecec490fcbf0",
       "name": "Plumbers Near Me",
       "niche": "plumbing",
@@ -1311,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186980715246359",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 46,
       "id": "ov-b46ccf46-f0c9-4c3f-a694-7b9b0a51bce8",
       "name": "Monarch of Plumbing",
       "niche": "plumbing",
@@ -1335,11 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/183623955125954",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 47,
       "id": "ov-72690f68-08d2-48df-bd12-bd32b73de711",
       "name": "Copperhead Plumbing LLC",
       "niche": "plumbing",
@@ -1359,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106679218558494",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 48,
       "id": "ov-cc0e10f5-d3a7-4b85-895c-e3ae17f02782",
       "name": "Premier Plumbing Service",
       "niche": "plumbing",
@@ -1383,11 +1167,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/228678177316271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 49,
       "id": "ov-e35d93e2-74f5-4e26-9895-eaa28788d25e",
       "name": "Signature Plumbing Inc",
       "niche": "plumbing",
@@ -1408,34 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
-      "id": "ov-09027c32-1810-40ed-b982-22786cda0416",
-      "name": "Adams J A Inc,FL",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1312 Georgia, West-Palm-Beach, FL, 33401",
-      "phone": "(561) 293-7857",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.65,
-      "openingHours": null,
-      "lat": 26.71535,
-      "lon": -80.05333,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 50,
       "id": "ov-6f273a05-ef5f-4e27-9af5-2140414b9fe8",
       "name": "Valentin Builders Plumbing Services",
       "niche": "plumbing",
@@ -1456,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 51,
       "id": "ov-b3dfc024-13f1-422b-ae4d-72ad60941ca6",
       "name": "Craftsman Pipe Lining",
       "niche": "plumbing",
@@ -1480,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 52,
       "id": "ov-c64de71d-9632-4d73-8184-5972b3e1101c",
       "name": "Raptor Plumbing",
       "niche": "plumbing",
@@ -1503,59 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/743719712156527",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
-      "id": "ov-e9cb2cd9-d48c-4ac1-bf39-507e1a192b9e",
-      "name": "Anytime Plumbing And Gas Services",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1436 10th Ct, West Palm Beach, FL, 33403-2007",
-      "phone": "(561) 969-3996",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.71,
-      "openingHours": null,
-      "lat": 26.80648,
-      "lon": -80.07618,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
-      "id": "ov-1ec547ee-759d-4505-9ab6-dd2b0c5ec475",
-      "name": "Versa Drain, Inc.",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "2781 Vista Pkwy, West Palm Beach, FL, 33411-6754",
-      "phone": "(888) 267-9711",
-      "email": null,
-      "website": "https://versadrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.16,
-      "openingHours": null,
-      "lat": 26.71653,
-      "lon": -80.13879,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 65,
+      "rank": 53,
       "id": "ov-933a6fd0-f083-48ef-b879-a310eb1c533d",
       "name": "Shoreline Plumbing",
       "niche": "plumbing",
@@ -1576,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 54,
       "id": "ov-ef96131b-f17b-4a86-8de7-0ccd2e03632f",
       "name": "Go To Plumber",
       "niche": "plumbing",
@@ -1599,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103854271324092",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 55,
       "id": "ov-065a2880-85e8-49ad-be49-4bbcf4a64687",
       "name": "Palmer Plumbing",
       "niche": "plumbing",
@@ -1624,34 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
-      "id": "ov-b657146b-38c0-4396-89df-8a7f16f0f7bd",
-      "name": "Statewide Plumbing Services Llc",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "1126 Old Okeechobee Rd, West Palm Beach, FL, 33401-6943",
-      "phone": "(561) 361-0404",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.65,
-      "openingHours": null,
-      "lat": 26.70058,
-      "lon": -80.06385,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 69,
+      "rank": 56,
       "id": "ov-85b4a4df-dc18-4ff0-af03-f6ca0e7b0812",
       "name": "West Palm Beach Cooling",
       "niche": "plumbing",
@@ -1672,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 57,
       "id": "ov-fd8d509a-5883-4268-820b-12b9f69c1ac9",
       "name": "Plumbing With Pride",
       "niche": "plumbing",
@@ -1696,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 58,
       "id": "ov-baaf556f-1fbe-49de-bf4f-1beb6396d0af",
       "name": "Hl Newman Plumbing",
       "niche": "plumbing",
@@ -1720,34 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
-      "id": "ov-86686b0d-8e0f-4987-981f-dde197946aa5",
-      "name": "Craftsman Pipelining in West Palm Beach, FL",
-      "niche": "plumbing",
-      "citySlug": "west-palm-beach",
-      "stateCode": "FL",
-      "address": "325 Clematis St, West Palm Beach, FL, 33401-4603",
-      "phone": "(561) 207-8264",
-      "email": null,
-      "website": "http://www.craftsmanpipelining.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.59,
-      "openingHours": null,
-      "lat": 26.71336,
-      "lon": -80.05228,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112296345462381",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 73,
+      "rank": 59,
       "id": "ov-f12fd174-0498-42b0-9dff-cd9e98aac7bf",
       "name": "Palm Beach FL Handyman",
       "niche": "plumbing",
@@ -1767,8 +1431,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105370874506469",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

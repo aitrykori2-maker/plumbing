@@ -14,9 +14,9 @@
     "lon": -122.5222,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 28,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1100085036722761",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,7 +55,7 @@
       "website": "https://gotelliplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.3,
+      "score": 60.3,
       "openingHours": "Mo-Fr 00:00-24:00",
       "lat": 37.96409,
       "lon": -122.5231,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2006655922886960",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-fa71db97-5fde-40d7-99e1-7ca3042d3dca",
-      "name": "American Leak Detection of Peninsula-North Bay",
-      "niche": "plumbing",
-      "citySlug": "san-rafael",
-      "stateCode": "CA",
-      "address": "1201 Andersen Dr Ste N, San Rafael, CA, 94901",
-      "phone": "(800) 900-5325",
-      "email": null,
-      "website": "http://www.americanleakdetection.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.31,
-      "openingHours": null,
-      "lat": 37.95315,
-      "lon": -122.49943,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-8b43f0e7-5fd1-410f-8b51-bbf7c922252c",
-      "name": "Grier Argall Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "san-rafael",
-      "stateCode": "CA",
-      "address": "34 De Luca Pl Ste A, San Rafael, CA, 94901-3937",
-      "phone": "(415) 457-0748",
-      "email": null,
-      "website": "http://www.grierargall.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.21,
-      "openingHours": null,
-      "lat": 37.9644,
-      "lon": -122.52018,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-9db731db-7c13-4a1f-991e-210d6948379d",
       "name": "Pedro Femenia & Sons Plumbing",
       "niche": "plumbing",
@@ -208,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-f78a4380-bcb5-4410-ba49-2a3f7f70d951",
       "name": "Kleindienst Plumbing",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-1e583546-48ed-45d9-8540-6dc732607fbb",
       "name": "Abracadabra Plumbing",
       "niche": "plumbing",
@@ -256,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-a344cbaa-a7ef-4078-a69f-94d96426709d",
       "name": "Marin H2O",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-001750f6-f2c2-459b-8428-2c5970b39746",
       "name": "Denny's House Of Plumbing Inc",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-a3cee574-95a0-42bf-8c77-747b3461b08a",
       "name": "City Front Plumbing, Inc.",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-1fe90ae2-bf9f-4259-b5e8-2598301a1a35",
       "name": "Dan's Plumbing & Sewer Service",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-714866d9-be27-4e96-848d-da2edf9fd994",
       "name": "Mason Plumbing, Inc.",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-2550d0ef-2194-463e-a0f5-98d24c1c286d",
       "name": "CAL-STEAM",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-4b9ca79f-6124-47bc-a75c-d9f2924afbaa",
       "name": "Marin Mechanical Contractors",
       "niche": "plumbing",
@@ -424,17 +376,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-45d5cc58-949b-49a9-a745-7d8dff2f4c58",
-      "name": "Benjamin Franklin Plumbing",
+      "rank": 16,
+      "id": "ov-c980e75b-b101-41ac-b52b-4d4c4e9ffc05",
+      "name": "Forman Plumbing",
       "niche": "plumbing",
       "citySlug": "san-rafael",
       "stateCode": "CA",
-      "address": "517 Jacoby St, San Rafael, CA, 94901-5367",
-      "phone": "(415) 233-6690",
+      "address": "517 Jacoby St Ste 1, San Rafael, CA, 94901-5343",
+      "phone": "(707) 778-7001",
       "email": null,
       "website": "https://www.authoritybrands.com/",
       "rating": null,
@@ -448,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-3d1854df-930e-40da-b495-660a0486762d",
-      "name": "Divine Electric And Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-rafael",
-      "stateCode": "CA",
-      "address": "2935 Kerner Blvd Ste E, San Rafael, CA, 94901-5577",
-      "phone": "(415) 237-1172",
-      "email": null,
-      "website": "https://www.divineelectricandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.14,
-      "openingHours": null,
-      "lat": 37.95406,
-      "lon": -122.49757,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-a3196db1-d374-419f-8cab-d5e1df58702d",
       "name": "Amesos Plumbing Inc.",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-cf4c4258-e40e-46ec-9252-14bb46e50398",
       "name": "O'Connell Plumbing",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-b79f78f6-d642-4603-a1de-c08115f28b5f",
       "name": "Ducor Plumbing",
       "niche": "plumbing",
@@ -540,14 +468,14 @@
       "lat": 37.99479,
       "lon": -122.52918,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-c450eb1e-f017-468e-88eb-6f08ead1ff04",
       "name": "Vicente's Plumbing",
       "niche": "plumbing",
@@ -564,38 +492,14 @@
       "lat": 37.9688,
       "lon": -122.53337,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-8e1e1a91-d8f5-4b7c-9bdd-1a8fb0883371",
-      "name": "Bellows Plumbing, Heating, Cooling & Electrical",
-      "niche": "plumbing",
-      "citySlug": "san-rafael",
-      "stateCode": "CA",
-      "address": "20 Mark Dr, San Rafael, CA, 94903",
-      "phone": "(415) 949-1159",
-      "email": null,
-      "website": "https://www.bellowsservice.com/locations/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.2,
-      "openingHours": null,
-      "lat": 38.01558,
-      "lon": -122.53566,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-0ea36e58-5bd9-447f-882b-bab951825348",
       "name": "Pace Supply",
       "niche": "plumbing",
@@ -615,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112879262111715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-aa71262e-2bed-4a24-91db-c5f42635a7f9",
       "name": "Peter Levi Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -639,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/769150203177713",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-d53942f9-ea53-4b14-8694-984661a1c4f8",
       "name": "Starving Plumbers",
       "niche": "plumbing",
@@ -664,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-56459600-e60e-42c6-8d59-a52bc8afe06b",
       "name": "Local Plumbing",
       "niche": "plumbing",
@@ -687,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108471465273835",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-9b434866-3871-4981-98e5-ab784f59ac98",
       "name": "A C Askeland Plumbing",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-bd40c52f-6575-4a7c-8089-d9d9c0922f7a",
       "name": "Ostaggi Plumbing",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-80adb2b6-482a-4670-8523-3800d437c93b",
       "name": "Tarantino Plumbing",
       "niche": "plumbing",
@@ -760,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 28,
       "id": "ov-ff4888af-d96e-433f-9f36-1955d413a1bf",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -784,31 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-c980e75b-b101-41ac-b52b-4d4c4e9ffc05",
-      "name": "Forman Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-rafael",
-      "stateCode": "CA",
-      "address": "517 Jacoby St Ste 1, San Rafael, CA, 94901-5343",
-      "phone": "(707) 778-7001",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.08,
-      "openingHours": null,
-      "lat": 37.95463,
-      "lon": -122.50614,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

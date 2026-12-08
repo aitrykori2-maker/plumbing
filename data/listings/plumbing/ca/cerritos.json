@@ -14,12 +14,36 @@
     "lon": -118.0686,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-e9aff7fb-fb75-4ec0-8386-c6814b77504f",
+      "name": "All City Heating, Air & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "cerritos",
+      "stateCode": "CA",
+      "address": "18000 Studebaker Rd Ste 700, Cerritos, CA, 90703",
+      "phone": "(562) 307-1209",
+      "email": "robfanti4@gmail.com",
+      "website": "https://fantisewerdrainpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.54,
+      "openingHours": null,
+      "lat": 33.86822,
+      "lon": -118.09646,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a47f6682-3ea7-4a70-8c8e-2bf8f2a1a497",
       "name": "Mulhearn Plumbing",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/431383310222872",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-d3093c53-57c7-4da2-ba3d-37c9521aedf9",
-      "name": "Fanti Sewer & Drains",
-      "niche": "plumbing",
-      "citySlug": "cerritos",
-      "stateCode": "CA",
-      "address": "18000 Studebaker Rd, Cerritos, CA, 90703",
-      "phone": "(949) 686-7244",
-      "email": "robfanti4@gmail.com",
-      "website": "https://fantisewerdrainpros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.33,
-      "openingHours": null,
-      "lat": 33.86856,
-      "lon": -118.09705,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157288677466080",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/178883045647660",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104590119284705",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,31 +160,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-9bbd9aea-94c1-4996-89ba-910bc34bccb1",
-      "name": "Benjamin Franklin Plumbing of Long Beach",
+      "id": "ov-91f7925d-6c8d-4da8-8d11-2df199e3302a",
+      "name": "System Wide Services",
       "niche": "plumbing",
       "citySlug": "cerritos",
       "stateCode": "CA",
       "address": "20032 State Rd, Cerritos, CA, 90703",
-      "phone": "(562) 367-8723",
+      "phone": "(562) 269-4747",
       "email": null,
-      "website": "https://www.benjaminfranklinplumbing.com/long-beach/",
+      "website": "https://www.systemwideservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.28,
+      "score": 56.27,
       "openingHours": null,
-      "lat": 33.84821,
-      "lon": -118.09413,
+      "lat": 33.8482,
+      "lon": -118.09489,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162339673784649",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,58 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/plumbingds",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
-      "id": "ov-91f7925d-6c8d-4da8-8d11-2df199e3302a",
-      "name": "System Wide Services",
-      "niche": "plumbing",
-      "citySlug": "cerritos",
-      "stateCode": "CA",
-      "address": "20032 State Rd, Cerritos, CA, 90703",
-      "phone": "(562) 269-4747",
-      "email": null,
-      "website": "https://www.systemwideservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.77,
-      "openingHours": null,
-      "lat": 33.8482,
-      "lon": -118.09489,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/967618473112438",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-e9aff7fb-fb75-4ec0-8386-c6814b77504f",
-      "name": "All City Heating, Air & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "cerritos",
-      "stateCode": "CA",
-      "address": "18000 Studebaker Rd Ste 700, Cerritos, CA, 90703",
-      "phone": "(562) 307-1209",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.54,
-      "openingHours": null,
-      "lat": 33.86822,
-      "lon": -118.09646,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
       "id": "ov-b2fa2407-6d66-41c4-b8b6-d871a483945a",
       "name": "Expert Plumbing Inc",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1216249148241087",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-485d6d38-b47d-49b3-9439-efc26150a36b",
       "name": "All Xpect Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-c58af546-022d-4caa-80dd-60c45a679740",
       "name": "Blackwell plumbing",
       "niche": "plumbing",
@@ -399,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/276574836325815",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-e68eb195-5f56-4482-bf16-ce6f5a0cc61c",
       "name": "Quick Draw Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-2625aef7-6da8-4f9e-b724-d907a349db73",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-70568fad-239b-4668-9d8d-234cacef94a3",
       "name": "LS Hydro Jetting & Rooter",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/132123820816135",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-75aa8ea1-6fe8-4012-8fce-a50970a13661",
       "name": "Standard Pacific Plumbing, Inc",
       "niche": "plumbing",
@@ -496,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

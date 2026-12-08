@@ -14,9 +14,9 @@
     "lon": -74.1057,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107559098705434",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -55,8 +55,8 @@
       "website": "https://jerseydrains.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
+      "score": 60.51,
+      "openingHours": "24/7",
       "lat": 40.82789,
       "lon": -74.10145,
       "categories": [
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,58 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-21bf778b-3136-46cd-b59f-04482c735e32",
-      "name": "Blue Sky Plumbing Heating Air Conditioning & Drain Cleaning Rooter",
+      "id": "ov-304e08e1-3e3e-47ef-b3a5-21678b3b4325",
+      "name": "All Clear Plumbing",
       "niche": "plumbing",
       "citySlug": "rutherford",
       "stateCode": "NJ",
-      "address": "348 Union Ave, Rutherford, NJ, 07070",
-      "phone": "(201) 685-4335",
+      "address": "348 Union Ave, Rutherford, NJ, 07070-1518",
+      "phone": "(973) 767-1682",
       "email": null,
-      "website": "http://sunshineplumbingnj.com/",
+      "website": "https://allclearplumbingnj.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.39,
+      "score": 56.4,
       "openingHours": null,
       "lat": 40.83712,
-      "lon": -74.11482,
+      "lon": -74.11472,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108374745445260",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "osm-node-5117052468",
-      "name": "Jer-Z Drainz Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rutherford",
-      "stateCode": "NJ",
-      "address": "386 Park Avenue, Rutherford, NJ 07070",
-      "phone": "(201) 933-0622",
-      "email": null,
-      "website": "https://jerzdrainz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.4,
-      "openingHours": "24/7",
-      "lat": 40.82295,
-      "lon": -74.11709,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/5117052468",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-412f1290-3354-4d1c-864e-b80d3bad8329",
       "name": "B&F Plumbing and Heating",
       "niche": "plumbing",
@@ -159,59 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/237261566301861",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-3962e73e-7cd2-4fdc-a3ad-38bf3ee249f7",
-      "name": "All Clear Heating Plumbing Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "rutherford",
-      "stateCode": "NJ",
-      "address": "15 W Erie Ave, Rutherford, NJ, 07070-1269",
-      "phone": "(973) 767-1682",
-      "email": null,
-      "website": "http://allclear-plumbing-hvac.new-jersey-biz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.39,
-      "openingHours": null,
-      "lat": 40.82981,
-      "lon": -74.10186,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-304e08e1-3e3e-47ef-b3a5-21678b3b4325",
-      "name": "All Clear Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rutherford",
-      "stateCode": "NJ",
-      "address": "348 Union Ave, Rutherford, NJ, 07070-1518",
-      "phone": "(973) 767-1682",
-      "email": null,
-      "website": "https://allclearplumbingnj.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.3,
-      "openingHours": null,
-      "lat": 40.83712,
-      "lon": -74.11472,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "id": "ov-15bcbb2e-1267-4bee-9d09-902fafdb4c14",
       "name": "R and M Plumbing Heating Drain Cleaning Video Inspection",
       "niche": "plumbing",
@@ -231,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1393241727207550",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "ov-70571a7e-a523-446e-a96c-629b3b57ca51",
       "name": "Valente Plumbing & Heating",
       "niche": "plumbing",
@@ -255,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1008066732392377",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

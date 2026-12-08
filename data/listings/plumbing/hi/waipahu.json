@@ -14,9 +14,9 @@
     "lon": -158.0103,
     "timezone": "Pacific/Honolulu"
   },
-  "totalBusinesses": 18,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 14,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/247545048446135",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,10 +64,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-03fd4690-d4f5-4737-8ed6-8b415d84f59f",
+      "name": "All Aloha Plumbing and Drain Cleaning Oahu",
+      "niche": "plumbing",
+      "citySlug": "waipahu",
+      "stateCode": "HI",
+      "address": "94-150 Leoleo St Ste A1118, Waipahu, HI, 96797",
+      "phone": "(808) 740-0678",
+      "email": "publish@ak.net",
+      "website": "https://allalohaplumbing.com/oahu/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.36,
+      "openingHours": null,
+      "lat": 21.37682,
+      "lon": -158.02032,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-c13be20a-5441-4773-ab81-fa98750fc043",
       "name": "Tropical Plumbing & Walk in Bath Tub",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/122564514468717",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-ef95b5a1-e62c-4335-9fe9-fed71947d372",
       "name": "R & R Plumbing Inc",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-0a2c0244-7f0e-424f-bf5e-e43b40bfe42c",
       "name": "Emergency Plumbing & Solar",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-15d4a0d0-2581-44db-a373-35a6ae7a5b26",
       "name": "Faith Plumbing",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-debb35b5-e49d-45c1-9450-56801c431267",
       "name": "Rayco Plumbing",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1553762571616038",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-00c33369-c3b7-47dd-9d75-badb7ba206ab",
       "name": "Rm Nakamura Plumbing & Mechanical Contractors, Inc",
       "niche": "plumbing",
@@ -208,58 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "osm-node-12437920774",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "waipahu",
-      "stateCode": "HI",
-      "address": "94-201 Pupuole Street, Waipahu, HI 96797",
-      "phone": "(808) 679-3696",
-      "email": null,
-      "website": "https://www.ferguson.com/store/hi/waipahu/plumbingpvf-3182",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.37,
-      "openingHours": "Mo-Fr 06:30-15:00; Sa 07:00-12:00",
-      "lat": 21.37699,
-      "lon": -158.01901,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12437920774",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-03fd4690-d4f5-4737-8ed6-8b415d84f59f",
-      "name": "All Aloha Plumbing and Drain Cleaning Oahu",
-      "niche": "plumbing",
-      "citySlug": "waipahu",
-      "stateCode": "HI",
-      "address": "94-150 Leoleo St Ste A1118, Waipahu, HI, 96797",
-      "phone": "(808) 740-0678",
-      "email": null,
-      "website": "https://allalohaplumbing.com/oahu/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.36,
-      "openingHours": null,
-      "lat": 21.37682,
-      "lon": -158.02032,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-2bc1107d-fab5-4fd3-971f-c8206c97c442",
       "name": "CJ Plumbing",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-bb86f0e2-ca27-4d07-a7a4-6ccf25c070ba",
       "name": "Regent Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-f3e4ab74-4a4c-40a2-9d05-538d96fd55a7",
       "name": "Aina 1 Plumbing",
       "niche": "plumbing",
@@ -328,58 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
-      "id": "ov-e148d52a-e3d6-4535-8005-1ff65c9c5185",
-      "name": "Kaimuki Plumbing",
-      "niche": "plumbing",
-      "citySlug": "waipahu",
-      "stateCode": "HI",
-      "address": "94-150 Leoleo St, Waipahu, HI, 96797-2228",
-      "phone": "(808) 680-7988",
-      "email": "publish@ak.net",
-      "website": "http://kaimukiplumbingcoltd.placeweb.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.36,
-      "openingHours": null,
-      "lat": 21.37661,
-      "lon": -158.02035,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/152607171448028",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-eb00b447-2c10-4d19-be9d-e981f867aae2",
-      "name": "Hi-tech Plumbing",
-      "niche": "plumbing",
-      "citySlug": "waipahu",
-      "stateCode": "HI",
-      "address": "94-150 Leoleo St Ste 210, Waipahu, HI, 96797-2263",
-      "phone": "(808) 676-2557",
-      "email": null,
-      "website": "https://www.hitechplumbingcorp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.35,
-      "openingHours": null,
-      "lat": 21.37678,
-      "lon": -158.02082,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-b58f967a-feb7-433d-b2c4-2d84117d0688",
       "name": "Delta Plumbing",
       "niche": "plumbing",
@@ -400,34 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-107901a3-e7a0-425c-a7a2-40c92cc3ee76",
-      "name": "Loyalty Plumbing",
-      "niche": "plumbing",
-      "citySlug": "waipahu",
-      "stateCode": "HI",
-      "address": "94-150 Leoleo St Ste 116, Waipahu, HI, 96797-2262",
-      "phone": "(808) 840-0869",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.35,
-      "openingHours": null,
-      "lat": 21.37678,
-      "lon": -158.02082,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "id": "ov-ca3097c5-ec6a-4a1f-bc9c-946eed5d0134",
       "name": "Aloha Water",
       "niche": "plumbing",
@@ -448,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

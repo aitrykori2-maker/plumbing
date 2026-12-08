@@ -14,12 +14,36 @@
     "lon": -75.6649,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-91870969-0e99-491b-afff-3ac46ba1e6c1",
+      "name": "Roto-Rooter Scranton, PA",
+      "niche": "plumbing",
+      "citySlug": "scranton",
+      "stateCode": "PA",
+      "address": "2 Keystone Industrial Park Rd, Scranton, PA, 18512",
+      "phone": "(570) 342-6342",
+      "email": "ema2296@dexmedia.com",
+      "website": "https://www.rotorooter.com/scrantonpa/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.52,
+      "openingHours": null,
+      "lat": 41.41032,
+      "lon": -75.66109,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-3ed83e07-f9c8-4c5d-a73f-531f3eeddccf",
       "name": "WaterBoy Plumbing and Well Service",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/371646682996165",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-d6ea0745-d0c0-4e91-a718-3edb80858160",
       "name": "Meredick Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-d2e89569-3cb2-4659-8291-5fb73c62fd9a",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "scranton",
-      "stateCode": "PA",
-      "address": "2 Keystone Industrial Park, Scranton, PA, 18512",
-      "phone": "(570) 342-6342",
-      "email": "ema2296@dexmedia.com",
-      "website": "https://www.rotorooter.com/scrantonpa/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.02,
-      "openingHours": null,
-      "lat": 41.41868,
-      "lon": -75.59895,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151999598258528",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-d848982d-5e93-4101-beb2-114c8015d241",
-      "name": "Plumbdogs",
-      "niche": "plumbing",
-      "citySlug": "scranton",
-      "stateCode": "PA",
-      "address": "811 Clay Ave, Scranton, PA, 18510",
-      "phone": "(570) 871-0891",
-      "email": null,
-      "website": "https://www.plumbdogspipes.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.34,
-      "openingHours": null,
-      "lat": 41.41107,
-      "lon": -75.64851,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-e97c2b8b-8b57-4069-bbe7-48987f381ed6",
       "name": "Rossi Rooter Llc",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-bd1e2797-8060-4539-b139-1a87f0743530",
       "name": "Cosgroves North End Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-513f1fdc-5de5-45dc-863f-43fb28dcb859",
       "name": "M&E Plumbing And HVAC solutions",
       "niche": "plumbing",
@@ -252,38 +228,14 @@
       "lat": 41.44813,
       "lon": -75.6656,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-91870969-0e99-491b-afff-3ac46ba1e6c1",
-      "name": "Roto-Rooter Scranton, PA",
-      "niche": "plumbing",
-      "citySlug": "scranton",
-      "stateCode": "PA",
-      "address": "2 Keystone Industrial Park Rd, Scranton, PA, 18512",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/scrantonpa/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 41.41032,
-      "lon": -75.66109,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterScrantonPA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "osm-node-14272043266",
       "name": "Proper Pitch Plumbing",
       "niche": "plumbing",
@@ -295,43 +247,19 @@
       "website": "https://www.properpitchplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 39.3,
+      "score": 40.2,
       "openingHours": null,
       "lat": 41.39854,
       "lon": -75.6879,
       "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14272043266",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "osm-way-422333246",
-      "name": "R J Walker Co",
-      "niche": "plumbing",
-      "citySlug": "scranton",
-      "stateCode": "PA",
-      "address": "1555 North Keyser Avenue, Scranton, PA 18504",
-      "phone": null,
-      "email": null,
-      "website": "https://rjwalker.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.07,
-      "openingHours": null,
-      "lat": 41.44141,
-      "lon": -75.67811,
-      "categories": [
         "plumbing"
       ],
       "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/422333246",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": "https://www.openstreetmap.org/node/14272043266",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "id": "ov-cdf37693-4144-4135-be64-8a9da71538a8",
       "name": "Nepa Comfort Temp",
       "niche": "plumbing",
@@ -351,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/776878295511742",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "osm-way-44873150",
       "name": "Wolf Brothers Plumbing",
       "niche": "plumbing",
@@ -367,7 +295,7 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.43,
+      "score": 32.33,
       "openingHours": null,
       "lat": 41.40953,
       "lon": -75.6602,
@@ -376,7 +304,7 @@
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/way/44873150",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

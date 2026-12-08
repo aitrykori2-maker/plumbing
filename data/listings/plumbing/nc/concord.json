@@ -14,9 +14,9 @@
     "lon": -80.6366,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -36,38 +36,14 @@
       "lat": 35.45403,
       "lon": -80.60125,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-6114574f-0473-492e-892f-22b199c0eaad",
-      "name": "The Plumb Line Realty",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "NC",
-      "address": "107 Country Club Dr NE, Concord, NC, 28025",
-      "phone": "(980) 248-1855",
-      "email": "reiggin@theplumblinelife.com",
-      "website": "http://www.theplumblinerealty.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.71,
-      "openingHours": null,
-      "lat": 35.44119,
-      "lon": -80.60553,
-      "categories": [
-        "real_estate_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/220080625131698",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-3aa84ec6-a6a6-49e1-9bec-8fb740084dc1",
       "name": "T.N. Tucker Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120340744713915",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-8a42af6c-fb7e-4572-8180-51eee54e993e",
       "name": "Roto-Rooter Plumbing & Drain Service",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-a6956391-ef79-4524-8e1d-0b0e51579a8e",
       "name": "Quan Services",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d7259526-e9b7-4952-a49d-72c23f996d07",
       "name": "Service Pro Plumbing, LLC",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100502918472033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-70d43a71-12b1-4b9d-b54a-521d0cd845cd",
       "name": "Christian Brothers Plumbing",
       "niche": "plumbing",
@@ -180,38 +156,38 @@
       "lat": 35.31711,
       "lon": -80.51018,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-ece3acc3-2f57-490c-b316-956809022201",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "rank": 7,
+      "id": "ov-76bb5332-48e3-4178-8ece-43709f80ba27",
+      "name": "Roto-Rooter Concord, NC",
       "niche": "plumbing",
       "citySlug": "concord",
       "stateCode": "NC",
-      "address": "363 Church St N Ste 260-I, Concord, NC, 28025-4560",
+      "address": "363 Church St N, Ste 260-I, Concord, NC, 28025",
       "phone": "(704) 888-1722",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/concordnc/",
       "rating": null,
       "reviewCount": 0,
-      "score": 58.49,
+      "score": 58.47,
       "openingHours": null,
-      "lat": 35.41997,
-      "lon": -80.59037,
+      "lat": 35.41007,
+      "lon": -80.58195,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-b5f475fe-5e44-4abe-9cff-587f0523073c",
       "name": "Horizon Services - Air Conditioning, Heating, Plumbing & Electrical",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-8eca2e43-1696-4be4-9a93-e592c78f718b",
       "name": "Carolina Vets HVAC & Plumbing",
       "niche": "plumbing",
@@ -247,7 +223,7 @@
       "website": "https://x.com/carolina_vets",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.13,
+      "score": 57.13,
       "openingHours": "24/7",
       "lat": 35.38537,
       "lon": -80.69194,
@@ -255,11 +231,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/955468260985708",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f75f9cac-619d-4043-b533-55e7fa00e21e",
       "name": "Empire Plumbing",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134742466577240",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-dccecb69-a8c8-453c-8612-0c34e8d0dbc9",
       "name": "Bluefrog Plumbing + Drain Of North Charlotte",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-95f3400b-7fa4-48b8-9d1d-3f8a858d0483",
-      "name": "The Plumb Line Interiors",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "NC",
-      "address": "107 Country Club Dr NE, Concord, NC, 28025-2935",
-      "phone": "(980) 248-1855",
-      "email": null,
-      "website": "http://www.theplumblinelife.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56,
-      "openingHours": null,
-      "lat": 35.44124,
-      "lon": -80.60579,
-      "categories": [
-        "interior_design"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-e5302f45-4462-4720-b3e3-4445a6892919",
       "name": "Barry Hanson Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-f07b6751-31b5-41c2-83bd-87e70a7555e5",
       "name": "Sustainable Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-2b0c9698-7951-40e5-8990-7e241c071ce8",
       "name": "Piedmont Plumbing and Fuel Piping",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-5b89c3a5-9186-4c5b-8d20-262afda966f6",
       "name": "Hendley Ben Inc",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-f9a46624-a4fd-40f0-9f6e-87042f5d6302",
       "name": "Cranford Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-93c8a40e-366f-4f52-af99-9e515e2eafe6",
       "name": "Three Way Plumbing",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-f71307c0-7da0-4ffa-b4f8-9ef1f3e5932a",
       "name": "Mr. Rooter Plumbing Of Concord",
       "niche": "plumbing",
@@ -496,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-8f3001dc-3d3c-4f7e-92e8-ae5bc272dd5b",
-      "name": "Computer Plumber",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "NC",
-      "address": "5210 Poplar Tent Rd Ste 20, Concord, NC, 28027-7757",
-      "phone": null,
-      "email": null,
-      "website": "https://unclog.me/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.26,
-      "openingHours": null,
-      "lat": 35.41338,
-      "lon": -80.66493,
-      "categories": [
-        "software_development"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-87914757-acc7-4a1e-96a4-c75102ab7421",
       "name": "Jim Meyers Plumbing",
       "niche": "plumbing",
@@ -544,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-76bb5332-48e3-4178-8ece-43709f80ba27",
-      "name": "Roto-Rooter Concord, NC",
-      "niche": "plumbing",
-      "citySlug": "concord",
-      "stateCode": "NC",
-      "address": "363 Church St N, Ste 260-I, Concord, NC, 28025",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/concordnc/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.47,
-      "openingHours": null,
-      "lat": 35.41007,
-      "lon": -80.58195,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterConcordNC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-98746df4-40c9-4a57-af67-a20064dec1cc",
       "name": "Cress Brothers Plumbing & Heating",
       "niche": "plumbing",
@@ -592,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

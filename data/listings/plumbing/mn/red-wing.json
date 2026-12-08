@@ -14,36 +14,12 @@
     "lon": -92.6036,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-8723f7b3-66cf-4370-832c-8d7597579da6",
-      "name": "Red Wing Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "red-wing",
-      "stateCode": "MN",
-      "address": "1615 Old West Main St, Red Wing, MN, 55066",
-      "phone": "(651) 388-9692",
-      "email": "garrett@rwplumb.com",
-      "website": "http://www.rwplumb.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.12,
-      "openingHours": null,
-      "lat": 44.56289,
-      "lon": -92.55003,
-      "categories": [
-        "automotive_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-e3d62dd8-7b77-454c-b475-279c2e59c2a7",
       "name": "Glenn Klair Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-f33197d2-4437-457e-b03f-e9aaf1114ae0",
       "name": "Red Wing Plumbing And Heating",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-b0c40c14-d577-4c4b-b7ce-95d70fab3f8f",
       "name": "Gilbertson Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-b5ef969c-7870-4779-a6df-0d55adb56527",
       "name": "Friemel Plumbing & Drain Service Llc",
       "niche": "plumbing",
@@ -136,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

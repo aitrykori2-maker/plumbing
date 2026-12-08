@@ -14,9 +14,9 @@
     "lon": -111.6206,
     "timezone": "America/Denver"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103029142376258",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-fff060e1-d0c6-4658-b07c-cff576f2a2fe",
+      "name": "Imperial Plumbing",
+      "niche": "plumbing",
+      "citySlug": "springville",
+      "stateCode": "UT",
+      "address": "940 S 2000 W, Springville, UT, 84663-3196",
+      "phone": "(385) 477-8617",
+      "email": "returns@sprinkler.com",
+      "website": "https://www.imperialplumbingut.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.23,
+      "openingHours": null,
+      "lat": 40.1531,
+      "lon": -111.64858,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-bb491a6c-54d8-43a5-a48b-d87d38a84234",
       "name": "Umc Inc",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-36550963-72d6-4bff-8262-3a77dbd83ca2",
       "name": "Professional Plumbing Systems",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-4f8ad23b-0dd2-40dd-a8a3-21f0b47d2ddd",
       "name": "Kelley Plumbing",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/522477204496327",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-9231ca91-b137-4217-8838-9497d095fcfe",
       "name": "Blue Plumbing and Drain Cleaning",
       "niche": "plumbing",
@@ -136,58 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-fff060e1-d0c6-4658-b07c-cff576f2a2fe",
-      "name": "Imperial Plumbing",
-      "niche": "plumbing",
-      "citySlug": "springville",
-      "stateCode": "UT",
-      "address": "940 S 2000 W, Springville, UT, 84663-3196",
-      "phone": "(385) 477-8617",
-      "email": null,
-      "website": "https://www.imperialplumbingut.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.23,
-      "openingHours": null,
-      "lat": 40.1531,
-      "lon": -111.64858,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-3fe04eea-9475-49c5-b467-76176a2d5589",
-      "name": "Sprinkler",
-      "niche": "plumbing",
-      "citySlug": "springville",
-      "stateCode": "UT",
-      "address": "940 S 2000 W, Springville, UT, 84663-3196",
-      "phone": "(888) 621-4933",
-      "email": "returns@sprinkler.com",
-      "website": "http://www.sprinkler.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.68,
-      "openingHours": null,
-      "lat": 40.15939,
-      "lon": -111.64854,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/511352595685233",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-d6731e08-af25-41d6-b8ff-4899dd2f3e24",
       "name": "Bespoke Plumbing Solutions",
       "niche": "plumbing",
@@ -207,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/239905815866308",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

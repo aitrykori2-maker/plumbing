@@ -14,9 +14,9 @@
     "lon": -89.99,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 9,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112066558813723",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-330fb244-b26e-4fd9-ae77-b86f6ac6a414",
-      "name": "Plumbers Supply Company",
-      "niche": "plumbing",
-      "citySlug": "belleville",
-      "stateCode": "IL",
-      "address": "400 W Monroe St, Belleville, IL, 62220",
-      "phone": "(618) 233-8723",
-      "email": null,
-      "website": "http://www.plumbers-1.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.51,
-      "openingHours": null,
-      "lat": 38.50866,
-      "lon": -89.99008,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-b0d16e6a-121c-4cad-b1ed-6ae0a2f540f4",
       "name": "Oxford Plumbing & HVAC",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 38.48954,
       "lon": -89.98361,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-c0d23d7c-b431-4c9d-8ef6-2a073f15116f",
       "name": "Ehret Inc",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-d0d4bffd-cf97-4e5a-bc19-047735fd361d",
       "name": "A Davinroy Plumbing & Mechanical",
       "niche": "plumbing",
@@ -184,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-f78c24ce-448b-46cc-9b7b-25fe5665bb49",
-      "name": "Ua Local 101 Plumbers & Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "belleville",
-      "stateCode": "IL",
-      "address": "8 Premier Dr, Belleville, IL, 62220-3421",
-      "phone": "(618) 234-5504",
-      "email": null,
-      "website": "https://ualocal101.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.3,
-      "openingHours": null,
-      "lat": 38.50402,
-      "lon": -89.94393,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-b7c4d661-7835-410e-b127-88b0ddb162df",
       "name": "Alpha Sewer & Plumbing Service",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-c6413782-a6b4-47c5-b6d4-2432a494dbb7",
       "name": "Hinkle Plumbing Company",
       "niche": "plumbing",
@@ -256,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
-      "id": "ov-05c11dac-e319-457d-aae5-fa61591f695f",
-      "name": "Dunn Plumbing, Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "belleville",
-      "stateCode": "IL",
-      "address": "110 W Main St Ste A, Belleville, IL, 62220-1552",
-      "phone": "(618) 717-0707",
-      "email": null,
-      "website": "http://hvaccontractoratchison.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.45,
-      "openingHours": null,
-      "lat": 38.51328,
-      "lon": -89.98598,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
-      "id": "ov-65e08056-129c-4929-9154-fcd5b46e1cd9",
-      "name": "Roto-Rooter Belleville, IL",
-      "niche": "plumbing",
-      "citySlug": "belleville",
-      "stateCode": "IL",
-      "address": "110 W Main St, #160, Belleville, IL, 62220",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/bellevilleil/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.93,
-      "openingHours": null,
-      "lat": 38.52005,
-      "lon": -89.98399,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterBellevilleIL/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 9,
       "id": "ov-fb080d6a-bc46-4e15-8200-47823cded029",
       "name": "Bergmann Roscow Plumbing Inc",
       "niche": "plumbing",
@@ -328,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

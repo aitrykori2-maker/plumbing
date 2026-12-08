@@ -14,9 +14,9 @@
     "lon": -112.4646,
     "timezone": "America/Boise"
   },
-  "totalBusinesses": 15,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 13,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159006140799440",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-bafe3129-7707-464a-ba77-477e9d9c4eb3",
+      "name": "Pocatello 24/7 Plumbing And Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "pocatello",
+      "stateCode": "ID",
+      "address": "624 E Bonneville St, Pocatello, ID, 83201-5821",
+      "phone": "(208) 530-3315",
+      "email": "plumbing@24-7draincleaning.com",
+      "website": "https://24-7draincleaning.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.39,
+      "openingHours": null,
+      "lat": 42.86544,
+      "lon": -112.44158,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-275a9ac9-f1fa-42ca-8fc5-b900ee402b87",
       "name": "B & G Plumbing & Heating Co",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-3d859084-4e2e-4453-8706-8cdfeef66039",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-bafe3129-7707-464a-ba77-477e9d9c4eb3",
-      "name": "Pocatello 24/7 Plumbing And Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "pocatello",
-      "stateCode": "ID",
-      "address": "624 E Bonneville St, Pocatello, ID, 83201-5821",
-      "phone": "(208) 530-3315",
-      "email": null,
-      "website": "https://24-7draincleaning.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.39,
-      "openingHours": null,
-      "lat": 42.86544,
-      "lon": -112.44158,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/327872223939674",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-c1b3f53e-3e1d-4b4f-8b31-91169a420d21",
-      "name": "24/7 Plumbing and Drain Cleaning",
-      "niche": "plumbing",
-      "citySlug": "pocatello",
-      "stateCode": "ID",
-      "address": "850 E Lander St, Pocatello, ID, 83201",
-      "phone": "(208) 530-3315",
-      "email": "plumbing@24-7draincleaning.com",
-      "website": "http://www.24-7draincleaning.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.5,
-      "openingHours": null,
-      "lat": 42.86992,
-      "lon": -112.4425,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1508269429480221",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-e9252510-16fb-43af-86e8-59b8b159c979",
       "name": "Nemo's Plumbing Inc",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-58ed386d-3dd4-43ec-9232-6ac287fa4761",
       "name": "JMC Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-960ca922-8e47-4e02-86f0-038ab72a64c7",
       "name": "Chaud Company Plumbing Services",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-5894fc0b-92b6-48c8-b1b7-f1e1844ba11b",
-      "name": "Plumbers & Steamfitters Union Local No 648",
-      "niche": "plumbing",
-      "citySlug": "pocatello",
-      "stateCode": "ID",
-      "address": "456 N Arthur Ave, Pocatello, ID, 83204-3004",
-      "phone": "(208) 232-6806",
-      "email": null,
-      "website": "http://ua.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.49,
-      "openingHours": null,
-      "lat": 42.86436,
-      "lon": -112.45469,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/135235446529256",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-62487222-5e66-4bb4-8aa7-fb6b54ff2667",
       "name": "Roto-Rooter Pocatello, ID",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-abb10777-675d-4763-92a7-7e9691338140",
       "name": "3rd Generation Plumbing",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-2b5eec5a-f1d3-44a1-b3eb-8986dba9fd1b",
       "name": "Eagle Ridge Plumbing",
       "niche": "plumbing",
@@ -376,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

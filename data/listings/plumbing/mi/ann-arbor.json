@@ -14,9 +14,9 @@
     "lon": -83.7312,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 22,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/475817722276300",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/295224880588688",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/252463601282233",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/155755527797984",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-c325e009-36d7-4757-948b-858e5fc3db10",
-      "name": "Builders Plumbing & Heating Supply",
-      "niche": "plumbing",
-      "citySlug": "ann-arbor",
-      "stateCode": "MI",
-      "address": "2464 S Industrial Hwy, Ann Arbor, MI, 48104",
-      "phone": "(734) 668-8200",
-      "email": null,
-      "website": "https://builders.crawfordsupply.com/ann-arbor",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.31,
-      "openingHours": null,
-      "lat": 42.25011,
-      "lon": -83.73303,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1058838530908937",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-bec5dcab-143f-45fd-b5f4-625831d7975b",
       "name": "Washtenaw Plumbing And Heating",
       "niche": "plumbing",
@@ -160,7 +136,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "osm-node-14394738356",
+      "name": "Haley Mechanical",
+      "niche": "plumbing",
+      "citySlug": "ann-arbor",
+      "stateCode": "MI",
+      "address": "2008 South State Street, Ann Arbor, MI 48104",
+      "phone": "(734) 714-8224",
+      "email": null,
+      "website": "https://haleymechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.18,
+      "openingHours": "24/7",
+      "lat": 42.25707,
+      "lon": -83.74044,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14394738356",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "osm-node-14394738356",
-      "name": "Haley Mechanical",
-      "niche": "plumbing",
-      "citySlug": "ann-arbor",
-      "stateCode": "MI",
-      "address": "2008 South State Street, Ann Arbor, MI 48104",
-      "phone": "(734) 714-8224",
-      "email": null,
-      "website": "https://haleymechanical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": "24/7",
-      "lat": 42.25707,
-      "lon": -83.74044,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14394738356",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-d18d39a1-02ff-47d7-9ef7-32a0516d7437",
       "name": "Mrs. Michael Plumbers, Electricians, and HVAC Technicians",
       "niche": "plumbing",
@@ -300,14 +276,14 @@
       "lat": 42.23013,
       "lon": -83.72594,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-b2c0cbc8-1d4f-44c0-b882-ce49341b39e8",
       "name": "Gray's Plumbing",
       "niche": "plumbing",
@@ -327,59 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1396939360574447",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-7b6e5fed-50ba-44d8-bb65-9f7f97cbc99c",
-      "name": "Greater Michigan Plumbing & Mechanical Contractors Association",
-      "niche": "plumbing",
-      "citySlug": "ann-arbor",
-      "stateCode": "MI",
-      "address": "58 Parkland Plz Ste 600, Ann Arbor, MI, 48103-6209",
-      "phone": "(734) 665-4681",
-      "email": null,
-      "website": "http://www.greatermichiganpmc.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.81,
-      "openingHours": null,
-      "lat": 42.28373,
-      "lon": -83.81373,
-      "categories": [
-        "b2b_business_management_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
-      "id": "ov-af552525-437b-4fb5-b102-d78964837695",
-      "name": "Marie Plumb - Realtor",
-      "niche": "plumbing",
-      "citySlug": "ann-arbor",
-      "stateCode": "MI",
-      "address": "2144 S State St, Ann Arbor, MI, 48104-8107",
-      "phone": "(734) 735-9211",
-      "email": "mplumb@kw.com",
-      "website": "http://marie.dreschandrestrick.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.48,
-      "openingHours": null,
-      "lat": 42.25512,
-      "lon": -83.74104,
-      "categories": [
-        "real_estate_agent"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113759325034332",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
+      "rank": 13,
       "id": "ov-309cb602-5d88-45ed-a49f-7eda4051aeb6",
       "name": "Cook Ken Plumbing & Heating",
       "niche": "plumbing",
@@ -400,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": "ov-355ed228-fe0a-48b2-8432-24d847605165",
       "name": "Al Walk Plumbing",
       "niche": "plumbing",
@@ -424,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-9a4bb95f-4267-4032-b144-3a649c7b5889",
       "name": "Wolverine Supply Inc",
       "niche": "plumbing",
@@ -447,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/117555991637299",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-2b0c869b-e569-4f00-bc14-0f61a4e56aed",
       "name": "AquaStar Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -468,14 +396,14 @@
       "lat": 42.23277,
       "lon": -83.74866,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-8f79885d-31bc-4fb4-b46f-28f204c80e08",
       "name": "Fathom Plumbing Solutions",
       "niche": "plumbing",
@@ -495,35 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/221210241083392",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-3a533a2d-6779-4aff-8e43-80ca8d10e11b",
-      "name": "Edwards Plumbing And Heating Of Ann Arbor",
-      "niche": "plumbing",
-      "citySlug": "ann-arbor",
-      "stateCode": "MI",
-      "address": "3830 Packard St Ste 160, Ann Arbor, MI, 48108-2357",
-      "phone": "(866) 813-8463",
-      "email": null,
-      "website": "https://edwardstranserv.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.98,
-      "openingHours": null,
-      "lat": 42.24395,
-      "lon": -83.6845,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-de3b691f-1554-4a7b-82a7-e5a2ae6d605b",
       "name": "Hagen Plumbing",
       "niche": "plumbing",
@@ -543,8 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/559360137503035",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

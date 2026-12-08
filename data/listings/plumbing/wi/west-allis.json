@@ -14,9 +14,9 @@
     "lon": -88.0296,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104501417956829",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1481001008785198",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -103,16 +103,16 @@
       "website": "https://www.genewagnerplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.16,
+      "score": 62.06,
       "openingHours": null,
       "lat": 43.00795,
       "lon": -87.98783,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/11973957227",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-edee8153-eb29-4b86-884b-3fa2f18bc20f",
-      "name": "Roman Home Services - Electric, Plumbing, Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "west-allis",
-      "stateCode": "WI",
-      "address": "2220 S 114th St, West Allis, WI, 53227-1031",
-      "phone": "(414) 671-9935",
-      "email": null,
-      "website": "http://www.romanelectrichome.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.1,
-      "openingHours": null,
-      "lat": 43.02029,
-      "lon": -88.05488,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-3c80e97b-8895-42ab-8ae6-d584548b3a8d",
       "name": "Mattox Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6508def5-9bc0-4f4c-9900-bc8150e96361",
       "name": "Rozga Plumbing Corp.",
       "niche": "plumbing",
@@ -208,7 +184,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "osm-node-11987359515",
+      "name": "Plumbing Parts Plus",
+      "niche": "plumbing",
+      "citySlug": "west-allis",
+      "stateCode": "WI",
+      "address": "7637 West Beloit Road, West Allis, WI 53219",
+      "phone": "(414) 321-8570",
+      "email": null,
+      "website": "http://www.pppmilwaukee.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.19,
+      "openingHours": "Mo-Fr 08:30-16:00; Sa 08:30-13:00; Su off",
+      "lat": 42.99606,
+      "lon": -88.00839,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/11987359515",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,59 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1230303406983571",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-f6d05a9f-c495-47b4-bda9-3c1c346f2d52",
-      "name": "Mark Plumb, MD",
-      "niche": "plumbing",
-      "citySlug": "west-allis",
-      "stateCode": "WI",
-      "address": "2424 S 90th St Ste 300, West Allis, WI, 53227",
-      "phone": "(414) 328-8270",
-      "email": null,
-      "website": "https://care.aurorahealthcare.org/doctors/mark-plumb-west-allis-sleep-medicine",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.42,
-      "openingHours": null,
-      "lat": 43.00063,
-      "lon": -88.02415,
-      "categories": [
-        "sleep_medicine"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "osm-node-11987359515",
-      "name": "Plumbing Parts Plus",
-      "niche": "plumbing",
-      "citySlug": "west-allis",
-      "stateCode": "WI",
-      "address": "7637 West Beloit Road, West Allis, WI 53219",
-      "phone": "(414) 321-8570",
-      "email": null,
-      "website": "http://www.pppmilwaukee.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.29,
-      "openingHours": "Mo-Fr 08:30-16:00; Sa 08:30-13:00; Su off",
-      "lat": 42.99606,
-      "lon": -88.00839,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11987359515",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-533b2928-c803-4732-97c1-25a5099c80b8",
       "name": "Andersen Plumbing Inc",
       "niche": "plumbing",
@@ -304,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-a70b74eb-d295-4d10-854e-d138d7ee543b",
       "name": "Complete Handyman of Wisconsin",
       "niche": "plumbing",
@@ -327,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1004689046295887",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-5160c6f9-20de-4ec2-bbab-121ad63b042b",
       "name": "S&C Plumbing",
       "niche": "plumbing",
@@ -351,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/185143688775785",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

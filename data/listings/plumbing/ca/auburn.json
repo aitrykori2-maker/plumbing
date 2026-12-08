@@ -14,36 +14,12 @@
     "lon": -121.0778,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-4f67826a-9031-497f-85eb-4cda596aff29",
-      "name": "Mike Ferguson Plumbing",
-      "niche": "plumbing",
-      "citySlug": "auburn",
-      "stateCode": "CA",
-      "address": "1822 Crockett Rd, Auburn, CA, 95603-9428",
-      "phone": "(530) 888-8046",
-      "email": "mikefergusonplumbing@wizwire.com",
-      "website": "http://www.mikefergusonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.26,
-      "openingHours": null,
-      "lat": 38.86456,
-      "lon": -121.07685,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/482360161933222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-024bcde1-e5bf-4f6d-861f-b38dddfc4e8f",
       "name": "The Rooter Guys",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2080648298896187",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-5df3e88a-a9dc-403a-a258-9e2ed9338a0a",
       "name": "Century Commercial Service",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116842708326826",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-3f1d2455-c624-420d-be22-6ec4368130da",
       "name": "A Sewer Guy Plumbing",
       "niche": "plumbing",
@@ -108,14 +84,14 @@
       "lat": 38.953,
       "lon": -121.09143,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-b834026c-11ed-41ce-b3ac-c81579ba67db",
       "name": "Abt Plumbing, Electric, Heat & Air",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-7ecf194c-0d39-4609-af39-36dc8fcd129d",
       "name": "PRO Hot Water & Plumbing Service",
       "niche": "plumbing",
@@ -160,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-10401728-3833-44ca-968a-9cd2661634e3",
-      "name": "Jeffco Plumbing",
-      "niche": "plumbing",
-      "citySlug": "auburn",
-      "stateCode": "CA",
-      "address": "13170 Lincoln Way, Auburn, CA, 95603-4114",
-      "phone": "(530) 885-6937",
-      "email": null,
-      "website": "https://www.jeffcoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.21,
-      "openingHours": null,
-      "lat": 38.91703,
-      "lon": -121.06027,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "ov-95999652-0e33-4eed-bdf7-5c4dc38af2a6",
       "name": "Waterworks Plumbing",
       "niche": "plumbing",
@@ -207,11 +159,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/723928814396146",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-fa736cc1-084c-4ec6-a746-8569ce469ae8",
       "name": "Signature Plumbing",
       "niche": "plumbing",
@@ -231,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1598272363757039",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

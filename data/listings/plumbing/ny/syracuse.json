@@ -14,9 +14,9 @@
     "lon": -76.1438,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 26,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101000411751667",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-0d648c93-639b-4cc5-9aac-c24561b97d84",
+      "name": "AAA Plumbing Service - Syracuse, NY",
+      "niche": "plumbing",
+      "citySlug": "syracuse",
+      "stateCode": "NY",
+      "address": "809 Butternut St, Syracuse, NY, 13208-2723",
+      "phone": "(315) 488-0000",
+      "email": "info@aaaplumbing.net",
+      "website": "http://www.aaaplumbingservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.02,
+      "openingHours": null,
+      "lat": 43.06208,
+      "lon": -76.1448,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-e14e9473-d504-425e-b318-619d00d9480a",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-acfe9018-a681-4779-858a-aad7057b5e9f",
       "name": "Potter Heating & Air Conditioning-perrone Plumbing",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-ed42afc6-05fb-43a9-882b-8d46e6545967",
-      "name": "Rooters Bar",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "4141 S Salina St, Syracuse, NY, 13205-2060",
-      "phone": "(315) 492-9814",
-      "email": null,
-      "website": "https://rootersbarbecue.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.12,
-      "openingHours": null,
-      "lat": 43.00829,
-      "lon": -76.14104,
-      "categories": [
-        "bar"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-932af810-c837-417b-a78c-b9c7106bcfcf",
-      "name": "UA Local 81 Plumbers and Steamfitters",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "107 Twin Oaks Dr, Syracuse, NY, 13206-1205",
-      "phone": "(315) 437-7397",
-      "email": null,
-      "website": "http://www.ualocal81.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56,
-      "openingHours": null,
-      "lat": 43.08923,
-      "lon": -76.11097,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/352658354839966",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-712689f0-be5f-44c8-9ef7-3be41b87d180",
       "name": "AP Plumbing",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-d23467a1-fedb-4305-a3e2-ef21d41e7088",
       "name": "Generation Plumbing",
       "niche": "plumbing",
@@ -304,34 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-0d648c93-639b-4cc5-9aac-c24561b97d84",
-      "name": "AAA Plumbing Service - Syracuse, NY",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "809 Butternut St, Syracuse, NY, 13208-2723",
-      "phone": "(315) 488-0000",
-      "email": "info@aaaplumbing.net",
-      "website": "http://www.aaaplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.97,
-      "openingHours": null,
-      "lat": 43.06208,
-      "lon": -76.1448,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113830125322697",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-d617eebb-e631-4e12-b3a2-d25f3377dd07",
       "name": "Mr.rooter plumbing of greater syracus",
       "niche": "plumbing",
@@ -352,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-f31415a5-3e17-44b9-9cf7-f88b09ac6ab2",
       "name": "J & L Sewer Services",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-0d4cb4bf-4c41-474b-b07b-8ec8097d1d57",
       "name": "Wadsworth Mechanical",
       "niche": "plumbing",
@@ -399,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162876747074256",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-ba7e344d-63f4-414e-8933-8d3d00b0296a",
       "name": "SewerCuse Drain Solutions",
       "niche": "plumbing",
@@ -423,35 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/574337622427149",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
-      "id": "ov-5fe4b1d3-c4ab-4316-ad2c-c4761e304023",
-      "name": "N.j. Jones Plumbing",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "305 N Crouse Ave Ste 2, Syracuse, NY, 13203-2407",
-      "phone": "(315) 378-3143",
-      "email": null,
-      "website": "https://njjonesplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.35,
-      "openingHours": null,
-      "lat": 43.05358,
-      "lon": -76.13661,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-e926b0c4-fdc6-4ebc-920b-8d0a22dafd3d",
       "name": "Down Drain Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -471,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115454875183033",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-7bdfa005-48c6-469a-b80f-f3021a0cba08",
       "name": "Healy Plumbing & Heating",
       "niche": "plumbing",
@@ -496,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-5ce3879a-d287-4d5a-86a7-fad3f276dbe0",
-      "name": "Aaa Emergency Plumbing",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "809 Butternut St, Syracuse, NY, 13208-2723",
-      "phone": "(315) 454-8888",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.02,
-      "openingHours": null,
-      "lat": 43.06208,
-      "lon": -76.1448,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-4ed3e89b-2570-4c9a-a796-2ec276ceb567",
       "name": "Roto-Rooter Syracuse, NY",
       "niche": "plumbing",
@@ -543,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSyracuseNY/reviews/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-96131b8a-8b50-4587-b5b3-f5a10898c2f0",
       "name": "J & J De Santis Plumbing Co",
       "niche": "plumbing",
@@ -568,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "osm-node-2229541536",
-      "name": "Bauer Plumbing - Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "syracuse",
-      "stateCode": "NY",
-      "address": "1911 South Salina Street, Syracuse, NY 13205",
-      "phone": null,
-      "email": null,
-      "website": "http://roto-rooter-syracuse.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.35,
-      "openingHours": null,
-      "lat": 43.0277,
-      "lon": -76.14619,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/2229541536",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 20,
       "id": "ov-e159aaf1-6aae-47e2-b099-d1b7a72115af",
       "name": "Syracuse Plumbing",
       "niche": "plumbing",
@@ -616,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-a21b8cb0-7d07-4eaa-9179-7b29d8e3f6a9",
       "name": "Kirley Septic & Sewer",
       "niche": "plumbing",
@@ -640,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

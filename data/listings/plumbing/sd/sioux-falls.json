@@ -14,9 +14,9 @@
     "lon": -96.732,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 30,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/847414605335113",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-bd429cc9-198f-4ad6-9ef4-4147394f342f",
-      "name": "First Dibs Plumbing",
+      "id": "ov-bbba26a4-96fc-4320-9c0c-2afde2032fa2",
+      "name": "Service First Mechanical",
       "niche": "plumbing",
       "citySlug": "sioux-falls",
       "stateCode": "SD",
-      "address": "#2210, Sioux Falls, SD, 57104",
+      "address": "2204 E 39th St N, Sioux Falls, SD, 57104-5409",
       "phone": "(605) 271-1010",
       "email": "dave@firstdibsplumbing.com",
-      "website": "http://firstdibsplumbing.com/",
+      "website": "https://servicefirstmechanicalllc.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 66.03,
       "openingHours": null,
-      "lat": 43.58388,
-      "lon": -96.69807,
+      "lat": 43.58431,
+      "lon": -96.69785,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/404812000047239",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-bcdfac7b-23f5-45c5-9c47-b96fa3a13693",
+      "name": "Lou's Plumbing&Heating, LLC",
+      "niche": "plumbing",
+      "citySlug": "sioux-falls",
+      "stateCode": "SD",
+      "address": "27058 Sunset Blvd Ste 8, Sioux Falls, SD, 57106",
+      "phone": "(605) 214-7701",
+      "email": "austinwolfllc@gmail.com",
+      "website": "https://www.lousplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.27,
+      "openingHours": null,
+      "lat": 43.4917,
+      "lon": -96.81226,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-43b97dc4-faf0-42b7-9959-2052e59ef49e",
       "name": "Schorzmann plumbing",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110940237294076",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-29e55bcf-e922-40b5-89be-2ab37c6fc609",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-e1dc9e81-6a9e-483a-bc08-dbb0157be665",
-      "name": "Dan Parker Plumbing",
-      "niche": "plumbing",
-      "citySlug": "sioux-falls",
-      "stateCode": "SD",
-      "address": "1011 E Prospect St, Sioux Falls, SD, 57104",
-      "phone": "(605) 338-9449",
-      "email": null,
-      "website": "http://www.ezwaterheater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 43.53917,
-      "lon": -96.71313,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125810370806996",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-c27d45c7-6370-41a0-9315-de22f814b235",
-      "name": "Austin Wolf LLC",
-      "niche": "plumbing",
-      "citySlug": "sioux-falls",
-      "stateCode": "SD",
-      "address": "5609 S Mandy Ave, Sioux Falls, SD, 57106",
-      "phone": "(605) 214-7701",
-      "email": "austinwolfllc@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.4,
-      "openingHours": null,
-      "lat": 43.49528,
-      "lon": -96.79582,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/599755083220809",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-96285c09-ecc2-4319-8f5c-1969af257ca7",
       "name": "Mr. Rooter Plumbing of Sioux Falls",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-db08be76-0dbe-45b7-befd-5a9a5892efbc",
       "name": "Sioux Falls Plumbing",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-b5ae5ba5-e5f0-4c83-891c-957501199b25",
       "name": "Frisbees - Plumbing, Heating, Ac & Electrical Contractor",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-60e67f72-d196-4335-992a-22e699ae81e4",
       "name": "Around The Clock Drain Master",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-c42fdbae-0cf2-4a6b-8fec-bbda0214938e",
       "name": "Krohmer Plumbing",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-efb2b382-c3fc-4a94-8e21-98360a22e3a8",
       "name": "Comfort Heroes Plumbing, Heating, Air & Electric",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-2db9b967-95bb-4fcd-bef6-cc3d70a0365f",
       "name": "Jetter Clean Advanced Drain Cleaning Sioux Falls",
       "niche": "plumbing",
@@ -375,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/138387579357438",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-c1d72630-cc8e-4086-8464-83d1a7152b85",
       "name": "Copper Cottage- Spencer, Ia",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-ee1cc44f-d65f-45fd-9521-bdc5d0e00abc",
       "name": "Roger's Plumbing & Heating",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-94005c49-988c-40b4-9b0e-d97474d210d6",
       "name": "Dr. Rooter",
       "niche": "plumbing",
@@ -448,34 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-bcdfac7b-23f5-45c5-9c47-b96fa3a13693",
-      "name": "Lou's Plumbing&Heating, LLC",
-      "niche": "plumbing",
-      "citySlug": "sioux-falls",
-      "stateCode": "SD",
-      "address": "27058 Sunset Blvd Ste 8, Sioux Falls, SD, 57106",
-      "phone": "(605) 214-7701",
-      "email": null,
-      "website": "https://www.lousplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.66,
-      "openingHours": null,
-      "lat": 43.4917,
-      "lon": -96.81226,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-63c919c5-2314-4c03-8a22-6bcca9255d72",
       "name": "US Plumbers Home Service Sioux Falls",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-b2e154af-39c1-4d10-9bfe-d6419a7b98ef",
       "name": "South Dakota Association-plumbing Heating",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-e25e5388-d54a-46d8-8ac3-1c44ef0c222f",
       "name": "Midtown Systems",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-1739d056-b214-4b53-89be-ead60bb070d7",
       "name": "Hander, Inc. Plumbing & Heating",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-893afc82-1769-4787-9f15-a5257e21678e",
       "name": "Jim Ross Plumbing",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-5a924945-f244-4f06-9207-43f607c0f8f8",
       "name": "605 Drain Solutions",
       "niche": "plumbing",
@@ -615,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1068836186318471",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-6aaa1d0b-33e9-40dc-a2ca-a02287badb02",
       "name": "King's Plumbing Service",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-10305237-74be-419d-997d-bd0edc43e3b4",
       "name": "Charisma Property Management",
       "niche": "plumbing",
@@ -664,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-bbba26a4-96fc-4320-9c0c-2afde2032fa2",
-      "name": "Service First Mechanical",
-      "niche": "plumbing",
-      "citySlug": "sioux-falls",
-      "stateCode": "SD",
-      "address": "2204 E 39th St N, Sioux Falls, SD, 57104-5409",
-      "phone": "(605) 271-1010",
-      "email": null,
-      "website": "https://servicefirstmechanicalllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.93,
-      "openingHours": null,
-      "lat": 43.58431,
-      "lon": -96.69785,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-d4da376a-eb78-420d-a582-f4cf8df8254b",
       "name": "Hillman Plumbing & Heating",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-96b82f61-5f61-4499-92b6-0fad631c8fce",
       "name": "Top Dog Plumbing",
       "niche": "plumbing",
@@ -735,11 +663,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/255747764552236",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-754c4a9e-cca7-46b5-aaa1-a448ac8064e3",
       "name": "Clean Plumbing & Heating",
       "niche": "plumbing",
@@ -760,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-2ac4d7c7-20ef-4873-8472-ea7de09aba1d",
       "name": "Mccart Plumbing And Heating",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-fca66208-299c-47ea-915f-cee1327f63e8",
       "name": "Ethos Plumbing",
       "niche": "plumbing",
@@ -807,8 +735,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/732274016626827",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

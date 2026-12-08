@@ -14,12 +14,36 @@
     "lon": -80.5671,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-5706e0c5-2ff2-4969-a467-446cad2dc210",
+      "name": "Mr. Rooter Plumbing of Weirton",
+      "niche": "plumbing",
+      "citySlug": "weirton",
+      "stateCode": "WV",
+      "address": "1900 Pennsylvania Ave, Weirton, WV, 26062",
+      "phone": "(304) 224-2020",
+      "email": "robert.a.beall@gmail.com",
+      "website": "https://www.mrrooter.com/weirton/?cid=LSTL_MRR000219",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.42,
+      "openingHours": null,
+      "lat": 40.42138,
+      "lon": -80.56443,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-2db7ff8f-9ae0-4156-baf9-1954830460e2",
       "name": "Gurrera Plumbing LLC",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-d49ee392-b2b1-4191-9906-e63b41ddea2e",
       "name": "Dan's Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-5706e0c5-2ff2-4969-a467-446cad2dc210",
-      "name": "Mr. Rooter Plumbing of Weirton",
-      "niche": "plumbing",
-      "citySlug": "weirton",
-      "stateCode": "WV",
-      "address": "1900 Pennsylvania Ave, Weirton, WV, 26062",
-      "phone": "(304) 224-2020",
-      "email": null,
-      "website": "https://www.mrrooter.com/weirton/?cid=LSTL_MRR000219",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.42,
-      "openingHours": null,
-      "lat": 40.42138,
-      "lon": -80.56443,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -108,38 +108,14 @@
       "lat": 40.4199,
       "lon": -80.5619,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-9d5f44a2-416a-42cc-9b4a-f204f052461c",
-      "name": "Mr. Rooter Plumbing of Ohio Valley",
-      "niche": "plumbing",
-      "citySlug": "weirton",
-      "stateCode": "WV",
-      "address": "1400 Pennsylvania Ave, Weirton, WV, 26062-3419",
-      "phone": "(304) 224-2020",
-      "email": "robert.a.beall@gmail.com",
-      "website": "https://www.mrrooter.com/weirton/?cid=LSTL_MRR000179",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.18,
-      "openingHours": null,
-      "lat": 40.42136,
-      "lon": -80.56927,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1433483356969636",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-aad4ea1c-63ad-4d68-9492-168d8eecc8bd",
       "name": "AK Water Works",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103721498325991",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-a90e9c36-8bb1-436d-b881-83a8fae79597",
       "name": "Pappy's Blockage Buster",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/481063581747137",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

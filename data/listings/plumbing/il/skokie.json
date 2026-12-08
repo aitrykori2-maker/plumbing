@@ -14,9 +14,9 @@
     "lon": -87.74,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/498749010235158",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-badef4d3-74c5-48ca-b1d2-5470ef9c7c86",
+      "name": "AA Anthony's Plumbing and Sewer",
+      "niche": "plumbing",
+      "citySlug": "skokie",
+      "stateCode": "IL",
+      "address": "3642 Oakton St, Skokie, IL, 60076",
+      "phone": "(847) 675-3500",
+      "email": "chicagolandplumbingservice@gmail.com",
+      "website": "https://plumberchicagoil.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.83,
+      "openingHours": null,
+      "lat": 42.02652,
+      "lon": -87.72021,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-fc3eecef-e1d8-42b3-8945-75529598a246",
       "name": "JOSH-ROOTER Plumbing and Sewer",
       "niche": "plumbing",
@@ -52,10 +76,10 @@
       "address": "8548 Gross Point Rd, Skokie, IL, 60077",
       "phone": "(773) 600-7771",
       "email": "joshrooter@gmail.com",
-      "website": "https://www.instagram.com/joshrooterplumbing/",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 66.43,
+      "score": 58.43,
       "openingHours": null,
       "lat": 42.03668,
       "lon": -87.76002,
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109426792734448",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-7a2ca353-9ae5-4897-ab53-9b7a389b8524",
       "name": "R B Plumbing & Sewer",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-782fb803-ec0c-474e-893b-d85d59462f69",
       "name": "Md Plumbing & Sewer",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-ae7eb220-9cbe-4dc2-b057-359a178019c3",
       "name": "Brisker Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-80c45430-0a62-4921-ab87-b9e42cdc7dd0",
       "name": "Erm Plumbing Inc",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-68d982a6-801e-4989-a4a5-931b75668fe0",
       "name": "Parks' Plumbing & Sewer, Inc.",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-078c2907-f112-4a5d-b0c0-9eb186728ce4",
       "name": "Chicago Plumbers",
       "niche": "plumbing",
@@ -204,14 +228,14 @@
       "lat": 42.01654,
       "lon": -87.72638,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-8443b63c-dc7f-4c2e-aa92-8f064abe3dc8",
       "name": "Master Trade, Inc.",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/199474633422136",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-6f93300b-14a8-4946-b353-e6c80bface67",
       "name": "North Coast Sewer & Drainage",
       "niche": "plumbing",
@@ -255,32 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/432326250222987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-78a7d05b-6bf5-4aff-b714-9ecf47985061",
-      "name": "Aa Anthony's Plumbing & Sewer Inc.",
-      "niche": "plumbing",
-      "citySlug": "skokie",
-      "stateCode": "IL",
-      "address": "3642 Oakton St, Skokie, IL, 60076-3443",
-      "phone": "(847) 675-3500",
-      "email": null,
-      "website": "https://plumberchicagoil.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.83,
-      "openingHours": null,
-      "lat": 42.02657,
-      "lon": -87.72018,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1528463890761870",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,58 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-182c590f-ab93-42c2-8bf3-7ee783eb0843",
-      "name": "Goodman Plumbing",
-      "niche": "plumbing",
-      "citySlug": "skokie",
-      "stateCode": "IL",
-      "address": "7631 Austin Ave, Skokie, IL, 60077-2602",
-      "phone": null,
-      "email": null,
-      "website": "https://goodmanplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.16,
-      "openingHours": null,
-      "lat": 42.0204,
-      "lon": -87.77554,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-badef4d3-74c5-48ca-b1d2-5470ef9c7c86",
-      "name": "AA Anthony's Plumbing and Sewer",
-      "niche": "plumbing",
-      "citySlug": "skokie",
-      "stateCode": "IL",
-      "address": "3642 Oakton St, Skokie, IL, 60076",
-      "phone": "(847) 675-3500",
-      "email": "chicagolandplumbingservice@gmail.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.52,
-      "openingHours": null,
-      "lat": 42.02652,
-      "lon": -87.72021,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108322447996578",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-98088b07-61e1-4bad-988d-f85c56049742",
       "name": "Ultra Lux Plumbing",
       "niche": "plumbing",
@@ -448,31 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
-      "id": "ov-5edbcbd6-5dd4-49a1-a2be-cd132fbf3ed3",
-      "name": "First National Plumbing Company Of Il Ll",
-      "niche": "plumbing",
-      "citySlug": "skokie",
-      "stateCode": "IL",
-      "address": "3645 Jarvis Ave, Skokie, IL, 60076-4037",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.22,
-      "openingHours": null,
-      "lat": 42.01523,
-      "lon": -87.72044,
-      "categories": [
-        "health_care"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

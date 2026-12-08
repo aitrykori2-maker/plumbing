@@ -14,9 +14,9 @@
     "lon": -82.6088,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103570797854104",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/236257126411950",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-7ba2d6e8-f7c8-42b8-bce4-e8ecd49bca6f",
-      "name": "Local 42 Plumbers and Pipefitters JATC",
-      "niche": "plumbing",
-      "citySlug": "norwalk",
-      "stateCode": "OH",
-      "address": "65 Gibbs Rd, Norwalk, OH, 44857-9105",
-      "phone": "(419) 668-7305",
-      "email": "dtaylor1@uanet.org",
-      "website": "https://ualocal42.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.35,
-      "openingHours": null,
-      "lat": 41.252,
-      "lon": -82.58923,
-      "categories": [
-        "vocational_and_technical_school"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100892051419594",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-7f42b0bb-86c3-4ed7-a39a-b434362c3296",
       "name": "Roto-Rooter",
       "niche": "plumbing",
@@ -112,58 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-5b3715f1-4f9e-44af-ad3a-d22dfa3a3a0c",
-      "name": "Ua Local 42 Plumbers, Steamfitters, Hvacr Techs, & Marine Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "norwalk",
-      "stateCode": "OH",
-      "address": "187 Woodlawn Ave, Norwalk, OH, 44857-2256",
-      "phone": "(419) 668-4491",
-      "email": null,
-      "website": "https://ualocal42.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.37,
-      "openingHours": null,
-      "lat": 41.24119,
-      "lon": -82.59391,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-4565b12e-d445-475f-aee9-db9a122de4ad",
-      "name": "Roto-Rooter Norwalk, OH",
-      "niche": "plumbing",
-      "citySlug": "norwalk",
-      "stateCode": "OH",
-      "address": "2610 OH-61, Norwalk, OH, 44870",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/norwalkoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.94,
-      "openingHours": null,
-      "lat": 41.24255,
-      "lon": -82.61574,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "id": "ov-fd66c674-e1f3-4990-8b08-51c262d5cd08",
       "name": "Neel Plumbing",
       "niche": "plumbing",
@@ -184,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-1c4c0df7-b279-46cf-a439-01acc67c55f6",
       "name": "Advanced Mechanical Heating, A/c & Plumbing",
       "niche": "plumbing",
@@ -208,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-db3eb1cd-675b-4b8c-92f3-92f5bff02645",
-      "name": "All Seasons Climate Control",
-      "niche": "plumbing",
-      "citySlug": "norwalk",
-      "stateCode": "OH",
-      "address": "178 E Main St, Norwalk, OH, 44857-1836",
-      "phone": "(419) 663-1666",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.44,
-      "openingHours": null,
-      "lat": 41.24762,
-      "lon": -82.60342,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

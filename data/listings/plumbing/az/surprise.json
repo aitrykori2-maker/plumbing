@@ -14,12 +14,36 @@
     "lon": -112.4524,
     "timezone": "America/Phoenix"
   },
-  "totalBusinesses": 34,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 27,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-429b9678-9e44-4b6c-9d85-2ea0194135c7",
+      "name": "Surprise Valley Plumbing",
+      "niche": "plumbing",
+      "citySlug": "surprise",
+      "stateCode": "AZ",
+      "address": "15331 W Bell Rd, Surprise, AZ, 85374-4102",
+      "phone": "(607) 424-9829",
+      "email": "info@surprisevalleyplumbing.com",
+      "website": "https://www.surprisevalleyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.86,
+      "openingHours": null,
+      "lat": 33.63771,
+      "lon": -112.3905,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-7cb30103-7c14-45d0-9a77-bc0b7dd372f9",
       "name": "King Charles Plumbing and Air Conditioning",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106767728539348",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-0327aa83-aa4c-4f4e-bf0d-ae0bd2949b1f",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -63,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSurpriseAZ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-0c36bc76-ab38-4b69-af38-c0b3053945a9",
+      "name": "Dignity Quality Plumber Service",
+      "niche": "plumbing",
+      "citySlug": "surprise",
+      "stateCode": "AZ",
+      "address": "15609 W Bell Rd, Unit 110-5, Surprise, AZ, 85374",
+      "phone": "(623) 235-4045",
+      "email": "dignityplumbingaz@gmail.com",
+      "website": "https://www.dignityplumbingaz.com/home-2",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.79,
+      "openingHours": null,
+      "lat": 33.63717,
+      "lon": -112.39603,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-71262c73-b781-4ac3-a74d-6da97c34826d",
       "name": "Edge Plumbing",
       "niche": "plumbing",
@@ -87,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/543058192229175",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-f6d3d162-147e-43cb-91db-706309fd4492",
       "name": "Tactical Plumbing LLC",
       "niche": "plumbing",
@@ -111,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105437017476720",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-1d8ef3df-26dd-4712-a10f-90a3697e65b9",
       "name": "Before & After Plumbing And Drain, Llc",
       "niche": "plumbing",
@@ -136,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-cb6b2809-91c5-463f-bf0f-fb314ff1dca1",
-      "name": "Canyon Pipe & Supply",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "10779 N Solar Canyon Way, Surprise, AZ, 85379",
-      "phone": "(623) 544-5200",
-      "email": null,
-      "website": "https://www.ferguson.com/store/az/surprise/plumbingpvf-3581",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.43,
-      "openingHours": null,
-      "lat": 33.58162,
-      "lon": -112.3465,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1150921388268710",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-f2eb4733-b9e1-4c3a-8ceb-a589500f84da",
       "name": "F6 Backflow Services,LLC",
       "niche": "plumbing",
@@ -184,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-edeeb128-d64b-4b4e-baf4-b9bf9011cc18",
-      "name": "Surprise Backflow Testing & Repair",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "16772 W Bell Rd Ste 110-279B, Surprise, AZ, 85374",
-      "phone": "(602) 610-0873",
-      "email": null,
-      "website": "https://surpriseazbackflowtesting.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.05,
-      "openingHours": null,
-      "lat": 33.63894,
-      "lon": -112.42081,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-e5c74d3c-a891-4053-bfba-247d43d30226",
-      "name": "The Plumber Guy",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "15331 W Bell Rd Ste 212, Surprise, AZ, 85374",
-      "phone": "(623) 300-2365",
-      "email": null,
-      "website": "https://www.theplumberguy.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.85,
-      "openingHours": null,
-      "lat": 33.63759,
-      "lon": -112.3903,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-62efde48-7a94-439a-bff7-a284c16bf889",
       "name": "Emergency Master Plumbing & Air",
       "niche": "plumbing",
@@ -280,34 +256,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-891383f8-3451-496a-ace1-e4c5ca7c46cd",
-      "name": "Plumbing King LLC",
+      "rank": 11,
+      "id": "ov-cc2c4be7-e259-4d19-b03d-423fb8cd8a1b",
+      "name": "Azevedo Plumbing Company LLC",
       "niche": "plumbing",
       "citySlug": "surprise",
       "stateCode": "AZ",
       "address": "15909 W Crocus Dr, Surprise, AZ, 85379",
-      "phone": "(833) 915-0370",
+      "phone": "(623) 259-9596",
       "email": null,
       "website": "https://www.plumbingkingaz.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.73,
       "openingHours": null,
-      "lat": 33.61393,
-      "lon": -112.40282,
+      "lat": 33.61406,
+      "lon": -112.40295,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-67dbea84-db85-4a9e-8c72-4faaa23248c9",
       "name": "Burnett's Plumbing",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103647036090060",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-653c079b-05d6-4eb9-a154-450cf2a45f05",
       "name": "BK Plumbing and Bath - Plumbers Phoenix AZ",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-90530743-c137-462b-adfc-d55694d6e495",
       "name": "Patriotic Plumbing And Rooter",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-5a2ef977-73f2-44eb-b38d-1ee14bd3b8c1",
       "name": "Canyon State Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -400,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-62652c34-26a3-4be4-83c4-ecf8b228866a",
-      "name": "Joe Streckfuss Plumbing",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "11340 W Bell Rd, Surprise, AZ, 85378",
-      "phone": "(928) 252-6195",
-      "email": null,
-      "website": "http://www.yourazplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.16,
-      "openingHours": null,
-      "lat": 33.64001,
-      "lon": -112.30466,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-cf2bfed4-9c9a-46c5-9c8d-e359f6c631b0",
       "name": "Sunstate Plumbing Inc",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-db883eef-5dd8-4539-8a43-0159e3ad177a",
       "name": "Roadrunner Plumber",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-4ab2942e-06a0-4d8d-acd0-8f41b57eaaf5",
       "name": "Iggy Do Plumbing & Drains LLC",
       "niche": "plumbing",
@@ -492,14 +444,14 @@
       "lat": 33.64658,
       "lon": -112.38602,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-06d499cd-e1c7-4f2c-b8c9-5c2aa00cdbed",
       "name": "The Family Plumber LLC",
       "niche": "plumbing",
@@ -520,34 +472,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
-      "id": "ov-33c4f3dc-68db-474b-9545-4e254563e9a9",
-      "name": "Phoenix Plumbers Today, LLC",
+      "rank": 20,
+      "id": "ov-aeaa1158-a6a9-4473-9905-83ad35e5e17d",
+      "name": "White Tanks Mechanical",
       "niche": "plumbing",
       "citySlug": "surprise",
       "stateCode": "AZ",
-      "address": "13794 W Waddell Rd; Suite 203-329, Surprise, AZ, 85379",
-      "phone": "(602) 819-4846",
+      "address": "13794 W Waddell Rd Ste 203154, Surprise, AZ, 85379-8499",
+      "phone": "(623) 414-5567",
       "email": null,
-      "website": "https://www.phoenixplumberstoday.com/",
+      "website": "http://www.whitetanksmech.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 53.33,
+      "score": 53.32,
       "openingHours": null,
-      "lat": 33.61065,
-      "lon": -112.35674,
+      "lat": 33.61047,
+      "lon": -112.3567,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-015c0249-de27-46f0-8f63-4c7ee88cc275",
       "name": "Paradise Plumbing & Gas",
       "niche": "plumbing",
@@ -567,59 +519,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/786766388060105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
-      "id": "ov-31617485-1423-4e7c-bf66-2d549443bcbb",
-      "name": "Dignity Emergency Master Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "15609 W Bell Rd # 110-5, Surprise, AZ, 85374",
-      "phone": "(623) 235-4045",
-      "email": null,
-      "website": "https://www.dignityplumbingaz.com/home-2",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.88,
-      "openingHours": null,
-      "lat": 33.63207,
-      "lon": -112.33368,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
-      "id": "ov-cc2c4be7-e259-4d19-b03d-423fb8cd8a1b",
-      "name": "Azevedo Plumbing Company LLC",
+      "rank": 22,
+      "id": "ov-cb6b2809-91c5-463f-bf0f-fb314ff1dca1",
+      "name": "Canyon Pipe & Supply",
       "niche": "plumbing",
       "citySlug": "surprise",
       "stateCode": "AZ",
-      "address": "15909 W Crocus Dr, Surprise, AZ, 85379",
-      "phone": "(623) 259-9596",
+      "address": "10779 N Solar Canyon Way, Surprise, AZ, 85379",
+      "phone": "(623) 544-5200",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 47.73,
+      "score": 49.43,
       "openingHours": null,
-      "lat": 33.61406,
-      "lon": -112.40295,
+      "lat": 33.58162,
+      "lon": -112.3465,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "id": "ov-e94d4ea4-e93f-4332-beb3-1c3fef534648",
       "name": "Gecko Home Services",
       "niche": "plumbing",
@@ -639,59 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/160819440636517",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-429b9678-9e44-4b6c-9d85-2ea0194135c7",
-      "name": "Surprise Valley Plumbing",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "15331 W Bell Rd, Surprise, AZ, 85374-4102",
-      "phone": "(607) 424-9829",
-      "email": "info@surprisevalleyplumbing.com",
-      "website": "https://www.surprisevalleyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.43,
-      "openingHours": null,
-      "lat": 33.63771,
-      "lon": -112.3905,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1317125954817487",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
-      "id": "ov-0c36bc76-ab38-4b69-af38-c0b3053945a9",
-      "name": "Dignity Quality Plumber Service",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "15609 W Bell Rd, Unit 110-5, Surprise, AZ, 85374",
-      "phone": "(623) 235-4045",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.79,
-      "openingHours": null,
-      "lat": 33.63717,
-      "lon": -112.39603,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-7df2e402-a538-40c5-be3f-3a01c00bf4b5",
       "name": "Echo Plumbing",
       "niche": "plumbing",
@@ -711,35 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/376766698862196",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 30,
-      "id": "ov-aeaa1158-a6a9-4473-9905-83ad35e5e17d",
-      "name": "White Tanks Mechanical",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": "13794 W Waddell Rd Ste 203154, Surprise, AZ, 85379-8499",
-      "phone": "(623) 414-5567",
-      "email": null,
-      "website": "http://www.whitetanksmech.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.32,
-      "openingHours": null,
-      "lat": 33.61047,
-      "lon": -112.3567,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 25,
       "id": "ov-11da164b-db65-46e7-a57f-a4d0be7c4a39",
       "name": "Roto-Rooter Surprise, AZ",
       "niche": "plumbing",
@@ -759,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSurpriseAZ/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 26,
       "id": "ov-efd4a09d-f51d-4bce-9858-2a171fa74f3e",
       "name": "Pleasant Plumbing, Inc",
       "niche": "plumbing",
@@ -783,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/258414810850855",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 27,
       "id": "ov-2ee68a47-321e-42c6-be7d-9843e52b5cbc",
       "name": "Faucet Doctor Plumbing & HVAC Services",
       "niche": "plumbing",
@@ -807,32 +663,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106098492883049",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "ov-f060fb9c-b911-4762-98be-025ac420ed73",
-      "name": "Dignity Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "surprise",
-      "stateCode": "AZ",
-      "address": null,
-      "phone": "(623) 235-4045",
-      "email": "dignityplumbingaz@gmail.com",
-      "website": "https://www.dignityplumbingaz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.59,
-      "openingHours": null,
-      "lat": 33.72012,
-      "lon": -112.41376,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111375030723488",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

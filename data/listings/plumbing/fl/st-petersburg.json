@@ -14,9 +14,9 @@
     "lon": -82.6652,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 57,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 53,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.flowprosllc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 71.65,
+      "score": 72.65,
       "openingHours": "24/7",
       "lat": 27.79726,
       "lon": -82.66776,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/485106788338432",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118381642891982",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/928495870537119",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-325de6f7-f14a-45ab-b264-f33cf3d58522",
-      "name": "James Hafke Plumbing",
-      "niche": "plumbing",
-      "citySlug": "st-petersburg",
-      "stateCode": "FL",
-      "address": "2420 30th Avenue N., Saint Petersburg, FL, 33713",
-      "phone": "(727) 442-8000",
-      "email": null,
-      "website": "http://www.hafkeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.65,
-      "openingHours": null,
-      "lat": 27.79855,
-      "lon": -82.66532,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-b9c607c1-fba8-4577-837c-14c1c78e1ab1",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-b9c26e2a-0d21-4888-90c3-243a095dd7ee",
       "name": "Allen's Plumbing Inc",
       "niche": "plumbing",
@@ -208,7 +184,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-f1c6ceb9-1200-40fc-99ab-36c4f69e2e22",
+      "name": "James K Hafke Plumbing",
+      "niche": "plumbing",
+      "citySlug": "st-petersburg",
+      "stateCode": "FL",
+      "address": "3100 Freemont Ter S Ste St, Saint Petersburg, FL, 33712-1824",
+      "phone": "(727) 442-8000",
+      "email": null,
+      "website": "https://www.hafkeplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.36,
+      "openingHours": null,
+      "lat": 27.76375,
+      "lon": -82.67578,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100297242080476",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -279,8 +279,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rockservicepros",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -447,8 +447,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116816781713520",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -591,8 +591,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/184322158569234",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -664,7 +664,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,7 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -736,7 +736,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -783,8 +783,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/293399864007503",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -808,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
-      "id": "ov-f1c6ceb9-1200-40fc-99ab-36c4f69e2e22",
-      "name": "James K Hafke Plumbing",
-      "niche": "plumbing",
-      "citySlug": "st-petersburg",
-      "stateCode": "FL",
-      "address": "3100 Freemont Ter S Ste St, Saint Petersburg, FL, 33712-1824",
-      "phone": "(727) 442-8000",
-      "email": null,
-      "website": "https://www.hafkeplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.17,
-      "openingHours": null,
-      "lat": 27.76375,
-      "lon": -82.67578,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
       "id": "ov-6e8362fc-eb8f-4874-a657-443fdf6bac8f",
       "name": "Don Charles Plumbing",
       "niche": "plumbing",
@@ -852,14 +828,14 @@
       "lat": 27.81511,
       "lon": -82.64001,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "id": "ov-937757dd-f690-4b23-9798-af1183b7bffa",
       "name": "Apex Plumbing - Pipelining, Leak and Drain Repair in St. Petersburg FL",
       "niche": "plumbing",
@@ -876,14 +852,14 @@
       "lat": 27.75422,
       "lon": -82.63817,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "id": "ov-0cc9c224-e895-45fd-9177-b547dd584bd2",
       "name": "Shasta Development Llc",
       "niche": "plumbing",
@@ -904,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "id": "ov-3f8d6ab2-5d0d-4166-9aef-d010e18ca4b6",
       "name": "Clog Kings, Llc",
       "niche": "plumbing",
@@ -928,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "id": "ov-f547d68f-1e68-4b74-9c9b-0a6a8a4418bc",
       "name": "Adaptable Plumbing, Inc.",
       "niche": "plumbing",
@@ -952,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": "ov-834f8019-bdf0-4ac5-a3e4-cb6c50e7e604",
       "name": "Cass Plumbing",
       "niche": "plumbing",
@@ -976,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "ov-edac17a6-a014-415b-beed-a850062a712f",
       "name": "J Jennings Plumbing Inc",
       "niche": "plumbing",
@@ -1000,58 +976,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-5f685923-e0cc-4f23-a456-7bcdfbec7bbf",
-      "name": "Rick And Beth Home Services Plumbing And Gas",
+      "rank": 41,
+      "id": "ov-1f76a51c-053d-4cb0-9b51-486128cbdf95",
+      "name": "St. Pete Water Heater",
       "niche": "plumbing",
       "citySlug": "st-petersburg",
       "stateCode": "FL",
-      "address": "821 88th Ave N, St. Petersburg, FL, 33702",
-      "phone": "(727) 488-4830",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.91,
-      "openingHours": null,
-      "lat": 27.85276,
-      "lon": -82.64546,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
-      "id": "ov-2943b82b-c180-4927-9411-d6eb2bda4e77",
-      "name": "The Service Pros. AC repair in St Petersburg",
-      "niche": "plumbing",
-      "citySlug": "st-petersburg",
-      "stateCode": "FL",
-      "address": "1700 4th St S Unit C, St Petersburg, FL, 33701",
-      "phone": "(727) 222-0237",
+      "address": "1700 4th St S Unit 101, St Petersburg, FL, 33701",
+      "phone": "(727) 222-3020",
       "email": "lamar@theservicepros.com",
-      "website": "https://theservicepros.com/",
+      "website": "http://stpetewaterheater.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 47.5,
       "openingHours": null,
-      "lat": 27.75352,
-      "lon": -82.63826,
+      "lat": 27.75353,
+      "lon": -82.63827,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/224264794093204",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "id": "ov-6728b982-9cd8-41db-bf14-806eb8fa8715",
       "name": "Rooter Ranger",
       "niche": "plumbing",
@@ -1072,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "id": "ov-09ac2db9-13e0-475c-94d0-93c941ee2213",
       "name": "Discount Rooter",
       "niche": "plumbing",
@@ -1096,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 44,
       "id": "ov-119df38c-1b61-41ef-8e27-431621022ad2",
       "name": "Pasadena Plumbing",
       "niche": "plumbing",
@@ -1120,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 45,
       "id": "ov-08a0c7bd-7450-4ef9-8540-d742e640b3f5",
       "name": "Talon Plumbing",
       "niche": "plumbing",
@@ -1143,11 +1095,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/692089873981153",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 46,
       "id": "ov-3430e8fa-a908-4dfb-8f2b-64629272af25",
       "name": "Better Plumbing Inc",
       "niche": "plumbing",
@@ -1168,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 47,
       "id": "ov-ac67dda0-93a8-4935-becf-59c9dabe9392",
       "name": "Comfort Plumbing and Drains",
       "niche": "plumbing",
@@ -1191,35 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/368213863040650",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-97d322c6-927f-496c-b4c2-57898cdf6ef0",
-      "name": "Roto-Rooter St Petersburg, FL",
-      "niche": "plumbing",
-      "citySlug": "st-petersburg",
-      "stateCode": "FL",
-      "address": "5052 Haines Rd N, St Petersburg, FL, 33714",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/stpetersburgfl/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.61,
-      "openingHours": null,
-      "lat": 27.76713,
-      "lon": -82.63845,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSaintPetersburg/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 48,
       "id": "ov-b03921b9-8941-473c-946d-87ad3972b387",
       "name": "Stewart Gas Repairs Inc",
       "niche": "plumbing",
@@ -1240,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 49,
       "id": "ov-879c3888-8f48-4715-8f7e-e9d5bd472a8b",
       "name": "Charles Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 50,
       "id": "ov-1ea77aae-b2c4-4804-b60e-63a4f7e8677e",
       "name": "Inman Plumbing",
       "niche": "plumbing",
@@ -1288,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 51,
       "id": "ov-cf595070-a925-46cd-9111-29f1c9049afc",
       "name": "Clear Your Clog",
       "niche": "plumbing",
@@ -1312,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 52,
       "id": "ov-1a0b3534-2443-43c2-942d-146bf3613f22",
       "name": "George Haseltine Plumbing",
       "niche": "plumbing",
@@ -1336,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 53,
       "id": "ov-8a82c15d-df35-4058-a931-fa09fe61c0b1",
       "name": "Pro-Tech Plumbing Inc",
       "niche": "plumbing",
@@ -1359,32 +1287,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1413868478469779",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 57,
-      "id": "ov-1f76a51c-053d-4cb0-9b51-486128cbdf95",
-      "name": "St. Pete Water Heater",
-      "niche": "plumbing",
-      "citySlug": "st-petersburg",
-      "stateCode": "FL",
-      "address": "1700 4th St S Unit 101, St Petersburg, FL, 33701",
-      "phone": "(727) 222-3020",
-      "email": null,
-      "website": "http://stpetewaterheater.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.11,
-      "openingHours": null,
-      "lat": 27.75353,
-      "lon": -82.63827,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/964247426774927",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

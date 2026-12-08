@@ -14,33 +14,33 @@
     "lon": -88.8308,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 6,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "osm-way-925539483",
-      "name": "Beaver Plumbing and Heating",
+      "id": "ov-0095734a-70fe-49e7-9e7e-3d87dfa42526",
+      "name": "Beaver Plumbing & Heating Ltd",
       "niche": "plumbing",
       "citySlug": "beaver-dam",
       "stateCode": "WI",
-      "address": "County Road B, Beaver Dam, WI 53916",
+      "address": "W8677 County Road B, Beaver Dam, WI, 53916-8914",
       "phone": "(920) 887-7297",
       "email": "beaverplumbing@yahoo.com",
-      "website": "https://beaverplumbingandheating.com/",
+      "website": "https://costnomics.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 61.31,
+      "score": 62.21,
       "openingHours": null,
-      "lat": 43.48622,
-      "lon": -88.83418,
+      "lat": 43.48617,
+      "lon": -88.83317,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/way/925539483",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106762141313931",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,32 +135,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1602680123334672",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-0095734a-70fe-49e7-9e7e-3d87dfa42526",
-      "name": "Beaver Plumbing & Heating Ltd",
-      "niche": "plumbing",
-      "citySlug": "beaver-dam",
-      "stateCode": "WI",
-      "address": "W8677 County Road B, Beaver Dam, WI, 53916-8914",
-      "phone": "(920) 887-7297",
-      "email": null,
-      "website": "https://costnomics.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.31,
-      "openingHours": null,
-      "lat": 43.48617,
-      "lon": -88.83317,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

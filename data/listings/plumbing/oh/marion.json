@@ -14,9 +14,9 @@
     "lon": -83.1237,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,35 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163316453687937",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-b3c055b9-4b4c-46b2-a2c0-69df5cf352df",
-      "name": "2 Guys Plumbing",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "OH",
-      "address": "200 Latourette St, Marion, OH, 43302",
-      "phone": "(740) 244-0077",
-      "email": "2guysplumbingllc@gmail.com",
-      "website": "http://www.marionohplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.36,
-      "openingHours": null,
-      "lat": 40.58653,
-      "lon": -83.15002,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-d34bebd5-948a-4720-a621-1853e44c68b1",
       "name": "Titan Plumbing & Drains",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/118783257874621",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-70e4c6c9-eb71-4a8b-85e0-cfb26ad40d73",
       "name": "F C Bender Plumbing & Heating",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/743647409146027",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-1c05506e-1688-4125-b8fb-e683567a05f2",
       "name": "Dave Roush Heating, Cooling, & Plumbing",
       "niche": "plumbing",
@@ -136,7 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
+      "id": "ov-87201acf-82b0-480c-a303-5b2f1d6a273f",
+      "name": "Drain Pro - Plumber",
+      "niche": "plumbing",
+      "citySlug": "marion",
+      "stateCode": "OH",
+      "address": "881 W Center St, Marion, OH, 43302",
+      "phone": "(740) 382-3004",
+      "email": null,
+      "website": "http://www.drainprooh.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.37,
+      "openingHours": null,
+      "lat": 40.58829,
+      "lon": -83.14933,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-33baf1ca-4299-4918-b290-31951bf7325e",
-      "name": "Drain Pro & Septic Tank Services - Plumber",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "OH",
-      "address": "881 W Center St, Marion, OH, 43302",
-      "phone": "(740) 382-3004",
-      "email": null,
-      "website": "http://www.drainprooh.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": null,
-      "lat": 40.5882,
-      "lon": -83.14925,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-369c326a-f35a-499e-a83a-b391b30145ba",
       "name": "Harolds rooter service",
       "niche": "plumbing",
@@ -207,59 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1374363142873764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-87201acf-82b0-480c-a303-5b2f1d6a273f",
-      "name": "Drain Pro - Plumber",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "OH",
-      "address": "881 W Center St, Marion, OH, 43302",
-      "phone": "(740) 382-3004",
-      "email": null,
-      "website": "http://www.drainprooh.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.88,
-      "openingHours": null,
-      "lat": 40.58829,
-      "lon": -83.14933,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1730345007243195",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-e6799474-d0cf-4c61-bfa2-4a0f1d5fa171",
-      "name": "Drain Pro Columbus",
-      "niche": "plumbing",
-      "citySlug": "marion",
-      "stateCode": "OH",
-      "address": "1000 Catalina Dr, Marion, OH, 43302",
-      "phone": "(740) 382-3004",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.3,
-      "openingHours": null,
-      "lat": 40.57754,
-      "lon": -83.15152,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 8,
       "id": "ov-c96271a7-9d58-4908-975b-a8056eafc1c6",
       "name": "Mr. FixAll Plumbing & Drainage Services",
       "niche": "plumbing",
@@ -279,8 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/219947757863171",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

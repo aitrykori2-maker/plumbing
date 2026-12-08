@@ -14,9 +14,9 @@
     "lon": -77.6162,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 69,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 57,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111993345531271",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104205436315020",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115855054801730",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,107 +135,83 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/203641249812178",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-77d2d701-dfdc-4d4b-a2ed-f176d86bea04",
-      "name": "Fischer Plumbing of Rochester, NY",
+      "id": "ov-85bb646c-fb70-46fc-b411-3a2066a91830",
+      "name": "Fischer Plumbing",
       "niche": "plumbing",
       "citySlug": "rochester",
       "stateCode": "NY",
-      "address": "175 Dewey Ave, Rochester, NY, 14608-1124",
+      "address": "466 Stone Rd, Rochester, NY, 14616",
       "phone": "(585) 663-3917",
       "email": "help@fischerplumbingny.com",
       "website": "http://www.fischerplumbingny.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 64.06,
+      "score": 63.85,
       "openingHours": null,
-      "lat": 43.16803,
-      "lon": -77.63543,
+      "lat": 43.22412,
+      "lon": -77.63977,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/536149009892394",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-9f936a32-ea8a-4f7e-89ea-518ab25775a8",
-      "name": "UA Local 13 Plumbers & Pipefitters",
+      "id": "ov-de4d1f16-b5fe-4828-accf-00c032145a8c",
+      "name": "Dyna Mole Of Rochester",
       "niche": "plumbing",
       "citySlug": "rochester",
       "stateCode": "NY",
-      "address": "1850 Mt Read Blvd, Rochester, NY, 14615-3703",
-      "phone": "(585) 338-2360",
-      "email": "ualocal13@gmail.com",
-      "website": "http://www.ualocal13.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 62.8,
-      "openingHours": null,
-      "lat": 43.18766,
-      "lon": -77.65876,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/311172548969365",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-6f3e844d-1d42-4035-bb33-54b91b4b3914",
-      "name": "Winseman Mechanical Incorporated Doing Business As Dyna Mole of Rochester",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "12 Industrial Park Cir, Rochester, NY, 14624-2404",
+      "address": "195 Dewey Ave # 3, Rochester, NY, 14608-1125",
       "phone": "(585) 254-1624",
       "email": "admin@dynamole.com",
-      "website": "http://dynamole.com/",
+      "website": "https://dynamole.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 60.95,
+      "score": 61.86,
       "openingHours": null,
-      "lat": 43.13029,
-      "lon": -77.73783,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/388095297935252",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-f8c12cfb-8f93-4c63-af21-0f09e59f9239",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "1200 Buffalo Rd, Rochester, NY, 14624-1824",
-      "phone": "(585) 343-7185",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.42,
-      "openingHours": null,
-      "lat": 43.15048,
-      "lon": -77.68363,
+      "lat": 43.16802,
+      "lon": -77.63538,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "id": "ov-77286285-64db-4592-ae07-31738855f935",
+      "name": "Roto-Rooter Rochester, NY",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "NY",
+      "address": "1200 Buffalo Rd, Rochester, NY, 14624",
+      "phone": "(585) 343-7185",
+      "email": null,
+      "website": "https://www.rotorooter.com/rochester/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.86,
+      "openingHours": null,
+      "lat": 43.15658,
+      "lon": -77.60884,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-111bc37b-3608-4b1d-ba5e-e451da8de7df",
       "name": "Blu Horizon Development LLC",
       "niche": "plumbing",
@@ -255,8 +231,32 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/125773747291486",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
+      "id": "ov-088905b0-9be6-4474-9f6a-d27d90436531",
+      "name": "American Plumbing Heating Cooling",
+      "niche": "plumbing",
+      "citySlug": "rochester",
+      "stateCode": "NY",
+      "address": "36 Van Auker St, Rochester, NY, 14608",
+      "phone": "(585) 865-7753",
+      "email": "service@americanphcservices.com",
+      "website": "https://americanphcservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.28,
+      "openingHours": null,
+      "lat": 43.14875,
+      "lon": -77.61946,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -327,8 +327,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/359604361186450",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -375,8 +375,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/148457455199284",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -543,8 +543,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2281784008764392",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
-      "id": "ov-7017a736-19e7-4247-98d0-0e0ba1228f41",
-      "name": "Plumbing Plus",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "150 Brook Trout Ln, Rochester, NY, 14622",
-      "phone": "(585) 342-9251",
-      "email": null,
-      "website": "http://www.plumbingplusny.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.97,
-      "openingHours": null,
-      "lat": 43.21319,
-      "lon": -77.57048,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
       "id": "ov-3b492f16-e441-4543-82d3-e13331dae4f0",
       "name": "JOHN R EYSVOGEL PLUMBING & HEATING",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-5dca61b7-17d4-4b60-a759-4cccdf8b4b17",
       "name": "Handyman Mechanic",
       "niche": "plumbing",
@@ -640,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
-      "id": "ov-a1aaae82-28fb-4aed-b188-fbd63486c9f4",
-      "name": "Perinton Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "225 Clovercrest Dr, Rochester, NY, 14618",
-      "phone": "(585) 703-4333",
-      "email": null,
-      "website": "http://www.perintonplumbing-tile.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.86,
-      "openingHours": null,
-      "lat": 43.12236,
-      "lon": -77.55003,
-      "categories": [
-        "bathroom_remodeling"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-2d0c0c19-47f6-457b-93aa-375572a9eb54",
       "name": "Pro-plumbing, Inc.",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-5ca76364-7bae-469f-a7f9-b6dfc33d0629",
       "name": "Ralph W Earl Co.",
       "niche": "plumbing",
@@ -712,34 +664,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
-      "id": "ov-5f76e990-1421-4df0-87f6-0b6693280edf",
-      "name": "Mr. Rooter Plumbing of Rochester",
+      "rank": 28,
+      "id": "ov-ae73b181-24bc-456b-8056-cb5446884da1",
+      "name": "Jaguar Plumbing And Heating Plus Inc.",
       "niche": "plumbing",
       "citySlug": "rochester",
       "stateCode": "NY",
-      "address": "2340 Brighton Henrietta Town Line Rd Ste 8, Rochester, NY, 14623",
-      "phone": "(585) 877-6301",
+      "address": "2340 Brighton Henrietta Town Line Rd, Rochester, NY, 14623-2679",
+      "phone": "(585) 469-2420",
       "email": null,
-      "website": "https://www.mrrooter.com/rochester/?cid=LSTL_MRR000219",
+      "website": "https://jaguar-plumbing.square.site/",
       "rating": null,
       "reviewCount": 0,
-      "score": 55.8,
+      "score": 55.79,
       "openingHours": null,
-      "lat": 43.09601,
-      "lon": -77.61427,
+      "lat": 43.09587,
+      "lon": -77.61461,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-e0eab370-f86d-4f16-86b2-19e5273df463",
       "name": "Gilman Plumbing, Inc.",
       "niche": "plumbing",
@@ -760,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-d220a589-b108-4ab9-86ef-135e68729a26",
-      "name": "Nichols Electric and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "1387 Brighton Henrietta Town Line Rd, Rochester, NY, 14623",
-      "phone": "(585) 427-9310",
-      "email": null,
-      "website": "https://www.nicholselectric.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.74,
-      "openingHours": null,
-      "lat": 43.09317,
-      "lon": -77.64175,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-3dff490a-dcbf-464d-b035-6b92ddc41f8d",
       "name": "Five Star Cooling",
       "niche": "plumbing",
@@ -807,11 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1622006074711153",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-96692b0b-6739-4ce2-b397-5d14b7f020ee",
       "name": "Rochester Heating and Plumbing",
       "niche": "plumbing",
@@ -832,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-088905b0-9be6-4474-9f6a-d27d90436531",
-      "name": "American Plumbing Heating Cooling",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "36 Van Auker St, Rochester, NY, 14608",
-      "phone": "(585) 865-7753",
-      "email": "service@americanphcservices.com",
-      "website": "https://americanphcservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.19,
-      "openingHours": null,
-      "lat": 43.14875,
-      "lon": -77.61946,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/624297360769837",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-6d283a98-5fa9-4f8c-958f-7189ae120202",
       "name": "Hellanbach Services",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-4b24651f-c00f-49f9-ad75-a126ee2b8dca",
       "name": "Benedict Plumbing",
       "niche": "plumbing",
@@ -904,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 34,
       "id": "ov-25d7eb0f-e1dd-4206-bb91-dd0f0fb9f062",
       "name": "Service Experts Rochester",
       "niche": "plumbing",
@@ -927,11 +831,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104174189653823",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 35,
       "id": "ov-fa6493ce-ff86-4895-bc71-0814f4158851",
       "name": "Gt Campbell Plumbing",
       "niche": "plumbing",
@@ -952,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 36,
       "id": "ov-385ac49f-15b3-4053-817c-b706f74dec5e",
       "name": "Simco Plumbing Heating & A/c Llc",
       "niche": "plumbing",
@@ -976,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 37,
       "id": "ov-9ffbd566-e2db-4601-beef-24b1bf7da0b5",
       "name": "Burgio Plumbing",
       "niche": "plumbing",
@@ -1000,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-ae73b181-24bc-456b-8056-cb5446884da1",
-      "name": "Jaguar Plumbing And Heating Plus Inc.",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "2340 Brighton Henrietta Town Line Rd, Rochester, NY, 14623-2679",
-      "phone": "(585) 469-2420",
-      "email": null,
-      "website": "https://jaguar-plumbing.square.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.7,
-      "openingHours": null,
-      "lat": 43.09587,
-      "lon": -77.61461,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 43,
+      "rank": 38,
       "id": "ov-f599f03a-d955-48b4-82cd-595b017bd98a",
       "name": "Commercial Pipe & Supply",
       "niche": "plumbing",
@@ -1047,11 +927,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/144717832217431",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 39,
       "id": "ov-ee13c55c-ccf1-41c1-826c-3bf67aac3685",
       "name": "Ap Plumbing",
       "niche": "plumbing",
@@ -1072,34 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
-      "id": "ov-de4d1f16-b5fe-4828-accf-00c032145a8c",
-      "name": "Dyna Mole Of Rochester",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "195 Dewey Ave # 3, Rochester, NY, 14608-1125",
-      "phone": "(585) 254-1624",
-      "email": null,
-      "website": "https://dynamole.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.34,
-      "openingHours": null,
-      "lat": 43.16802,
-      "lon": -77.63538,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
+      "rank": 40,
       "id": "ov-37e190b2-7975-42bb-b78c-4c9c1455a551",
       "name": "Leclaire Fleming Plumbing & Heating",
       "niche": "plumbing",
@@ -1119,11 +975,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101725096842420",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 41,
       "id": "ov-80d4d8f5-bb88-4704-afbb-fdbbe8053198",
       "name": "Dewey Plumbing Inc",
       "niche": "plumbing",
@@ -1144,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 42,
       "id": "ov-68b56efa-9588-4b9b-82ea-b352d4be8c48",
       "name": "Mauro J T Company Inc",
       "niche": "plumbing",
@@ -1168,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 43,
       "id": "ov-70fb464b-778e-4568-a441-33185086b157",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -1192,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 44,
       "id": "ov-e3fe0eb1-c6b7-4761-a7c6-5dfc609d02d7",
       "name": "Giannoccaro Plumbing",
       "niche": "plumbing",
@@ -1216,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 45,
       "id": "ov-4a0e098c-8ca9-425d-92b3-10386f35bde2",
       "name": "Violante Plumbing",
       "niche": "plumbing",
@@ -1240,34 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-fd4ffc9e-1659-4af9-a5e8-ed417ed1f266",
-      "name": "American Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "1739 Ridgeway Ave Ste 2, Rochester, NY, 14615-3710",
-      "phone": "(585) 865-7753",
-      "email": null,
-      "website": "https://amerfireprotection.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.93,
-      "openingHours": null,
-      "lat": 43.1917,
-      "lon": -77.6779,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 46,
       "id": "ov-83444297-37c6-4a5e-99c5-cf35df64496b",
       "name": "Carr David Plumbing Service",
       "niche": "plumbing",
@@ -1288,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 47,
       "id": "ov-c7f3d3ec-a2b5-4ba1-b423-4a3fadbbbd1e",
       "name": "Flower City Plumbing",
       "niche": "plumbing",
@@ -1311,35 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/449793094889436",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
-      "id": "ov-5763c745-de86-4591-8c67-3e737d24e53b",
-      "name": "EMS Plumbline",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "3349 Monroe Ave, Rochester, NY, 14618-5513",
-      "phone": "(585) 329-6322",
-      "email": "scheduler@emsplumbline.com",
-      "website": "http://www.emsplumbline.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.45,
-      "openingHours": null,
-      "lat": 43.10226,
-      "lon": -77.53848,
-      "categories": [
-        "ambulance_or_ems_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1429534403805023",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 56,
+      "rank": 48,
       "id": "ov-7a5dd4a3-b872-46c2-b044-03db4a5bf00d",
       "name": "Craig Faulks Plumbing",
       "niche": "plumbing",
@@ -1356,38 +1164,14 @@
       "lat": 43.1742,
       "lon": -77.66233,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-85bb646c-fb70-46fc-b411-3a2066a91830",
-      "name": "Fischer Plumbing",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "466 Stone Rd, Rochester, NY, 14616",
-      "phone": "(585) 663-3917",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.85,
-      "openingHours": null,
-      "lat": 43.22412,
-      "lon": -77.63977,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 49,
       "id": "ov-467c035f-3ca3-4440-a111-b0842b4d5369",
       "name": "Ron's Plumbing & Heating",
       "niche": "plumbing",
@@ -1404,14 +1188,14 @@
       "lat": 43.2522,
       "lon": -77.59686,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 50,
       "id": "ov-9d2580bf-e22a-4df2-a8bd-056640f34e9f",
       "name": "Curcio Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 51,
       "id": "ov-db978eed-7cfa-45e6-8858-60b2bbd7ba11",
       "name": "Plumb Yoga",
       "niche": "plumbing",
@@ -1452,38 +1236,14 @@
       "lat": 43.15859,
       "lon": -77.58401,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105153288423083",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
-      "id": "ov-77286285-64db-4592-ae07-31738855f935",
-      "name": "Roto-Rooter Rochester, NY",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "1200 Buffalo Rd, Rochester, NY, 14624",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/rochester/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.86,
-      "openingHours": null,
-      "lat": 43.15658,
-      "lon": -77.60884,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterRochesterNY/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 52,
       "id": "ov-a8c71b6c-a634-4390-8b39-11dac3def9e4",
       "name": "Trenkler Plumbing Inc",
       "niche": "plumbing",
@@ -1504,34 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
-      "id": "ov-d2a8d297-4d81-485a-842d-a58ad20ff881",
-      "name": "Patrick John Clelland Inc",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "20 Transport Dr, Rochester, NY, 14623-3518",
-      "phone": "(585) 254-1624",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.52,
-      "openingHours": null,
-      "lat": 43.08392,
-      "lon": -77.65166,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 64,
+      "rank": 53,
       "id": "ov-cde7e0ce-d837-45ae-ab50-93ff90ec3f7e",
       "name": "John W Hebbs Plumbing & Heating",
       "niche": "plumbing",
@@ -1551,35 +1287,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1408585196113678",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
-      "id": "ov-d01ed915-d391-4358-ac0e-f221f068cf30",
-      "name": "Nichols - Electrical • Plumbing • Heating • Cooling",
-      "niche": "plumbing",
-      "citySlug": "rochester",
-      "stateCode": "NY",
-      "address": "1387 E Henrietta Rd, Rochester, NY, 14623",
-      "phone": "(585) 427-9310",
-      "email": "calls@nicholselectric.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.69,
-      "openingHours": null,
-      "lat": 43.09484,
-      "lon": -77.61201,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/140555305967197",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
+      "rank": 54,
       "id": "ov-bdacc4ca-68ba-4d00-b4e4-9b8ec1d8eeeb",
       "name": "Mcbride Plumbing & Heating Company",
       "niche": "plumbing",
@@ -1600,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 55,
       "id": "ov-c5a9669a-5f6a-4657-ae71-073c526d6890",
       "name": "Ferrauilo Michael A Plumbing & Heating",
       "niche": "plumbing",
@@ -1624,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 56,
       "id": "ov-d232cddc-9577-4642-b1fd-c4e12e258e6e",
       "name": "Lalonde Plumbing",
       "niche": "plumbing",
@@ -1647,11 +1359,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103711672762347",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 57,
       "id": "ov-8bc53543-bb75-48e3-894f-13a8469f3437",
       "name": "Our Home Services",
       "niche": "plumbing",
@@ -1671,8 +1383,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105461225302803",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

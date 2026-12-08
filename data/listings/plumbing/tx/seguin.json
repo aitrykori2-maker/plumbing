@@ -14,9 +14,9 @@
     "lon": -97.9671,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 12,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-d90df48f-76b2-4edf-a234-ed4f6b17ac31",
+      "name": "M.e. Plumbing, Llc",
+      "niche": "plumbing",
+      "citySlug": "seguin",
+      "stateCode": "TX",
+      "address": "925 S Austin St, Seguin, TX, 78155-6528",
+      "phone": "(830) 356-3048",
+      "email": "katie@meplumbingllc.com",
+      "website": "https://meplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.68,
+      "openingHours": null,
+      "lat": 29.56135,
+      "lon": -97.96815,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-846d1ae0-65a4-43f0-b229-a7c603ceeacd",
       "name": "A1 Tri County Plumbing",
       "niche": "plumbing",
@@ -60,14 +84,14 @@
       "lat": 29.53492,
       "lon": -98.07389,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-348cc4bb-8654-486b-9662-84b8c4f6e601",
       "name": "Liquefied Propane & Plumbing LLC",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/304450846924943",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-80c32f58-b775-47ea-a7a5-9971edac42fb",
       "name": "Advantage Plumbing",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-d90df48f-76b2-4edf-a234-ed4f6b17ac31",
-      "name": "M.e. Plumbing, Llc",
-      "niche": "plumbing",
-      "citySlug": "seguin",
-      "stateCode": "TX",
-      "address": "925 S Austin St, Seguin, TX, 78155-6528",
-      "phone": "(830) 356-3048",
-      "email": null,
-      "website": "https://meplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.68,
-      "openingHours": null,
-      "lat": 29.56135,
-      "lon": -97.96815,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-ee126c36-b776-4d2a-bb4e-74aeebd30896",
-      "name": "ME Plumbing",
-      "niche": "plumbing",
-      "citySlug": "seguin",
-      "stateCode": "TX",
-      "address": "925 S Austin St, Seguin, TX, 78155",
-      "phone": "(830) 303-5534",
-      "email": "katie@meplumbingllc.com",
-      "website": "https://meplumbingllc.com/yard-sign-contest",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.55,
-      "openingHours": null,
-      "lat": 29.5613,
-      "lon": -97.96821,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1500815693474528",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-fc714362-0d35-49b2-9d39-e889efecb8e4",
       "name": "Cierra Pipe",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146349775394825",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-6264e087-c8ab-4945-ae9f-7c7001577d5e",
       "name": "Mr. Rooter Plumbing of Seguin",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-3d8478d4-0bbb-4d4f-9464-feecab41e623",
       "name": "5J Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-8b504bdb-a1a0-4599-8d9c-081b897d6145",
       "name": "Deharde's Water Well Service",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-563e65ca-c335-4944-a808-a929885aa8a4",
       "name": "Overall Plumbing",
       "niche": "plumbing",
@@ -280,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-c60c1fb9-37e8-4639-963a-789c777c0d26",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "seguin",
-      "stateCode": "TX",
-      "address": "1435 W Court St, Seguin, TX, 78155",
-      "phone": "(830) 386-0626",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.21,
-      "openingHours": null,
-      "lat": 29.56917,
-      "lon": -97.98733,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "id": "ov-b1271cf2-d8ba-49a3-bfb3-7c70fef47a98",
       "name": "Valley Plumbing Company",
       "niche": "plumbing",
@@ -328,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-9273639a-6d4a-43c5-8200-ed41b188dd8a",
       "name": "A & B Rooter Sewer Drain & Plumbing Service",
       "niche": "plumbing",
@@ -352,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

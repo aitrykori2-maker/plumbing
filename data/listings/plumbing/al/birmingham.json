@@ -14,9 +14,9 @@
     "lon": -86.7987,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 79,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 69,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/157394274301581",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161539950871398",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,35 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/354720214551193",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-64c99e23-6c56-46fa-95bb-4fb664c1217b",
-      "name": "Acton Plumbing & Heating Co.",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "3409 5th Ave S, Birmingham, AL, 35222",
-      "phone": "(205) 252-7204",
-      "email": "actonplumbing@bellsouth.net",
-      "website": "http://www.actonplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.4,
-      "openingHours": null,
-      "lat": 33.51732,
-      "lon": -86.78169,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167819996561659",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
       "id": "ov-21ea3b9d-a0a7-433a-9ca0-ed11b46ae348",
       "name": "Plumbing Experts",
       "niche": "plumbing",
@@ -159,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/343976289734035",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-2b51fd52-2032-46af-b546-59865d9ca75f",
       "name": "Service Tech Inc.",
       "niche": "plumbing",
@@ -183,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146201868757376",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-2cbfd494-63c5-4080-a929-d3821841abbf",
       "name": "AABCO Backflow",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109152647919106",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-69f80fd9-7c81-430e-b5ab-07e6634c9b3b",
       "name": "Stephens Plumbing",
       "niche": "plumbing",
@@ -231,8 +207,32 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191591870893050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
+      "id": "ov-f7bf903d-5e62-4a51-84d1-038e72a92975",
+      "name": "Mr.Drippy Plumbing",
+      "niche": "plumbing",
+      "citySlug": "birmingham",
+      "stateCode": "AL",
+      "address": "137 W Oxmoor Rd ste 405, AL 35209, United States, Birmingham,, AL, 35209",
+      "phone": "(205) 855-5196",
+      "email": "service@mrdrippyplumbing.com",
+      "website": "https://mrdrippyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.74,
+      "openingHours": null,
+      "lat": 33.45243,
+      "lon": -86.8183,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -255,35 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/173802416619283",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-300c1387-5a77-4f01-bdbe-d2daa0dad488",
-      "name": "Affordable Master Plumber",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "533 Dunkirk Dr, Birmingham, AL, 35214",
-      "phone": "(205) 209-2680",
-      "email": "alicerogers412@yahoo.com",
-      "website": "http://www.affordablemasterplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.55,
-      "openingHours": null,
-      "lat": 33.57561,
-      "lon": -86.8957,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-7e6add79-b6ee-4b4c-9c55-1f2bcd35b668",
       "name": "Day & Night Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-aa8e934a-bbdd-4b4c-974c-925202792328",
       "name": "Key Plumbing & Heating Inc.",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/384158758322239",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-244c0841-965d-41cb-b772-90717af6e343",
       "name": "Western Sales & Services, Inc.",
       "niche": "plumbing",
@@ -351,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/373625362690229",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-b352fb33-4890-40ce-a97b-cc2ddea0d86a",
       "name": "Tim's Plumbing Llc",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-07dfac96-b66b-42aa-b940-4b9eb3c7229f",
       "name": "Wilbur's Air Conditioning, Heating & Plumbing",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/189211996683",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-580af2eb-82c6-4b55-9d39-7b47bdd5a219",
       "name": "McClellan Plumbing, Heating and Cooling",
       "niche": "plumbing",
@@ -423,35 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115907438477254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-f7bf903d-5e62-4a51-84d1-038e72a92975",
-      "name": "Mr.Drippy Plumbing",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "137 W Oxmoor Rd ste 405, AL 35209, United States, Birmingham,, AL, 35209",
-      "phone": "(205) 855-5196",
-      "email": "service@mrdrippyplumbing.com",
-      "website": "https://mrdrippyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.24,
-      "openingHours": null,
-      "lat": 33.45243,
-      "lon": -86.8183,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100736325309401",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-09b891a1-e17d-4d29-a8b8-ed4e23e1b21c",
       "name": "VCM Plumbing Solutions",
       "niche": "plumbing",
@@ -471,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101846726125751",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-b8e99bee-b1e1-4868-afe6-476ba125badb",
       "name": "Standard Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-9ee954ef-0dae-4f6b-842f-9bda1f302073",
       "name": "Drain Werks",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-c21a15f4-a257-4931-970e-0ca4688ecc3b",
       "name": "Gravitt Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -543,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108026222617590",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-8bfa2cc9-ac60-4571-ba06-d7c78bda91ac",
       "name": "Blackman Plumbing LLC",
       "niche": "plumbing",
@@ -567,20 +519,20 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186116201753035",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-36422fa6-5aaa-49f7-a1f3-36fa8f766d5b",
-      "name": "blueFrog Plumbing Drain Birmingham",
+      "rank": 22,
+      "id": "ov-58093dd0-a9b8-48b9-80b0-4fb3564cbe37",
+      "name": "Southern Home Svc",
       "niche": "plumbing",
       "citySlug": "birmingham",
       "stateCode": "AL",
       "address": "1 Perimeter Park S Ste 100, Birmingham, AL, 35243",
-      "phone": "(205) 969-0993",
+      "phone": "(205) 202-8797",
       "email": null,
-      "website": "https://bluefrogplumbing.com/birmingham",
+      "website": "http://www.southernhomeservicesal.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.92,
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-d45ecd1d-f2e2-49e1-8455-3e9da9901683",
       "name": "New Era Plumbing, Inc.",
       "niche": "plumbing",
@@ -612,14 +564,14 @@
       "lat": 33.52754,
       "lon": -86.79787,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-d59bb2d8-a50e-4141-b9b5-2125a60decdc",
       "name": "Southern Pipe & Supply",
       "niche": "plumbing",
@@ -639,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1358238934036537",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-da1ec315-5d66-4b5f-ba4c-62fa1ebc2c63",
       "name": "Brown Cooling, Heating, Plumbing and Electrical",
       "niche": "plumbing",
@@ -663,11 +615,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/Brownsince1961",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-ae8e9765-fc98-4bd0-9d1e-c14c63149451",
       "name": "Stegall Heating, Air Conditioning, and Plumbing",
       "niche": "plumbing",
@@ -688,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-71698da4-a1ce-4dd9-a3e4-39eedd680c45",
       "name": "Birmingham Plumbing And Drainworks",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-1b1b511d-2bcf-447e-8583-d9c24363237f",
       "name": "Craftsman Plumbing, Inc.",
       "niche": "plumbing",
@@ -736,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
-      "id": "ov-ef3d1afc-e4bd-4e8a-a85d-f46efb17b020",
-      "name": "Hiller Plumbing, Heating, Cooling, & Electrical",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "441 University Blvd, Birmingham, AL, 35205",
-      "phone": "(205) 360-4301",
-      "email": null,
-      "website": "https://happyhiller.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.17,
-      "openingHours": null,
-      "lat": 33.49378,
-      "lon": -86.8199,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 32,
+      "rank": 29,
       "id": "ov-91983e4e-d5ed-4bf8-9389-6c5891ecb3af",
       "name": "Senior Plumbing",
       "niche": "plumbing",
@@ -784,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-2451ca73-e675-48a0-9ad5-4f2da5df0e22",
       "name": "Poons Entities, Llc",
       "niche": "plumbing",
@@ -808,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 31,
       "id": "ov-58b3d214-9dc6-47e4-a551-5cfc322ea75b",
       "name": "American Plumbing Services, Llc",
       "niche": "plumbing",
@@ -832,34 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-ce3aa541-a67b-47d3-9ea3-815879312a7a",
-      "name": "Mr. Drippy Plumbing | Plumber, Sewer Line Repair, Drain Cleaning, & Tankless Water Heater Repair Birmingham, Al",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "137 W Oxmoor Rd Ste 405, Birmingham, AL, 35209-6334",
-      "phone": "(205) 236-0125",
-      "email": null,
-      "website": "https://mrdrippyplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.62,
-      "openingHours": null,
-      "lat": 33.44621,
-      "lon": -86.83866,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-b78eb857-8803-4ea9-9160-258df2a571f3",
       "name": "Gafford Plumbing & Heating",
       "niche": "plumbing",
@@ -880,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 33,
       "id": "ov-85cf05a8-e0d6-43ab-8cdf-ea5a6c3c4981",
       "name": "Keith the Plumber LLC",
       "niche": "plumbing",
@@ -904,34 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-58093dd0-a9b8-48b9-80b0-4fb3564cbe37",
-      "name": "Southern Home Svc",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "1 Perimeter Park S Ste 100, Birmingham, AL, 35243",
-      "phone": "(205) 202-8797",
-      "email": null,
-      "website": "http://www.southernhomeservicesal.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.38,
-      "openingHours": null,
-      "lat": 33.43787,
-      "lon": -86.72433,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-62a425e8-ced8-4375-bbea-cf15324eccb6",
       "name": "ASAP Plumbing",
       "niche": "plumbing",
@@ -952,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 35,
       "id": "ov-9612d049-7228-4930-b8bf-87beb0691060",
       "name": "P. Webb Plumbing LLC",
       "niche": "plumbing",
@@ -976,10 +856,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 36,
       "id": "ov-ae544111-9137-4a08-bd68-19d3ec06f89d",
       "name": "Skyward Heating Air Plumbing",
       "niche": "plumbing",
@@ -1000,34 +880,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
-      "id": "ov-b3b65f80-76c5-4a13-a5ac-fec10e05052e",
-      "name": "Ivey Mechanical Co",
+      "rank": 37,
+      "id": "ov-96fd4c22-393a-498b-81a7-a7c263de729a",
+      "name": "Mr. Rooter Plumbing of South Birmingham",
       "niche": "plumbing",
       "citySlug": "birmingham",
       "stateCode": "AL",
-      "address": "7354 Cahaba Valley Rd, Birmingham, AL, 35242",
-      "phone": "(205) 949-6000",
+      "address": "7354 Cahaba Valley Rd Ste C, Birmingham, AL, 35242",
+      "phone": "(205) 235-2445",
       "email": null,
-      "website": "http://iveymechanical.com/",
+      "website": "https://mrrooter.com/south-birmingham/?cid=LSTL_MRR000179",
       "rating": null,
       "reviewCount": 0,
       "score": 54.98,
       "openingHours": null,
-      "lat": 33.43518,
-      "lon": -86.6643,
+      "lat": 33.43512,
+      "lon": -86.66438,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1646864145531690",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 38,
       "id": "ov-516b16ce-5184-4eed-a3ff-e0c9b1eb8f4b",
       "name": "Byers Plumbing",
       "niche": "plumbing",
@@ -1048,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 39,
       "id": "ov-7bcf367e-2961-45b3-8ba2-893f5625fde2",
       "name": "Iron Mountain Drains & Plumbing And Construction",
       "niche": "plumbing",
@@ -1072,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 40,
       "id": "ov-c9d8de35-fd9c-40c1-8863-0b95ac2f9e10",
       "name": "Engle Services Heating & Air - Electrical - Plumbing",
       "niche": "plumbing",
@@ -1096,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 41,
       "id": "ov-8cf36544-231d-43c1-9438-7659bae6b06b",
       "name": "John's Plumbing Heating And Cooling",
       "niche": "plumbing",
@@ -1120,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 42,
       "id": "ov-66c24d71-925d-4e39-a4da-d5aab807c2fe",
       "name": "Coolray Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -1144,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-e9730e9d-5340-4f8d-b125-a29a1cd5bb3d",
       "name": "Skelton's Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -1167,11 +1047,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/SkeltonsHeatingandAir",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 44,
       "id": "ov-98aaeaca-7ae2-469c-af7a-6e385e5c2c20",
       "name": "Budget Rooter & Plumbing",
       "niche": "plumbing",
@@ -1192,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 45,
       "id": "ov-4de479a7-5979-4f10-9478-01e30644a190",
       "name": "bluefrog Plumbing + Drain of Birmingham",
       "niche": "plumbing",
@@ -1216,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 46,
       "id": "ov-d52b50b2-e096-4934-98ab-0c33fea33fd3",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -1240,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 47,
       "id": "ov-7798bbf1-b761-4307-92eb-7c6eda11ea99",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 48,
       "id": "ov-3c08cf25-f344-474f-9f0f-d1c441b88220",
       "name": "Pro Plumbing Birmingham Co.",
       "niche": "plumbing",
@@ -1288,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 49,
       "id": "ov-95d868ba-8771-4dd2-9a5b-b6181677428e",
       "name": "DrainMaster Techs",
       "niche": "plumbing",
@@ -1311,11 +1191,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/130386090904598",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 50,
       "id": "ov-060771cb-d007-41fe-b1de-7cb2f3fd3c9e",
       "name": "Parker Plumbing and Gas",
       "niche": "plumbing",
@@ -1335,11 +1215,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/499903853421373",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 51,
       "id": "ov-56b0e1a7-4827-4046-8dd3-7c50d75c3217",
       "name": "Al-cly Plumbing Co., Inc.",
       "niche": "plumbing",
@@ -1360,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 52,
       "id": "ov-0f00ca99-d4cd-4ddf-a8e6-b0f97a5a2bcd",
       "name": "McCay Plumbing Co",
       "niche": "plumbing",
@@ -1383,11 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163305170363498",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 53,
       "id": "ov-67e821c1-3273-44af-a755-338d06510826",
       "name": "One Source Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -1407,11 +1287,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/184850841369494",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 54,
       "id": "ov-361c6d4d-094e-443b-9fa2-d810a8fe30ed",
       "name": "Ben's Plumbing Inc",
       "niche": "plumbing",
@@ -1432,34 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
-      "id": "ov-58bde969-dd5a-40be-9a43-39b11323e6cf",
-      "name": "Innovative Plumbing Solutions",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "1 Perimeter Park S, Birmingham, AL, 35243",
-      "phone": "(205) 640-0200",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.38,
-      "openingHours": null,
-      "lat": 33.43787,
-      "lon": -86.72433,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 61,
+      "rank": 55,
       "id": "ov-79aee15f-8f9d-4e26-8042-36860fe3d3af",
       "name": "Big E's Plumbing",
       "niche": "plumbing",
@@ -1480,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 56,
       "id": "ov-9511131f-b8fb-4897-87f4-03b121ded388",
       "name": "Wayne Pickle Septic Tank and Plumbing",
       "niche": "plumbing",
@@ -1503,35 +1359,11 @@
         "septic_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/966935176496288",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 63,
-      "id": "ov-519a9c6a-7999-4e1a-b2ca-5ff7e67991d6",
-      "name": "Roto-rooter - Birmingham",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "505 20th St N Ste 125, Birmingham, AL, 35203-4601",
-      "phone": "(205) 988-6487",
-      "email": null,
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.21,
-      "openingHours": null,
-      "lat": 33.51157,
-      "lon": -86.82331,
-      "categories": [
-        "damage_restoration"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 57,
       "id": "ov-68b83a41-a910-45e1-bafb-23536e9e420e",
       "name": "Extra Care Plumbing",
       "niche": "plumbing",
@@ -1552,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 58,
       "id": "ov-5f1d4083-88ff-4269-97e5-98a2f4a0e44f",
       "name": "A&K Plumbing",
       "niche": "plumbing",
@@ -1575,35 +1407,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1120372781167605",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
-      "id": "ov-95b7f1bc-18af-4592-bac4-1a1cd3937211",
-      "name": "Southern Leak Detection",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "1 Perimeter Park S Ste 100-D, Birmingham, AL, 35243-2327",
-      "phone": "(205) 699-8027",
-      "email": null,
-      "website": "https://www.southernleakdetection.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.28,
-      "openingHours": null,
-      "lat": 33.4369,
-      "lon": -86.72403,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 59,
       "id": "ov-95317aab-34bb-455f-a71a-be096db8ad84",
       "name": "Pike's Plumbing & Gas",
       "niche": "plumbing",
@@ -1624,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 60,
       "id": "ov-17ffe5a4-9534-40ef-98ae-93b52caddf2f",
       "name": "Borders Plumbing LLC",
       "niche": "plumbing",
@@ -1644,14 +1452,14 @@
       "lat": 33.25915,
       "lon": -86.81171,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 61,
       "id": "ov-c0edc5c1-21e4-4926-9697-02d41468c7be",
       "name": "Davis Plumbing Co",
       "niche": "plumbing",
@@ -1671,35 +1479,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/333511498025108",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
-      "id": "ov-e0e3047c-e649-4f45-b637-d96d4896b154",
-      "name": "Plumbers & Gas Fitters Board",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "11 W Oxmoor Rd, Birmingham, AL, 35209-6400",
-      "phone": "(205) 945-4857",
-      "email": null,
-      "website": "http://www.pgfb.alabama.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 41.29,
-      "openingHours": null,
-      "lat": 33.45861,
-      "lon": -86.8399,
-      "categories": [
-        "government_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/715229628613539",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 71,
+      "rank": 62,
       "id": "ov-f50b4613-4b8f-4aad-b564-9530169657a3",
       "name": "Falkner Plumbing Services",
       "niche": "plumbing",
@@ -1720,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 63,
       "id": "ov-77219e03-12a0-4943-b88d-917975ec07ed",
       "name": "Bonham & Buckner Plumbing Co",
       "niche": "plumbing",
@@ -1744,34 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
-      "id": "ov-96fd4c22-393a-498b-81a7-a7c263de729a",
-      "name": "Mr. Rooter Plumbing of South Birmingham",
-      "niche": "plumbing",
-      "citySlug": "birmingham",
-      "stateCode": "AL",
-      "address": "7354 Cahaba Valley Rd Ste C, Birmingham, AL, 35242",
-      "phone": "(205) 235-2445",
-      "email": null,
-      "website": "https://mrrooter.com/south-birmingham/?cid=LSTL_MRR000179",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 38.45,
-      "openingHours": null,
-      "lat": 33.43512,
-      "lon": -86.66438,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1291021490753863",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 74,
+      "rank": 64,
       "id": "ov-e0a41389-f982-4187-ab9e-257078e231e6",
       "name": "Wehby-o'brien Plumbing & Heating",
       "niche": "plumbing",
@@ -1792,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
+      "rank": 65,
       "id": "ov-0bffd933-62c2-4ecf-95c9-0e3da4cb26ac",
       "name": "Bo's Plumbing",
       "niche": "plumbing",
@@ -1816,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 66,
       "id": "ov-d8bc8311-da94-485f-9e3a-4133c1d7194d",
       "name": "Brad Hinton Co Of Birmingham",
       "niche": "plumbing",
@@ -1840,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 67,
       "id": "ov-d847ff47-5995-4600-867a-e03f3a755bd9",
       "name": "Positive Plumbing",
       "niche": "plumbing",
@@ -1864,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 68,
       "id": "ov-842f7271-60ef-4733-8dc1-baab08069bfa",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -1888,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 69,
       "id": "ov-4480cba7-f810-4e66-9f01-b2ebd59dc24c",
       "name": "Pdq Plumbing Solutions",
       "niche": "plumbing",
@@ -1912,7 +1672,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -80.0722,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 24,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/325535017508013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,11 +63,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110115095010428",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
+      "id": "ov-82bdd229-7236-40b3-bab8-d34fda616982",
+      "name": "RooterNOW",
+      "niche": "plumbing",
+      "citySlug": "north-charleston",
+      "stateCode": "SC",
+      "address": "4952 Rivers Ave, North Charleston, SC, 29406-6376",
+      "phone": "(843) 212-4111",
+      "email": "info@carolinareliningsolutions.com",
+      "website": "https://rooternow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.84,
+      "openingHours": null,
+      "lat": 32.88351,
+      "lon": -80.00684,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
       "id": "ov-7c0d38d5-0694-4616-a8ec-f7a46d2a8f91",
       "name": "Ben Franklin Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/bfplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-50fba731-9ce4-4621-883f-2b52438d0191",
       "name": "ARS / Rescue Rooter Charleston",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-0bd9bb98-17da-41b6-b4fa-00e9aa71f65e",
       "name": "Limric Plumbing, Electrical, Heating & Air",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-daa33aca-18d0-4095-8b95-fb461257dac5",
       "name": "Charleston Noland Co.",
       "niche": "plumbing",
@@ -159,32 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1457615221174747",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-bc6ea381-253f-4d34-88c2-d04f85ef98b1",
-      "name": "Plumbers And Pipefitters Local Union 421",
-      "niche": "plumbing",
-      "citySlug": "north-charleston",
-      "stateCode": "SC",
-      "address": "2556 Oscar Johnson Dr, North Charleston, SC, 29405-6841",
-      "phone": "(843) 554-3655",
-      "email": "stacie@ualocal421.org",
-      "website": "http://www.ualocal421.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.86,
-      "openingHours": null,
-      "lat": 32.857,
-      "lon": -80.01776,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111587578906123",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-f4d4fb15-c942-48be-9420-06f93e81d67e",
-      "name": "Mr. Rooter Plumbing of Greater Charleston",
-      "niche": "plumbing",
-      "citySlug": "north-charleston",
-      "stateCode": "SC",
-      "address": "3330 Marathon Ct, Unit B, North Charleston, SC, 29418",
-      "phone": "(843) 410-6063",
-      "email": null,
-      "website": "https://www.mrrooter.com/greater-charleston/?cid=LSTL_MRR000219",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 32.92736,
-      "lon": -80.07349,
-      "categories": [
-        "coworking_space"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-45c66bd4-a6fd-4a49-90b3-93ea1ed736a0",
       "name": "Zoom Drain",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-b8c2a238-6e89-4679-b5ab-5f3ff43f5c6d",
       "name": "Quality Of Charleston",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-8551b85a-398a-4bc4-b649-513251aa566d",
       "name": "Dewey Cowart Plumbing",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151724721535522",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-170eaf7e-9490-462d-b9df-bef7b1bd3fda",
       "name": "1st Choice Quality Heating Air Plumbing - Charleston",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-98c8d473-0fa1-4606-a02b-2eb3d1296725",
       "name": "Fix-it 24/7 Air Conditioning, Plumbing & Heating",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-6a2d3ef4-aab9-442b-a63e-92d7d2ee0bd2",
       "name": "Gateway Supply Company",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-9866739e-d25b-4dc4-b57a-76639c9e4da7",
       "name": "Rafferty Plumbing",
       "niche": "plumbing",
@@ -396,38 +372,14 @@
       "lat": 32.85526,
       "lon": -80.04274,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-317fc5c9-8748-4f51-8772-d1eb7572968f",
-      "name": "Charles Towne Plumbing",
-      "niche": "plumbing",
-      "citySlug": "north-charleston",
-      "stateCode": "SC",
-      "address": "4952 Rivers Ave, North Charleston, SC, 29406",
-      "phone": "(843) 212-4111",
-      "email": null,
-      "website": "https://charlestowneplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.84,
-      "openingHours": null,
-      "lat": 32.88316,
-      "lon": -80.0077,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-4b8f7bf2-9ec6-4b09-b44d-a40cd72dc757",
       "name": "Top Choice Plumbing",
       "niche": "plumbing",
@@ -448,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-82bdd229-7236-40b3-bab8-d34fda616982",
-      "name": "RooterNOW",
-      "niche": "plumbing",
-      "citySlug": "north-charleston",
-      "stateCode": "SC",
-      "address": "4952 Rivers Ave, North Charleston, SC, 29406-6376",
-      "phone": "(843) 212-4111",
-      "email": "info@carolinareliningsolutions.com",
-      "website": "https://rooternow.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.69,
-      "openingHours": null,
-      "lat": 32.88351,
-      "lon": -80.00684,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112312207098064",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-1efc2a1b-6da2-4c58-86c4-8e76661d864a",
       "name": "Preferred Home Services",
       "niche": "plumbing",
@@ -496,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-021e9371-3aeb-4294-b727-e0ebd13fbcff",
       "name": "PlumbX Plumbing Solutions",
       "niche": "plumbing",
@@ -519,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/474076919131817",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-b9165c41-3fd0-459c-9311-0bad09448dee",
       "name": "Hughes Supply North Charleston",
       "niche": "plumbing",
@@ -543,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/214231762651622",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 20,
       "id": "ov-81c91aa9-6149-401f-bf1c-098267be4ad4",
       "name": "Plumbers911 Csra",
       "niche": "plumbing",
@@ -568,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 21,
       "id": "ov-cae94f1e-85d2-4bcd-8d93-77bc4e58a533",
       "name": "Scents Of Charleston",
       "niche": "plumbing",
@@ -592,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

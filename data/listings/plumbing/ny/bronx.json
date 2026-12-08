@@ -14,9 +14,9 @@
     "lon": -73.8662,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 118,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-6bd08fee-56a8-4c5e-9b71-6041a61afa03",
+      "name": "Sanitary Plumbing & Heating Corp",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "571 Timpson Pl, Bronx, NY, 10455",
+      "phone": "(212) 734-5000",
+      "email": "info@omniagroup.nyc",
+      "website": "http://www.sanitaryplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.18,
+      "openingHours": null,
+      "lat": 40.81173,
+      "lon": -73.90288,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-b29bd399-fc6c-41d2-a25d-4ee01955fee1",
       "name": "Pat Sementa's Plumbing & Heating",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111471998916811",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-f4501a41-0abd-43e1-8124-d9e9e26b2b5c",
       "name": "Latty's General Plumbing Contractors Corp",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/495053207317613",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-44aeac09-21a6-47c4-9b8e-6a5f0e2c7597",
       "name": "All County Sewer & Drain Inc.",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-eb3fa5dc-e0a5-4a61-8903-95a63945afe8",
       "name": "Jasco Plumbing & Heating Supply",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1052766728081964",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-a8bc3220-674e-4824-b271-d4817105b732",
       "name": "Lush Expert Plumbing & Heating",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-28610eec-2a57-4bda-8989-ab5e2ba40a5d",
       "name": "Nationwide Mechanical",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1523329844604309",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-3a62fcee-75d0-4d37-94d0-54a13aa7d792",
       "name": "Bathtub Reglazing NY",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/854925901043190",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-787c44fc-d675-43d6-a71d-d9a92bd1b981",
       "name": "Mike Lorenz Corporation",
       "niche": "plumbing",
@@ -232,58 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-1d481690-d10a-4a1f-abfe-10da4c229089",
-      "name": "Gun Hill Road Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "1354 E Gun Hill Rd, Bronx, NY, 10469",
-      "phone": "(347) 607-3804",
-      "email": "gunhillrdplumbingheat@yahoo.com",
-      "website": "http://gunhillroadplumbingandheating.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.82,
-      "openingHours": null,
-      "lat": 40.87023,
-      "lon": -73.84622,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-c80c2ad3-7b00-4d4a-95ff-f3bb98d28581",
-      "name": "Bailey Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "2800 Bailey Ave, Bronx, NY, 10463",
-      "phone": "(347) 607-3020",
-      "email": "info@wynneplumbing.com",
-      "website": "http://baileyplumbingandheating.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.71,
-      "openingHours": null,
-      "lat": 40.87,
-      "lon": -73.9042,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-8a7553ed-977a-48fe-b771-dc21eeeda996",
       "name": "Need A Plumber Ny",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-89d05a03-1376-4020-ad75-2949ccf54534",
       "name": "Carter Junior Mechanical",
       "niche": "plumbing",
@@ -327,35 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/459233660838749",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-6bd08fee-56a8-4c5e-9b71-6041a61afa03",
-      "name": "Sanitary Plumbing & Heating Corp",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "571 Timpson Pl, Bronx, NY, 10455",
-      "phone": "(212) 734-5000",
-      "email": null,
-      "website": "http://www.sanitaryplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.18,
-      "openingHours": null,
-      "lat": 40.81173,
-      "lon": -73.90288,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-d8ae5d9c-4eb0-42f4-aa4d-3ff7f7a82e59",
       "name": "Nianday Plumbing",
       "niche": "plumbing",
@@ -376,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-8a822c04-1876-4ae1-862d-8f7987953327",
       "name": "Ultra Plumbing",
       "niche": "plumbing",
@@ -400,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-37d4a134-16c1-4236-bec6-d6733fa6ca4e",
       "name": "Starling Plumbing Heating And Cooling",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-a9545bac-cdc6-4ed9-baa9-8a8048c7bf2b",
       "name": "Casa Mechanical Co Inc",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-4b3b6057-9ea1-4805-adbc-9eb73b54e3fe",
       "name": "Haymechanical",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-a7493479-70cb-4f05-a01a-f0c4b120817e",
       "name": "Rooter Express Sewer and Drain Cleaning Corp.",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-2a2f6b85-ab85-4df5-939d-415c3624c82d",
       "name": "Sewer General",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-22acb16f-7b4c-4b26-b597-ab46b2c61412",
       "name": "Adriatic Artisan Work",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-6ef887fb-4ae0-46a1-8809-710bd741e5f0",
       "name": "James DeStasio Sewer and Drain Service",
       "niche": "plumbing",
@@ -568,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-e36150e9-bd4d-4f19-9858-04dcab620e45",
       "name": "Perfect Flow Sewer & Drain Services",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-6ced81a2-260a-41a8-b046-c9c1f283332f",
       "name": "Leema Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -616,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
       "id": "ov-67f4733a-30a0-4f6c-b655-731770be5fb7",
       "name": "Goldner Plumbing",
       "niche": "plumbing",
@@ -640,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 25,
       "id": "ov-5b22119f-7c3f-47d0-8cf0-4e75410babee",
       "name": "Program Unlimited Plumbing",
       "niche": "plumbing",
@@ -664,34 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-25b130fe-1ef8-4698-a9d7-a574439c4b69",
-      "name": "Zerega Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "1570 Zerega Ave, Bronx, NY, 10462",
-      "phone": "(347) 640-5436",
-      "email": null,
-      "website": "http://www.zeregaplumbingandheating.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.41,
-      "openingHours": null,
-      "lat": 40.83898,
-      "lon": -73.84959,
-      "categories": [
-        "hobby_shop"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 26,
       "id": "ov-f2d91c00-2756-4101-8f20-c137e4f6c9c4",
       "name": "All Phase Plumbing",
       "niche": "plumbing",
@@ -712,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": "ov-80ea8808-e208-4033-a9b0-61f0df2f569a",
       "name": "Service Plus Plumbing & Heating",
       "niche": "plumbing",
@@ -736,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": "ov-c8ee044e-e86d-4597-a4c2-df5ea022646e",
       "name": "Electric Sewer & Drain Services- Es&ds",
       "niche": "plumbing",
@@ -760,34 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-6cdd3ac9-9b83-45c6-90ea-4a803e99f3ca",
-      "name": "Bronx Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "4652 3rd Ave, Bronx, NY, 10458",
-      "phone": "(718) 924-2724",
-      "email": null,
-      "website": "http://bronxplumbingandheating.info/index.php",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.37,
-      "openingHours": null,
-      "lat": 40.85762,
-      "lon": -73.89085,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 29,
       "id": "ov-231e4283-d14c-4c4b-94a9-cd189c5eeb01",
       "name": "Cbb Plumbing",
       "niche": "plumbing",
@@ -808,58 +712,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-04770c81-c6e2-4155-a3ce-bf9d8ab3a3ae",
-      "name": "Bedford Park Plumbing & Heating",
+      "rank": 30,
+      "id": "ov-2e5dd652-197b-4faf-bec8-c14e231d09d3",
+      "name": "Emergency Boiler And Plumbing Service 24 Hours",
       "niche": "plumbing",
       "citySlug": "bronx",
       "stateCode": "NY",
-      "address": "410 Bedford Park Blvd, Bronx, NY, 10458",
-      "phone": "(718) 924-2726",
-      "email": null,
-      "website": "http://www.bedfordparkplumbingandheating.info/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 40.86661,
-      "lon": -73.88369,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-4139ff19-3a14-4425-8c78-fe0d7d15eb55",
-      "name": "L J Corelli Plumbing & Heating Supply",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "4290 3rd Ave, Bronx, NY, 10457",
-      "phone": "(718) 716-1900",
+      "address": "4290 3rd Ave, Bronx, NY, 10457-4504",
+      "phone": "(800) 673-7277",
       "email": null,
       "website": "http://3rdaveplumbingandheating.info/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.36,
       "openingHours": null,
-      "lat": 40.84871,
-      "lon": -73.89476,
+      "lat": 40.84863,
+      "lon": -73.89482,
       "categories": [
-        "contractor"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159990854021653",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 31,
       "id": "ov-92448a79-13e2-49d7-8be7-26a34ef0753f",
       "name": "D&e Sewer Mechanical Corp",
       "niche": "plumbing",
@@ -880,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 32,
       "id": "ov-8943fd3f-4250-47c2-9a74-d867f6345ee7",
       "name": "C.james Plumbing & Heating, Inc",
       "niche": "plumbing",
@@ -904,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 33,
       "id": "ov-7fa28c5c-f13d-494d-9748-66ceaf9732a6",
       "name": "Quick Clean Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -928,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 34,
       "id": "ov-aaff486e-ec51-42d1-8deb-c85819e44748",
       "name": "Drain Saver",
       "niche": "plumbing",
@@ -952,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 35,
       "id": "ov-cadc301c-ca67-43e1-8b12-8d227b33e11e",
       "name": "Solco Plumbing",
       "niche": "plumbing",
@@ -975,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/146392165405207",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 36,
       "id": "ov-ce784851-4162-4ccf-ba31-20e805df2c5c",
       "name": "Tremont Plumbing and Heating",
       "niche": "plumbing",
@@ -1000,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 37,
       "id": "ov-aa7a768d-2f90-425c-8610-6186f665c264",
       "name": "T & C Mechanical & Sons Llc.",
       "niche": "plumbing",
@@ -1024,34 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-75cffd34-8566-43c4-9e9f-348301ec7a21",
-      "name": "MD Piping & Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "879 Whittier St, Bronx, NY, 10474",
-      "phone": "(844) 637-4746",
-      "email": null,
-      "website": "http://www.mdpipingandheating.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 40.82059,
-      "lon": -73.8868,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 44,
+      "rank": 38,
       "id": "ov-a0934344-eb51-4cae-88b0-de53bed91f1b",
       "name": "JW Plumbing & Heating NY",
       "niche": "plumbing",
@@ -1072,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 39,
       "id": "ov-6924e284-1bcc-44a4-880b-d00c0694ea89",
       "name": "Wynne Plumbing And Heating Corp",
       "niche": "plumbing",
@@ -1096,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 40,
       "id": "ov-680e0472-3da2-479c-9e09-95b3b4ee4389",
       "name": "Mr. Plumber Inc.",
       "niche": "plumbing",
@@ -1120,10 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 41,
       "id": "ov-244f40b3-c83e-4f1e-8e69-ea8355aca3bc",
       "name": "Park View Plumbing & Heating",
       "niche": "plumbing",
@@ -1144,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 42,
       "id": "ov-0b1dfe90-4037-4985-9670-6f16a68e3300",
       "name": "Saint Anns Plumbing And Heating",
       "niche": "plumbing",
@@ -1168,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 43,
       "id": "ov-810a09db-9245-41c2-929a-dba865fb4300",
       "name": "Pelham Plumbing & Heating Corp",
       "niche": "plumbing",
@@ -1192,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 44,
       "id": "ov-c49a093e-776d-45db-8f4f-2a3c6cf75696",
       "name": "Collins Plumbing Corporation",
       "niche": "plumbing",
@@ -1216,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 45,
       "id": "ov-5890dd24-f547-4247-b0e4-3740fc0febca",
       "name": "Danton Plumbing & Heating Corporation",
       "niche": "plumbing",
@@ -1240,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 46,
       "id": "ov-01caeb4e-aafd-4c06-badc-a14e8d80dedd",
       "name": "Evergreen Mechanical Corp",
       "niche": "plumbing",
@@ -1264,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 47,
       "id": "ov-6aff8f5b-9694-4ed2-8ad6-d12ee5899341",
       "name": "C N J Plumbing Inc",
       "niche": "plumbing",
@@ -1288,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/cnjplumbinginc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 48,
       "id": "ov-6398fc4a-b76e-45cd-8b14-d96eec309e85",
       "name": "Great Oaks Mechanical Inc",
       "niche": "plumbing",
@@ -1312,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 49,
       "id": "ov-3cd9d25e-b4c5-47ec-960d-30c605cad04e",
       "name": "Jtg Master Plumbing",
       "niche": "plumbing",
@@ -1336,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 50,
       "id": "ov-6bab8f85-fb24-4673-b195-61620e457a87",
       "name": "Taylor Group Plumbing, Heating, Mechanical & Sprinkler",
       "niche": "plumbing",
@@ -1360,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 51,
       "id": "ov-76104376-2aa5-4142-9cfd-488cf092be16",
       "name": "Titan P & H",
       "niche": "plumbing",
@@ -1384,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 52,
       "id": "ov-12ef3fe5-8961-46ab-8684-ad637866f08e",
       "name": "24 hr emergency plumber",
       "niche": "plumbing",
@@ -1404,14 +1260,14 @@
       "lat": 40.83812,
       "lon": -73.8677,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 53,
       "id": "ov-5c260694-32c7-41a3-baae-e8eb80b60509",
       "name": "Abel Heating & Fuel Oil",
       "niche": "plumbing",
@@ -1431,11 +1287,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/129203234118012",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 54,
+      "id": "osm-node-11743269231",
+      "name": "STM Plumbing Suppply",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "791 East 132nd Street, Bronx, NY 10454",
+      "phone": "(718) 603-8359",
+      "email": null,
+      "website": "https://www.stmplumbingsupply.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.72,
+      "openingHours": null,
+      "lat": 40.80035,
+      "lon": -73.91382,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/11743269231",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 55,
       "id": "ov-7e83c538-1fbc-46f0-b932-094217124310",
       "name": "Budget Plumbing & Heating",
       "niche": "plumbing",
@@ -1456,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 56,
       "id": "ov-04092f48-f66b-4f2a-a32f-76fa130e84c7",
       "name": "Ny Plumbing & Heating Corp.",
       "niche": "plumbing",
@@ -1480,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 57,
       "id": "ov-82be514b-9adf-45d0-85bb-ed1d487f1ea2",
       "name": "Gsb Plumbing & Heating Corp",
       "niche": "plumbing",
@@ -1504,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 58,
       "id": "ov-99be312f-9614-469a-b1be-bbd7630e7cab",
       "name": "Tristate Plumbing",
       "niche": "plumbing",
@@ -1528,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 59,
       "id": "ov-36b83305-93dc-477a-9a68-5abdbefd9e19",
       "name": "Skyview Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -1552,58 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
-      "id": "ov-af07b563-c05a-43f5-b7aa-9b5afde9ea82",
-      "name": "Aspect Plumbing & Heating Co. Llc",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "752 E 137th St Ste 21, Bronx, NY, 10454-3403",
-      "phone": "(718) 734-2909",
-      "email": null,
-      "website": "http://www.aspectplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.85,
-      "openingHours": null,
-      "lat": 40.80363,
-      "lon": -73.91229,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
-      "id": "osm-node-11743269231",
-      "name": "STM Plumbing Suppply",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "791 East 132nd Street, Bronx, NY 10454",
-      "phone": "(718) 603-8359",
-      "email": null,
-      "website": "https://www.stmplumbingsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.82,
-      "openingHours": null,
-      "lat": 40.80035,
-      "lon": -73.91382,
-      "categories": [
-        "trade"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/11743269231",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 67,
+      "rank": 60,
       "id": "ov-d4fdeb6e-f738-46af-b291-2961373d68ad",
       "name": "Bruckner",
       "niche": "plumbing",
@@ -1624,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 61,
       "id": "ov-b28e3493-9581-4215-acae-e6a134d25662",
       "name": "Express Plumbing Sewer & Water Main Contracting Corp.",
       "niche": "plumbing",
@@ -1648,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 62,
       "id": "ov-87530d7a-e7b7-4eec-962d-5185a4aa0a72",
       "name": "J J Plumbing",
       "niche": "plumbing",
@@ -1672,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 63,
       "id": "ov-afecb3ed-591a-4f50-82bb-17941eef9ba6",
       "name": "Nyc Water Works",
       "niche": "plumbing",
@@ -1696,10 +1528,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 64,
       "id": "ov-7684cf8b-5822-4801-8c43-92ca6962baf0",
       "name": "Hudson Plumbing & Heating Co",
       "niche": "plumbing",
@@ -1720,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 65,
       "id": "ov-201ef069-18be-4f10-a488-72dae149c8d9",
       "name": "Integra Plumbing Inc",
       "niche": "plumbing",
@@ -1744,10 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 66,
       "id": "ov-a22ebadb-48b5-4377-becc-a572220e4b6e",
       "name": "New Plumbing & Heating Corporation",
       "niche": "plumbing",
@@ -1768,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 67,
       "id": "ov-92af385a-47c3-4eb4-8cbd-50cae9782adb",
       "name": "Bmt Plumbing & Heating Llc",
       "niche": "plumbing",
@@ -1792,34 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
-      "id": "ov-4181dda3-53be-4832-a13c-4f247a08914a",
-      "name": "B & A Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "4452 Park Ave, Bronx, NY, 10457-2447",
-      "phone": "(718) 365-1625",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.25,
-      "openingHours": null,
-      "lat": 40.85375,
-      "lon": -73.89527,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 76,
+      "rank": 68,
       "id": "ov-26473723-b210-4dc7-abb4-cfb64bb836f1",
       "name": "Third Avenue Plumbing",
       "niche": "plumbing",
@@ -1840,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 69,
       "id": "ov-d1166b76-8b9b-44ae-bdd5-06b2b34b9402",
       "name": "All City Water & Sewer Corp",
       "niche": "plumbing",
@@ -1864,19 +1672,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
-      "id": "ov-27ad7353-b90f-4101-a29e-bc7c253e2745",
-      "name": "Marini Sewer & Drain Corporation",
+      "rank": 70,
+      "id": "ov-5c49418e-f7bf-49d0-8219-8cfc97f9999b",
+      "name": "Applied Plumbing Systems",
       "niche": "plumbing",
       "citySlug": "bronx",
       "stateCode": "NY",
       "address": "1601 Bronxdale Ave, Bronx, NY, 10462-3364",
-      "phone": "(718) 239-6141",
+      "phone": "(718) 823-5100",
       "email": null,
-      "website": "http://www.mariniseweranddrain.com/",
+      "website": "https://hbspro.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 48.4,
@@ -1888,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 71,
       "id": "ov-d83c1f07-fff9-4dee-b4fa-eed9f1c88fd2",
       "name": "Edgecombe Plumbing & Heating",
       "niche": "plumbing",
@@ -1912,10 +1720,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 72,
       "id": "ov-f1aeb7bb-3921-4c54-a2a6-b1050e554e5d",
       "name": "MATISON PLUMBING",
       "niche": "plumbing",
@@ -1936,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 73,
       "id": "ov-99c3fd8d-4dbd-400d-9325-63a07d1af4bc",
       "name": "Vitello Sewer Water Main Heating",
       "niche": "plumbing",
@@ -1960,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 74,
       "id": "ov-dd575e51-f2b2-40d8-ab25-e62cafcabbf7",
       "name": "Dmt Plumbing & Heating Corp.",
       "niche": "plumbing",
@@ -1984,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 75,
       "id": "ov-51135498-d464-4ff2-ae60-d672204be368",
       "name": "Fcv Sewer & Water Inc",
       "niche": "plumbing",
@@ -2008,34 +1816,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
-      "id": "ov-b31c4ce5-3431-49be-9303-26d141bc039f",
-      "name": "Omnia Mechanical Group",
+      "rank": 76,
+      "id": "ov-aa9ac610-640c-4ba7-88e3-13994be3f7aa",
+      "name": "New Age Plumbing Mechanical",
       "niche": "plumbing",
       "citySlug": "bronx",
       "stateCode": "NY",
-      "address": "571 Timpson Pl, Bronx, NY, 10455-3806",
-      "phone": "(212) 722-5506",
-      "email": "info@omniagroup.nyc",
-      "website": "http://www.omniagroup.nyc/",
+      "address": "810 E 150th St, Bronx, NY, 10455-4406",
+      "phone": "(347) 621-0300",
+      "email": "frank@newageplumbing.pro",
+      "website": "http://newageplumbingny.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 48.06,
+      "score": 48.07,
       "openingHours": null,
-      "lat": 40.81192,
-      "lon": -73.90248,
+      "lat": 40.81322,
+      "lon": -73.90576,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1057761427410198",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 77,
       "id": "ov-2f34998b-6031-4ead-a1a2-20e006d30560",
       "name": "George Bassolino Plumbing Llc",
       "niche": "plumbing",
@@ -2056,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 78,
       "id": "ov-e3348377-717f-4d1c-bc6b-6d84c09e77b6",
       "name": "Macreddin Plumbing & Heating",
       "niche": "plumbing",
@@ -2080,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 79,
       "id": "ov-4be23213-9b20-42cf-9c91-3697a4b3b64e",
       "name": "Tieger Plumbing",
       "niche": "plumbing",
@@ -2104,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 80,
       "id": "ov-d9c82e8c-de73-4f01-a332-3a2af11b59b9",
       "name": "CBD Plumbing and Construction",
       "niche": "plumbing",
@@ -2128,58 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
-      "id": "ov-aa9ac610-640c-4ba7-88e3-13994be3f7aa",
-      "name": "New Age Plumbing Mechanical",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "810 E 150th St, Bronx, NY, 10455-4406",
-      "phone": "(347) 621-0300",
-      "email": "frank@newageplumbing.pro",
-      "website": "http://newageplumbingny.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.14,
-      "openingHours": null,
-      "lat": 40.81322,
-      "lon": -73.90576,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1167551140037862",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 90,
-      "id": "ov-5c49418e-f7bf-49d0-8219-8cfc97f9999b",
-      "name": "Applied Plumbing Systems",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "1601 Bronxdale Ave, Bronx, NY, 10462-3364",
-      "phone": "(718) 823-5100",
-      "email": null,
-      "website": "https://hbspro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.4,
-      "openingHours": null,
-      "lat": 40.84297,
-      "lon": -73.85835,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 91,
+      "rank": 81,
       "id": "ov-e3844fa0-1a8b-49f1-b842-a7c50dd615db",
       "name": "Alr Plumbing & Heating Corp",
       "niche": "plumbing",
@@ -2200,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 82,
       "id": "ov-728c5d7d-236a-4e2a-9628-2027be9b2c3a",
       "name": "Comfort Control Heating Cooling Plumbing",
       "niche": "plumbing",
@@ -2224,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 83,
       "id": "ov-5b2c8d3a-d5b2-4e87-8b24-47df95054f57",
       "name": "Holland Ave Plumbing And Heating",
       "niche": "plumbing",
@@ -2248,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 84,
       "id": "ov-e756f7de-5909-4122-9f81-63990a5058ea",
       "name": "3rd Ave Plumbing And Heating",
       "niche": "plumbing",
@@ -2272,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 85,
       "id": "ov-da137352-d86c-4ff3-aebb-83eae3aad6d7",
       "name": "O'grady Plumbing",
       "niche": "plumbing",
@@ -2296,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 86,
       "id": "ov-6aab379e-8e50-4492-a8d4-d8f07202bff7",
       "name": "Ruggy Rooter",
       "niche": "plumbing",
@@ -2320,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 87,
       "id": "ov-8685569d-b6f7-4c57-845c-a12cb892fbf3",
       "name": "Mcm Plumbing & Heating",
       "niche": "plumbing",
@@ -2344,34 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
-      "id": "ov-d3ae0149-2f6e-4ccb-9358-958ac5e1a870",
-      "name": "Cnj Plumbing",
-      "niche": "plumbing",
-      "citySlug": "bronx",
-      "stateCode": "NY",
-      "address": "191 Willow Ave, Bronx, NY, 10454-3500",
-      "phone": "(917) 837-5771",
-      "email": null,
-      "website": "https://www.cnjplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.85,
-      "openingHours": null,
-      "lat": 40.80343,
-      "lon": -73.91208,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 99,
+      "rank": 88,
       "id": "ov-5f9a7662-e378-42e7-ad87-da1c1b70c0f2",
       "name": "Wp Plumbing And Heating",
       "niche": "plumbing",
@@ -2392,10 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 89,
       "id": "ov-84be7b70-0f19-459f-91f6-f60c118ac11e",
       "name": "Sluggo's Sewer & Drain Service, Llc",
       "niche": "plumbing",
@@ -2416,7 +2152,703 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 90,
+      "id": "ov-85db3aea-3990-44af-aec0-0dc98c20d0b0",
+      "name": "New York City Water Works",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "816 E 140th St, Bronx, NY, 10454-1904",
+      "phone": "(212) 567-3300",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.88,
+      "openingHours": null,
+      "lat": 40.80491,
+      "lon": -73.9092,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 91,
+      "id": "ov-6233f971-29f2-4079-8f8d-00be3e34cda4",
+      "name": "Johnny's Heating Pipe Repair",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "624 E 220th St, Bronx, NY, 10467-1546",
+      "phone": "(718) 515-4555",
+      "email": null,
+      "website": "http://www.plumbersnearyou.com/profile/johnys-plumbing-bronx-new-york.html",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.72,
+      "openingHours": null,
+      "lat": 40.885,
+      "lon": -73.86496,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 92,
+      "id": "ov-e2d6a090-873b-4b70-a17e-6839bcb12b90",
+      "name": "G & S Plumbing & Heating Corp",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1716 White Plains Rd, Bronx, NY, 10462-3803",
+      "phone": "(718) 892-6200",
+      "email": null,
+      "website": "http://www.llgph.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.58,
+      "openingHours": null,
+      "lat": 40.8444,
+      "lon": -73.86548,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-9af829f8-e9f3-4aed-9918-a6bded544331",
+      "name": "P Eliza Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "601 Wales Ave, Bronx, NY, 10455-3255",
+      "phone": "(917) 361-8386",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.03,
+      "openingHours": null,
+      "lat": 40.81416,
+      "lon": -73.9071,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-c4e86768-176f-4253-a3c3-1681ad00e7d2",
+      "name": "Recine & Sons Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1710 Bronxdale Ave, Bronx, NY, 10462-3374",
+      "phone": "(718) 597-5796",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.42,
+      "openingHours": null,
+      "lat": 40.84581,
+      "lon": -73.85856,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-31e6e80b-8666-438b-96f0-dcb20af33969",
+      "name": "Sp Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1402 Castle Hill Ave, Bronx, NY, 10462-4809",
+      "phone": "(718) 239-6953",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.3,
+      "openingHours": null,
+      "lat": 40.83583,
+      "lon": -73.85175,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-64fc7b2f-9ebd-439d-ac9b-6acbb516976d",
+      "name": "Barnett Plumbing & Heating Corporation",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "462 E 182nd St, Bronx, NY, 10457-1402",
+      "phone": "(718) 367-7350",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.26,
+      "openingHours": null,
+      "lat": 40.85425,
+      "lon": -73.89426,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-cb367398-a45e-4ff7-af7d-e52869c5e9c0",
+      "name": "Impact Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "2515 Newbold Ave, Bronx, NY, 10462-5516",
+      "phone": "(718) 239-2074",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.23,
+      "openingHours": null,
+      "lat": 40.83491,
+      "lon": -73.84162,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-7eb93575-b853-49ff-b6d6-f345a5b20841",
+      "name": "Antenucci Mechanical",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1835 Carter Ave, Bronx, NY, 10457-5944",
+      "phone": "(718) 466-5282",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.19,
+      "openingHours": null,
+      "lat": 40.84655,
+      "lon": -73.90276,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-aec09c78-9ef4-4ed9-ac3e-27d82549cf52",
+      "name": "A R L Plumbing & Heating Llc",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3451 E Tremont Ave, Bronx, NY, 10465-2048",
+      "phone": "(718) 822-2232",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.12,
+      "openingHours": null,
+      "lat": 40.83241,
+      "lon": -73.82729,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-ea2ea7fd-789b-47a1-a87f-d8866e2e3906",
+      "name": "Liberty Mechanical Contractors",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "550 Brush Ave Frnt 1, Bronx, NY, 10465-1881",
+      "phone": "(718) 409-1444",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.07,
+      "openingHours": null,
+      "lat": 40.81765,
+      "lon": -73.83805,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-b52d487c-4b3e-4b00-95d1-06912bc4230f",
+      "name": "Preferred Mechanical",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3129 Bailey Ave, Bronx, NY, 10463-5703",
+      "phone": "(718) 601-4470",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.06,
+      "openingHours": null,
+      "lat": 40.87911,
+      "lon": -73.902,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-2072c26a-d1d3-456a-ae1c-d88037a3b088",
+      "name": "J G Murphy Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3150 Albany Cres # 2, Bronx, NY, 10463-5601",
+      "phone": "(718) 548-0718",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.05,
+      "openingHours": null,
+      "lat": 40.87928,
+      "lon": -73.90242,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-260a76e3-8783-452c-9a9e-3efdc137c73a",
+      "name": "George Bomzer & Son Inc",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "565 Barry St, Bronx, NY, 10474-6625",
+      "phone": "(718) 589-8960",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40,
+      "openingHours": null,
+      "lat": 40.81053,
+      "lon": -73.89557,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-ab822086-2350-454f-bf9e-11a99e792c2d",
+      "name": "Sage Mechanical Inc",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "557 Grand Concourse, Bronx, NY, 10451-5253",
+      "phone": "(718) 665-3000",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.88,
+      "openingHours": null,
+      "lat": 40.81906,
+      "lon": -73.92742,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-98b77af0-0a03-4b97-b12d-ee6c44ef2713",
+      "name": "Sean Coakley Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "721 E 136th St, Bronx, NY, 10454-3410",
+      "phone": "(718) 585-2092",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.85,
+      "openingHours": null,
+      "lat": 40.80355,
+      "lon": -73.91311,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-8ddccc48-9f25-4687-a340-3444ba5cb486",
+      "name": "Fred J Riehm Inc",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3077 Mitchell Pl, Bronx, NY, 10465-4115",
+      "phone": "(347) 657-0030",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.83,
+      "openingHours": null,
+      "lat": 40.81177,
+      "lon": -73.80535,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-5ceec6be-c4e5-47c4-b2aa-52f68cd7f3a9",
+      "name": "Javier plumbing",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "693 E 189th St, Bronx, NY, 10458-6309",
+      "phone": "(347) 573-8156",
+      "email": "alfreddojaviier20@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.32,
+      "openingHours": null,
+      "lat": 40.85624,
+      "lon": -73.88336,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-c0e9af35-201a-47b3-919c-7f0fd2c3adc5",
+      "name": "Empire Water Main & Sewer",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3321 Delavall Ave, Bronx, NY, 10475-1301",
+      "phone": "(718) 715-4862",
+      "email": null,
+      "website": "http://empireplumbers.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.02,
+      "openingHours": null,
+      "lat": 40.88136,
+      "lon": -73.82762,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-0d39d920-2090-4b0f-af5f-801c388ed1c7",
+      "name": "Clear Water Plumbing",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1576 Unionport Rd, Bronx, NY, 10462-6028",
+      "phone": "(929) 702-2269",
+      "email": null,
+      "website": "https://clearwaterplumbingny.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.94,
+      "openingHours": null,
+      "lat": 40.83973,
+      "lon": -73.86171,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-da57b56a-a491-4672-9d21-c3415b0eb0b5",
+      "name": "Drains Plus",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "922 E Tremont Ave Ste 2154, Bronx, NY, 10460-4304",
+      "phone": "(917) 776-8781",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.32,
+      "openingHours": null,
+      "lat": 40.84161,
+      "lon": -73.88372,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-a5d16e07-24c6-4ece-b6db-1e0d04bccc55",
+      "name": "Lava Mechanical Contractors",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1081 Allerton Ave, Bronx, NY, 10469-4412",
+      "phone": "(718) 231-6000",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.31,
+      "openingHours": null,
+      "lat": 40.86561,
+      "lon": -73.85653,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-406b1cd6-6bc5-448d-890b-6d0b60775deb",
+      "name": "Carreras Home Improvement",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "1347 Boston Rd, Bronx, NY, 10456-2553",
+      "phone": "(718) 328-8924",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.16,
+      "openingHours": null,
+      "lat": 40.8322,
+      "lon": -73.89922,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-e123245e-3e20-4211-871f-d8e56d94af3d",
+      "name": "Sluggo's Superior Services",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "492 City Island Ave, Bronx, NY, 10464-1215",
+      "phone": "(718) 892-3244",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.85,
+      "openingHours": null,
+      "lat": 40.85177,
+      "lon": -73.78872,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-870a872b-3e5a-4e10-b046-f158eb6e5d4a",
+      "name": "City Suburban Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3040 E Tremont Ave, Bronx, NY, 10461",
+      "phone": null,
+      "email": "landon@citysuburbanplumbingco.com",
+      "website": "https://citysuburbanplumbingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 33.5,
+      "openingHours": null,
+      "lat": 40.83944,
+      "lon": -73.83716,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-f30c7e22-8dd6-43eb-ac39-f4160c7ef0b4",
+      "name": "Nyc Mechanical",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "2127 Williamsbridge Rd Ste 2125, Bronx, NY, 10461-1601",
+      "phone": "(347) 293-5634",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.39,
+      "openingHours": null,
+      "lat": 40.85602,
+      "lon": -73.85604,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-d98caf80-ee68-4e50-969b-3d10b0b1f44b",
+      "name": "Roy-b Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "3835 White Plains Rd, Bronx, NY, 10467-5319",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.11,
+      "openingHours": null,
+      "lat": 40.88466,
+      "lon": -73.86249,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-ae41e126-93cd-462e-8bbe-4bf3c827388f",
+      "name": "Hudson River Mechanical Group, Inc.",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "435 Austin Pl, Bronx, NY, 10455-5024",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 27.94,
+      "openingHours": null,
+      "lat": 40.80938,
+      "lon": -73.9058,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-8690bc9b-c0e3-4683-85ed-83929aaf53b3",
+      "name": "Renew Plumbing Corp",
+      "niche": "plumbing",
+      "citySlug": "bronx",
+      "stateCode": "NY",
+      "address": "776 Morris Park Ave, Bronx, NY, 10462-3652",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 16.44,
+      "openingHours": null,
+      "lat": 40.84567,
+      "lon": -73.86321,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

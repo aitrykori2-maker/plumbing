@@ -14,12 +14,36 @@
     "lon": -78.4007,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 17,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 16,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-30caaad2-d50a-4f1f-a2dd-2fa77a4f5248",
+      "name": "Beers - McAleer Plumbing Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "altoona",
+      "stateCode": "PA",
+      "address": "508 S Kettle St, Altoona, PA, 16602-5311",
+      "phone": "(814) 943-0396",
+      "email": "info@beershvac.com",
+      "website": "http://www.beershvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.46,
+      "openingHours": null,
+      "lat": 40.49996,
+      "lon": -78.4127,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-e1fd5162-2b2a-46f1-aef6-3fa906cfa018",
       "name": "Plunger's Plumbing & Heating",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/149878905034157",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-1208cda9-0e51-40b8-8cf3-cd1e45306a7f",
       "name": "Barton's Plumbing & Heating",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-7bbf2297-189c-4d4d-8778-d8c613657fd7",
       "name": "Riley, Inc.",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-c93e7c14-b11f-484d-b0ef-1aef2529d744",
       "name": "Caporuscio Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-77c7da46-0213-4d87-acc9-e74daaae6b81",
       "name": "Smithmyer Plumbing & Heating Llc",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-bba9c3b5-cc7f-432c-a59c-30fe247eaf96",
       "name": "Kimmen Plumbing & Heating",
       "niche": "plumbing",
@@ -160,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-30caaad2-d50a-4f1f-a2dd-2fa77a4f5248",
-      "name": "Beers - McAleer Plumbing Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "altoona",
-      "stateCode": "PA",
-      "address": "508 S Kettle St, Altoona, PA, 16602-5311",
-      "phone": "(814) 943-0396",
-      "email": "info@beershvac.com",
-      "website": "http://www.beershvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.59,
-      "openingHours": null,
-      "lat": 40.49996,
-      "lon": -78.4127,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156217497751243",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-3b7f9640-d7b5-4a54-a8df-40269a93a120",
-      "name": "Beers Plumbing Heating & Cooling",
-      "niche": "plumbing",
-      "citySlug": "altoona",
-      "stateCode": "PA",
-      "address": "508 S Kettle St, Altoona, PA, 16602",
-      "phone": "(814) 943-0396",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.35,
-      "openingHours": null,
-      "lat": 40.52044,
-      "lon": -78.37653,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-b998c017-2d2f-4804-ad95-0d301c71942d",
       "name": "Affordable Sewer & Drain Cleaning LLC",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-d1f7690d-4639-4444-a03e-7e0232081a07",
       "name": "Mcaleer's Plumbing & Heating & Air Conditioning",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-6b9c559f-1697-4c2d-a408-6ea74b269444",
       "name": "All American Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -327,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/703643590035141",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "osm-node-8570020255",
       "name": "Knox Plumbing And Heating",
       "niche": "plumbing",
@@ -343,19 +319,19 @@
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 31.13,
+      "score": 32.03,
       "openingHours": null,
       "lat": 40.53283,
       "lon": -78.37174,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/8570020255",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-5d1efa57-b6e5-4d41-bcc1-d1f9648ab10b",
       "name": "Eckels Plumbing & Heating",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-4bcabe43-02b3-4f12-ac9c-680ddbdea1a7",
       "name": "Montgomery Bros.plumbing & Heating",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-35a3d7b6-2347-4458-a4ba-5e22f3ae7811",
       "name": "Donald E Rhodes & Son Plumbing Heating",
       "niche": "plumbing",
@@ -423,8 +399,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1570089889954144",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

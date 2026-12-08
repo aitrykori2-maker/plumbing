@@ -14,9 +14,9 @@
     "lon": -122.0256,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/197555743642692",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,10 +88,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-06838ca1-6ab0-44e7-b4e6-7acb5873073f",
+      "name": "Around The Clock Services Inc Plumbing-Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "sunnyvale",
+      "stateCode": "CA",
+      "address": "285 Sobrante Way Ste F, SUNNYVALE, CA, 94086",
+      "phone": "(650) 968-1100",
+      "email": null,
+      "website": "https://www.aroundtheclockserviceinc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.52,
+      "openingHours": null,
+      "lat": 37.38447,
+      "lon": -122.03435,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-81f51c13-007b-485f-8f39-b501394163eb",
       "name": "MTZ Plumbing inc",
       "niche": "plumbing",
@@ -112,58 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-68ef307e-6b9d-44cf-a5c9-341c43515eec",
-      "name": "Roto Rooter",
-      "niche": "plumbing",
-      "citySlug": "sunnyvale",
-      "stateCode": "CA",
-      "address": "183 Commercial St, Sunnyvale, CA, 94086",
-      "phone": "(650) 889-7001",
-      "email": null,
-      "website": "http://www.plumbersnearyou.com/profile/roto-rooter-sunnyvale-california.html",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.43,
-      "openingHours": null,
-      "lat": 37.37621,
-      "lon": -122.00964,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-259f0b69-f596-4f04-851f-2f79c550a821",
-      "name": "Around The Clock Service, Inc.",
-      "niche": "plumbing",
-      "citySlug": "sunnyvale",
-      "stateCode": "CA",
-      "address": "1180 Miraloma Way Ste B, Sunnyvale, CA, 94085-4606",
-      "phone": "(650) 968-1100",
-      "email": null,
-      "website": "https://www.aroundtheclockserviceinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 37.37839,
-      "lon": -121.99689,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-7bab3f43-3397-417f-809f-dc11d84e228a",
       "name": "Backflow Prevention Specialists",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-cb105988-23cd-4651-a8cc-6b20d04aa0f3",
       "name": "Mr. Drain Plumbing of Sunnyvale",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "osm-node-9667935569",
       "name": "South Bay Builders",
       "niche": "plumbing",
@@ -223,19 +199,19 @@
       "website": "https://southbaybuilderssanjose.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.21,
+      "score": 52.11,
       "openingHours": null,
       "lat": 37.38893,
       "lon": -121.99357,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/9667935569",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-29792d59-89b0-4e66-9c16-435b14b99528",
       "name": "Master Plumbing & Sewer Inc",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-dc47e3ad-d901-4a9c-ab6e-e1d6b3fdc026",
       "name": "JetPipe Plumbing",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/683907894798486",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-90a88d5f-0eab-471d-b5b4-f7f2cc2c05df",
       "name": "A & A Plumbing",
       "niche": "plumbing",
@@ -303,35 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/219332101410198",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-06838ca1-6ab0-44e7-b4e6-7acb5873073f",
-      "name": "Around The Clock Services Inc Plumbing-Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "sunnyvale",
-      "stateCode": "CA",
-      "address": "285 Sobrante Way Ste F, SUNNYVALE, CA, 94086",
-      "phone": "(650) 968-1100",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.42,
-      "openingHours": null,
-      "lat": 37.38447,
-      "lon": -122.03435,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-7746b7ab-2905-4114-87c3-a4538df3d8de",
       "name": "Blue Grid Plumbing",
       "niche": "plumbing",
@@ -351,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1127245083802530",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-060cb135-6371-4bb7-8b02-7ab0cbc47c9d",
       "name": "Beeline Services",
       "niche": "plumbing",
@@ -375,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/937868602744626",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-cf83b4a4-9b1c-4643-a7b1-85776ce65333",
       "name": "Mr. Rooter Plumbing of Sunnyvale - Mountain View",
       "niche": "plumbing",
@@ -399,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/883435151528802",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-7daecb96-f295-43c0-972b-913a2542b238",
       "name": "Roto-Rooter Sunnyvale, CA",
       "niche": "plumbing",
@@ -423,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSunnyvaleCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-f835b405-0521-4ac3-9e0a-28a1be1e92be",
       "name": "Innova Plumbing and Electrical",
       "niche": "plumbing",
@@ -447,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1205107989350433",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-d691be0e-805d-4172-910a-705e8d70bc5a",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-46bac0ac-8425-46dd-917d-856e975f870e",
       "name": "Andrew K Mills Plumbing Inc",
       "niche": "plumbing",
@@ -496,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

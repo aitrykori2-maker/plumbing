@@ -1,7 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Award, CalendarDays, Mail, Phone, ShieldCheck, Wrench } from "lucide-react";
+import {
+  ArrowRight,
+  Award,
+  CalendarDays,
+  ExternalLink,
+  Mail,
+  Phone,
+  ShieldCheck,
+  Wrench,
+} from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CallDispatchBanner from "@/components/CallDispatchBanner";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -22,7 +31,8 @@ import {
   PLUMBING_PILLARS,
   SYMPTOM_GUIDES,
 } from "@/lib/plumbing-services";
-import { MIN_INDEXABLE_LISTINGS, NICHE_SCHEMA_TYPE, SITE } from "@/lib/site";
+import { CURRENT_YEAR, MIN_INDEXABLE_LISTINGS, NICHE_SCHEMA_TYPE, SITE } from "@/lib/site";
+import { getStatePlumbingGuide } from "@/lib/state-plumbing-guides";
 
 type Params = Promise<{ niche: string; state: string; city: string }>;
 
@@ -35,14 +45,18 @@ export function generateStaticParams() {
   );
 }
 
-function extractZipCodes(addresses: (string | null)[]): string[] {
-  const zips = new Set<string>();
+function analyzeZipCodes(addresses: (string | null)[]): { zips: string[]; topZip: string | null } {
+  const counts = new Map<string, number>();
   for (const addr of addresses) {
     if (!addr) continue;
     const match = addr.match(/\b(\d{5})(?:-\d{4})?\b/);
-    if (match) zips.add(match[1]);
+    if (match) counts.set(match[1], (counts.get(match[1]) ?? 0) + 1);
   }
-  return Array.from(zips).sort().slice(0, 12);
+  const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+  return {
+    topZip: sorted[0]?.[0] ?? null,
+    zips: sorted.map(([z]) => z).slice(0, 12),
+  };
 }
 
 function parseStreetAndZip(address: string | null): { street?: string; postalCode?: string } {
@@ -65,11 +79,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const place = `${city.city}, ${city.stateCode}`;
   const isIndexable = count >= MIN_INDEXABLE_LISTINGS;
   const canonical = `/${niche.slug}/${city.stateSlug}/${city.slug}/`;
-  const title = `${count > 0 ? `${count} ` : ""}Best ${niche.pluralName} in ${place} (2026)`;
-  const description =
-    count > 0
-      ? `Compare ${count} strictly local ${niche.pluralName.toLowerCase()} based in ${city.city}, ${city.state} — ranked best to least with verified phone numbers, emails and websites.`
-      : `Find local ${niche.pluralName.toLowerCase()} in ${city.city}, ${city.state} and nearby ${city.state} cities.`;
+  const title = `${count} Best Plumbing Companies in ${place} (${CURRENT_YEAR})`;
+  const description = `Compare ${count} strictly local plumbing companies based in ${city.city}, ${city.state}. Direct phone numbers, websites, map view, and ${city.state} license verification.`;
 
   return {
     title,
@@ -89,17 +100,19 @@ export default async function CityPage({ params }: { params: Params }) {
   const file = getCityListings(niche.slug, city.stateCode, city.slug);
   const listings = file?.businesses ?? [];
   const scrapedAt = file?.scrapedAt ?? new Date().toISOString();
+  const stateGuide = getStatePlumbingGuide(city.stateCode);
 
   const withPhone = listings.filter((b) => b.phone).length;
   const withEmail = listings.filter((b) => b.email).length;
   const withWebsite = listings.filter((b) => b.website).length;
-  const topCompany = listings[0] ?? null;
-  const zipCodes = extractZipCodes(listings.map((b) => b.address));
+  const emergencyCount = listings.filter(
+    (b) =>
+      (b.openingHours && /24\/7|24\s*hours/i.test(b.openingHours)) ||
+      /\b(24|emergency|all[- ]?hours)\b/i.test(b.name)
+  ).length;
+  const { zips: zipCodes, topZip } = analyzeZipCodes(listings.map((b) => b.address));
 
-  const plural = niche.pluralName.toLowerCase();
-  const singular = niche.singularName.toLowerCase();
   const place = `${city.city}, ${city.stateCode}`;
-
   const nearby = getNearbyCities(city, 8, niche.slug);
   const hasMoneyPages = isTopMoneyCity(city.stateSlug, city.slug, niche.slug);
 
@@ -108,46 +121,46 @@ export default async function CityPage({ params }: { params: Params }) {
 
   const faqs = [
     {
-      q: `How were these ${city.city} ${plural} ranked?`,
-      a: `Only ${plural} verified to be located in ${place} are included — we never pad lists with out-of-city companies. Companies are ordered #1 to #${Math.max(1, listings.length)} by published review volume and ratings first, then listing confidence, public contact completeness (phone, email, website, address), and proximity to central ${city.city}.`,
+      q: `How many plumbing companies are located in ${place}?`,
+      a: `${SITE.fullName} currently lists ${listings.length} strictly local plumbing companies with verified addresses inside ${place}${
+        topZip ? ` (highest concentration in ZIP ${topZip})` : ""
+      }. ${phonePct}% include direct phone numbers and ${webPct}% publish an official company website.`,
     },
-    ...(topCompany
+    ...(stateGuide
       ? [
           {
-            q: `Which ${singular} is ranked #1 in ${place}?`,
-            a: `${topCompany.name} is currently ranked #1 among ${listings.length} local ${plural} in ${place}${
-              topCompany.reviewCount > 0 && topCompany.rating
-                ? ` with a ${topCompany.rating.toFixed(1)} rating across ${topCompany.reviewCount.toLocaleString("en-US")} published reviews`
-                : " based on listing verification and public contact completeness"
-            }.`,
+            q: `Do plumbers need a license and permit in ${place}?`,
+            a: `${stateGuide.licenseRule} ${stateGuide.permitNote} You can verify any contractor's status directly via the ${stateGuide.boardName}.`,
+          },
+          {
+            q: `How much do plumbing companies charge per hour in ${city.city}, ${city.stateCode}?`,
+            a: `Typical licensed plumber rates in ${city.state} range from ${stateGuide.hourlyRange}, with standard emergency call-outs running $150–$550+ depending on the repair and time of day.`,
           },
         ]
       : []),
     {
-      q: `How many ${plural} are based in ${city.city}?`,
-      a: `We currently verify ${listings.length} ${plural} located directly in ${place}${
-        zipCodes.length > 0 ? ` covering ZIP codes including ${zipCodes.slice(0, 5).join(", ")}` : ""
-      }.`,
+      q: `How are ${city.city} plumbing companies ordered on this page?`,
+      a: `Only verified plumbing businesses located inside ${place} are included (we exclude non-plumbing trades and merge duplicate phones/addresses). Listings are ordered by public data confidence, direct contact completeness (phone, email, website, street address, hours), published reviews when available, and proximity.`,
     },
     {
-      q: `What should I check before hiring a ${singular} in ${city.state}?`,
-      a: `Confirm the company holds any license required in ${city.state}, carries liability insurance, provides a written estimate, and explains warranties on parts and labor before work begins.`,
-    },
-    {
-      q: `How do I contact a ${singular} in ${place}?`,
-      a: `${phonePct}% of listed ${city.city} ${plural} publish a direct phone number and ${webPct}% list an official website. Tap Call to dial directly from your phone, or use Email and Website buttons where available.`,
+      q: `Are 24/7 emergency plumbers available in ${city.city}?`,
+      a: `${
+        emergencyCount > 0
+          ? `${emergencyCount} listed ${city.city} companies specifically highlight 24/7 or emergency service, and you`
+          : "You"
+      } can also use the 24/7 dispatch line at the top of this page to connect directly with an available licensed local plumber.`,
     },
   ];
 
-  const schemaType = NICHE_SCHEMA_TYPE[niche.slug] ?? "LocalBusiness";
+  const schemaType = NICHE_SCHEMA_TYPE[niche.slug] ?? "Plumber";
   const pageUrl = `${SITE.url}/${niche.slug}/${city.stateSlug}/${city.slug}/`;
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `Best ${niche.pluralName} in ${place}`,
+    name: `Best Plumbing Companies in ${place}`,
     url: pageUrl,
     numberOfItems: listings.length,
-    itemListElement: listings.map((b) => {
+    itemListElement: listings.slice(0, 50).map((b) => {
       const { street, postalCode } = parseStreetAndZip(b.address);
       return {
         "@type": "ListItem",
@@ -188,39 +201,36 @@ export default async function CityPage({ params }: { params: Params }) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: niche.name, href: `/${niche.slug}/` },
+          { label: "Plumbing Directory", href: `/${niche.slug}/` },
           { label: city.state, href: `/${niche.slug}/${city.stateSlug}/` },
           { label: city.city },
         ]}
       />
 
       <header className="border-b border-slate-200">
-        <div className="shell py-10 sm:py-14">
+        <div className="shell py-10 sm:py-12">
           <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">
-            {niche.name}
+            Plumbing Companies
             {city.county ? ` · ${city.county} County` : ""}, {city.state}
           </p>
           <h1 className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-            {listings.length > 0 ? `${listings.length} ` : ""}Best {niche.pluralName} in {place}
+            {listings.length} Best Plumbing Companies in {place}
           </h1>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-            {listings.length > 0 ? (
-              <>
-                Compare {listings.length} strictly local {plural} based in {place} — ranked best to
-                least with zero out-of-area filler.{" "}
-                {topCompany ? `Currently #1: ${topCompany.name}. ` : ""}
-                {phonePct}% include direct phone numbers and {webPct}% list official websites.
-              </>
-            ) : (
-              <>
-                We haven&rsquo;t verified any {plural} located directly inside {place} yet. Explore
-                verified {plural} in nearby {city.state} cities below.
-              </>
-            )}
+
+          {/* Quotable AI-Search & Homeowner Direct Summary */}
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {city.city} has <strong className="font-semibold text-slate-900">{listings.length}</strong>{" "}
+            strictly local plumbing companies listed on {SITE.fullName} ({phonePct}% with direct
+            phone numbers, {webPct}% with websites
+            {topZip ? `, highest density in ZIP ${topZip}` : ""}).
+            {stateGuide
+              ? ` Typical ${city.state} plumber rates run ${stateGuide.hourlyRange}, with emergency call-outs averaging $150–$550+.`
+              : ""}
           </p>
-          <ul className="mt-6 flex flex-wrap gap-2 text-sm">
+
+          <ul className="mt-5 flex flex-wrap gap-2 text-sm">
             <Pill icon={<Award className="h-4 w-4 text-amber-600" />}>
-              {listings.length} local {plural}
+              {listings.length} local companies
             </Pill>
             <Pill icon={<Phone className="h-4 w-4 text-emerald-600" />}>{withPhone} with phone</Pill>
             <Pill icon={<Mail className="h-4 w-4 text-emerald-600" />}>{withEmail} with email</Pill>
@@ -230,8 +240,8 @@ export default async function CityPage({ params }: { params: Params }) {
           </ul>
 
           <CallDispatchBanner
-            headline={`Need a Licensed Plumber in ${place} Today?`}
-            subheadline={`Skip the voicemail tag — call our 24/7 dispatch line to speak with an available local plumber serving ${city.city} right now, or compare ${listings.length} ranked companies below.`}
+            headline={`Need an Emergency Plumber in ${place} Today?`}
+            subheadline={`Call our 24/7 dispatch line to speak with an available licensed plumber serving ${city.city} right now, or compare ${listings.length} local companies below.`}
             stickyMobileLabel={`Call ${city.city} 24/7 Plumber`}
           />
         </div>
@@ -239,90 +249,71 @@ export default async function CityPage({ params }: { params: Params }) {
 
       <div className="shell grid gap-8 py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div>
-          {listings.length > 0 ? (
-            <ListingBrowser listings={listings} />
-          ) : (
-            <div className="rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-10 text-center">
-              <p className="font-medium text-slate-900">
-                No {plural} are currently verified with an address inside {place}.
-              </p>
-              <p className="mt-2 text-sm text-slate-500">
-                We never pad city pages with out-of-city companies. Check nearby {city.state} cities
-                with verified local {plural}.
-              </p>
-            </div>
-          )}
+          <ListingBrowser listings={listings} cityName={place} />
         </div>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-            <ShieldCheck className="h-5 w-5 text-emerald-600" aria-hidden />
-            <h2 className="mt-3 font-semibold text-slate-900">
-              How we ranked {city.city} {plural}
-            </h2>
-            <p className="mt-2 text-xs leading-relaxed text-slate-500">
-              Only businesses verified inside {place} are included — never padded from other cities.
-            </p>
-            <ol className="mt-3 space-y-2 text-sm text-slate-600">
-              <li>
-                <span className="font-medium text-slate-900">1.</span> Published reviews &amp;
-                ratings
-              </li>
-              <li>
-                <span className="font-medium text-slate-900">2.</span> Listing confidence across
-                sources
-              </li>
-              <li>
-                <span className="font-medium text-slate-900">3.</span> Contact completeness
-              </li>
-              <li>
-                <span className="font-medium text-slate-900">4.</span> Proximity within {city.city}
-              </li>
-            </ol>
-            <Link
-              href="/methodology/"
-              className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700"
-            >
-              Full methodology <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
-          </div>
-
-          {zipCodes.length > 0 && (
-            <div className="rounded-2xl border border-slate-200 bg-white p-6">
-              <h2 className="font-semibold text-slate-900">{city.city} ZIP codes covered</h2>
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {zipCodes.map((z) => (
-                  <span
-                    key={z}
-                    className="rounded-md bg-slate-50 px-2 py-1 text-xs font-medium tabular-nums text-slate-600 ring-1 ring-slate-200"
-                  >
-                    {z}
-                  </span>
-                ))}
-              </div>
+          {/* Local State Licensing & Climate Card */}
+          {stateGuide && (
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <ShieldCheck className="h-5 w-5 text-blue-600" aria-hidden />
+              <h2 className="mt-3 font-semibold text-slate-900">
+                Verify a {city.state} Plumber License
+              </h2>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                {stateGuide.licenseRule}
+              </p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500">
+                <strong className="text-slate-700">Local risk:</strong> {stateGuide.climateRisk}
+              </p>
+              <a
+                href={stateGuide.lookupUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-700"
+              >
+                {stateGuide.boardName} <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+              </a>
             </div>
           )}
 
+          {/* Clean Comma-Separated ZIP Codes Covered */}
+          {zipCodes.length > 0 && (
+            <div className="rounded-2xl border border-slate-200 bg-white p-6">
+              <h2 className="font-semibold text-slate-900">{city.city} ZIP codes covered</h2>
+              <ul className="mt-3 flex flex-wrap gap-1.5">
+                {zipCodes.map((z, idx) => (
+                  <li
+                    key={z}
+                    className="rounded-md bg-slate-50 px-2.5 py-1 text-xs font-medium tabular-nums text-slate-600 ring-1 ring-slate-200"
+                  >
+                    {z}
+                    {idx < zipCodes.length - 1 && <span className="sr-only">, </span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {/* Nearby Indexable Cities with Explicit Separators */}
           {nearby.length > 0 && (
             <div className="rounded-2xl border border-slate-200 bg-white p-6">
               <h2 className="font-semibold text-slate-900">
-                {niche.pluralName} in nearby {city.state} cities
+                Plumbers in nearby {city.state} cities
               </h2>
               <ul className="mt-3 divide-y divide-slate-100">
                 {nearby.map(({ city: c, distanceKm }) => (
                   <li key={c.slug}>
                     <Link
                       href={`/${niche.slug}/${c.stateSlug}/${c.slug}/`}
-                      className="group flex items-center justify-between py-2.5 text-sm"
+                      className="group flex items-center justify-between gap-2 py-2.5 text-sm"
                     >
-                      <span className="font-medium text-slate-700 group-hover:text-blue-600">
-                        Plumbers in {c.city}
-                        <span className="ml-1.5 text-xs font-normal text-slate-400">
-                          {kmToMiles(distanceKm)} mi
-                        </span>
+                      <span className="min-w-0 truncate font-medium text-slate-700 group-hover:text-blue-600">
+                        Plumbers in {c.city}, {c.stateCode}
                       </span>
-                      <span className="text-xs tabular-nums text-slate-400">
-                        {getListingCount(niche.slug, c.stateCode, c.slug)}
+                      <span className="shrink-0 text-xs tabular-nums text-slate-400">
+                        {kmToMiles(distanceKm)} mi ·{" "}
+                        {getListingCount(niche.slug, c.stateCode, c.slug)} pros
                       </span>
                     </Link>
                   </li>
@@ -332,23 +323,23 @@ export default async function CityPage({ params }: { params: Params }) {
                 href={`/${niche.slug}/${city.stateSlug}/`}
                 className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700"
               >
-                All {city.state} {plural} <ArrowRight className="h-4 w-4" aria-hidden />
+                All {city.state} plumbing companies <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
             </div>
           )}
         </aside>
       </div>
 
-      {/* Layer 1: Plumbing Services Covered + Nano-Niche Links */}
+      {/* Specialized Service Pages & Core Services in City */}
       <section className="border-t border-slate-200 bg-white">
         <div className="shell py-14">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">
-                Local Services
+                Specialized Services
               </p>
               <h2 className="mt-1.5 text-2xl font-semibold tracking-tight text-slate-900">
-                Plumbing services available in {place}
+                Emergency &amp; specialized plumbing services in {place}
               </h2>
             </div>
             <Link
@@ -369,7 +360,7 @@ export default async function CityPage({ params }: { params: Params }) {
                 >
                   <span className="min-w-0">
                     <span className="block truncate font-semibold text-slate-900 group-hover:text-blue-600">
-                      {ms.name} in {city.city}
+                      {ms.name} in {city.city}, {city.stateCode}
                     </span>
                     <span className="text-xs text-slate-500">
                       {ms.serviceLabel} · {ms.costRange}
@@ -399,7 +390,7 @@ export default async function CityPage({ params }: { params: Params }) {
           </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-slate-500">
-            <span className="font-semibold text-slate-700">Popular guides:</span>
+            <span className="font-semibold text-slate-700">Popular troubleshooting guides:</span>
             {SYMPTOM_GUIDES.slice(0, 6).map((g) => (
               <Link
                 key={g.slug}
@@ -416,7 +407,7 @@ export default async function CityPage({ params }: { params: Params }) {
       <section className="border-t border-slate-200 bg-slate-50 pb-20 md:pb-0">
         <div className="shell max-w-3xl py-16">
           <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
-            Hiring a {singular} in {place}: FAQ
+            Hiring a plumbing company in {place}: FAQ
           </h2>
           <div className="mt-8">
             <FaqAccordion items={faqs} />
@@ -424,12 +415,10 @@ export default async function CityPage({ params }: { params: Params }) {
         </div>
       </section>
 
-      {listings.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }}
-        />
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }}
+      />
     </>
   );
 }

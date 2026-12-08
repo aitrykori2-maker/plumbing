@@ -14,36 +14,12 @@
     "lon": -89.3777,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 5,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 4,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-1054f60d-210b-465a-88e3-d05ad36e279f",
-      "name": "After Hours Plumbing & Sewer Co Of Dyersburg LLC",
-      "niche": "plumbing",
-      "citySlug": "dyersburg",
-      "stateCode": "TN",
-      "address": "112 Gurley Dr, Dyersburg, TN, 38024",
-      "phone": "(731) 589-8055",
-      "email": null,
-      "website": "http://afterhoursplumbingandsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 36.02548,
-      "lon": -89.34916,
-      "categories": [
-        "gutter_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-ef7db1d7-5761-45b4-b9c6-7a3b74bc3a44",
       "name": "Billy Rogers Plumbing, Heating & Air Conditioning",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-38bc42f9-022c-4901-a718-a3a5610ce88b",
       "name": "Collier Plumbing & Electric",
       "niche": "plumbing",
@@ -84,14 +60,14 @@
       "lat": 36.04506,
       "lon": -89.38428,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-0c38a71e-fadd-4572-bb6f-6640b1528c2b",
       "name": "Uncle Sam's Heating, Cooling, Electric, & Plumbing",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "contractor"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103995468316096",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-c8f741d7-0a2c-4637-9a51-c36eb3390fb2",
       "name": "Tyler’s Heating, Air Conditioning, Plumbing, and Electric",
       "niche": "plumbing",
@@ -135,8 +111,8 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/865600330135087",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

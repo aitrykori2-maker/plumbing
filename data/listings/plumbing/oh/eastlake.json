@@ -14,12 +14,36 @@
     "lon": -81.4323,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 13,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-1c6f6d20-0ab9-41ad-895c-b78357901924",
+      "name": "Richard's Plumbing and Sewer",
+      "niche": "plumbing",
+      "citySlug": "eastlake",
+      "stateCode": "OH",
+      "address": "35110 Lakeland Blvd, Eastlake, OH, 44095",
+      "phone": "(440) 953-1315",
+      "email": "richardsplumbingandsewer@gmail.com",
+      "website": "https://www.richardsplumbingandsewer.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 67.69,
+      "openingHours": null,
+      "lat": 41.63432,
+      "lon": -81.43899,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-fc7a55ee-d898-4234-b689-2618e8c143ec",
       "name": "1-Tom-Plumber",
       "niche": "plumbing",
@@ -40,58 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-1c6f6d20-0ab9-41ad-895c-b78357901924",
-      "name": "Richard's Plumbing and Sewer",
-      "niche": "plumbing",
-      "citySlug": "eastlake",
-      "stateCode": "OH",
-      "address": "35110 Lakeland Blvd, Eastlake, OH, 44095",
-      "phone": "(440) 953-1315",
-      "email": null,
-      "website": "https://www.richardsplumbingandsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.69,
-      "openingHours": null,
-      "lat": 41.63432,
-      "lon": -81.43899,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-e47c6531-7d42-4cc8-893e-94333dc4488d",
-      "name": "Richards Plumbing and Sewer Cleaning",
-      "niche": "plumbing",
-      "citySlug": "eastlake",
-      "stateCode": "OH",
-      "address": "35110 Lakeland Blvd, Eastlake, OH, 44095-5228",
-      "phone": "(440) 953-1315",
-      "email": "richardsplumbingandsewer@gmail.com",
-      "website": "https://www.richardsplumbingandsewer.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.48,
-      "openingHours": null,
-      "lat": 41.63316,
-      "lon": -81.4388,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168857649798241",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-845359a5-71e4-463c-ba92-edaea62368d8",
       "name": "Ciro's Sewer Cleaning",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-183077e2-84aa-48b8-83ce-3a74e7d3d624",
       "name": "Steadfast Plumbing and Heating",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-33fd767b-e929-4c36-855f-af30b6afda4d",
       "name": "Campbell Plumbing & Drain Cleaning",
       "niche": "plumbing",
@@ -160,17 +136,17 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-6df6a5fb-199a-40df-a08e-9ec0dc596981",
-      "name": "Reeves Plumbing & Heating Co.",
+      "rank": 6,
+      "id": "ov-2703b123-dac0-4633-85d3-2b08c12734e6",
+      "name": "Parsons Plumbing",
       "niche": "plumbing",
       "citySlug": "eastlake",
       "stateCode": "OH",
-      "address": "1630 E 361st St Unit 7, Eastlake, OH, 44095-5333",
-      "phone": "(440) 701-4543",
+      "address": "1630 E 361st St Unit 3, Eastlake, OH, 44095-5333",
+      "phone": "(440) 321-6264",
       "email": null,
       "website": "https://www.reevesplumbing.com/",
       "rating": null,
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-90d8c9b1-0b55-45e6-8a03-1f04bbfebf1d",
       "name": "Sewer Cleaning Company",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-19c555e4-7812-4504-9f37-7ef045eed234",
       "name": "Geisel Heating, Air Conditioning and Plumbing",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-d80dd896-340b-4c66-8556-8e66de2b5718",
-      "name": "Osbourn Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "eastlake",
-      "stateCode": "OH",
-      "address": "33050 Lakeland Blvd, Eastlake, OH, 44095",
-      "phone": "(440) 564-1433",
-      "email": null,
-      "website": "http://www.sewercleaningcompany.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.1,
-      "openingHours": null,
-      "lat": 41.62588,
-      "lon": -81.45314,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-e2911bee-0b96-45a5-88d0-5a538c9b1286",
       "name": "Northern Ohio Plumbing",
       "niche": "plumbing",
@@ -280,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
-      "id": "ov-2703b123-dac0-4633-85d3-2b08c12734e6",
-      "name": "Parsons Plumbing",
-      "niche": "plumbing",
-      "citySlug": "eastlake",
-      "stateCode": "OH",
-      "address": "1630 E 361st St Unit 3, Eastlake, OH, 44095-5333",
-      "phone": "(440) 321-6264",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.36,
-      "openingHours": null,
-      "lat": 41.63663,
-      "lon": -81.43137,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-cec76a3e-0e6b-4ba8-bf82-4025387d50e2",
       "name": "Gallagher, John F Plumbing Co (inc)",
       "niche": "plumbing",
@@ -328,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

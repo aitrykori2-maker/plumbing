@@ -14,12 +14,36 @@
     "lon": -117.8656,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 19,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 18,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-03569301-8d75-4d26-b183-d5d18a7f1ac7",
+      "name": "Brea/Orange County Plumbing, Heating & Air Conditioning, Inc.",
+      "niche": "plumbing",
+      "citySlug": "brea",
+      "stateCode": "CA",
+      "address": "420 W Lambert Rd, Brea, CA, 92821",
+      "phone": "(714) 529-1034",
+      "email": "don@ocplumber.com",
+      "website": "http://www.ocplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 68.63,
+      "openingHours": null,
+      "lat": 33.92376,
+      "lon": -117.90148,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/BreaOCPlumbing",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-5714e928-f63c-42df-8a7b-055abf0eaa06",
       "name": "Arrow Industries",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167803149898428",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-4037d7cc-4278-4485-a3a5-97b3a3d04ad9",
       "name": "Red Star Plumbing",
       "niche": "plumbing",
@@ -63,59 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2180351555586717",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-03569301-8d75-4d26-b183-d5d18a7f1ac7",
-      "name": "Brea/Orange County Plumbing, Heating & Air Conditioning, Inc.",
-      "niche": "plumbing",
-      "citySlug": "brea",
-      "stateCode": "CA",
-      "address": "420 W Lambert Rd, Brea, CA, 92821",
-      "phone": "(714) 529-1034",
-      "email": "don@ocplumber.com",
-      "website": "http://www.ocplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.77,
-      "openingHours": null,
-      "lat": 33.92376,
-      "lon": -117.90148,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/BreaOCPlumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-a6b4587d-d92b-4e3b-a280-9477430b1d05",
-      "name": "Socal Plumbing & Rooter Inc.",
-      "niche": "plumbing",
-      "citySlug": "brea",
-      "stateCode": "CA",
-      "address": "420 W Lambert Rd Ste F, Brea, CA, 92821-3937",
-      "phone": "(714) 482-3982",
-      "email": null,
-      "website": "https://scalplumbing.com/brea",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.63,
-      "openingHours": "Mo-Sa 08:00-18:00",
-      "lat": 33.92385,
-      "lon": -117.90148,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-355f0c02-bd27-4771-a291-1ac4b929c006",
       "name": "Pro Rooter Guys",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-88b0d6f9-7014-4b47-98d6-7beb951e773e",
       "name": "Service Champions Plumbing, Heating & Ac",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-acc1ea3f-92cd-4799-9f43-4d85515a4d5c",
       "name": "The Rooter Company",
       "niche": "plumbing",
@@ -180,14 +156,14 @@
       "lat": 33.9223,
       "lon": -117.88983,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-fd6923f0-6344-4a14-91af-02b718ae6f4e",
       "name": "Brea Orange County Plumbing Heating And Air Conditioning",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-eb0267c2-e48b-4b7b-84a2-1f4bc5561a39",
       "name": "Service Lion Plumbing Heating Air Electric",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-cca7124c-3b92-4a0d-941c-2ef170149150",
       "name": "Graham Plumbing And Drain Cleaning, Inc.",
       "niche": "plumbing",
@@ -256,7 +232,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 10,
+      "id": "osm-node-13683538701",
+      "name": "SoCal Plumbing & Rooter, Inc.",
+      "niche": "plumbing",
+      "citySlug": "brea",
+      "stateCode": "CA",
+      "address": "420 Suite F West Lambert Road, Brea, CA 92821",
+      "phone": "(714) 482-3982",
+      "email": null,
+      "website": "https://scalplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.07,
+      "openingHours": "Mo-Sa 08:00-18:00",
+      "lat": 33.9164,
+      "lon": -117.9001,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13683538701",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "ov-b8a663d0-42bf-4d1e-a1e1-4efadcf8d319",
-      "name": "Anaheim Hills Plumbing Emergency Services",
-      "niche": "plumbing",
-      "citySlug": "brea",
-      "stateCode": "CA",
-      "address": "420 W Lambert Rd, Brea, CA, 92821",
-      "phone": "(714) 529-1034",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.17,
-      "openingHours": null,
-      "lat": 33.92469,
-      "lon": -117.90147,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
       "id": "ov-81ee8114-e94c-43fb-876f-25f205b11576",
       "name": "Pipeline Plumbing Heating and Air",
       "niche": "plumbing",
@@ -399,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1305814872604772",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-bfdf83be-3b3e-46aa-9c55-73b309b95dbf",
       "name": "Rooterman",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-bc852b82-def9-4cd5-baed-0dfa1b28e57f",
       "name": "Bastanchury Plumbing",
       "niche": "plumbing",
@@ -448,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-72a8e41c-18b8-4ea1-b967-a6d1b070a155",
       "name": "Icr Plumbing",
       "niche": "plumbing",
@@ -472,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -117.3344,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 23,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 20,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/759310917506147",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-17f47686-830a-41d1-9549-07eae3894afa",
+      "name": "Inland Mechanical Construction",
+      "niche": "plumbing",
+      "citySlug": "lake-elsinore",
+      "stateCode": "CA",
+      "address": "571 Crane St Ste C, Lake Elsinore, CA, 92530-2742",
+      "phone": "(951) 471-2674",
+      "email": "help@waterheatersos.com",
+      "website": "https://inlandmechanical.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 58.43,
+      "openingHours": null,
+      "lat": 33.68844,
+      "lon": -117.33993,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-4b8eb4c6-c4ac-4bb3-b05c-71cc4c9d098c",
       "name": "New Era Rooter",
       "niche": "plumbing",
@@ -60,14 +84,14 @@
       "lat": 33.67804,
       "lon": -117.29142,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-6850ae85-26a6-484e-9e6b-4b428cac50e3",
       "name": "A.M Plumbing & Rooter",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-2db068b6-1303-4323-b3cd-2f1f2ee53737",
       "name": "Pop's Family Plumbing",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-fe9bef1c-81d5-48df-aef2-2f4cc40b9cca",
       "name": "Top Service Plumbing Co. Inc. - Residential, Commercial & Emergency Plumber",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-4ea9c9aa-152b-4639-a81c-0e7f1701dfcb",
       "name": "Morrow Plumbing",
       "niche": "plumbing",
@@ -160,19 +184,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-388fff04-51aa-49db-aa19-cc7f22d508ea",
-      "name": "Canyon Hills Plumbing",
+      "rank": 8,
+      "id": "ov-ecbfc63c-2d44-4f09-87f1-bc32d21b089b",
+      "name": "Byers Plumbing",
       "niche": "plumbing",
       "citySlug": "lake-elsinore",
       "stateCode": "CA",
-      "address": "29991 Canyon Hills Rd Ste 1709-105, Lake Elsinore, CA, 92532-2578",
+      "address": "29991 Canyon Hills Rd, Lake Elsinore, CA, 92532-2578",
       "phone": "(951) 267-9736",
       "email": null,
-      "website": "https://canyonhillsplumbing.com/",
+      "website": "http://www.byersplumbing.org/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.91,
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-8939aded-0d6f-4bba-8123-db5dc46700e3",
       "name": "The Plumbing Source",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-33554b1f-49b6-44aa-825e-01ed97f7f072",
       "name": "Family Pride Plumbing Inc",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-e9ac9af7-a064-4831-9c77-23ad3bce8d3b",
       "name": "CPI Plumbing Inc",
       "niche": "plumbing",
@@ -252,14 +276,14 @@
       "lat": 33.66866,
       "lon": -117.30377,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-4f0e660c-f680-404c-bad9-45e554c8ccf6",
       "name": "Lake Elsinore Plumber",
       "niche": "plumbing",
@@ -276,14 +300,14 @@
       "lat": 33.68802,
       "lon": -117.37312,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-84c507b7-fa11-48bb-bed9-b40c2d2bf733",
       "name": "EZ Flood Restoration USA",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "osm-node-14424927422",
       "name": "Lake Elsinore Plumbing Pros",
       "niche": "plumbing",
@@ -319,67 +343,19 @@
       "website": "https://plumberlakeelsinore.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 50.73,
+      "score": 51.63,
       "openingHours": null,
       "lat": 33.62094,
       "lon": -117.30096,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/14424927422",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-2068c9db-434f-4715-9e39-45ad9ff69fa1",
-      "name": "Absolute Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lake-elsinore",
-      "stateCode": "CA",
-      "address": "29991 Canyon Hills Rd Ste 1709-131, Lake Elsinore, CA, 92532-2578",
-      "phone": "(951) 303-4411",
-      "email": null,
-      "website": "http://www.absoluteplumbingobx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.27,
-      "openingHours": null,
-      "lat": 33.66663,
-      "lon": -117.26327,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
-      "id": "ov-17f47686-830a-41d1-9549-07eae3894afa",
-      "name": "Inland Mechanical Construction",
-      "niche": "plumbing",
-      "citySlug": "lake-elsinore",
-      "stateCode": "CA",
-      "address": "571 Crane St Ste C, Lake Elsinore, CA, 92530-2742",
-      "phone": "(951) 471-2674",
-      "email": null,
-      "website": "https://inlandmechanical.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.43,
-      "openingHours": null,
-      "lat": 33.68844,
-      "lon": -117.33993,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 16,
       "id": "ov-5762e21f-9565-4596-868f-a0268389cfbf",
       "name": "E.O Plumbing Services",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-703ba736-88e4-4723-bb30-c40bf8150965",
       "name": "Sewer Jetting Pros",
       "niche": "plumbing",
@@ -423,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/756478887552864",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-b081d54c-fe3f-4a5a-b3d5-29e96fd5d9bb",
       "name": "Williams Plumbing Service",
       "niche": "plumbing",
@@ -444,38 +420,14 @@
       "lat": 33.65013,
       "lon": -117.36974,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-5cd1a8fd-fc89-4cea-983f-7baaef8c44d0",
-      "name": "SOS Plumbing and Air",
-      "niche": "plumbing",
-      "citySlug": "lake-elsinore",
-      "stateCode": "CA",
-      "address": "571 Crane St, Lake Elsinore, CA, 92530-2701",
-      "phone": "(800) 697-4014",
-      "email": "help@waterheatersos.com",
-      "website": "http://sosplumbingandair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.96,
-      "openingHours": null,
-      "lat": 33.68756,
-      "lon": -117.33987,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1135281319677296",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-1284dd9c-a25f-4ce7-a97a-ad73c4901a50",
       "name": "Awesome Possum Plumbing",
       "niche": "plumbing",
@@ -495,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1050473228145511",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-3ec4c7a9-82d5-477c-a5c0-81269da4c013",
       "name": "Ads Plumbing Inc",
       "niche": "plumbing",
@@ -520,10 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-e0fad4bb-b004-4b87-bb6d-3df859e6a8a5",
       "name": "Rapid Plumbing Rooter Service",
       "niche": "plumbing",
@@ -544,31 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
-      "id": "ov-ecbfc63c-2d44-4f09-87f1-bc32d21b089b",
-      "name": "Byers Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lake-elsinore",
-      "stateCode": "CA",
-      "address": "29991 Canyon Hills Rd, Lake Elsinore, CA, 92532-2578",
-      "phone": null,
-      "email": null,
-      "website": "http://www.byersplumbing.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.81,
-      "openingHours": null,
-      "lat": 33.66663,
-      "lon": -117.26327,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

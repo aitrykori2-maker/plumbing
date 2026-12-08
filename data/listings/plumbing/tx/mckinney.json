@@ -14,9 +14,9 @@
     "lon": -96.6669,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 54,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 47,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterMcKinneyTX/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1340406946076061",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,35 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/289520190904708",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-6c0f4248-c9da-490b-919d-109a0f0fc944",
-      "name": "JMP Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "323 Industrial Blvd Ste D, McKinney, TX, 75069",
-      "phone": "(469) 337-3725",
-      "email": "admin@jmpps.net",
-      "website": "https://www.jmpplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.99,
-      "openingHours": null,
-      "lat": 33.17861,
-      "lon": -96.60728,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106385255339987",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "osm-node-14283343839",
       "name": "HomeField Collin County",
       "niche": "plumbing",
@@ -127,19 +103,19 @@
       "website": "https://www.homefieldonsite.com/collin-county/",
       "rating": null,
       "reviewCount": 0,
-      "score": 63.97,
+      "score": 65.87,
       "openingHours": "Mo-Fr 07:00-19:00, Sa 08:00-12:00",
       "lat": 33.21685,
       "lon": -96.61263,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/14283343839",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-f86cfd34-7266-4bc1-8abc-26e139e6a6c6",
       "name": "Top Flow Plumbing",
       "niche": "plumbing",
@@ -159,11 +135,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/398290353377488",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
+      "id": "ov-86d1b658-1f9a-491b-a5c2-5a03ec250868",
+      "name": "sos-waterheater1-mckinney.",
+      "niche": "plumbing",
+      "citySlug": "mckinney",
+      "stateCode": "TX",
+      "address": "6000 McKinney Ranch Pkwy, McKinney, TX, 75070",
+      "phone": "(945) 292-2256",
+      "email": "sandykait77@gmail.com",
+      "website": "https://soswaterheatermckinney.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 61.58,
+      "openingHours": null,
+      "lat": 33.16093,
+      "lon": -96.69388,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-26d74ce4-a8cf-4012-a93e-b050d203444c",
+      "name": "Strittmatter Plumbing Heating And Ac",
+      "niche": "plumbing",
+      "citySlug": "mckinney",
+      "stateCode": "TX",
+      "address": "5900 S Lake Forest Dr Ste 300, McKinney, TX, 75070-2238",
+      "phone": "(469) 598-0700",
+      "email": "john@preciseplumbers.com",
+      "website": "https://strittmatters.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.86,
+      "openingHours": null,
+      "lat": 33.14542,
+      "lon": -96.68044,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
       "id": "ov-18ea3e71-c9d7-42f9-8edc-70ce5824cbd2",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -184,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-daf3e203-0656-4f2d-82a8-4e807c602dfd",
-      "name": "Hackler Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "1201 Firewheel Pl, McKinney, TX, 75069-5396",
-      "phone": "(214) 585-1499",
-      "email": "brad@hacklerplumbing.com",
-      "website": "https://www.bbb.org/us/tx/mckinney/profile/plumber/hackler-plumbing-0875-90305492",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.9,
-      "openingHours": null,
-      "lat": 33.18738,
-      "lon": -96.627,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/619612501444306",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,7 +256,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
@@ -280,7 +280,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -304,7 +304,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,7 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,7 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/mckinneyheaters",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -420,11 +420,11 @@
       "lat": 33.17379,
       "lon": -96.63791,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,19 +448,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
-      "id": "ov-86ae643d-805c-40a7-9dde-f6bc31ab74a2",
-      "name": "Smith And Son Plumbing - Water Heater Experts, Slab Leak, Gas Line, Prv And Home Water Pressure Plumbers In Mckinney",
+      "id": "ov-e9bf87cc-836d-4210-93d3-ce19092e8dc1",
+      "name": "Plumb-around Plumbing",
       "niche": "plumbing",
       "citySlug": "mckinney",
       "stateCode": "TX",
-      "address": "6401 Eldorado Pkwy Ste 97, McKinney, TX, 75070-2031",
-      "phone": "(214) 430-7747",
+      "address": "6401 Eldorado Pkwy Ste 116, McKinney, TX, 75070-6147",
+      "phone": "(214) 218-5083",
       "email": null,
-      "website": "https://www.smithandsonplumbing.com/",
+      "website": "https://www.plumbaround.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.15,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -520,7 +520,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
@@ -544,7 +544,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
@@ -568,7 +568,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 24,
@@ -592,7 +592,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 25,
@@ -616,7 +616,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 26,
@@ -640,7 +640,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
@@ -660,11 +660,11 @@
       "lat": 33.20666,
       "lon": -96.73219,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 28,
@@ -688,7 +688,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 29,
@@ -712,7 +712,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 30,
@@ -732,11 +732,11 @@
       "lat": 33.21616,
       "lon": -96.74232,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 31,
@@ -760,7 +760,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 32,
@@ -784,7 +784,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 33,
@@ -804,62 +804,14 @@
       "lat": 33.17471,
       "lon": -96.68569,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 34,
-      "id": "ov-3410efff-6981-4db8-bd2f-f936e59eca3d",
-      "name": "Berrett Pest, HVAC and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "3001 S Hardin Blvd, McKinney, TX, 75070",
-      "phone": "(972) 562-1967",
-      "email": null,
-      "website": "https://berretthomeservices.com/mckinney-texas/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.11,
-      "openingHours": null,
-      "lat": 33.16664,
-      "lon": -96.66356,
-      "categories": [
-        "pest_control_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
-      "id": "ov-eec6e41c-c01c-498a-b1b9-e37061e0d336",
-      "name": "SOS Water Heater Mckinney TX",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "6000 McKinney Ranch Pkwy, McKinney, TX, 75070",
-      "phone": "(945) 292-2256",
-      "email": null,
-      "website": "https://soswaterheatermckinney.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.74,
-      "openingHours": null,
-      "lat": 33.18006,
-      "lon": -96.69541,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/sosmckinney",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-b2968e24-a846-452e-951b-2854c8d5a479",
       "name": "Water Heater McKinney Texas",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/watheatmcktexas",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-5629fd98-bdb2-4327-9433-12c7adf4a536",
       "name": "Phillips Plumbing Co.",
       "niche": "plumbing",
@@ -904,34 +856,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-26d74ce4-a8cf-4012-a93e-b050d203444c",
-      "name": "Strittmatter Plumbing Heating And Ac",
+      "rank": 36,
+      "id": "ov-daf3e203-0656-4f2d-82a8-4e807c602dfd",
+      "name": "Hackler Plumbing",
       "niche": "plumbing",
       "citySlug": "mckinney",
       "stateCode": "TX",
-      "address": "5900 S Lake Forest Dr Ste 300, McKinney, TX, 75070-2238",
-      "phone": "(469) 598-0700",
-      "email": null,
-      "website": "https://strittmatters.com/",
+      "address": "1201 Firewheel Pl, McKinney, TX, 75069-5396",
+      "phone": "(214) 585-1499",
+      "email": "brad@hacklerplumbing.com",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 50.86,
+      "score": 49.9,
       "openingHours": null,
-      "lat": 33.14542,
-      "lon": -96.68044,
+      "lat": 33.18738,
+      "lon": -96.627,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-f4b06572-8e28-4944-9a42-081104497f65",
       "name": "Plumbing Masters McKinney TX",
       "niche": "plumbing",
@@ -951,35 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/120611107647880",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
-      "id": "ov-d3f19b8d-3060-4d3a-ab63-a6c0cab0be33",
-      "name": "North Texas Precise Plumbing, LLC",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "5900 S Lake Forest Dr, McKinney, TX, 75070-2143",
-      "phone": "(972) 975-8621",
-      "email": "john@preciseplumbers.com",
-      "website": "http://www.preciseplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.93,
-      "openingHours": null,
-      "lat": 33.14536,
-      "lon": -96.68044,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/529435223777664",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
+      "rank": 38,
       "id": "ov-03208076-8039-4c00-beef-30c57414aa31",
       "name": "Water Damage Restoration Prosper Texas",
       "niche": "plumbing",
@@ -1000,10 +928,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 39,
       "id": "ov-2d4a0dcc-45cb-4075-9a1d-60b6c1122d8f",
       "name": "Anything Plumbing",
       "niche": "plumbing",
@@ -1020,14 +948,14 @@
       "lat": 33.20212,
       "lon": -96.63725,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 40,
       "id": "ov-168e1046-eb11-4ac9-a093-d864da84aa62",
       "name": "Lawton Commercial Services",
       "niche": "plumbing",
@@ -1048,34 +976,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
-      "id": "ov-028379f8-56e2-40a9-80ab-2ae760d0aae2",
-      "name": "Plumb Around",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "4100 Eldorado Pkwy Ste 100-394, McKinney, TX, 75070-6102",
-      "phone": "(214) 218-5083",
-      "email": null,
-      "website": "https://www.plumbaround.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.13,
-      "openingHours": null,
-      "lat": 33.16846,
-      "lon": -96.67077,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
+      "rank": 41,
       "id": "ov-44befc83-7c0f-4a9b-992d-d19ef9967086",
       "name": "Pounce Plumbing",
       "niche": "plumbing",
@@ -1095,35 +999,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1244527392066505",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 46,
-      "id": "ov-e9bf87cc-836d-4210-93d3-ce19092e8dc1",
-      "name": "Plumb-around Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "6401 Eldorado Pkwy Ste 116, McKinney, TX, 75070-6147",
-      "phone": "(214) 218-5083",
-      "email": null,
-      "website": "https://www.plumbaround.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.05,
-      "openingHours": null,
-      "lat": 33.17257,
-      "lon": -96.70041,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 42,
       "id": "ov-0f1d8add-e5ec-40c2-b84f-0d200e2a2667",
       "name": "Slab Leak Doctor",
       "niche": "plumbing",
@@ -1144,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 43,
       "id": "ov-363ac917-36a1-49fb-97e5-5b65e0c645d5",
       "name": "Premier Plumbers Of Texas",
       "niche": "plumbing",
@@ -1168,58 +1048,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
-      "id": "ov-5916d36f-f3c1-4efa-ae76-bb49d1e5511d",
-      "name": "Price Wise Plumbing, Heating & Air Conditioning",
+      "rank": 44,
+      "id": "ov-6c0f4248-c9da-490b-919d-109a0f0fc944",
+      "name": "JMP Plumbing Services",
       "niche": "plumbing",
       "citySlug": "mckinney",
       "stateCode": "TX",
-      "address": "5900 S Lake Forest Dr, McKinney, TX, 75070-2193",
-      "phone": "(972) 439-4303",
-      "email": null,
-      "website": "https://pricewiseplumbing.com/",
+      "address": "323 Industrial Blvd Ste D, McKinney, TX, 75069",
+      "phone": "(469) 337-3725",
+      "email": "admin@jmpps.net",
+      "website": "https://www.jmpplumbingservices.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 44.86,
+      "score": 43.35,
       "openingHours": null,
-      "lat": 33.14542,
-      "lon": -96.68044,
+      "lat": 33.17861,
+      "lon": -96.60728,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
-      "id": "ov-19be89d4-ec20-4d41-9537-1e4db855a032",
-      "name": "Spencer Plumbing",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "5900 S Lake Forest Dr Ste 300, McKinney, TX, 75070-2238",
-      "phone": "(972) 924-2125",
-      "email": null,
-      "website": "https://spencer-plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.86,
-      "openingHours": null,
-      "lat": 33.14542,
-      "lon": -96.68044,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 51,
+      "rank": 45,
       "id": "ov-994cf867-f0b2-46f9-a389-87b610fc811d",
       "name": "Las Colinas Plumbing",
       "niche": "plumbing",
@@ -1240,34 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-86d1b658-1f9a-491b-a5c2-5a03ec250868",
-      "name": "sos-waterheater1-mckinney.",
-      "niche": "plumbing",
-      "citySlug": "mckinney",
-      "stateCode": "TX",
-      "address": "6000 McKinney Ranch Pkwy, McKinney, TX, 75070",
-      "phone": "(945) 292-2256",
-      "email": "sandykait77@gmail.com",
-      "website": "https://soswaterheatermckinney.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.37,
-      "openingHours": null,
-      "lat": 33.16093,
-      "lon": -96.69388,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/403174506212774",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 46,
       "id": "ov-a2b8d4b4-20a5-4741-b4d5-d862fcad94dd",
       "name": "B+D Plumbing Services",
       "niche": "plumbing",
@@ -1287,11 +1119,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/794588110605728",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 47,
       "id": "ov-754e3817-230c-4e61-be9a-56fc135e89d5",
       "name": "D & M Plumbing Contractors",
       "niche": "plumbing",
@@ -1312,7 +1144,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

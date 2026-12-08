@@ -14,36 +14,12 @@
     "lon": -94.5227,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-600e778c-dccc-4368-bcb9-ee0fccd5497e",
-      "name": "Morgan Miller Plumbing",
-      "niche": "plumbing",
-      "citySlug": "grandview",
-      "stateCode": "MO",
-      "address": "13911 Norby Rd, Grandview, MO, 64030-5706",
-      "phone": "(816) 765-4843",
-      "email": "experts@morganmillerplumbing.com",
-      "website": "https://www.morganmillerplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66.43,
-      "openingHours": null,
-      "lat": 38.8712,
-      "lon": -94.53831,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-82ccb1e8-d6be-49d1-a11b-1109b36152c4",
       "name": "United Heating Cooling And Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-bca25253-328f-4b86-b309-e2f783166115",
       "name": "Plumbing Plus",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-003a7c5c-e23c-4d29-9e0e-9000bbef54b9",
       "name": "Superior",
       "niche": "plumbing",
@@ -112,7 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 4,
+      "id": "ov-600e778c-dccc-4368-bcb9-ee0fccd5497e",
+      "name": "Morgan Miller Plumbing",
+      "niche": "plumbing",
+      "citySlug": "grandview",
+      "stateCode": "MO",
+      "address": "13911 Norby Rd, Grandview, MO, 64030-5706",
+      "phone": "(816) 765-4843",
+      "email": null,
+      "website": "https://www.morganmillerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.43,
+      "openingHours": null,
+      "lat": 38.8712,
+      "lon": -94.53831,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,31 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-6a21e9ca-77ab-426f-bfe5-05a7603c5b1e",
-      "name": "Plumbline Ministries",
-      "niche": "plumbing",
-      "citySlug": "grandview",
-      "stateCode": "MO",
-      "address": "1503 Main St PMB 354, Grandview, MO, 64030-2538",
-      "phone": "(816) 875-0354",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.49,
-      "openingHours": null,
-      "lat": 38.88874,
-      "lon": -94.52764,
-      "categories": [
-        "religious_organization"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

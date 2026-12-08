@@ -14,9 +14,9 @@
     "lon": -82.7149,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,35 +87,11 @@
         "home_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/336219019839459",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-0d4dc60c-3479-426a-b6e4-481b49d71f69",
-      "name": "Plumbrook Condominium Association",
-      "niche": "plumbing",
-      "citySlug": "sandusky",
-      "stateCode": "OH",
-      "address": "4310 Woodridge Dr, Sandusky, OH, 44870-7060",
-      "phone": "(419) 502-9882",
-      "email": null,
-      "website": "https://start.cortera.com/.../plumbrook-condominium-association",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.9,
-      "openingHours": null,
-      "lat": 41.40307,
-      "lon": -82.65104,
-      "categories": [
-        "lodging"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/167181616631676",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
       "id": "ov-53fe7305-5c50-42ec-8b5a-b6abf13c3a72",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -136,58 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
-      "id": "ov-d897b6dd-fd1b-4113-8763-5c39d118460c",
-      "name": "Roto-rooter Sandusky Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "sandusky",
-      "stateCode": "OH",
-      "address": "812 Columbus Ave, Sandusky, OH, 44870-3559",
-      "phone": "(419) 626-1975",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.41,
-      "openingHours": null,
-      "lat": 41.44887,
-      "lon": -82.70693,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-c46ae7c8-fad5-43cf-be05-970909bc9e31",
-      "name": "Roto Rooter Sandusky Plumbing And Drain Service",
-      "niche": "plumbing",
-      "citySlug": "sandusky",
-      "stateCode": "OH",
-      "address": "2820 Venice Rd, Sandusky, OH, 44870-1838",
-      "phone": "(419) 626-1975",
-      "email": null,
-      "website": "https://www.chemed.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.3,
-      "openingHours": null,
-      "lat": 41.44019,
-      "lon": -82.73847,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "id": "ov-7879b3c1-eebb-4052-a69d-0d3f4a81ee11",
       "name": "Gilbert Plumbing Llc",
       "niche": "plumbing",
@@ -208,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

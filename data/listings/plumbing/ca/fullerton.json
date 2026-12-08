@@ -14,9 +14,9 @@
     "lon": -117.9279,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 41,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 34,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://thewaterheaterwarehouse.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.44,
+      "score": 68.75,
       "openingHours": null,
       "lat": 33.86865,
       "lon": -117.91389,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1549560391946222",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1029572690512200",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110186513851372",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -135,35 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1686021718279343",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-fb9806b4-c6dd-47b7-ba0b-0e5999372a24",
-      "name": "The Water Heater Warehouse",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "1114 E Truslow Ave, Fullerton, CA, 92831-4626",
-      "phone": "(657) 822-0422",
-      "email": null,
-      "website": "http://www.thewaterheaterwarehouse.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.71,
-      "openingHours": null,
-      "lat": 33.86722,
-      "lon": -117.9081,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-7e9941ac-0575-4519-bcdf-7b9d0bcc940d",
       "name": "Elite Rooter Plumbers",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-15e2122b-ee35-4352-a1ea-b0942f00075c",
       "name": "Advanced Improvements",
       "niche": "plumbing",
@@ -207,11 +183,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/179749902068770",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-78fe7e02-65aa-43c8-a948-d2340af07bf4",
       "name": "Comstock Plumbing",
       "niche": "plumbing",
@@ -232,19 +208,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-3c68f7ff-c606-44d9-9775-1c43294a84d4",
-      "name": "All American Repipe & Plumbing Inc.",
+      "rank": 9,
+      "id": "ov-37a34887-a440-44ee-8e17-22779a207180",
+      "name": "Pipeline Plumbing Heating & Air",
       "niche": "plumbing",
       "citySlug": "fullerton",
       "stateCode": "CA",
-      "address": "4060 N Palm St Ste 602, Fullerton, CA, 92835-1035",
-      "phone": "(866) 499-7473",
+      "address": "4060 N Palm St Ste 601, Fullerton, CA, 92835-1035",
+      "phone": "(714) 773-4321",
       "email": null,
-      "website": "https://allamericanrepipe.com/",
+      "website": "https://pipelineplumbingheatingair.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 57.11,
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f6541b3f-ecae-4ce7-a40b-76f6bd970819",
       "name": "Cyclone Plumbing USA",
       "niche": "plumbing",
@@ -276,14 +252,14 @@
       "lat": 33.88534,
       "lon": -117.92526,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-887d4fb0-f8a6-4ab2-a229-04bea46907c7",
       "name": "R.K. Knight Plumbing & Rooter",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-6c69744a-4fb3-42da-a8f9-fd42173fcead",
       "name": "Purdy Plumbing & Drain",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-a2a94ac7-16a0-4c0f-a794-a8d777419abc",
       "name": "High Speed Plumbing Fullerton",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-2a65774b-3e0b-4138-afd4-c3f9dc65960b",
       "name": "IRC Plumbing Inc.",
       "niche": "plumbing",
@@ -376,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-9fb0a200-66ce-471a-aea3-6ccf7ff81f71",
-      "name": "So Cal 1 Plumbing and Rooter",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "1500 Moonbeam Pl, Fullerton, CA, 92833",
-      "phone": "(714) 610-5942",
-      "email": null,
-      "website": "https://socal1plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 33.88845,
-      "lon": -117.96346,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-e0de0ccd-d448-432c-b1cf-263707e9f16b",
       "name": "Mitch Clemmons Plumbing",
       "niche": "plumbing",
@@ -424,34 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
-      "id": "ov-1369e1be-3853-4e82-8674-ab3b61a21025",
-      "name": "Trusty Plumbers",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "2003 Raymer Ave Ste a, Fullerton, CA, 92833",
-      "phone": "(562) 393-8388",
-      "email": null,
-      "website": "http://www.trusty.us/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.25,
-      "openingHours": null,
-      "lat": 33.87339,
-      "lon": -117.96359,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/598463497339919",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-505bdf69-551b-44f5-94fb-8e2b00a3af87",
       "name": "Alpha Plumbers Fullerton",
       "niche": "plumbing",
@@ -471,35 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103813726003585",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-a8fdba9b-c850-4790-a66c-786e245bd5bb",
-      "name": "Honestee Plumbing",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "2817 Lime Ave, Fullerton, CA, 92835",
-      "phone": "(562) 343-6022",
-      "email": null,
-      "website": "https://www.honesteeplumbing.com/home",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.23,
-      "openingHours": null,
-      "lat": 33.90246,
-      "lon": -117.89429,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 17,
       "id": "ov-139419d4-e818-41c4-891b-f7166659660c",
       "name": "SoCal Plumbing & Rooter Inc.",
       "niche": "plumbing",
@@ -520,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 18,
       "id": "ov-f329acaa-0162-473b-9d5c-8e26f4875e39",
       "name": "Sanchez Plumbing Services",
       "niche": "plumbing",
@@ -544,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": "ov-5608f919-ecd3-4150-8f42-36be18c17a2b",
       "name": "Ground Up Plumbing Co",
       "niche": "plumbing",
@@ -568,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
-      "id": "ov-1485f534-06c0-4bf5-81ab-e5040f9e77ba",
-      "name": "Lots Plumbing Inc.",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "4060 N Palm St Ste 606, Fullerton, CA, 92835-1035",
-      "phone": "(888) 888-1403",
-      "email": null,
-      "website": "https://lotsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 33.91854,
-      "lon": -117.92285,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
+      "rank": 20,
       "id": "ov-b5ae2246-144e-4c78-a302-a7a23660a7de",
       "name": "Rooter Champion Plumbing Drain Cleaning & Hydro Jetting",
       "niche": "plumbing",
@@ -616,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 21,
       "id": "ov-6f0cd710-fc36-404f-8465-606250b90205",
       "name": "Code Plus Plumbing, Inc.",
       "niche": "plumbing",
@@ -639,11 +519,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151257008249593",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
+      "id": "osm-node-10992008004",
+      "name": "A & I Professional Services",
+      "niche": "plumbing",
+      "citySlug": "fullerton",
+      "stateCode": "CA",
+      "address": "146 Thompson Ave, Fullerton, CA 92833",
+      "phone": "(714) 348-1255",
+      "email": null,
+      "website": "https://aiprofessionalservicesca.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.94,
+      "openingHours": "Mo-We 08:00-18:00,Th-Sa 08:00-20:00, Su 09:00-17:00",
+      "lat": 33.8685,
+      "lon": -117.97459,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10992008004",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 23,
       "id": "ov-0c8bcf0e-eba4-48e7-a4ca-8d37f220069b",
       "name": "Happy Camper Heating Air And Plumbing",
       "niche": "plumbing",
@@ -660,38 +564,14 @@
       "lat": 33.88557,
       "lon": -117.92624,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "osm-node-10992008004",
-      "name": "A & I Professional Services",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "146 Thompson Ave, Fullerton, CA 92833",
-      "phone": "(714) 348-1255",
-      "email": null,
-      "website": "https://aiprofessionalservicesca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.04,
-      "openingHours": "Mo-We 08:00-18:00,Th-Sa 08:00-20:00, Su 09:00-17:00",
-      "lat": 33.8685,
-      "lon": -117.97459,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/10992008004",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-336409fa-0952-445d-a9fd-2e9d0d578d59",
       "name": "Express Pipe & Supply Company",
       "niche": "plumbing",
@@ -711,11 +591,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1136510453033447",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-0803b88e-6148-4161-ad3d-173a319bbc83",
       "name": "Speedee Drains and Plumbing",
       "niche": "plumbing",
@@ -735,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1196418906887724",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-3cd21ae3-a072-496b-b67b-31cc164ca2c0",
       "name": "Nickerson Brothers Plumbing Co",
       "niche": "plumbing",
@@ -759,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/614180288730307",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-5ef4f19e-b5a0-4c6c-a781-b29b3c482c43",
       "name": "Elite Plumbing",
       "niche": "plumbing",
@@ -784,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-195d6620-16ca-47cc-85cd-f782f10c7fc0",
       "name": "A-1 Speedy Rooter And Plumbing",
       "niche": "plumbing",
@@ -808,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 29,
       "id": "ov-37dd9359-de72-4be1-bd38-cafc6184abe3",
       "name": "Mr. Speedy Plumbing",
       "niche": "plumbing",
@@ -832,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
-      "id": "ov-37a34887-a440-44ee-8e17-22779a207180",
-      "name": "Pipeline Plumbing Heating & Air",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "4060 N Palm St Ste 601, Fullerton, CA, 92835-1035",
-      "phone": "(714) 773-4321",
-      "email": null,
-      "website": "https://pipelineplumbingheatingair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.11,
-      "openingHours": null,
-      "lat": 33.91854,
-      "lon": -117.92285,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
+      "rank": 30,
       "id": "ov-04de8690-065d-43a3-ba36-1de6a9fab659",
       "name": "Pennine Plumbing",
       "niche": "plumbing",
@@ -880,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
-      "id": "ov-39cfa689-a13f-4ae9-93a3-616a1199da78",
-      "name": "Roto-Rooter Fullerton, CA",
-      "niche": "plumbing",
-      "citySlug": "fullerton",
-      "stateCode": "CA",
-      "address": "524 W Commonwealth Ave, Ste P, Fullerton, CA, 92833",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/fullertonca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.84,
-      "openingHours": null,
-      "lat": 33.87036,
-      "lon": -117.92422,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterFulltertonCA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 38,
+      "rank": 31,
       "id": "ov-4d703478-593a-4ccf-af66-b056a2bf55f4",
       "name": "Exp Plumber Fullerton",
       "niche": "plumbing",
@@ -927,11 +759,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/245949078601930",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 32,
       "id": "ov-5bb28b23-72d1-4533-8669-21a8f2d484d9",
       "name": "Mr Drain Plumbing",
       "niche": "plumbing",
@@ -952,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 33,
       "id": "ov-00ee3946-6fa1-4a6f-9d89-59fd5ceadaec",
       "name": "Malcom's Plumbing & Rooter Service",
       "niche": "plumbing",
@@ -976,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 34,
       "id": "ov-7f4cce11-e5a6-4cf8-a4df-b04cc3f0eba7",
       "name": "All in Plumbing & Service",
       "niche": "plumbing",
@@ -999,8 +831,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/564219710412934",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

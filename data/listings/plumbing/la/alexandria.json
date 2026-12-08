@@ -14,9 +14,9 @@
     "lon": -92.4702,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,34 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
-      "id": "ov-5b66ab16-6d68-47c6-8d92-f6eb1e4771a1",
-      "name": "Crossroads Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "alexandria",
-      "stateCode": "LA",
-      "address": "2219 Lee St, Alexandria, LA, 71301-6019",
-      "phone": "(318) 487-4572",
-      "email": null,
-      "website": "http://www.crossroadsplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.42,
-      "openingHours": null,
-      "lat": 31.29476,
-      "lon": -92.45161,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
       "id": "ov-04666d65-d496-4641-8b4e-0cc6ff817a2b",
       "name": "Cenla Plumbing Repair LLC",
       "niche": "plumbing",
@@ -79,43 +55,19 @@
       "website": "https://www.cenlaplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 54.62,
+      "score": 56.42,
       "openingHours": null,
       "lat": 31.29477,
       "lon": -92.45197,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-03c03d2f-ef38-4a1e-a82a-041050249b6b",
-      "name": "Plumber's & Steamfitter's Local Union 247",
-      "niche": "plumbing",
-      "citySlug": "alexandria",
-      "stateCode": "LA",
-      "address": "1211 Rapides Ave, Alexandria, LA, 71301-7162",
-      "phone": "(318) 442-9923",
-      "email": "info@spbla.com",
-      "website": "http://spbla.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.82,
-      "openingHours": null,
-      "lat": 31.31165,
-      "lon": -92.45669,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/169759849704800",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "ov-e12dfb9d-13ae-44fc-819d-83b779ead6c8",
       "name": "LCR Cenla - The Plumbing Warehouse",
       "niche": "plumbing",
@@ -135,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1825683684130596",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-c1e5cedc-4e53-4f10-bd24-42c5084f7ef3",
       "name": "Peacher Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-1a935612-c9a1-4fb0-9159-49d0eb554fcb",
       "name": "Aymond Plumbing & Heating Inc",
       "niche": "plumbing",
@@ -184,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

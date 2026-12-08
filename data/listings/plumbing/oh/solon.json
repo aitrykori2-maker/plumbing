@@ -14,9 +14,9 @@
     "lon": -81.4401,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/127890183744932",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,31 +88,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
-      "id": "ov-7d0a4b5f-8c80-417e-b187-dbc0ed6bd8e7",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
+      "id": "ov-4d6e4e27-17fd-42e3-b90e-0d3480cd91c3",
+      "name": "Roto-Rooter Solon, OH",
       "niche": "plumbing",
       "citySlug": "solon",
       "stateCode": "OH",
-      "address": "5375 Naiman Pkwy, Solon, OH, 44139-1007",
+      "address": "5375 Naiman Pkwy, Solon, OH, 44139",
       "phone": "(440) 247-2084",
       "email": null,
-      "website": "https://www.rotorooter.com/",
+      "website": "https://www.rotorooter.com/solonoh/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.08,
+      "score": 56.56,
       "openingHours": null,
-      "lat": 41.41695,
-      "lon": -81.48608,
+      "lat": 41.38977,
+      "lon": -81.44123,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,31 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-4d6e4e27-17fd-42e3-b90e-0d3480cd91c3",
-      "name": "Roto-Rooter Solon, OH",
-      "niche": "plumbing",
-      "citySlug": "solon",
-      "stateCode": "OH",
-      "address": "5375 Naiman Pkwy, Solon, OH, 44139",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/solonoh/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.96,
-      "openingHours": null,
-      "lat": 41.38977,
-      "lon": -81.44123,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterSolonOH/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

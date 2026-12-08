@@ -14,12 +14,36 @@
     "lon": -74.0814,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-a6d270c2-7830-4d27-bc30-6e3e6a57a6a8",
+      "name": "1st Choice Plumbing Heating and Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "lodi",
+      "stateCode": "NJ",
+      "address": "396 Passaic Ave, Lodi, NJ, 07644",
+      "phone": "(973) 233-4739",
+      "email": "1stchoice.njplumbing@gmail.com",
+      "website": "http://1plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.48,
+      "openingHours": null,
+      "lat": 40.87208,
+      "lon": -74.09203,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-a29b08ce-bc40-4526-9ebb-904add7c029e",
       "name": "Rooter Drain Service",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-a9711496-b056-461e-b0b5-2546a67ac7ca",
       "name": "Thomas and Sons Plumbing & Heating LLC",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101305705864396",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-599fd11f-bab4-419f-ab48-b75640ca6167",
       "name": "Pete's Plumbing Repair",
       "niche": "plumbing",
@@ -88,31 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-a6d270c2-7830-4d27-bc30-6e3e6a57a6a8",
-      "name": "1st Choice Plumbing Heating and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "lodi",
-      "stateCode": "NJ",
-      "address": "396 Passaic Ave, Lodi, NJ, 07644",
-      "phone": "(973) 233-4739",
-      "email": null,
-      "website": "http://1plumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.48,
-      "openingHours": null,
-      "lat": 40.87208,
-      "lon": -74.09203,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -132,11 +132,11 @@
       "lat": 40.86922,
       "lon": -74.08197,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,34 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/ecoplumbingnj",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-73e15339-de46-4678-8cc3-36bd2ddfea15",
-      "name": "1st Choice Plumbing, Heating, Cooling and Drain Service",
-      "niche": "plumbing",
-      "citySlug": "lodi",
-      "stateCode": "NJ",
-      "address": "396 Passaic Ave, Lodi, NJ, 07644",
-      "phone": "(201) 778-7585",
-      "email": "1stchoice.njplumbing@gmail.com",
-      "website": "http://www.njplumbingchoice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.87,
-      "openingHours": null,
-      "lat": 40.87209,
-      "lon": -74.09196,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103462578259038",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
       "id": "ov-cee53be4-c34d-4cb8-96eb-b862f2fbefe0",
       "name": "Green Apple Mechanical",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1943421755981120",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-f0c3c76a-e8cd-4975-a730-445b49579217",
       "name": "Aligned Plumbing & Heating LLC",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/769948272867606",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-092a2a70-8889-4984-9094-be79817f8387",
       "name": "Michael S. Brown & Co., LLC Plumbing, Heating and Central Air Conditioning",
       "niche": "plumbing",
@@ -276,11 +252,11 @@
       "lat": 40.88502,
       "lon": -74.08769,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

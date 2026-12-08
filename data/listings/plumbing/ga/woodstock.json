@@ -14,9 +14,9 @@
     "lon": -84.509,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 36,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 33,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/409590506111088",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/214350153679",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/179184779500430",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1986253704828301",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,11 +159,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/397788113986050",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
+      "id": "ov-61497367-6de1-4165-b594-a72c2f460f42",
+      "name": "Scott Plumbing Service",
+      "niche": "plumbing",
+      "citySlug": "woodstock",
+      "stateCode": "GA",
+      "address": "1025 Rose Creek Dr, WOODSTOCK, GA, 30189",
+      "phone": "(770) 827-0127",
+      "email": "demarpecontact@gmail.com",
+      "website": "http://www.scottplumbingservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.86,
+      "openingHours": null,
+      "lat": 34.12596,
+      "lon": -84.57273,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 8,
+      "id": "ov-b55195ae-85f6-4c19-b465-f648251d2efd",
+      "name": "Plumb N Plumber Company, LLC",
+      "niche": "plumbing",
+      "citySlug": "woodstock",
+      "stateCode": "GA",
+      "address": "2449 E Cherokee Dr, Woodstock, GA, 30188",
+      "phone": "(678) 725-0042",
+      "email": null,
+      "website": "https://plumbnplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 59.66,
+      "openingHours": "Mo-Fr 08:00-20:00",
+      "lat": 34.15684,
+      "lon": -84.43096,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 9,
       "id": "ov-d58852f1-244d-4f05-bae1-9456ac140ef9",
       "name": "The Original Plumber Hvac, Septic & Electrical",
       "niche": "plumbing",
@@ -184,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-b55195ae-85f6-4c19-b465-f648251d2efd",
-      "name": "Plumb N Plumber Company, LLC",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "2449 E Cherokee Dr, Woodstock, GA, 30188",
-      "phone": "(678) 725-0042",
-      "email": null,
-      "website": "https://plumbnplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 58.66,
-      "openingHours": "Mo-Fr 08:00-20:00",
-      "lat": 34.15684,
-      "lon": -84.43096,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-13b25ebd-a183-47c5-9e57-f111ad84abb0",
       "name": "Bobo Plumbing",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-91d9a8d1-d58e-43c2-b3d7-6972ff8f7f1c",
       "name": "Southern Phoenix Services",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/phoenixplumb13",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-5592becf-c06d-4ca2-9ee4-fc8e3136b9a9",
       "name": "Pro Plumbing & Drain Services",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-22a9a599-6eec-4c9a-b593-14270a9fee3a",
       "name": "Roswell Woodstock Plumbing",
       "niche": "plumbing",
@@ -304,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-c430ab39-07e1-4aad-ab08-9fbfed9c53b3",
       "name": "Coleman Plumbing LLC",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-f05fc4f7-2dcf-4079-92f2-0a6ab408d12e",
       "name": "Micheal's Plumbing Svc",
       "niche": "plumbing",
@@ -352,31 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-c22407f6-8eb1-4803-b175-4383a0d4d341",
-      "name": "Locklear Plumbing",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "9876 Main St Ste 225, Woodstock, GA, 30188-6623",
-      "phone": "(678) 210-7476",
-      "email": null,
-      "website": "https://www.locklearplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.33,
-      "openingHours": null,
-      "lat": 34.08123,
-      "lon": -84.52162,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,7 +400,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
@@ -424,7 +424,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 18,
@@ -448,7 +448,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 19,
@@ -472,7 +472,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 20,
@@ -496,7 +496,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 21,
@@ -516,38 +516,14 @@
       "lat": 34.09768,
       "lon": -84.45679,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 22,
-      "id": "ov-61497367-6de1-4165-b594-a72c2f460f42",
-      "name": "Scott Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "1025 Rose Creek Dr, WOODSTOCK, GA, 30189",
-      "phone": "(770) 827-0127",
-      "email": null,
-      "website": "http://www.scottplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.86,
-      "openingHours": null,
-      "lat": 34.12596,
-      "lon": -84.57273,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 23,
       "id": "ov-c652197f-b005-4350-9396-ecc615ba9309",
       "name": "Bluegreen Plumbing",
       "niche": "plumbing",
@@ -567,11 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1833790763501559",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "id": "ov-2be84e35-74a7-46d4-80ef-e59a1aa565bb",
       "name": "Brazilian Blessed Cleaning LLC",
       "niche": "plumbing",
@@ -592,10 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "ov-afec1a65-e637-4cf8-b1fa-b00d555555ca",
       "name": "Clarkeson Plumbing",
       "niche": "plumbing",
@@ -616,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "id": "ov-3a481959-bd40-4228-aacd-abb5b5adeaab",
       "name": "DeMar Plumbing & Electrical",
       "niche": "plumbing",
@@ -636,38 +612,14 @@
       "lat": 34.10725,
       "lon": -84.48611,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-fa77692c-4b28-41e6-844d-c4055d462998",
-      "name": "Old School Plumbing Service",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "609 Redwood Dr, Woodstock, GA, 30189-1424",
-      "phone": "(770) 557-2065",
-      "email": "oldschoolplumbingolah@outlook.com",
-      "website": "http://www.oldschoolplumbingservice.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.18,
-      "openingHours": null,
-      "lat": 34.13863,
-      "lon": -84.61003,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103588191577078",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": "ov-d0fb51b5-8cae-4ef1-b9ea-c357f260ac47",
       "name": "Absolutely Right Plumbing and Septic Tank",
       "niche": "plumbing",
@@ -687,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/741864325944922",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": "ov-c3002bb4-c9a0-4f34-b51d-f79d0a04863b",
       "name": "Canton Heating & Air",
       "niche": "plumbing",
@@ -712,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 28,
       "id": "ov-8d6bd4ab-1271-405b-9322-2062bd41d4b1",
       "name": "Hers And His Plumbing/drain",
       "niche": "plumbing",
@@ -736,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": "ov-903dda2b-fe34-41a4-8ec1-1dc9fe521eac",
       "name": "Atlantis Plumbing",
       "niche": "plumbing",
@@ -760,34 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-96199412-9f24-42c4-9b5c-9d6b0dca65aa",
-      "name": "DeMar Kitchen and Bath Studio",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "1025 Rose Creek Dr, Woodstock, GA, 30189-6708",
-      "phone": "(678) 732-5383",
-      "email": "demarpecontact@gmail.com",
-      "website": "http://demarplumbingandelectrical.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.1,
-      "openingHours": null,
-      "lat": 34.12693,
-      "lon": -84.57319,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103587379492228",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 30,
       "id": "ov-5959fdfe-b654-42e8-857a-1c3d3a1f0e5c",
       "name": "Kenneth Black Plumbing",
       "niche": "plumbing",
@@ -807,35 +735,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108529558396888",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
-      "id": "ov-949ba926-4c26-4ce9-810c-95f88b58fa5b",
-      "name": "Water Heater Central",
-      "niche": "plumbing",
-      "citySlug": "woodstock",
-      "stateCode": "GA",
-      "address": "11000 Avonlea Pl, Woodstock, GA, 30189",
-      "phone": "(770) 906-8819",
-      "email": "whc.hotwater@gmail.com",
-      "website": "http://www.linkedin.com/in/gil-p-celestin-8001124b",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.9,
-      "openingHours": null,
-      "lat": 34.10112,
-      "lon": -84.53651,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/161856844552445",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 35,
+      "rank": 31,
       "id": "ov-17061ea0-a6f4-4f86-a315-929a0dad8929",
       "name": "Md Restoration & Plumbing",
       "niche": "plumbing",
@@ -856,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 32,
       "id": "ov-e2518b62-9d11-4ca3-aa62-58f73361f90b",
       "name": "Cherokee Plumbing Inc",
       "niche": "plumbing",
@@ -880,7 +784,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 33,
+      "id": "ov-949ba926-4c26-4ce9-810c-95f88b58fa5b",
+      "name": "Water Heater Central",
+      "niche": "plumbing",
+      "citySlug": "woodstock",
+      "stateCode": "GA",
+      "address": "11000 Avonlea Pl, Woodstock, GA, 30189",
+      "phone": "(770) 906-8819",
+      "email": "whc.hotwater@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 31.9,
+      "openingHours": null,
+      "lat": 34.10112,
+      "lon": -84.53651,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

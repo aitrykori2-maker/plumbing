@@ -14,12 +14,36 @@
     "lon": -115.2654,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 215,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-50b345c9-8ca7-4967-80e5-1e92dc67b8c1",
+      "name": "Active Plumbing & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3580 Polaris Ave, #17, Las Vegas, NV, 89103",
+      "phone": "(702) 887-1971",
+      "email": "eddie@activeplumbinginc.com",
+      "website": "https://activeplumbingandair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 69.21,
+      "openingHours": "24/7",
+      "lat": 36.13031,
+      "lon": -115.17896,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/activeplumbinc",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-f75564f7-f83c-4854-8316-04d700b37c5f",
       "name": "Kelly's Pipe and Supply",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/143848495649835",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-0ce90277-6216-402e-97c6-24291ad88072",
       "name": "Plumbing Solutions of Nevada",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/151622191551842",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-4957df8f-f9fc-4ea5-99e0-7229f4da0fc0",
       "name": "Allstate Service Group",
       "niche": "plumbing",
@@ -87,11 +111,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1784316604988897",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-dc8f6a16-aa96-4ee6-b0c4-b2d3dd31c399",
       "name": "Water Heater Pros Las Vegas",
       "niche": "plumbing",
@@ -111,11 +135,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/293637100502632",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-d330dec3-e66c-4664-9a2f-6b3c6de89fb1",
       "name": "BC Plumbing",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/109139255150998",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-e1c29ae1-5e76-4182-9d0c-3aa5daca0a93",
       "name": "Save On Air Conditioning & Plumbing Repair",
       "niche": "plumbing",
@@ -159,35 +183,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/213067421894318",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-fbf4eec1-a2ac-4ec9-a742-8e6f3ba2eedb",
-      "name": "Prime Plumbing",
+      "rank": 8,
+      "id": "ov-a0caa1cc-44b0-4b61-a429-eda2a5fdde57",
+      "name": "Sean Craig's Plumbing",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
-      "address": "6320 Spice Stone Ct, Las Vegas, NV, 89031",
-      "phone": "(702) 878-9340",
-      "email": "info@primeplumbingnv.com",
-      "website": "https://primeplumbingnv.com/",
+      "address": "3863 S Valley View Blvd, Las Vegas, NV, 89103-2910",
+      "phone": "(702) 778-6665",
+      "email": "sac.plumbing@yahoo.com",
+      "website": "http://www.scplumbingnv.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.78,
+      "score": 65.85,
       "openingHours": null,
-      "lat": 36.27507,
-      "lon": -115.1899,
+      "lat": 36.12072,
+      "lon": -115.19131,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-ca995e82-7de8-4142-a540-591c099a8aee",
       "name": "Hips Plumbing",
       "niche": "plumbing",
@@ -208,79 +232,55 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
-      "id": "ov-4af37e64-8663-4a49-b1b1-46cdd947b5ce",
-      "name": "J T Temperature",
+      "rank": 10,
+      "id": "ov-64bd7b51-ff16-471d-90a2-5a606c284f13",
+      "name": "A-team Plumbing And Water",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
-      "address": "3140 Polaris Ave Ste 43, Las Vegas, NV, 89102",
-      "phone": "(702) 818-3220",
-      "email": "jttemperature@gmail.com",
-      "website": "http://jttemperature.com/",
+      "address": "1117 S Commerce St, Las Vegas, NV, 89102-2526",
+      "phone": "(702) 878-9340",
+      "email": "bryce@ateam.biz",
+      "website": "https://ateamplumbingllc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.27,
+      "score": 65.3,
       "openingHours": null,
-      "lat": 36.13252,
-      "lon": -115.18696,
+      "lat": 36.15809,
+      "lon": -115.15466,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/830797670358254",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-50b345c9-8ca7-4967-80e5-1e92dc67b8c1",
-      "name": "Active Plumbing & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3580 Polaris Ave, #17, Las Vegas, NV, 89103",
-      "phone": "(702) 887-1971",
-      "email": "eddie@activeplumbinginc.com",
-      "website": "https://activeplumbingandair.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.21,
-      "openingHours": null,
-      "lat": 36.13031,
-      "lon": -115.17896,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/activeplumbinc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "ov-13153c18-f27a-4e39-a274-6553f8a882e3",
-      "name": "Impact Plumbing LLC",
+      "id": "ov-06300239-5cee-41bf-8168-f90881e3b211",
+      "name": "Alpha Plumbing LLC",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
-      "address": "3261 S Highland Dr, Las Vegas, NV, 89109",
-      "phone": "(702) 859-1105",
-      "email": "info@justcallimpact.com",
-      "website": "https://www.impactplumbinglv.com/",
+      "address": "3140 Polaris Ave Ste 23, Las Vegas, NV, 89102",
+      "phone": "(702) 344-4121",
+      "email": "jttemperature@gmail.com",
+      "website": "https://alphaplumbingnv.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.21,
+      "score": 65.27,
       "openingHours": null,
-      "lat": 36.13074,
-      "lon": -115.17821,
+      "lat": 36.13242,
+      "lon": -115.18697,
       "categories": [
-        "hydraulic_equipment_supplier"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 12,
@@ -303,8 +303,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/107911767486554",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 13,
@@ -328,10 +328,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
+      "id": "ov-11a640aa-9504-42a1-ad93-026202532d87",
+      "name": "Now Plumbing and Heating",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3191 Builders Ave, Las Vegas, NV, 89101-4855",
+      "phone": "(702) 350-2049",
+      "email": "nowplumbingandheating@gmail.com",
+      "website": "http://licensedplumberlasvegas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.93,
+      "openingHours": null,
+      "lat": 36.16059,
+      "lon": -115.10335,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
       "id": "ov-d1ffac6f-526a-4c4c-8f74-ae0cdd0100ab",
       "name": "Number One Plumbing Heating Air Conditioning",
       "niche": "plumbing",
@@ -352,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-ff933e04-fd81-4ebc-990e-f7900d55c3b9",
       "name": "Green Light Plumbing",
       "niche": "plumbing",
@@ -375,11 +399,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186510954716334",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "id": "ov-7e593f86-4346-445d-97d9-a29b67c2f419",
+      "name": "Sierra Air Conditioning & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4050 W Sunset Rd, Las Vegas, NV, 89118",
+      "phone": "(702) 344-0932",
+      "email": "sierrasam@sierracoolslv.com",
+      "website": "https://www.tiktok.com/@sierracoolslv",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.51,
+      "openingHours": "24/7",
+      "lat": 36.0733,
+      "lon": -115.19389,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 18,
       "id": "ov-433f2459-93ce-4031-85cf-b57031adf29b",
       "name": "9th Island Plumbing",
       "niche": "plumbing",
@@ -399,11 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114741824914279",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "id": "ov-75f82ae5-fbac-4f26-b4fe-5db96cc18544",
       "name": "MC Plumbing LLC",
       "niche": "plumbing",
@@ -420,14 +468,14 @@
       "lat": 36.08128,
       "lon": -115.11208,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 20,
       "id": "ov-ce25c73f-5ff1-49e2-87e2-a7634d74f6e6",
       "name": "Plumbers in Las Vegas",
       "niche": "plumbing",
@@ -448,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 21,
       "id": "ov-a5a66669-784c-46f8-9ccd-395b844d81f8",
       "name": "Dms Plumbing Llc",
       "niche": "plumbing",
@@ -472,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 22,
       "id": "ov-0f98a220-0557-45f6-adb9-aad122c2cbce",
       "name": "Keenan Supply Las Vegas Nevada",
       "niche": "plumbing",
@@ -495,83 +543,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104586892942608",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
-      "id": "ov-7e593f86-4346-445d-97d9-a29b67c2f419",
-      "name": "Sierra Air Conditioning & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "4050 W Sunset Rd, Las Vegas, NV, 89118",
-      "phone": "(702) 344-0932",
-      "email": "sierrasam@sierracoolslv.com",
-      "website": "https://www.tiktok.com/@sierracoolslv",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.21,
-      "openingHours": "24/7",
-      "lat": 36.0733,
-      "lon": -115.19389,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1416715021925439",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
-      "id": "osm-node-14286008661",
-      "name": "Active Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3580 Polaris Avenue, Las Vegas, NV 89103",
-      "phone": "(702) 438-3357",
-      "email": "service@activeplumbinginc.com",
-      "website": "https://www.activeplumbinginc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 63.09,
-      "openingHours": "24/7",
-      "lat": 36.12388,
-      "lon": -115.18511,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14286008661",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 23,
-      "id": "ov-556054a0-936f-43b8-ae81-26ba9fcd2e6f",
-      "name": "Kings Rooter Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "6267 S Dean Martin Dr, Las Vegas, NV 89118, Las Vegas, NV, 89118",
-      "phone": "(702) 807-3719",
-      "email": "matti@kingsrooter.com",
-      "website": "http://www.kingsrooterplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 60.2,
-      "openingHours": null,
-      "lat": 36.07593,
-      "lon": -115.1823,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/kingsrooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
       "id": "ov-49ea2e5e-c61d-48c3-855b-51ea5286a355",
       "name": "Heritage Plumbing & Drain",
       "niche": "plumbing",
@@ -583,43 +559,43 @@
       "website": "https://heritageplumbingvegas.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 57.98,
+      "score": 58.98,
       "openingHours": "24/7",
       "lat": 36.09787,
       "lon": -115.19917,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 25,
-      "id": "ov-c1e55676-56f3-4ec0-8467-1d9a8d23d4cb",
-      "name": "Focus Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "1220 S Commerce St Ste 120, Las Vegas, NV, 89102-2501",
-      "phone": "(702) 710-4420",
-      "email": null,
-      "website": "https://www.focusplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.69,
-      "openingHours": null,
-      "lat": 36.15714,
-      "lon": -115.15666,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 24,
+      "id": "ov-5b7f1a14-e8be-4dc3-8575-1a16cd3beded",
+      "name": "United Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1220 S Commerce St Ste 120, Las Vegas, NV, 89102",
+      "phone": "(702) 227-4084",
+      "email": null,
+      "website": "https://focusplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 57.69,
+      "openingHours": null,
+      "lat": 36.15692,
+      "lon": -115.15646,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 25,
       "id": "ov-260346e2-abae-42df-b4e1-6efa8bd3775a",
       "name": "Larkin Plumbing & Heating, Inc",
       "niche": "plumbing",
@@ -640,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "id": "ov-e8dd0ba8-1e17-499e-a822-88e6055d0d76",
       "name": "Simply Air Conditioning Heating & Plumbing",
       "niche": "plumbing",
@@ -664,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "id": "ov-c45583e3-a57f-4414-b6d7-992855606a0f",
       "name": "Elemental Plumbing",
       "niche": "plumbing",
@@ -688,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "id": "ov-e196b17e-e50f-43fc-8d89-6d1c018b3445",
       "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -712,10 +688,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "id": "ov-bdaff83b-a184-46d4-9210-8762c6dcecab",
       "name": "Kingdom Plumbing",
       "niche": "plumbing",
@@ -736,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "id": "ov-dae6ee3e-9749-4b3d-ad02-4ce3a7a2377d",
       "name": "Fetch-a-tech Plumbing Heating & Air",
       "niche": "plumbing",
@@ -760,34 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
-      "id": "ov-6495856c-0d65-4426-8218-c5b008ed951f",
-      "name": "Ua Local 525 Plumbers, Pipefitters, Welders & Hvac",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "760 N Lamb Blvd, Las Vegas, NV, 89110-2307",
-      "phone": "(702) 452-1520",
-      "email": null,
-      "website": "https://www.local525.org/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.15,
-      "openingHours": null,
-      "lat": 36.17666,
-      "lon": -115.08105,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
+      "rank": 31,
       "id": "ov-28745ab5-04af-4c89-8f93-8eac4b2a7ba9",
       "name": "Anytime Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -808,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "id": "ov-bec4b3a8-16ab-42a9-9277-718c81c4a6af",
       "name": "Gallagher Plumbing",
       "niche": "plumbing",
@@ -832,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "id": "ov-809a4875-691b-4499-b1d9-3261b78e1f01",
       "name": "Yes! Air Conditioning, Heating, Plumbing & Electric",
       "niche": "plumbing",
@@ -856,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "id": "ov-dba6ad5a-1bd2-48d0-a476-aa260d7ace70",
       "name": "Goettl Air Conditioning and Plumbing Las Vegas, NV",
       "niche": "plumbing",
@@ -880,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": "ov-7f537415-3d66-428d-9b25-3ebeb8df2eb3",
       "name": "Legacy Cooling, Heating, Plumbing & Electrical",
       "niche": "plumbing",
@@ -903,11 +855,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/legacy_air/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": "ov-d5a6a308-46c8-421a-82bb-4928f3f9d6b9",
       "name": "Lee's Air, Plumbing, & Heating",
       "niche": "plumbing",
@@ -928,10 +880,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "id": "ov-aae8dcb3-3167-4bef-9091-a3a0b2669512",
       "name": "Jmac Plumbing And Air Conditioning",
       "niche": "plumbing",
@@ -952,10 +904,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "id": "ov-9803bbaa-f2dd-42de-8b2f-0af9cd08e4fc",
       "name": "Legacy Heating, Cooling, Plumbing & Electrical",
       "niche": "plumbing",
@@ -975,11 +927,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/legacy_air/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "id": "ov-fcae0061-2d85-44f5-bc0a-6f4e2c17632b",
       "name": "ES Plumbing LLC",
       "niche": "plumbing",
@@ -1000,10 +952,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "id": "ov-717896d1-0511-4502-8350-a7b7249b7533",
       "name": "A A Cassaro Plumbing Co",
       "niche": "plumbing",
@@ -1024,82 +976,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
-      "id": "ov-be7b5509-2d7b-4b37-8058-71f248c7795c",
-      "name": "Vegas Valley Plumbing",
+      "rank": 41,
+      "id": "ov-e01a21fb-0a93-498a-a88b-7f2fd83f7f42",
+      "name": "Pure Plumbing Las Vegas",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
-      "address": "6255 Mcleod Dr Ste 13, Las Vegas, NV, 89120-4404",
+      "address": "6255 Mcleod Dr Ste 8, Las Vegas, NV, 89120-4404",
       "phone": "(702) 268-9594",
       "email": null,
       "website": "https://vegasvalleyplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.64,
+      "score": 56.72,
       "openingHours": null,
       "lat": 36.0762,
       "lon": -115.11064,
       "categories": [
-        "plumbing"
+        "contractor"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
-      "id": "ov-3eb442ed-2d04-41ec-b8ae-0d56764f0449",
-      "name": "Mike's Drain & Plumbing",
+      "rank": 42,
+      "id": "ov-9e240e94-7ea3-4176-8711-2fb01d7e620a",
+      "name": "Elite Heating, Cooling and Plumbing",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
-      "address": "3560 Polaris Ave 23, Las Vegas, NV, 89103",
-      "phone": "(702) 521-3085",
-      "email": null,
-      "website": "http://www.mikesdrainandplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.56,
-      "openingHours": null,
-      "lat": 36.12477,
-      "lon": -115.18499,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 45,
-      "id": "ov-15bba0e2-4ec2-4631-a966-47896de08218",
-      "name": "Elite Plumbing, Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3085 E Post Rd, Las Vegas, NV, 89120",
+      "address": "6045 Harrison Dr Unit 2, LAS VEGAS, NV, 89120",
       "phone": "(702) 263-2665",
       "email": null,
       "website": "https://www.eliteheatingandacrepair.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.45,
+      "score": 56.52,
       "openingHours": null,
-      "lat": 36.07506,
-      "lon": -115.10793,
+      "lat": 36.08002,
+      "lon": -115.11224,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 43,
       "id": "ov-3e655dd1-41d7-481f-a416-ae1202b0fcb4",
       "name": "LANGE PLUMBING, LLC",
       "niche": "plumbing",
@@ -1120,10 +1048,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 44,
+      "id": "ov-faf61ebe-817f-483e-9aa1-74123992e326",
+      "name": "Max Plumbing & Air Condition",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5075 Cameron St, Las Vegas, NV, 89118",
+      "phone": "(702) 521-3085",
+      "email": null,
+      "website": "https://www.maxplumbingnv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.36,
+      "openingHours": null,
+      "lat": 36.09779,
+      "lon": -115.20387,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 45,
       "id": "ov-2e842560-5297-42bc-bf2c-5df66a146b52",
       "name": "USA Plumbing & Air",
       "niche": "plumbing",
@@ -1144,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 46,
       "id": "ov-68ab30bd-ceaa-42f2-bb99-159e9b0f7d88",
       "name": "Oasis Plumbing",
       "niche": "plumbing",
@@ -1168,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 47,
       "id": "ov-f5221492-d8f8-406c-9712-5e2ffeb38bd3",
       "name": "Precision Plumbing",
       "niche": "plumbing",
@@ -1192,10 +1144,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "id": "ov-0419b354-91fb-4cee-85a9-09b405d11573",
       "name": "Andrews Plumbing & Repair",
       "niche": "plumbing",
@@ -1216,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 49,
       "id": "ov-674488fb-e31d-4ccb-a398-a26a3946652b",
       "name": "MR. Cheap Plumber Las Vegas",
       "niche": "plumbing",
@@ -1240,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
+      "rank": 50,
       "id": "ov-6c0dcfab-8b4a-43a6-8a96-8ba9a88585f0",
       "name": "O'rourke Plumbing Service",
       "niche": "plumbing",
@@ -1264,19 +1216,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 51,
       "id": "ov-cb875264-a45c-4032-8e77-070bea628f7b",
       "name": "Code Red Emergency Plumbing",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
       "address": "3111 S Valley View Blvd Ste B, Las Vegas, NV, 89102-8317",
-      "phone": "(702) 949-6599",
+      "phone": "(702) 822-2500",
       "email": null,
-      "website": "http://www.coderedplumbing.com/",
+      "website": "https://drewsplumbingcape.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.18,
@@ -1288,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 52,
       "id": "ov-2e4355bc-c1bb-42b2-a0dc-fe2fc6b65ead",
       "name": "Penguin Xpress",
       "niche": "plumbing",
@@ -1312,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 53,
       "id": "ov-521a5b0e-4a7c-47c3-8696-bb5667c49ebb",
       "name": "One Drop Plumbing - Leak Detection Las Vegas",
       "niche": "plumbing",
@@ -1336,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 54,
       "id": "ov-e3b71cd1-d827-44ae-ad71-b5f0012855dc",
       "name": "Much Better Plumbing",
       "niche": "plumbing",
@@ -1360,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 55,
       "id": "ov-6b07d6f4-b50e-4955-8c3b-9a3fbc0ff20d",
       "name": "City Wide Plumbing",
       "niche": "plumbing",
@@ -1384,10 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 56,
       "id": "ov-91426899-7439-447e-abe3-7ed4d7673a1b",
       "name": "Prestige Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 57,
       "id": "ov-3a7656b0-0b1c-471b-b947-676a0e3b2004",
       "name": "Air Squad - Air Conditioning, Heating, Plumbing",
       "niche": "plumbing",
@@ -1432,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 58,
       "id": "ov-edc741e8-2bea-45f1-90b4-3c80bbfe22d1",
       "name": "Discount Drain Cleaning Co",
       "niche": "plumbing",
@@ -1456,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 59,
       "id": "ov-25d5a690-0eae-45a9-8e09-152f4fa14407",
       "name": "Guaranteed Plumbing",
       "niche": "plumbing",
@@ -1480,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 60,
       "id": "ov-e9b24909-5bf5-418c-9947-f5e71269aa0c",
       "name": "Aqua Plumbing Service & Repair, Llc",
       "niche": "plumbing",
@@ -1504,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 61,
       "id": "ov-de76b3ed-ce45-41f5-8c2b-a72a353d2af4",
       "name": "Plumbing Pros",
       "niche": "plumbing",
@@ -1528,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 62,
       "id": "ov-a0494c26-c89f-488f-874c-fe60b816cf7c",
       "name": "Elliott's Sewer & Drain",
       "niche": "plumbing",
@@ -1552,19 +1504,19 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
-      "id": "ov-d97488af-312f-425e-bccd-b99be1fcb954",
-      "name": "20/20 Plumbing & Heating, Inc.",
+      "rank": 63,
+      "id": "ov-0ff9b5d3-ec5c-44b2-991c-3231db4d4470",
+      "name": "Dynamic Plumbing Systems of Nevada",
       "niche": "plumbing",
       "citySlug": "las-vegas",
       "stateCode": "NV",
       "address": "4745 Copper Sage St, Las Vegas, NV, 89115-1891",
-      "phone": "(702) 945-2020",
+      "phone": "(702) 643-4440",
       "email": null,
-      "website": "https://www.2020ph.com/",
+      "website": "http://www.dynamic-plumbing.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 55.79,
@@ -1572,14 +1524,14 @@
       "lat": 36.24634,
       "lon": -115.07494,
       "categories": [
-        "plumbing"
+        "hvac_service"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
+      "rank": 64,
       "id": "ov-572e16c5-86ad-4006-98a1-54f08fa5413f",
       "name": "Loyalty Plumbing",
       "niche": "plumbing",
@@ -1600,10 +1552,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 65,
       "id": "ov-c3d0f070-bba4-463f-a9c8-5a68f8a05916",
       "name": "Dino's Plumbing",
       "niche": "plumbing",
@@ -1624,34 +1576,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
-      "id": "ov-3c7a95d8-4ec9-4e1e-a38e-7de51c0da518",
-      "name": "Craig's Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "5613 Dunshee Vista Ave, Las Vegas, NV, 89131",
-      "phone": "(702) 496-3892",
-      "email": null,
-      "website": "https://craigsplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.62,
-      "openingHours": null,
-      "lat": 36.31314,
-      "lon": -115.21907,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 69,
+      "rank": 66,
       "id": "ov-cd826813-b199-4bbc-8267-7db7100faa04",
       "name": "Stargate Plumbing",
       "niche": "plumbing",
@@ -1672,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 67,
       "id": "ov-6895a18d-3dda-49ac-9109-412ae941c05d",
       "name": "Outwest Services",
       "niche": "plumbing",
@@ -1696,10 +1624,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 68,
       "id": "ov-41c29efc-9c63-4363-bf96-2142e795516b",
       "name": "Burpee's Plumbing",
       "niche": "plumbing",
@@ -1720,10 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 69,
       "id": "ov-d62a9687-3f8a-4104-8712-65947b6e02c6",
       "name": "Redline Plumbing Llc",
       "niche": "plumbing",
@@ -1744,10 +1672,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 70,
       "id": "ov-afd3e3e4-8ee7-44ce-8adc-21cc70fbc9d1",
       "name": "Las Vegas Emergency Plumbing Squad",
       "niche": "plumbing",
@@ -1768,34 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
-      "id": "ov-8c6233fb-5c6a-4731-9ecb-c15ad4d0ae33",
-      "name": "Now Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3636 Meade Ave, Las Vegas, NV, 89102-7814",
-      "phone": "(702) 350-2049",
-      "email": null,
-      "website": "http://www.nowplumbingservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.32,
-      "openingHours": null,
-      "lat": 36.13688,
-      "lon": -115.18798,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
+      "rank": 71,
       "id": "ov-7a7ab366-9f1a-4000-943f-9bbc2687632f",
       "name": "Alaskan Plumbing Heating & Air",
       "niche": "plumbing",
@@ -1812,14 +1716,14 @@
       "lat": 36.07894,
       "lon": -115.11318,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
+      "rank": 72,
       "id": "ov-a6151979-cb9f-4c97-9732-5ed13fe6b3ae",
       "name": "Expert Leak Detection And Plumbing Llc",
       "niche": "plumbing",
@@ -1840,82 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
-      "id": "ov-159115f8-b0ae-4749-9986-d55ad18cc461",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3209 Meade Ave, Las Vegas, NV, 89102",
-      "phone": "(702) 736-4511",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.3,
-      "openingHours": null,
-      "lat": 36.13625,
-      "lon": -115.18491,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
-      "id": "ov-5b7f1a14-e8be-4dc3-8575-1a16cd3beded",
-      "name": "United Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "1220 S Commerce St Ste 120, Las Vegas, NV, 89102",
-      "phone": "(702) 227-4084",
-      "email": null,
-      "website": "https://focusplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.3,
-      "openingHours": null,
-      "lat": 36.15692,
-      "lon": -115.15646,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 79,
-      "id": "ov-d7cdefe9-2ee6-48c9-b7ad-afabc4b49b55",
-      "name": "Collins Commercial Services",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "4080 W Desert Inn Rd Ste W-109, Las Vegas, NV, 89102",
-      "phone": "(844) 462-6554",
-      "email": null,
-      "website": "https://collins-cs.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.29,
-      "openingHours": null,
-      "lat": 36.13061,
-      "lon": -115.19389,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 80,
+      "rank": 73,
       "id": "ov-f557330e-ab41-43e9-ad57-29d7a72db0d0",
       "name": "Mr Rooter Plumbing",
       "niche": "plumbing",
@@ -1936,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 74,
       "id": "ov-f101d6a6-c377-4b77-bf9a-02eefa47aa53",
       "name": "Orchard Plumbing",
       "niche": "plumbing",
@@ -1960,34 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
-      "id": "ov-d52ab4f7-3b2f-44b8-9bc4-52463752d599",
-      "name": "Eternal Plumbing Solutions",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "3140 Polaris Ave Ste 7, Las Vegas, NV, 89102-8361",
-      "phone": "(702) 712-0838",
-      "email": null,
-      "website": "https://eternalservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.27,
-      "openingHours": null,
-      "lat": 36.13236,
-      "lon": -115.18677,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 83,
+      "rank": 75,
       "id": "ov-56595566-6767-413b-9ff0-b28d3029901b",
       "name": "Nothing But Water Heaters",
       "niche": "plumbing",
@@ -2008,10 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 76,
       "id": "ov-3ca3be0e-1ae0-458a-82a2-b6f026bafa5d",
       "name": "Rebel Refrigeration, Ac & Plumbing",
       "niche": "plumbing",
@@ -2032,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 77,
       "id": "ov-043ec6dc-0507-4de0-8eae-8a35c15ca481",
       "name": "Lv Restoration & Plumbing",
       "niche": "plumbing",
@@ -2056,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 78,
       "id": "ov-6707ffca-d8ff-448f-bada-6b3ca9eeb107",
       "name": "Plumb Crazy Solutions",
       "niche": "plumbing",
@@ -2080,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 79,
       "id": "ov-ce9a448d-33ed-4bd9-b501-c563c0ed93a7",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -2104,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
+      "rank": 80,
       "id": "ov-5513544b-f3c8-4e98-b75b-4b95deb21317",
       "name": "Will Plumbing",
       "niche": "plumbing",
@@ -2128,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 89,
+      "rank": 81,
       "id": "ov-38b7a375-cb89-4007-86d8-8c6c47cd9559",
       "name": "North Star Plumbing Llc",
       "niche": "plumbing",
@@ -2152,34 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
-      "id": "ov-faf61ebe-817f-483e-9aa1-74123992e326",
-      "name": "Max Plumbing & Air Condition",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "5075 Cameron St, Las Vegas, NV, 89118",
-      "phone": "(702) 521-3085",
-      "email": null,
-      "website": "https://www.maxplumbingnv.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.99,
-      "openingHours": null,
-      "lat": 36.09779,
-      "lon": -115.20387,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 91,
+      "rank": 82,
       "id": "ov-88138975-905f-4370-b704-91ff6d57ef2e",
       "name": "Executive Plumbing",
       "niche": "plumbing",
@@ -2200,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
+      "rank": 83,
       "id": "ov-4aa1de27-8c90-4060-b9ed-364860975970",
       "name": "Fast Plumbing Service",
       "niche": "plumbing",
@@ -2224,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 84,
       "id": "ov-30dac170-3bc9-4f07-845d-969daa247b0f",
       "name": "American Brothers Plumbing Company Las Vegas",
       "niche": "plumbing",
@@ -2248,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 85,
       "id": "ov-e926bdc1-2721-4052-b2e9-07d5079ead05",
       "name": "Butter Plumbing",
       "niche": "plumbing",
@@ -2272,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 86,
       "id": "ov-5a10c8e1-2c0b-49b4-8aee-e343c2f85f59",
       "name": "Water Wise Plumbing",
       "niche": "plumbing",
@@ -2296,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 87,
       "id": "ov-535b0139-d402-4c9f-969b-f9614f4e2a8b",
       "name": "Mr. Rooter Plumbing of Las Vegas",
       "niche": "plumbing",
@@ -2316,14 +2100,14 @@
       "lat": 36.09544,
       "lon": -115.18423,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 88,
       "id": "ov-6c54fd19-e6ec-454b-ae34-c10b2277200a",
       "name": "Access Services Group",
       "niche": "plumbing",
@@ -2344,34 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
-      "id": "ov-9c879541-ccb0-49e4-8bf9-800e1475e948",
-      "name": "Silver State Refrigeration, HVAC & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "las-vegas",
-      "stateCode": "NV",
-      "address": "4535 Copper Sage St, Las Vegas, NV, 89115",
-      "phone": "(725) 213-7285",
-      "email": null,
-      "website": "https://silverstate.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.89,
-      "openingHours": null,
-      "lat": 36.24291,
-      "lon": -115.07512,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 99,
+      "rank": 89,
       "id": "ov-ec5f606e-1322-442f-b22b-789c9f8597f5",
       "name": "Pentagon Plumbing Inc",
       "niche": "plumbing",
@@ -2392,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 90,
       "id": "ov-bb5858f6-1ccd-48c4-a313-0e50c369cc26",
       "name": "Desert Plumbing & Heating Co.",
       "niche": "plumbing",
@@ -2416,7 +2176,3007 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 91,
+      "id": "ov-3a5201c8-8c67-48fa-8c11-648892591405",
+      "name": "On Time Service Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6069 S Fort Apache Rd #100, Las Vegas, NV, 89148",
+      "phone": "(702) 504-4544",
+      "email": null,
+      "website": "https://ontimeserviceplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.84,
+      "openingHours": null,
+      "lat": 36.0781,
+      "lon": -115.2991,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 92,
+      "id": "ov-eb0d9759-02d0-442c-bedb-2e875604f0c9",
+      "name": "Plumbing Repair Now",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2550 E Desert Inn Rd, Las Vegas, NV, 89121",
+      "phone": "(702) 410-6737",
+      "email": null,
+      "website": "http://www.plumbing-repair-now.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.83,
+      "openingHours": null,
+      "lat": 36.12988,
+      "lon": -115.11591,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-9c2fa94a-72bb-4c94-90dc-11ef70a0ed07",
+      "name": "Craigs Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4141 W Oquendo Rd, Las Vegas, NV, 89118",
+      "phone": "(702) 496-3892",
+      "email": null,
+      "website": "https://craigsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.81,
+      "openingHours": null,
+      "lat": 36.08228,
+      "lon": -115.19582,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-cc58da75-bd06-4bcc-939b-393da38f64e5",
+      "name": "Hawthorne Plumbing, Heating & Cooling",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4570 W Post Rd Ste 800, Las Vegas, NV, 89118-3939",
+      "phone": "(702) 871-1005",
+      "email": null,
+      "website": "https://hawthornephc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.76,
+      "openingHours": null,
+      "lat": 36.07562,
+      "lon": -115.20281,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-83c68e08-eb6e-42a9-843f-afbc29e2aaf0",
+      "name": "Specialized Pipe Technologies",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6420 Cameron St Ste 206, Las Vegas, NV, 89118-4339",
+      "phone": "(702) 220-9096",
+      "email": null,
+      "website": "https://totaldrainsolutions.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.72,
+      "openingHours": null,
+      "lat": 36.07239,
+      "lon": -115.20231,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-b1ee1342-a3d7-4a41-9f25-8213a3cc0009",
+      "name": "Plumbing Kings",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5966 Topaz St, Las Vegas, NV, 89120-2451",
+      "phone": "(702) 234-2345",
+      "email": null,
+      "website": "https://www.plumbingkingsllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.71,
+      "openingHours": null,
+      "lat": 36.0814,
+      "lon": -115.11383,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-8c1bbad4-245d-4975-849e-644a943a203a",
+      "name": "Rooter Ranger",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6380 S Valley View Blvd Ste 222, Las Vegas, NV, 89118",
+      "phone": "(725) 217-1434",
+      "email": null,
+      "website": "https://www.rooterranger.com/service-areas/nevada/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.7,
+      "openingHours": null,
+      "lat": 36.07442,
+      "lon": -115.18878,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-7af428a4-e9df-4cbe-8fa5-d1e01e18f382",
+      "name": "Southern Nevada Plumbing INC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5485 Tolentino Dr, Las Vegas, NV, 89156",
+      "phone": "(702) 452-2931",
+      "email": null,
+      "website": "http://www.southernnevadaplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.68,
+      "openingHours": null,
+      "lat": 36.20928,
+      "lon": -115.05364,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-03154127-8734-49a6-9ea8-0e0734e04da2",
+      "name": "Simply Cooling Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4109 Wagon Trail Ave, Las Vegas, NV, 89118-4426",
+      "phone": "(702) 600-3555",
+      "email": null,
+      "website": "https://simplyairconditioningandheating.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.67,
+      "openingHours": null,
+      "lat": 36.06936,
+      "lon": -115.19496,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-987e0df1-29d3-47ba-94a5-cf3220778fb9",
+      "name": "ValleyWide leak detection - LV",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3540 W Sahara Ave Ste 476, Las Vegas, NV, 89102",
+      "phone": "(702) 351-5176",
+      "email": null,
+      "website": "https://leakdetectionlasvegasnv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.62,
+      "openingHours": null,
+      "lat": 36.14569,
+      "lon": -115.18835,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-9166dad5-ecce-46d5-98a1-05f07d5ea4ad",
+      "name": "IN HOUSE PLUMBING & HVAC INC.",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4553 Vegas Valley Dr, Las Vegas, NV, 89121",
+      "phone": "(702) 400-4335",
+      "email": null,
+      "website": "http://www.inhouseplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.58,
+      "openingHours": null,
+      "lat": 36.13666,
+      "lon": -115.07494,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-c93c90cc-12e7-4bd3-9fa1-87f2a2ddb3be",
+      "name": "Flush It LLC.",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1533 Lady Bryan Ln, Las Vegas, NV, 89110",
+      "phone": "(702) 978-9126",
+      "email": null,
+      "website": "http://www.flushitlv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.55,
+      "openingHours": null,
+      "lat": 36.18697,
+      "lon": -115.04479,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-999495de-3638-4317-8ac1-ea69003a865c",
+      "name": "ICE Heating Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2948 E Russell Rd Ste B, Las Vegas, NV, 89120",
+      "phone": "(702) 840-3205",
+      "email": null,
+      "website": "https://www.iceaclv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.46,
+      "openingHours": null,
+      "lat": 36.08646,
+      "lon": -115.11105,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-cfa5bc29-716b-484d-baec-1fe1a5fd11b8",
+      "name": "Silver Star Plumbing, Drain & Sewer",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "452 E Silverado Ranch Blvd #169, Las Vegas, NV, 89183",
+      "phone": "(702) 363-4114",
+      "email": null,
+      "website": "http://www.silverstarplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.45,
+      "openingHours": null,
+      "lat": 36.01328,
+      "lon": -115.15335,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-706a508b-4313-4690-8082-2b9f8ff7acf5",
+      "name": "Jump 2 It Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6895 E Lake Mead Blvd Ste 6-178, Las Vegas, NV, 89156-1189",
+      "phone": "(702) 438-3106",
+      "email": null,
+      "website": "https://jump2itplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.4,
+      "openingHours": null,
+      "lat": 36.19419,
+      "lon": -115.02549,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-59057e97-6d6e-4acc-9d98-37fe658f0ec1",
+      "name": "Thee Plumber of Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "617 Harvard St, Las Vegas, NV, 89107",
+      "phone": "(702) 742-0424",
+      "email": null,
+      "website": "https://theeplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.4,
+      "openingHours": null,
+      "lat": 36.17978,
+      "lon": -115.20765,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-5f7b2fa3-4949-4a64-a88c-95cef74d216f",
+      "name": "Fairley Good Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8345 Lavender Jade Ct, Las Vegas, NV, 89139",
+      "phone": "(702) 848-8881",
+      "email": null,
+      "website": "https://www.fgplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.35,
+      "openingHours": null,
+      "lat": 36.03823,
+      "lon": -115.20188,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-42e3b675-2266-4426-843a-21be585866f4",
+      "name": "Super Service Cooling, Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6625 S Valley View Blvd Ste 304, Las Vegas, NV, 89118",
+      "phone": "(702) 297-7462",
+      "email": null,
+      "website": "https://www.mysuperservice.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.35,
+      "openingHours": null,
+      "lat": 36.0688,
+      "lon": -115.19009,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-e5888dc3-11c0-4357-841f-1c902d956b46",
+      "name": "All Trades Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4262 Blue Diamond Rd, Las Vegas, NV, 89139-7789",
+      "phone": "(702) 870-0006",
+      "email": null,
+      "website": "https://www.alltrades.vegas/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.34,
+      "openingHours": null,
+      "lat": 36.03796,
+      "lon": -115.19682,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-ae09b47c-804b-4b90-b643-98810de6c86f",
+      "name": "Best Air Conditioning Plumbing Repair",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6260 Stevenson Way, Las Vegas, NV, 89120-2811",
+      "phone": "(702) 660-6626",
+      "email": null,
+      "website": "https://www.bestairconditioningplumbingrepair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.34,
+      "openingHours": null,
+      "lat": 36.07602,
+      "lon": -115.10666,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-1f1cb33b-eaa9-49c1-ac88-43188eb84633",
+      "name": "Jays Plumbing & Service",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2099 Pama Ln, Las Vegas, NV, 89119-4629",
+      "phone": "(702) 871-7488",
+      "email": null,
+      "website": "https://www.jaysplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.34,
+      "openingHours": null,
+      "lat": 36.06556,
+      "lon": -115.12354,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-707bcbcd-f18d-4f51-a0e8-86e11197f6d6",
+      "name": "Pure Plumbing & Air",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2950 E Sunset Rd Ste 110, Las Vegas, NV, 89120-2762",
+      "phone": "(702) 534-1910",
+      "email": null,
+      "website": "https://pureplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.33,
+      "openingHours": null,
+      "lat": 36.07215,
+      "lon": -115.1105,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-f6e4832b-e41b-4b33-9ae5-b0ab566ce120",
+      "name": "Specialized Pipe Technologies - Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3068 E Sunset Rd Ste 13, Las Vegas, NV, 89120-2785",
+      "phone": "(866) 485-9042",
+      "email": null,
+      "website": "https://www.sptpipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.32,
+      "openingHours": null,
+      "lat": 36.07273,
+      "lon": -115.10837,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-d5192a06-fcbf-4735-af4a-aec57abf42a4",
+      "name": "Hydro Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8775 Lindell Rd Ste 100, Las Vegas, NV, 89139-7091",
+      "phone": "(702) 872-3043",
+      "email": null,
+      "website": "https://www.hydroplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.3,
+      "openingHours": null,
+      "lat": 36.03053,
+      "lon": -115.2173,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-56a71934-f2d1-4a5a-8add-bf157c9dac4d",
+      "name": "Raptor Plumbing Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8755 Lindell Rd Ste 100, Las Vegas, NV, 89139-6987",
+      "phone": "(702) 257-7511",
+      "email": null,
+      "website": "https://www.raptorplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.3,
+      "openingHours": null,
+      "lat": 36.03051,
+      "lon": -115.21826,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-752f321f-966c-4a15-b95d-b6f39376ad93",
+      "name": "Leak Experts USA Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2235 E Flamingo Road 151, Las Vegas, NV, 89119",
+      "phone": "(725) 677-2675",
+      "email": null,
+      "website": "https://www.leakexpertsusa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.25,
+      "openingHours": null,
+      "lat": 36.1134,
+      "lon": -115.12151,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-5cd2eb67-c7b5-4882-8d49-02216b300bbc",
+      "name": "The Cooling Company - Las Vegas Hvac & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4055 E Post Rd Ste A, Las Vegas, NV, 89120-3992",
+      "phone": "(702) 718-7331",
+      "email": null,
+      "website": "https://thecoolingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.2,
+      "openingHours": null,
+      "lat": 36.07428,
+      "lon": -115.0851,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-9d2a31cb-1ee6-4e44-b735-7102d37843cf",
+      "name": "Frontier Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6807 W Gary Ave Ste 2, Las Vegas, NV, 89139-7316",
+      "phone": "(702) 602-6705",
+      "email": null,
+      "website": "https://www.frontierplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.16,
+      "openingHours": null,
+      "lat": 36.01456,
+      "lon": -115.24155,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "ov-e36c0310-a39a-4cb1-b61f-07014d62379e",
+      "name": "Innovative Plumbing Pros LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5597 Nickel Creek Trl, Las Vegas, NV, 89122",
+      "phone": "(702) 805-3448",
+      "email": null,
+      "website": "https://innovativeplumbingpros.com/plumber-las-vegas/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.9,
+      "openingHours": null,
+      "lat": 36.08712,
+      "lon": -115.02518,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-4f9f4422-0cf7-4996-80a2-3f626d8ed6ad",
+      "name": "U.S.A Air Conditioning Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4300 N Pecos Rd, Las Vegas, NV, 89115",
+      "phone": "(702) 561-8818",
+      "email": null,
+      "website": "https://usa-airconditioning.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.99,
+      "openingHours": null,
+      "lat": 36.23853,
+      "lon": -115.09695,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-dfe7cd63-c071-48f2-8cfd-dd7a7ad73dcd",
+      "name": "Techcool",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2905 Maverick St, Las Vegas, NV, 89108",
+      "phone": "(725) 444-7943",
+      "email": null,
+      "website": "http://techcoollv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.83,
+      "openingHours": null,
+      "lat": 36.21253,
+      "lon": -115.23011,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-02731eae-de89-48f8-8c3c-6a1b055b5a27",
+      "name": "The Sunny Plumber Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6521 W Post Rd 190, Las Vegas, NV, 89118",
+      "phone": "(702) 602-0761",
+      "email": null,
+      "website": "http://lasvegas.thesunnyplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.71,
+      "openingHours": null,
+      "lat": 36.07435,
+      "lon": -115.23437,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-fe644328-23fc-4278-a347-1b6b97e9aff6",
+      "name": "Got Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3320 Sunrise Ave, Las Vegas, NV, 89101",
+      "phone": "(702) 622-1156",
+      "email": "service@gotplumbing.net",
+      "website": "http://www.gotplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.62,
+      "openingHours": null,
+      "lat": 36.16319,
+      "lon": -115.10061,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-679b2a7d-942f-482c-9d88-6a17e88aed8a",
+      "name": "Done Right Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3872 Raymert Dr, Las Vegas, NV, 89121",
+      "phone": "(702) 940-5352",
+      "email": null,
+      "website": "http://drplv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.54,
+      "openingHours": null,
+      "lat": 36.12834,
+      "lon": -115.09027,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-02f70e88-46a9-424b-abab-dc87cd7c7a29",
+      "name": "Bailey Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1613 Estrella St, Las Vegas, NV, 89117-9020",
+      "phone": "(702) 371-4917",
+      "email": "baileyplumbingcorp@gmail.com",
+      "website": "http://baileyplumbingcorp.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.34,
+      "openingHours": null,
+      "lat": 36.15262,
+      "lon": -115.27806,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-4b752f30-dc40-44ed-8218-5e647d797c5d",
+      "name": "Sin City Plumbing-Maintenance",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2545 Chandler Ave Unit 1, Las Vegas, NV, 89120",
+      "phone": "(702) 431-6502",
+      "email": null,
+      "website": "http://www.sincityplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.26,
+      "openingHours": null,
+      "lat": 36.07248,
+      "lon": -115.1153,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 127,
+      "id": "ov-da93f443-c3cd-4a38-8b07-e900bdd57cc6",
+      "name": "Right Connection Plumbing & Drain",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8367 Rockefeller St, Las Vegas, NV, 89123",
+      "phone": "(702) 934-7594",
+      "email": null,
+      "website": "https://www.rightconnectionplumbinganddrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.04,
+      "openingHours": null,
+      "lat": 36.03764,
+      "lon": -115.13872,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 128,
+      "id": "ov-d4ec571c-7f59-43dd-873a-76f5018d08de",
+      "name": "PLUMBING CONTRACTORS OF LAS VEGAS",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "7091 Glencoe Harbor Ave, las Vegas, NV, 89179",
+      "phone": "(702) 824-9466",
+      "email": null,
+      "website": "http://plumbingcontractorsoflasvegas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.88,
+      "openingHours": null,
+      "lat": 35.9978,
+      "lon": -115.24772,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 129,
+      "id": "ov-30359353-88e2-41f8-a6ee-e06749cc673e",
+      "name": "The Cooling Company - Summerlin Hvac & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "9436 W Lake Mead Blvd Ste 5-177, Las Vegas, NV, 89134-8341",
+      "phone": "(702) 867-2021",
+      "email": null,
+      "website": "https://thecoolingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.05,
+      "openingHours": null,
+      "lat": 36.20724,
+      "lon": -115.30306,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 130,
+      "id": "ov-57170402-52f9-4bd8-9a8c-4ad60e9c5f94",
+      "name": "Plumbing Innovations",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2410 N Decatur Blvd Ste 120, Las Vegas, NV, 89108-2997",
+      "phone": "(702) 323-5506",
+      "email": null,
+      "website": "https://www.weplumb702.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.86,
+      "openingHours": null,
+      "lat": 36.20357,
+      "lon": -115.20435,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 131,
+      "id": "ov-29ab2256-e29a-4f16-ac7b-6eea5dc3a182",
+      "name": "Perfect Air And Pipe",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6830 S Rainbow Blvd # 200f, Las Vegas, NV, 89118-2104",
+      "phone": "(702) 720-1333",
+      "email": null,
+      "website": "https://perfectairandpipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.79,
+      "openingHours": null,
+      "lat": 36.17172,
+      "lon": -115.24544,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 132,
+      "id": "ov-8fc57de4-6583-45aa-a431-9fe715221422",
+      "name": "On Site Plumber & Leak Detection North Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2039 Civic Center Dr, Las Vegas, NV, 89101",
+      "phone": "(702) 323-1257",
+      "email": null,
+      "website": "https://onsiteplumberleakdetection.com/north-las-vegas-nv",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.72,
+      "openingHours": null,
+      "lat": 36.18742,
+      "lon": -115.12255,
+      "categories": [
+        "home_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 133,
+      "id": "ov-302287f3-7762-43bf-8d22-0b2d13891cb2",
+      "name": "Spyder Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5516 Coyote Falls Ct, Las Vegas, NV, 89131-2066",
+      "phone": "(702) 945-7980",
+      "email": "kurt@spyderplumbing.com",
+      "website": "https://www.spyderplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.67,
+      "openingHours": null,
+      "lat": 36.32017,
+      "lon": -115.2168,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 134,
+      "id": "ov-ccc34708-829f-431d-ad02-a9f93dac90ee",
+      "name": "Action Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2505 Chandler Ave, Las Vegas, NV, 89120-4014",
+      "phone": "(702) 405-6555",
+      "email": "actionplumbing@lvcoxmail.com",
+      "website": "http://actionplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.46,
+      "openingHours": null,
+      "lat": 36.07376,
+      "lon": -115.11623,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 135,
+      "id": "ov-19edd367-62d1-4788-8090-196ce256131c",
+      "name": "Drain Wise Rooter And Mitigation, Llc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "410 S Rampart Blvd Ste 390, Las Vegas, NV, 89145-5749",
+      "phone": "(702) 996-8178",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.02,
+      "openingHours": null,
+      "lat": 36.16738,
+      "lon": -115.28547,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 136,
+      "id": "ov-887b486f-61ce-484b-8db2-0a762cbcb2a7",
+      "name": "Drain Bears",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5130 S Fort Apache Rd Ste 215, Las Vegas, NV, 89148-1732",
+      "phone": "(702) 747-8007",
+      "email": null,
+      "website": "https://drainbears.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.95,
+      "openingHours": null,
+      "lat": 36.09585,
+      "lon": -115.29659,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 137,
+      "id": "ov-bee51438-4e4e-48ba-b2c6-8c6802f9dbe4",
+      "name": "Mcs Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5056 W Post Rd, Las Vegas, NV, 89118-4330",
+      "phone": "(702) 285-0686",
+      "email": null,
+      "website": "https://mcsplumbing.ca/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.68,
+      "openingHours": null,
+      "lat": 36.07562,
+      "lon": -115.20995,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 138,
+      "id": "ov-b4c12501-3fbc-430d-b636-d41452a909fa",
+      "name": "Quality Mechanical Contractors",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5701 W Sunset Rd, Las Vegas, NV, 89118-3451",
+      "phone": "(702) 732-2545",
+      "email": "qualitymechanicalllc@gmail.com",
+      "website": "http://qualitymechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.54,
+      "openingHours": null,
+      "lat": 36.07063,
+      "lon": -115.21888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 139,
+      "id": "ov-0c5f916a-13ff-474b-8439-54d8a2238a21",
+      "name": "Vegas Plumbing Pros",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "801 S 4th St Ste 530, Las Vegas, NV, 89101-6708",
+      "phone": "(702) 879-4267",
+      "email": null,
+      "website": "http://direct-plumbing-lasvegas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.49,
+      "openingHours": null,
+      "lat": 36.16125,
+      "lon": -115.14695,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 140,
+      "id": "ov-97010179-f49a-4718-aeb8-b2dcc49eb968",
+      "name": "Las Vegas Rooter Sewer & Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6295 Mcleod Dr Ste 6, Las Vegas, NV, 89120-4097",
+      "phone": "(702) 815-8555",
+      "email": null,
+      "website": "https://lasvegasrooter.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.26,
+      "openingHours": null,
+      "lat": 36.07524,
+      "lon": -115.1116,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 141,
+      "id": "ov-aaa85191-97f7-4b52-b3a0-08587b1f65d7",
+      "name": "Ace Services Plumbing Air Electrical",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6396 Mcleod Dr Ste 11, Las Vegas, NV, 89120-4429",
+      "phone": "(702) 464-3009",
+      "email": null,
+      "website": "https://acea1.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 49.25,
+      "openingHours": null,
+      "lat": 36.07343,
+      "lon": -115.11246,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 142,
+      "id": "ov-adac4727-dd8b-4a04-90eb-c0b5e29e3ff9",
+      "name": "Green Living Water Solutions",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4625 W Nevso Dr, Las Vegas, NV, 89103-3763",
+      "phone": "(702) 202-2732",
+      "email": "greenlivingind@hotmail.com",
+      "website": "http://www.greenlivingwatertreatment.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.84,
+      "openingHours": null,
+      "lat": 36.11311,
+      "lon": -115.20444,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 143,
+      "id": "ov-20959ecf-e7b3-4db1-b449-32fa13dc061a",
+      "name": "Water Heater Repair Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8321 Farm Rd, Las Vegas, NV, 89131",
+      "phone": "(702) 899-7829",
+      "email": "info@lasvegasnvwaterheater.repair",
+      "website": "https://lasvegasnvwaterheater.repair/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.47,
+      "openingHours": null,
+      "lat": 36.29806,
+      "lon": -115.27719,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 144,
+      "id": "ov-267117a2-7f11-4be6-8478-184ea1946bdc",
+      "name": "Price Is Right Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5621 Silver Belle St, Las Vegas, NV, 89149",
+      "phone": "(702) 405-8409",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.23,
+      "openingHours": null,
+      "lat": 36.26452,
+      "lon": -115.27834,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 145,
+      "id": "ov-7d112039-9990-4f73-804b-da08be88e235",
+      "name": "Las Vegas Sewer LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2104 Club Pacific Way #103, Las Vegas, NV, 89128",
+      "phone": "(702) 945-3664",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.21,
+      "openingHours": null,
+      "lat": 36.19869,
+      "lon": -115.26003,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 146,
+      "id": "ov-872aeb31-50c2-4d70-b562-ea4950c0b37d",
+      "name": "Fast & Fair Drain Care",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "9705 Port Huron Ln, Las Vegas, NV, 89134",
+      "phone": "(702) 861-5191",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.1,
+      "openingHours": null,
+      "lat": 36.20315,
+      "lon": -115.30643,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 147,
+      "id": "ov-70109441-78a1-4f94-b846-2f0adde20088",
+      "name": "Boss Plumbing & HVAC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6665 E Lake Mead Blvd, Las Vegas, NV, 89156",
+      "phone": "(702) 331-3993",
+      "email": "contact@bossplumbinglv.com",
+      "website": "https://www.bossplumbingandhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.92,
+      "openingHours": null,
+      "lat": 36.19516,
+      "lon": -115.02752,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 148,
+      "id": "ov-a452e563-4b18-4ea8-ae3c-5530ff7c0acb",
+      "name": "Pro Air Conditioner",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5246 Sandstone Dr, Las Vegas, NV, 89142-1132",
+      "phone": "(702) 785-8068",
+      "email": "proairlv@gmail.com",
+      "website": "https://pro-air-conditioner.hub.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.31,
+      "openingHours": null,
+      "lat": 36.15308,
+      "lon": -115.06002,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 149,
+      "id": "ov-89572fe8-1c25-46e2-925e-5a22032731c1",
+      "name": "Sands Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3851 Familian Dr, Las Vegas, NV, 89102-7680",
+      "phone": "(702) 873-9611",
+      "email": null,
+      "website": "https://www.marksandsplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.23,
+      "openingHours": null,
+      "lat": 36.13519,
+      "lon": -115.19241,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 150,
+      "id": "ov-fcc75616-3d1c-4291-8f43-b1913e640b60",
+      "name": "Flo-Pro Plumbing Air Conditioning N Heating",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4125 Arctic Spring Ave 11, Las Vegas, NV, 89115",
+      "phone": "(702) 630-9211",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.03,
+      "openingHours": null,
+      "lat": 36.23596,
+      "lon": -115.07847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 151,
+      "id": "ov-c5efe8bf-88ad-4f15-bdbd-de9faa14613b",
+      "name": "The Right Guys HVAC & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3233 W Tompkins Ave, Las Vegas, NV, 89103",
+      "phone": "(702) 207-1578",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.99,
+      "openingHours": null,
+      "lat": 36.10457,
+      "lon": -115.18375,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 152,
+      "id": "ov-ae92af7f-0c0c-49c2-89cd-745d48b6d827",
+      "name": "Cosmo's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3513 Valley Forge Ave, LAS VEGAS, NV, 89110",
+      "phone": "(702) 438-1355",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.98,
+      "openingHours": null,
+      "lat": 36.18159,
+      "lon": -115.09697,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 153,
+      "id": "ov-be2778e1-cd81-4dae-8efe-d5070f999af1",
+      "name": "Rsp Inc.",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5570 Reference St, Las Vegas, NV, 89122-7329",
+      "phone": "(702) 856-0800",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.94,
+      "openingHours": null,
+      "lat": 36.08817,
+      "lon": -115.04388,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 154,
+      "id": "ov-5b0d8498-fe8f-4a49-94c2-0d0b71e015eb",
+      "name": "Adaven Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2492 Palma Vista Ave, Las Vegas, NV, 89121",
+      "phone": "(702) 485-4191",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.88,
+      "openingHours": null,
+      "lat": 36.13633,
+      "lon": -115.11661,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 155,
+      "id": "ov-c277af11-c1b5-40d0-8b50-115f6a5ee7f7",
+      "name": "American Leak Detection of Southern Nevada",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6185 Harrison Dr Ste 13, Las Vegas, NV, 89120",
+      "phone": "(702) 878-3060",
+      "email": "csrlv@americanleakdetection.com",
+      "website": "https://www.americanleakdetection.com/southern-nevada/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.86,
+      "openingHours": null,
+      "lat": 36.0773,
+      "lon": -115.11327,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 156,
+      "id": "ov-30d42afc-ab27-483e-b6b2-61b66e60aed9",
+      "name": "ProServ",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "Now Services, 6113 Rymer Ct, Las Vegas, NV, 89130-2332",
+      "phone": "(702) 656-4500",
+      "email": "noahmitchellmyguy@gmail.com",
+      "website": "https://www.proservlv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.81,
+      "openingHours": null,
+      "lat": 36.2334,
+      "lon": -115.24651,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 157,
+      "id": "ov-5ed54b06-c4f8-44bc-b195-489d5478562f",
+      "name": "Nevada Board Of Plumbing Examiners",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "760 N Lamb Blvd, Las Vegas, NV, 89110-2307",
+      "phone": "(702) 224-3021",
+      "email": null,
+      "website": "https://nbope.org/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.73,
+      "openingHours": null,
+      "lat": 36.17666,
+      "lon": -115.08105,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 158,
+      "id": "ov-19991f6a-2509-4114-a226-074ee6e2e8a8",
+      "name": "Johnny On The Spot",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5440 S Procyon St, Las Vegas, NV, 89118",
+      "phone": "(702) 331-8053",
+      "email": "service@johnnys.vegas",
+      "website": "https://www.johnnys.vegas/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.68,
+      "openingHours": null,
+      "lat": 36.09136,
+      "lon": -115.18698,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 159,
+      "id": "ov-da790ea8-b79e-4b14-965c-a0cb4de1f328",
+      "name": "Plumbers And Pipefitters Local 525",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8311 W Sunset Rd, Las Vegas, NV, 89113-2205",
+      "phone": "(702) 257-5361",
+      "email": null,
+      "website": "https://www.ualocal525employers.org/contactus.aspx",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.68,
+      "openingHours": null,
+      "lat": 36.06971,
+      "lon": -115.2731,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 160,
+      "id": "ov-ed7d2daa-5709-4009-87a2-e979ca305098",
+      "name": "Water & More",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5600 S Topaz St, Las Vegas, NV, 89120",
+      "phone": "(725) 231-6838",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.48,
+      "openingHours": null,
+      "lat": 36.08762,
+      "lon": -115.11408,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 161,
+      "id": "ov-51e1f739-a06b-4760-9925-be0f6283e969",
+      "name": "Air Filtration Systems",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6208 Grizzly Gorge St, Las Vegas, NV, 89130-7208",
+      "phone": "(702) 551-3279",
+      "email": "mack_barnhardt@afslasvegas.com",
+      "website": "http://www.afslasvegas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.16,
+      "openingHours": null,
+      "lat": 36.27301,
+      "lon": -115.21748,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 162,
+      "id": "ov-128eeda4-c731-4bfa-91df-913b65ef9905",
+      "name": "Paint Pros LTD",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1699 Crystal Downs Ave, Las Vegas, NV, 89123",
+      "phone": "(702) 563-9332",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.1,
+      "openingHours": null,
+      "lat": 36.03724,
+      "lon": -115.12921,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 163,
+      "id": "ov-1c2d7309-148f-4ff6-bf52-21c4ee26cc20",
+      "name": "AMCO Plumbing Service",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6955 N Durango Dr Unit 1115, Las Vegas, NV, 89149",
+      "phone": "(702) 839-1286",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.88,
+      "openingHours": null,
+      "lat": 36.28652,
+      "lon": -115.28782,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 164,
+      "id": "ov-91a5f280-4789-48c7-96e1-07a7b249a0f6",
+      "name": "Las Vegas Fast Plumber",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": null,
+      "phone": "(725) 240-8579",
+      "email": null,
+      "website": "https://lasvegasfastplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.8,
+      "openingHours": null,
+      "lat": 36.17808,
+      "lon": -115.13821,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 165,
+      "id": "ov-210b843c-d92c-4bed-bf57-0959cf68003f",
+      "name": "Red Carpet Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3330 W Hacienda Ave, Las Vegas, NV, 89118-1719",
+      "phone": "(702) 567-9172",
+      "email": "reception@redcarpetplumbing.com",
+      "website": "http://www.redcarpetplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.79,
+      "openingHours": null,
+      "lat": 36.09435,
+      "lon": -115.18452,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 166,
+      "id": "ov-fd75f598-a5b5-43d2-82ea-f479c599c171",
+      "name": "Hire The Hippo Services",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5460 Desert Point Dr, Las Vegas, NV, 89118",
+      "phone": "(702) 396-5225",
+      "email": "admin@idealservice.com",
+      "website": "https://hirethehippoideal.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.76,
+      "openingHours": null,
+      "lat": 36.09041,
+      "lon": -115.20062,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 167,
+      "id": "ov-99bbe494-d652-41bf-8ecd-f0bb04d24164",
+      "name": "All Around Heating, Cooling & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "7640 Morning Water St, Las Vegas, NV, 89149-1663",
+      "phone": "(702) 595-2345",
+      "email": "allaroundvegas@hotmail.com",
+      "website": "http://www.allaroundheatingcooling.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.73,
+      "openingHours": null,
+      "lat": 36.30047,
+      "lon": -115.30167,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 168,
+      "id": "ov-304f5ffb-e2e0-4df6-895d-2f833f939265",
+      "name": "Right On Plumbing Heating and Air",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6621 Cowboy Trl, Las Vegas, NV, 89131-2915",
+      "phone": "(702) 888-0488",
+      "email": "info@rightonplumbing.org",
+      "website": "https://www.rightonplumbingandair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.71,
+      "openingHours": null,
+      "lat": 36.28022,
+      "lon": -115.22157,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 169,
+      "id": "ov-885a65f3-aa6b-4a54-8e83-d9d49c4c56e1",
+      "name": "LV Elite Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4837 Deckow Ln, Las Vegas, NV, 89169-7160",
+      "phone": "(702) 489-0918",
+      "email": "info@plumberlasvegasnv.com",
+      "website": "https://www.plumberlasvegasnv.com/residential-plumbing/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.66,
+      "openingHours": null,
+      "lat": 36.10201,
+      "lon": -115.1631,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 170,
+      "id": "ov-2d4598fd-1f8f-4b0f-be10-ec17d717354d",
+      "name": "Re-Nu America",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5510 S Fort Apache Rd, Las Vegas, NV, 89148-7700",
+      "phone": "(702) 788-6580",
+      "email": "byrons@renuamericaspipe.com",
+      "website": "https://www.renuamericaspipe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.48,
+      "openingHours": null,
+      "lat": 36.0885,
+      "lon": -115.29597,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 171,
+      "id": "ov-4143d5ea-7cb1-4b2a-965c-7252c573d705",
+      "name": "MG Plumbing Services LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5725 S Valley View Blvd, Las Vegas, NV, 89118-3122",
+      "phone": "(702) 480-8070",
+      "email": "admin@mgdrainservices.com",
+      "website": "https://mgplumbingservices.com/plomeros-en-las-vegas/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.4,
+      "openingHours": null,
+      "lat": 36.08578,
+      "lon": -115.19051,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 172,
+      "id": "ov-5bd80407-80e8-48c4-a679-5d7e38b391bc",
+      "name": "Century plumbing, inc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "8871 W Flamingo Ed 202, Las Vegas, NV, 89147",
+      "phone": "(702) 885-7119",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.16,
+      "openingHours": null,
+      "lat": 36.11354,
+      "lon": -115.28505,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 173,
+      "id": "ov-fc55c2aa-3e5b-432a-8585-35eb667ad0c6",
+      "name": "Magic Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3953 S Lenamarie Ct, Las Vegas, NV, 89103",
+      "phone": "(702) 552-2528",
+      "email": "info@magicplumbingnv.com",
+      "website": "http://magicplumbingnv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.86,
+      "openingHours": null,
+      "lat": 36.11725,
+      "lon": -115.22208,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 174,
+      "id": "ov-9a60b9c8-2d2e-4088-bd50-29ad899e5380",
+      "name": "TIBURCIO’S PLUMBING LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4261 Riverstone Ave, Las Vegas, NV, 89115",
+      "phone": "(702) 578-0127",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.82,
+      "openingHours": null,
+      "lat": 36.20502,
+      "lon": -115.08141,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 175,
+      "id": "ov-fc842974-cf79-4567-97f7-338a4bb62eb6",
+      "name": "URBN - Las Vegas HVAC Service",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4285 Wagon Trail Ave, Las Vegas, NV, 89118-4425",
+      "phone": "(702) 344-1253",
+      "email": "office@urbnservices.com",
+      "website": "https://urbnhvac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.68,
+      "openingHours": null,
+      "lat": 36.06957,
+      "lon": -115.19778,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 176,
+      "id": "ov-de06b12c-3b1c-4a8a-aa1f-ef42b522088d",
+      "name": "Plumbing Parts Co",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5015 Bond St, Las Vegas, NV, 89118",
+      "phone": "(702) 365-5665",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.59,
+      "openingHours": null,
+      "lat": 36.09872,
+      "lon": -115.20142,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 177,
+      "id": "ov-70de7592-404c-49de-8fe0-7b7ced727f3d",
+      "name": "Mesa Mechanical",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2056 Highland Ave, Las Vegas, NV, 89102-4601",
+      "phone": "(702) 474-6490",
+      "email": null,
+      "website": "http://www.mesamechanical.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.21,
+      "openingHours": null,
+      "lat": 36.1487,
+      "lon": -115.16636,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 178,
+      "id": "ov-8c889836-e34d-4f0f-9aa5-60cf3029e4c5",
+      "name": "Mach 1 Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2325 Western Ave Ste 3, Las Vegas, NV, 89102-4821",
+      "phone": "(702) 643-1886",
+      "email": null,
+      "website": "http://www.mach1plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.18,
+      "openingHours": null,
+      "lat": 36.14561,
+      "lon": -115.16583,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 179,
+      "id": "ov-6ac7cac7-a20f-43df-9b7f-cc3958988c09",
+      "name": "Einstein Plumbing And Heating",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "624 S 6th St, Las Vegas, NV, 89101-6920",
+      "phone": "(702) 381-5050",
+      "email": null,
+      "website": "https://einsteinplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.16,
+      "openingHours": null,
+      "lat": 36.16226,
+      "lon": -115.14417,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 180,
+      "id": "ov-563fb099-0c18-4424-8d4b-f462118b2618",
+      "name": "Sound Plumbing & Heating",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4720 W University Ave, Las Vegas, NV, 89103-3806",
+      "phone": "(702) 837-1494",
+      "email": null,
+      "website": "https://soundplumbingny.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.03,
+      "openingHours": null,
+      "lat": 36.11074,
+      "lon": -115.20538,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 181,
+      "id": "ov-9234f11d-9d60-4c42-a0ec-61d0be71188a",
+      "name": "Vegas Drain Services",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5568 Yellow Ash St, Las Vegas, NV, 89118-1959",
+      "phone": "(702) 772-6602",
+      "email": "vegasdrainservices@gmail.com",
+      "website": "http://vegasderainservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.95,
+      "openingHours": null,
+      "lat": 36.08764,
+      "lon": -115.2289,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 182,
+      "id": "ov-25c6be42-e0e0-4750-9c9b-d3b9711a92d0",
+      "name": "A.R.K Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "11209 Hazel Rock St, Las Vegas, NV, 89179",
+      "phone": "(702) 338-4090",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.75,
+      "openingHours": null,
+      "lat": 35.98586,
+      "lon": -115.26199,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 183,
+      "id": "ov-d1bc9a1a-dd03-4cc6-ab27-be431fe2013c",
+      "name": "GNC Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "276 Bella Matese Ave, Las Vegas, NV, 89183-5630",
+      "phone": "(702) 501-2715",
+      "email": "gncplumbing58@gmail.com",
+      "website": "http://garylh58.wix.com/gncplumbingco",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.74,
+      "openingHours": null,
+      "lat": 35.97873,
+      "lon": -115.16019,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 184,
+      "id": "ov-a9b6cfb2-53f1-4a28-a80d-e4f38113d28d",
+      "name": "Repipe 1",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1101 E Tropicana Ave PMB 2121, Las Vegas, NV, 89119-6629",
+      "phone": "(866) 737-4731",
+      "email": null,
+      "website": "https://repipe1.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.64,
+      "openingHours": null,
+      "lat": 36.10016,
+      "lon": -115.13939,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 185,
+      "id": "ov-079349c9-e3f1-4d53-83ec-646173dd1832",
+      "name": "Preferred Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3685 S Highland Dr Unit 14, Las Vegas, NV, 89103",
+      "phone": "(702) 460-3829",
+      "email": "preferredplumbing2019@gmail.com",
+      "website": "https://preferredplumbingnv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.56,
+      "openingHours": null,
+      "lat": 36.12374,
+      "lon": -115.184,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 186,
+      "id": "ov-e7a8221c-913f-4370-a9c2-48cf49acdc74",
+      "name": "Cactus Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3330 E Tropicana Ave, Las Vegas, NV, 89121-7339",
+      "phone": null,
+      "email": null,
+      "website": "https://cactusplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.43,
+      "openingHours": null,
+      "lat": 36.10077,
+      "lon": -115.10295,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 187,
+      "id": "ov-6e002d5c-2e64-4ce3-a95d-94995a91e3a6",
+      "name": "Nv Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4760 S Pecos Rd Ste 203, Las Vegas, NV, 89121-5828",
+      "phone": "(702) 502-8735",
+      "email": null,
+      "website": "http://www.nvplumbing.site/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.42,
+      "openingHours": null,
+      "lat": 36.10256,
+      "lon": -115.10022,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 188,
+      "id": "ov-1422b010-91f7-4183-92bb-88913d349d9b",
+      "name": "Arturo The Plumber",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2113 Valley Dr, Las Vegas, NV, 89108-2868",
+      "phone": "(702) 569-7035",
+      "email": null,
+      "website": "http://www.arturotheplumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.26,
+      "openingHours": null,
+      "lat": 36.19758,
+      "lon": -115.19814,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 189,
+      "id": "ov-754fe47d-ff73-4d65-9e17-d549335cd0e4",
+      "name": "Impact Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4710 W Dewey Dr Ste 114, Las Vegas, NV, 89118",
+      "phone": "(702) 707-4044",
+      "email": "info@justcallimpact.com",
+      "website": "http://justcallimpact.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.8,
+      "openingHours": null,
+      "lat": 36.08889,
+      "lon": -115.20512,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 190,
+      "id": "ov-aeceaf55-5fc0-4359-bc9d-0ea7bda0a6d4",
+      "name": "Optimus Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5440 Cameron St Ste 102, Las Vegas, NV, 89118",
+      "phone": "(702) 771-5110",
+      "email": "info@optimusplumbingllc.com",
+      "website": "https://optimusplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.74,
+      "openingHours": null,
+      "lat": 36.09108,
+      "lon": -115.20282,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 191,
+      "id": "ov-52d08bcf-8438-4732-a1a9-989e8df7f8ab",
+      "name": "Call Of Dooty",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "1081 Timber Ridge Ct, Las Vegas, NV, 89110-2535",
+      "phone": "(702) 788-2513",
+      "email": "callofdooty702@gmail.com",
+      "website": "https://callofdooty702.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.52,
+      "openingHours": null,
+      "lat": 36.17941,
+      "lon": -115.05416,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 192,
+      "id": "ov-4074792e-b02b-4157-b1b3-6dccfb1efeef",
+      "name": "Dr. Cool Services",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3430 Karen Ave, Las Vegas, NV, 89121-1504",
+      "phone": "(702) 873-1800",
+      "email": "info@drcoolservices.com",
+      "website": "https://drcoolservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.3,
+      "openingHours": null,
+      "lat": 36.14095,
+      "lon": -115.09953,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 193,
+      "id": "ov-004ae9bf-a532-4fc9-ad94-97082f9b56db",
+      "name": "Resolution Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3065 N Rancho Dr #154, Las Vegas, NV, 89130",
+      "phone": "(725) 373-2471",
+      "email": "info@resolutionplumbinglv.com",
+      "website": "https://www.resolutionplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.3,
+      "openingHours": null,
+      "lat": 36.21494,
+      "lon": -115.21357,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 194,
+      "id": "ov-4ea2c55a-e044-4a3f-9fff-82ee6f328cb9",
+      "name": "ARS / Rescue Rooter Nevada",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4705 Copper Sage St, Las Vegas, NV, 89115",
+      "phone": null,
+      "email": null,
+      "website": "http://ars.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.78,
+      "openingHours": null,
+      "lat": 36.24548,
+      "lon": -115.07436,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 195,
+      "id": "ov-0c17f154-c89e-462e-a9a6-a287cd754e8b",
+      "name": "Airbender A/C Heating Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2925 E Patrick Ln Ste D, Las Vegas, NV, 89120",
+      "phone": "(702) 400-6873",
+      "email": "service@airbenderac.com",
+      "website": "https://g.co/kgs/FZrZHhS",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.84,
+      "openingHours": null,
+      "lat": 36.07851,
+      "lon": -115.11082,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 196,
+      "id": "ov-c2be7b07-3e5f-419a-8bf8-df151257a0ea",
+      "name": "Roto-Rooter Las Vegas, NV",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2901 S Highland Dr, Bldg 12C, Las Vegas, NV, 89109",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/lasvegas/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.68,
+      "openingHours": null,
+      "lat": 36.17156,
+      "lon": -115.13911,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 197,
+      "id": "ov-25e18be0-12c3-4490-808e-475d1582e779",
+      "name": "Big Town Mechanical",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2000 Western Ave, Las Vegas, NV, 89102-4619",
+      "phone": "(702) 382-3520",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.2,
+      "openingHours": null,
+      "lat": 36.14868,
+      "lon": -115.16494,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 198,
+      "id": "ov-142ac7cb-d506-4767-a731-b6fb0f6cbaa7",
+      "name": "El Plomero de Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "2324 Canosa Ave, Las Vegas, NV, 89104-4203",
+      "phone": "(702) 530-9044",
+      "email": "onsite@fixedleak.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.06,
+      "openingHours": null,
+      "lat": 36.14942,
+      "lon": -115.11292,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 199,
+      "id": "ov-5faad1ad-ef31-49d2-842f-b3b4e75a63e4",
+      "name": "Abraham Mechanical Services",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5360 Cameron St, Las Vegas, NV, 89118-2218",
+      "phone": "(702) 889-3500",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.84,
+      "openingHours": null,
+      "lat": 36.09243,
+      "lon": -115.20321,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 200,
+      "id": "ov-c35cda74-cd94-4999-a7ff-6103515a25b2",
+      "name": "D&S Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "Am Tax Services, 8630 W Cheyenne Ave, Las Vegas, NV, 89129-7260",
+      "phone": "(702) 506-6518",
+      "email": "mtplumlv@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.78,
+      "openingHours": null,
+      "lat": 36.2334,
+      "lon": -115.24651,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 201,
+      "id": "ov-68b1f659-39b4-4ee2-9376-60d8afccfb3f",
+      "name": "Canyon Plumbing Llc",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4094 Ponderosa Way, Las Vegas, NV, 89118-3013",
+      "phone": "(702) 919-4225",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.7,
+      "openingHours": null,
+      "lat": 36.08145,
+      "lon": -115.19436,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 202,
+      "id": "ov-0ee0ff3f-010a-4751-8817-92e888e35463",
+      "name": "Frontline Plumbing Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6380 McLeod Dr, Las Vegas, NV, 89120-4419",
+      "phone": "(725) 377-0429",
+      "email": "info@frontlineplumbinglv.com",
+      "website": "http://frontlineplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.56,
+      "openingHours": null,
+      "lat": 36.07321,
+      "lon": -115.1104,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 203,
+      "id": "ov-e3ee94ed-9731-48ce-a1d0-a0d428111ad4",
+      "name": "Restoration King",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6120 W Tropicana Ave Ste 190, Las Vegas, NV, 89103-4489",
+      "phone": "(702) 460-1545",
+      "email": null,
+      "website": "http://www.kingrestoration24.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.99,
+      "openingHours": null,
+      "lat": 36.1013,
+      "lon": -115.22594,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 204,
+      "id": "ov-901edfad-8c60-41f2-8ca0-6b797ee3a1cb",
+      "name": "Hi life plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "10338 Baby Bud St, Las Vegas, NV, 89183-4294",
+      "phone": "(808) 258-6623",
+      "email": "hilifeplumbing702@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.86,
+      "openingHours": null,
+      "lat": 36.00215,
+      "lon": -115.15147,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 205,
+      "id": "ov-2f30ae0b-f285-45d1-96ce-b1b804679c6d",
+      "name": "Downunder Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "7040 Laredo St Ste D, Las Vegas, NV, 89117-3044",
+      "phone": "(702) 556-9156",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.47,
+      "openingHours": null,
+      "lat": 36.14253,
+      "lon": -115.24543,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 206,
+      "id": "ov-434c26d3-c105-4449-a5e1-65127e8e8283",
+      "name": "Anytime Home Services Of Nevada",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "400 S 4th St Ste 500, Las Vegas, NV, 89101-6207",
+      "phone": "(702) 278-0547",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.18,
+      "openingHours": null,
+      "lat": 36.16601,
+      "lon": -115.14456,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 207,
+      "id": "ov-20e6cbd5-c244-441c-a918-490ed7e0cea1",
+      "name": "Goettl Air Conditioning And Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3110 Polaris Ave Ste 7, Las Vegas, NV, 89102-8359",
+      "phone": "(702) 685-4343",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.18,
+      "openingHours": null,
+      "lat": 36.13283,
+      "lon": -115.18678,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 208,
+      "id": "ov-d228d67f-87ff-4650-a0fc-0e2ebcfae053",
+      "name": "Halcyon Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "5415 Cameron St, Las Vegas, NV, 89118-2283",
+      "phone": "(702) 368-7540",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.83,
+      "openingHours": null,
+      "lat": 36.09154,
+      "lon": -115.20451,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 209,
+      "id": "ov-911c0554-042c-4b0b-aa58-3c8f5fc632c5",
+      "name": "J & S Mechanical",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "4510 Copper Sage St, Las Vegas, NV, 89115-1958",
+      "phone": "(702) 644-9350",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.78,
+      "openingHours": null,
+      "lat": 36.24226,
+      "lon": -115.07431,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 210,
+      "id": "ov-c3d9800a-615a-4619-96d5-63a4e67f1ea2",
+      "name": "On Call Plumbers in Las Vegas",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "6280 S Valley View Blvd, Las Vegas, NV, 89118-3809",
+      "phone": "(702) 500-0664",
+      "email": null,
+      "website": "http://plumbingcontractorslasvegasnv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.53,
+      "openingHours": null,
+      "lat": 36.07772,
+      "lon": -115.18884,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 211,
+      "id": "ov-b43841c4-1982-407d-8d9e-1fcb43c42103",
+      "name": "Pristine Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": null,
+      "phone": "(702) 955-6512",
+      "email": "pristineplumbinglv@gmail.com",
+      "website": "http://www.pristineplumbinglv.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.51,
+      "openingHours": null,
+      "lat": 36.3076,
+      "lon": -115.21558,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 212,
+      "id": "ov-28e2132e-e26a-48e3-a43f-1ac26d734fba",
+      "name": "Happy Home Services",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "3315 E Russell Rd Ste A4-453, Las Vegas, NV, 89120-3440",
+      "phone": "(702) 400-1489",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.31,
+      "openingHours": null,
+      "lat": 36.08602,
+      "lon": -115.10381,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 213,
+      "id": "ov-235d4ba8-28c4-4ca1-8076-bb69b07829e1",
+      "name": "Five Star Plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "9850 S Maryland Pkwy Ste A5-284, Las Vegas, NV, 89183-7146",
+      "phone": "(702) 462-9119",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.76,
+      "openingHours": null,
+      "lat": 36.01076,
+      "lon": -115.13407,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 214,
+      "id": "ov-c9e78788-40be-4d7b-beea-f3d5f432b234",
+      "name": "Line of Aces",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": "Code Ninjas, 7501 W Lake Mead Blvd, Las Vegas, NV, 89128-0274",
+      "phone": null,
+      "email": "info@lineofacesplumbing.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 25.44,
+      "openingHours": null,
+      "lat": 36.19545,
+      "lon": -115.25732,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 215,
+      "id": "ov-a87c28eb-4fcf-41cf-ad66-93348c859833",
+      "name": "ACE plumbing",
+      "niche": "plumbing",
+      "citySlug": "las-vegas",
+      "stateCode": "NV",
+      "address": null,
+      "phone": "(702) 801-1548",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 15.52,
+      "openingHours": null,
+      "lat": 36.09541,
+      "lon": -115.0434,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

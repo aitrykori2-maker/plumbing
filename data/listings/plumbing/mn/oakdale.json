@@ -14,9 +14,9 @@
     "lon": -92.9641,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 6,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-a6a5e480-444f-4fdf-9319-420ddfafaca5",
+      "name": "Ray Vin Zant Plumbing",
+      "niche": "plumbing",
+      "citySlug": "oakdale",
+      "stateCode": "MN",
+      "address": "1355 Geneva Ave N, Oakdale, MN, 55128-5706",
+      "phone": "(651) 644-2700",
+      "email": "info@rayvinzantplumbing.com",
+      "website": "http://www.rayvinzantplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.33,
+      "openingHours": null,
+      "lat": 44.96789,
+      "lon": -92.98424,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-41560c26-2930-411f-bc0d-4f99231fe603",
       "name": "Tony's Plumbing & Heating",
       "niche": "plumbing",
@@ -64,31 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 3,
-      "id": "ov-a6a5e480-444f-4fdf-9319-420ddfafaca5",
-      "name": "Ray Vin Zant Plumbing",
-      "niche": "plumbing",
-      "citySlug": "oakdale",
-      "stateCode": "MN",
-      "address": "1355 Geneva Ave N, Oakdale, MN, 55128-5706",
-      "phone": "(651) 644-2700",
-      "email": null,
-      "website": "http://www.rayvinzantplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.33,
-      "openingHours": null,
-      "lat": 44.96789,
-      "lon": -92.98424,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-ff0adbfa-bcd1-4a16-b1fa-bf83b770f49e",
-      "name": "Vinzant Plumbing and Heating",
-      "niche": "plumbing",
-      "citySlug": "oakdale",
-      "stateCode": "MN",
-      "address": "1355 Geneva Ave N, Oakdale, MN, 55128",
-      "phone": "(651) 644-2700",
-      "email": "info@rayvinzantplumbing.com",
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 42.69,
-      "openingHours": null,
-      "lat": 44.96778,
-      "lon": -92.98425,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102893398493144",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-452efe8c-29f2-42fb-b3c6-b23e075304ac",
       "name": "Roto-Rooter Oakdale, MN",
       "niche": "plumbing",
@@ -183,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterOakdaleMN/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

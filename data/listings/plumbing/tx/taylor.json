@@ -14,9 +14,9 @@
     "lon": -97.4234,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "website": "https://www.rodplumbingtexas.com/taylor-tx/",
       "rating": null,
       "reviewCount": 0,
-      "score": 68.54,
+      "score": 69.54,
       "openingHours": "Mo-Fr 08:00-17:00",
       "lat": 30.47894,
       "lon": -97.42857,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/101706201655205",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,35 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1546801452099814",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
-      "id": "ov-9ad71740-3da4-499e-8234-11690e865731",
-      "name": "Johnny Kurten Plumbing Education",
-      "niche": "plumbing",
-      "citySlug": "taylor",
-      "stateCode": "TX",
-      "address": "1050 S State Highway 95, Taylor, TX, 76574-5056",
-      "phone": "(512) 923-1085",
-      "email": "johnny@txplumberprep.com",
-      "website": "http://www.txplumberprep.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.94,
-      "openingHours": null,
-      "lat": 30.63288,
-      "lon": -97.43337,
-      "categories": [
-        "test_preparation"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1412864812361061",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
       "id": "ov-61ad9c65-ba33-43fe-a9b6-9a5a1590ac93",
       "name": "Coppera Plumbing & Commercial Services",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-d7255153-3c1f-4c29-930a-180bf8526505",
       "name": "Beyond Wow Plumbing & Drains",
       "niche": "plumbing",
@@ -132,14 +108,14 @@
       "lat": 30.57129,
       "lon": -97.41116,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d7bd5f50-4e7e-4b92-a17c-18d5073cdad7",
       "name": "Plumbing Outfitters",
       "niche": "plumbing",
@@ -160,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-2540373f-5ddd-48d0-bf6a-cbd37e36fe62",
       "name": "Jl Phelps & Associates Plumbing And Mechanical, Llc",
       "niche": "plumbing",
@@ -184,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-e38b5c5a-b815-4d80-88fb-938f0baaf378",
-      "name": "Lynch Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "taylor",
-      "stateCode": "TX",
-      "address": "101 CO Road 129, Taylor, TX, 76574",
-      "phone": "(512) 450-3416",
-      "email": null,
-      "website": "http://www.lynchplumbingtx.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.35,
-      "openingHours": null,
-      "lat": 30.49244,
-      "lon": -97.49658,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "id": "ov-250e466a-6902-4831-93c6-e358b28ff1d1",
       "name": "Star Tech Service, Llc",
       "niche": "plumbing",
@@ -232,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "ov-cb91e46c-6c1b-48f0-a6b0-d5f6d2c59759",
       "name": "Hambone Plumbing and Septic Pumping",
       "niche": "plumbing",
@@ -255,32 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/113159143463795",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-672a0cb9-dec3-4fe7-85a4-28a634246264",
-      "name": "S & D Commercial Services",
-      "niche": "plumbing",
-      "citySlug": "taylor",
-      "stateCode": "TX",
-      "address": "421 Talbot St Ste C, Taylor, TX, 76574-3559",
-      "phone": "(512) 782-8360",
-      "email": null,
-      "website": "http://www.sdcommercialservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.38,
-      "openingHours": null,
-      "lat": 30.57126,
-      "lon": -97.41105,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

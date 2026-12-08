@@ -14,9 +14,9 @@
     "lon": -75.9267,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 25,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 21,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-d094c754-93ba-41b9-91e2-418768792c9c",
+      "name": "Berks Plumbing & HVAC Specialist",
+      "niche": "plumbing",
+      "citySlug": "reading",
+      "stateCode": "PA",
+      "address": "201 E Bellevue Ave, Reading, PA, 19605-1733",
+      "phone": "(484) 332-3573",
+      "email": "support@berksplumbingspecialist.net",
+      "website": "https://berksplumbingspecialist.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.05,
+      "openingHours": null,
+      "lat": 40.38922,
+      "lon": -75.92024,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-1054aea6-68f8-496f-b86e-7fe93ea75e01",
       "name": "M D Farrell Inc",
       "niche": "plumbing",
@@ -63,11 +87,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/260216877330755",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "ov-7d67eea6-18f9-4821-80b5-7faf40e8fcef",
+      "name": "Freedom Plumbing and Drain",
+      "niche": "plumbing",
+      "citySlug": "reading",
+      "stateCode": "PA",
+      "address": "550 Kenhorst Plaza, Reading, PA, 19607",
+      "phone": "(610) 714-1675",
+      "email": "freedomplumbinganddrain@gmail.com",
+      "website": "http://www.freedomplumbinganddrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.98,
+      "openingHours": null,
+      "lat": 40.29786,
+      "lon": -75.95452,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-e50f31c3-2c0d-4ccf-8ad1-a6a5b37f44d7",
       "name": "Close Comfort Plumbing Heating & Cooling Llc",
       "niche": "plumbing",
@@ -88,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "id": "ov-3a03f172-3a71-4876-9bf0-f5e59f453718",
       "name": "Roto-rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
@@ -112,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 7,
       "id": "ov-86b971b5-7b9c-4208-beef-7ed6d225ffc3",
       "name": "Rescue One Plumbing",
       "niche": "plumbing",
@@ -136,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-ad42c9ff-1d14-4e6e-aeeb-e0ce0090c21d",
       "name": "Service 360 Group Heating, AC, Electrical, and Plumbing Repair",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-d74f2ec9-d917-465d-a7a0-ead728d95b84",
       "name": "Xpress Plumbing and Heating",
       "niche": "plumbing",
@@ -184,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-13bb262c-8cc7-4b93-bf52-66318d597e8f",
       "name": "LINCOLN PLUMBING & HEATING CO INC",
       "niche": "plumbing",
@@ -208,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-999a0375-126c-4111-bd5a-09cce8158436",
       "name": "The Plumbing Works",
       "niche": "plumbing",
@@ -232,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "ov-d5565542-9507-42e7-9d37-ee46641505c6",
       "name": "JB Plumbing HVAC & Construction Division",
       "niche": "plumbing",
@@ -252,14 +300,14 @@
       "lat": 40.34371,
       "lon": -75.87213,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": "ov-ce273880-05d1-492b-9879-1a8376ac0b7c",
       "name": "Jud Firestone Plumbing",
       "niche": "plumbing",
@@ -280,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": "ov-ca8e8a5b-3e8b-4c2c-89b6-afd100d1673c",
       "name": "Steiner Jack Plumbing, Heating & Cooling LLC",
       "niche": "plumbing",
@@ -304,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-9ebcfc14-2ad5-4c19-8405-31fb090ae717",
-      "name": "Talarico Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "112 New Holland Ave, Reading, PA, 19607",
-      "phone": "(610) 777-9331",
-      "email": null,
-      "website": "http://talaricoplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.04,
-      "openingHours": null,
-      "lat": 40.30151,
-      "lon": -75.96899,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-8f39bc5b-558e-47e1-a000-623d19277ea2",
       "name": "UGI Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -352,31 +376,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-3e384db3-564e-4500-aed6-cb8a189fa3ba",
-      "name": "Zynex Plumbing & HVAC",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "2395 Lancaster Pike Fl 1, Reading, PA, 19607",
-      "phone": "(484) 332-3573",
-      "email": null,
-      "website": "https://zynexplumbinghvac.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.9,
-      "openingHours": null,
-      "lat": 40.3004,
-      "lon": -75.99012,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/zynexplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
@@ -400,34 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 17,
-      "id": "ov-7d67eea6-18f9-4821-80b5-7faf40e8fcef",
-      "name": "Freedom Plumbing and Drain",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "550 Kenhorst Plaza, Reading, PA, 19607",
-      "phone": "(610) 714-1675",
-      "email": null,
-      "website": "https://www.facebook.com/Freedom-Plumbing-and-Drain-103994268200768",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.98,
-      "openingHours": null,
-      "lat": 40.29786,
-      "lon": -75.95452,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-7c9a0f18-ed41-42dd-a5ae-659da4fc952d",
       "name": "Sunrise Plumbing, Heating, and Cooling",
       "niche": "plumbing",
@@ -444,38 +420,14 @@
       "lat": 40.37646,
       "lon": -75.99227,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
-      "id": "ov-39156781-188b-4773-9fd3-52753b073d51",
-      "name": "CC&M Plumbing HVAC Electrical",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "PO Box 13025, Reading, PA, 19612",
-      "phone": "(610) 370-9907",
-      "email": null,
-      "website": "https://www.ccmserviceinc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.05,
-      "openingHours": null,
-      "lat": 40.33569,
-      "lon": -75.92682,
-      "categories": [
-        "home_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/ccmservices2",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-750d926f-a5a0-45ae-ae20-9d27e451365b",
       "name": "Scott Fick Plumbing, Heating and Cooling",
       "niche": "plumbing",
@@ -495,35 +447,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158176424363767",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
-      "id": "ov-d094c754-93ba-41b9-91e2-418768792c9c",
-      "name": "Berks Plumbing & HVAC Specialist",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "201 E Bellevue Ave, Reading, PA, 19605-1733",
-      "phone": "(484) 332-3573",
-      "email": "support@berksplumbingspecialist.net",
-      "website": "https://berksplumbingspecialist.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.11,
-      "openingHours": null,
-      "lat": 40.38922,
-      "lon": -75.92024,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/501928926343075",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-73ba368d-ce6a-43be-99b0-4ce5bfab837e",
       "name": "Badinger Plumbing Inc",
       "niche": "plumbing",
@@ -544,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-55e972fa-2ad9-47b3-93e6-6610c4b03be4",
-      "name": "Freedom Plumbing and HVAC",
-      "niche": "plumbing",
-      "citySlug": "reading",
-      "stateCode": "PA",
-      "address": "24 Pinehurst Ct, Reading, PA, 19607",
-      "phone": "(610) 714-1675",
-      "email": "freedomplumbinganddrain@gmail.com",
-      "website": "http://www.freedomplumbinganddrain.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.45,
-      "openingHours": null,
-      "lat": 40.27954,
-      "lon": -75.91615,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103994268200768",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-0c2988c1-fec7-47a5-bcbd-802673e3b3ea",
       "name": "Roto-Rooter Reading, PA",
       "niche": "plumbing",
@@ -591,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterReadingPA/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-ee21757e-40bb-4efe-bed9-e079eec21e74",
       "name": "Memmo Plumbing and Mechanical",
       "niche": "plumbing",
@@ -615,8 +519,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1390576077468416",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

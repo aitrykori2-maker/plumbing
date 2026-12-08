@@ -14,33 +14,33 @@
     "lon": -83.2129,
     "timezone": "America/Detroit"
   },
-  "totalBusinesses": 10,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-9432c2db-5f5b-45d0-81ca-34855aba77fb",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "id": "ov-1a97febc-a255-460c-a977-0a4a4e591172",
+      "name": "Roto-Rooter Dearborn, MI",
       "niche": "plumbing",
       "citySlug": "dearborn",
       "stateCode": "MI",
-      "address": "930 Mason Street, Dearborn, MI, 48124",
+      "address": "930 Mason St, Ste 1210, Dearborn, MI, 48124",
       "phone": "(313) 208-7658",
       "email": null,
-      "website": "https://www.rotorooter.com/dearbornmi/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
+      "website": "https://www.rotorooter.com/dearbornmi/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.31,
+      "score": 56.28,
       "openingHours": null,
-      "lat": 42.30644,
-      "lon": -83.24655,
+      "lat": 42.32226,
+      "lon": -83.17631,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.linkedin.com/company/roto-rooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/203316912866472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,35 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1282978324901749",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-1a97febc-a255-460c-a977-0a4a4e591172",
-      "name": "Roto-Rooter Dearborn, MI",
-      "niche": "plumbing",
-      "citySlug": "dearborn",
-      "stateCode": "MI",
-      "address": "930 Mason St, Ste 1210, Dearborn, MI, 48124",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/dearbornmi/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.68,
-      "openingHours": null,
-      "lat": 42.32226,
-      "lon": -83.17631,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterDearbornMI/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-e33deb04-404f-4939-8571-51dfbc2d7295",
       "name": "Arrowhead Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-e303a136-e751-460c-853b-85f5685bde5c",
       "name": "Tamer Plumbing",
       "niche": "plumbing",
@@ -232,31 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
-      "id": "ov-fee92710-71b6-4841-bd0c-3a3db17a9418",
-      "name": "IB Lighting and Plumbing",
-      "niche": "plumbing",
-      "citySlug": "dearborn",
-      "stateCode": "MI",
-      "address": "5824 Chase Rd, Dearborn, MI",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 36.29,
-      "openingHours": null,
-      "lat": 42.3314,
-      "lon": -83.18581,
-      "categories": [
-        "ev_charging_station"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

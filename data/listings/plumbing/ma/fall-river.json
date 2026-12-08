@@ -14,36 +14,12 @@
     "lon": -71.1014,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 12,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-34e399cf-fe1a-4ead-b7eb-75a00e7d0384",
-      "name": "Plumbers' Supply Co.",
-      "niche": "plumbing",
-      "citySlug": "fall-river",
-      "stateCode": "MA",
-      "address": "555 Rodman St, Fall River, MA, 02721",
-      "phone": "(508) 675-7478",
-      "email": "info@plumberssupplyco.com",
-      "website": "http://www.plumberssupplyco.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.47,
-      "openingHours": null,
-      "lat": 41.69331,
-      "lon": -71.1516,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/159635827392586",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-bc244a9e-d0e1-437b-b41f-cf6d5718de68",
       "name": "Sardinha M & Son Plumbing & Heating",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-ede73b65-9b2c-4797-bf04-a6cf40fda539",
       "name": "First Choice Plumbing & Heating",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-b161e2e0-4441-4cc0-8f53-93e00924697c",
       "name": "Atco Plumbing & Mechanical Llc",
       "niche": "plumbing",
@@ -112,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "osm-node-4365473687",
       "name": "Don's Plumbing And Heating LLC",
       "niche": "plumbing",
@@ -127,19 +103,19 @@
       "website": "https://donsplumbingandheating.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 51.13,
+      "score": 52.03,
       "openingHours": null,
       "lat": 41.70508,
       "lon": -71.14425,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "openstreetmap",
       "sourceUrl": "https://www.openstreetmap.org/node/4365473687",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-42e7d70f-f4e8-4252-bddd-7e2b9da34ec9",
       "name": "Dancor Plumbing And Heating",
       "niche": "plumbing",
@@ -160,34 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
-      "id": "ov-bc4977b4-d962-42d9-99bb-ed6bba04537f",
-      "name": "O'brien's Plumbing & Heating",
+      "rank": 6,
+      "id": "ov-7d573b25-76ae-4075-acf2-23a888cb63b2",
+      "name": "O'brien Plumbing & Heating",
       "niche": "plumbing",
       "citySlug": "fall-river",
       "stateCode": "MA",
-      "address": "63 Alden St, Fall River, MA, 02723-1703",
+      "address": "59 Turner St, Fall River, MA, 02720-2517",
       "phone": "(508) 679-3368",
       "email": null,
       "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 48.19,
+      "score": 48.16,
       "openingHours": null,
-      "lat": 41.68924,
-      "lon": -71.1375,
+      "lat": 41.71213,
+      "lon": -71.15455,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-74e92e81-7d08-4733-b41d-0dfb95baf9a7",
       "name": "Competitive Plumbing Inc",
       "niche": "plumbing",
@@ -204,14 +180,14 @@
       "lat": 41.70414,
       "lon": -71.14412,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-74e34b55-a645-4637-ad51-bda1147ea83f",
       "name": "Gem Plumbing And Heating",
       "niche": "plumbing",
@@ -232,34 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-7d573b25-76ae-4075-acf2-23a888cb63b2",
-      "name": "O'brien Plumbing & Heating",
-      "niche": "plumbing",
-      "citySlug": "fall-river",
-      "stateCode": "MA",
-      "address": "59 Turner St, Fall River, MA, 02720-2517",
-      "phone": "(508) 679-3368",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.06,
-      "openingHours": null,
-      "lat": 41.71213,
-      "lon": -71.15455,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 9,
       "id": "ov-bec3a386-eadc-4952-a17d-6c9f432a7599",
       "name": "Couto Plumbing & Heating",
       "niche": "plumbing",
@@ -280,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "ov-e0dab924-192b-4283-9fe5-4a1e4ff1187a",
       "name": "Aguiar Plumbing and Heating",
       "niche": "plumbing",
@@ -303,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/102538947987234",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

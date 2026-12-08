@@ -14,9 +14,9 @@
     "lon": -80.393,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 21,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 19,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,8 +39,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116478095078790",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,10 +112,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
+      "id": "ov-d08563e8-3eed-478d-a369-7b3b5136fa35",
+      "name": "A+ Plumbing Services, Inc",
+      "niche": "plumbing",
+      "citySlug": "vero-beach",
+      "stateCode": "FL",
+      "address": "3226 1st Rd, Vero Beach, FL, 32968",
+      "phone": "(772) 532-7676",
+      "email": "aplusvero@att.net",
+      "website": "http://aplusplumbingfl.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.57,
+      "openingHours": null,
+      "lat": 27.60286,
+      "lon": -80.41968,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 6,
       "id": "ov-51f893eb-0c7c-461a-9c3d-7eb3178de3fd",
       "name": "Little Bear Plumbing, Inc.",
       "niche": "plumbing",
@@ -135,11 +159,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1510005375966209",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-be2d2b3b-e776-415b-ba28-33b09c829a5c",
       "name": "ARS / Rescue Rooter Vero Beach",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-310d6cba-7c2e-4ed5-9b05-a03327e5321c",
       "name": "Bobby's Plumbing, Inc.",
       "niche": "plumbing",
@@ -184,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-262f5ead-1ab7-4851-8139-25d82fa14e26",
       "name": "Freedom Air And Plumbing",
       "niche": "plumbing",
@@ -208,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-037df3ff-2f45-410b-985f-cc1b95f05a05",
       "name": "Del-Air Heating, Air Conditioning and Plumbing",
       "niche": "plumbing",
@@ -232,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-0aa9596f-f483-481a-b7b7-f1d35301b638",
       "name": "Ace Plumbing Inc",
       "niche": "plumbing",
@@ -256,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-05c036a2-642a-4985-8c61-20625a98099c",
       "name": "Southern Plumbing Inc.",
       "niche": "plumbing",
@@ -280,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-ca611c12-327d-42db-9f88-da2954da29c4",
       "name": "Hebert Plumbing Contractor Septic Services",
       "niche": "plumbing",
@@ -304,31 +328,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 13,
-      "id": "ov-bd61ec5f-2837-4942-b4b1-3e9d5d5e0291",
-      "name": "H&H Plumbing",
-      "niche": "plumbing",
-      "citySlug": "vero-beach",
-      "stateCode": "FL",
-      "address": "970 18th Ave SW, Vero Beach, FL, 32962",
-      "phone": "(772) 778-3194",
-      "email": null,
-      "website": "http://besharpcallharp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.91,
-      "openingHours": null,
-      "lat": 27.58562,
-      "lon": -80.40447,
-      "categories": [
-        "backflow_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 14,
@@ -352,7 +352,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 15,
@@ -376,58 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 16,
-      "id": "ov-d08563e8-3eed-478d-a369-7b3b5136fa35",
-      "name": "A+ Plumbing Services, Inc",
-      "niche": "plumbing",
-      "citySlug": "vero-beach",
-      "stateCode": "FL",
-      "address": "3226 1st Rd, Vero Beach, FL, 32968",
-      "phone": "(772) 532-7676",
-      "email": null,
-      "website": "http://aplusplumbingfl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.57,
-      "openingHours": null,
-      "lat": 27.60286,
-      "lon": -80.41968,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 17,
-      "id": "ov-6e9848b8-fd9c-4876-8c96-96ca74eb4075",
-      "name": "A Plus Plumbing Services",
-      "niche": "plumbing",
-      "citySlug": "vero-beach",
-      "stateCode": "FL",
-      "address": "3226 1st Rd, Vero Beach, FL, 32968-2526",
-      "phone": "(772) 532-7676",
-      "email": "aplusvero@att.net",
-      "website": "http://aplusplumbingfl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.42,
-      "openingHours": null,
-      "lat": 27.60235,
-      "lon": -80.41972,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/879494692099731",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
       "id": "ov-a0d8af1e-cf3e-4fa0-9b76-feb0cdeb18b8",
       "name": "All Star Plumbing Inc",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-07ed0b97-a9fd-445b-ad8e-d5c62ed2ac91",
       "name": "Lowery's Plumbing and Leak Detection LLC",
       "niche": "plumbing",
@@ -472,10 +424,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": "https://www.twitter.com/lowerysplumbing",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "ov-e36eecc2-dd12-41c7-9e8e-47a389872eb4",
       "name": "Mac 5 Services",
       "niche": "plumbing",
@@ -496,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-8c9f18cd-61d3-4191-8b6f-5273540b8afc",
       "name": "Wood Plumbing",
       "niche": "plumbing",
@@ -519,8 +471,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/589807430885105",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

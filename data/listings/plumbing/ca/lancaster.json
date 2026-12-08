@@ -14,9 +14,9 @@
     "lon": -118.1753,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 33,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 28,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106834764718515",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116602087973058",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,59 +111,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1506828472872755",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-4a4b8acb-420a-42ac-b984-3b9a7bbaff51",
-      "name": "Aguirre Plumbing",
+      "id": "ov-4f41ab98-5aff-493c-bb68-7e20d605db9f",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
       "niche": "plumbing",
       "citySlug": "lancaster",
       "stateCode": "CA",
-      "address": "44267 11th St E, Lancaster, CA, 93535",
-      "phone": "(661) 510-9295",
-      "email": "edwin@aguirreplumbing.com",
-      "website": "http://aguirreplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 66,
-      "openingHours": null,
-      "lat": 34.68765,
-      "lon": -118.10995,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
-      "id": "ov-7a48e1b7-6351-4833-900f-e5b4ca5fb76d",
-      "name": "Alex Sanitation & Plumbing",
-      "niche": "plumbing",
-      "citySlug": "lancaster",
-      "stateCode": "CA",
-      "address": "323 E Avenue L4, Lancaster, CA, 93535",
-      "phone": "(661) 942-2306",
+      "address": "323 E Ave L4, Lancaster, CA, 93535",
+      "phone": "(661) 206-2799",
       "email": "todd@rotoco.com",
-      "website": "http://alexsanitation.com/",
+      "website": "https://rotorooterca.com/plumber/lancaster-ca/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.98,
       "openingHours": null,
-      "lat": 34.65712,
-      "lon": -118.12505,
+      "lat": 34.65677,
+      "lon": -118.12506,
       "categories": [
-        "home_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "ov-aea2ecf7-4a42-4a70-a6e8-5a52e42322c4",
       "name": "Keith's Plumbing",
       "niche": "plumbing",
@@ -183,35 +159,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154932554610758",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
-      "id": "ov-28527332-4887-409b-b3e1-0868d2642cf5",
-      "name": "Barajas Pool and Spa Plumbing and Repair",
+      "rank": 7,
+      "id": "ov-713cb466-1bff-477e-896e-b68aa3f72a91",
+      "name": "Aguirre Plumbing",
       "niche": "plumbing",
       "citySlug": "lancaster",
       "stateCode": "CA",
-      "address": "45124 93rd St W, Lancaster, CA, 93536",
-      "phone": "(661) 917-9524",
-      "email": "barajaspoolandspa@gmail.com",
-      "website": "http://barajaspoolsandspas.com/",
+      "address": "44333 Rucker St, Lancaster, CA, 93535",
+      "phone": "(661) 510-9295",
+      "email": "edwin@aguirreplumbing.com",
+      "website": "http://aguirreplumbing.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 65.5,
+      "score": 65.69,
       "openingHours": null,
-      "lat": 34.70283,
-      "lon": -118.29526,
+      "lat": 34.689,
+      "lon": -118.0764,
       "categories": [
-        "swimming_pool"
+        "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/192034537862620",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-cb8c5d8b-32c6-4eee-b1d3-465986aa9da5",
       "name": "All Heart Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -232,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-f875b5fd-055d-45ab-980f-89dd107469a4",
       "name": "Roto-Rooter Plumbing & Drain Services",
       "niche": "plumbing",
@@ -256,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-9f15ff1c-d2ab-41c5-bb10-1237a9e95462",
       "name": "Daryl's Plumbing",
       "niche": "plumbing",
@@ -279,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/208064189332935",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-ce8bf48a-5ead-4fb8-95de-53c2abc53bbe",
       "name": "On Call Plumbing",
       "niche": "plumbing",
@@ -303,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/458941207627897",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-e24ea8bb-1930-4b22-acd9-fcdf8a8f9d4c",
       "name": "LOS ANGELES PLUMBING",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-9346f41d-98d5-4e76-943e-e6aa18b72a28",
       "name": "Arctic Air & Plumbing",
       "niche": "plumbing",
@@ -351,35 +327,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/arcticairav/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 15,
-      "id": "ov-48bc9a46-4d86-4bdc-97d7-a2931b060c4f",
-      "name": "Roto-Rooter",
-      "niche": "plumbing",
-      "citySlug": "lancaster",
-      "stateCode": "CA",
-      "address": "42157 12th St W, Lancaster, CA, 93534",
-      "phone": "(661) 948-1048",
-      "email": null,
-      "website": "https://www.rotorooter.com/lancasterca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.06,
-      "openingHours": null,
-      "lat": 34.64918,
-      "lon": -118.15244,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-7dbc083a-c12f-413d-8905-087576321f1a",
       "name": "Lancaster Plumbing | TWS Plumbing Inc",
       "niche": "plumbing",
@@ -400,34 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-6c9703ab-4871-4763-8f4e-3cbbcc7b3ee8",
-      "name": "Blue Muscle Plumbing And Rooter Service",
-      "niche": "plumbing",
-      "citySlug": "lancaster",
-      "stateCode": "CA",
-      "address": "44922 12th St E, Lancaster, CA, 93535",
-      "phone": "(661) 409-8844",
-      "email": null,
-      "website": "https://blue-muscle-plumbing-and-rooter-service.business.site/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.98,
-      "openingHours": null,
-      "lat": 34.69927,
-      "lon": -118.10852,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 15,
       "id": "ov-eaa06a13-6d4a-41a5-b8b3-46b974cc75b4",
       "name": "Brothers Plumbing And Septic",
       "niche": "plumbing",
@@ -448,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "ov-3c18d491-2296-442b-9ece-ec1c37ea3e1c",
       "name": "McDermott Plumbing",
       "niche": "plumbing",
@@ -472,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": "ov-7f85da60-b926-4909-b3a6-c56b4009c431",
       "name": "J.W. Plumbing & Drain",
       "niche": "plumbing",
@@ -495,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/393503444177023",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 18,
       "id": "ov-b7f028af-790d-4354-b223-52b04828b79f",
       "name": "Goodwill Plumbing",
       "niche": "plumbing",
@@ -520,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 19,
       "id": "ov-aa3efaa7-aec7-4222-856b-597db747b173",
       "name": "O'Boy Plumbing",
       "niche": "plumbing",
@@ -544,34 +472,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
-      "id": "ov-4f41ab98-5aff-493c-bb68-7e20d605db9f",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "lancaster",
-      "stateCode": "CA",
-      "address": "323 E Ave L4, Lancaster, CA, 93535",
-      "phone": "(661) 206-2799",
-      "email": null,
-      "website": "https://rotorooterca.com/plumber/lancaster-ca/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.89,
-      "openingHours": null,
-      "lat": 34.65677,
-      "lon": -118.12506,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "id": "ov-f205c014-7379-4b37-a852-83528a8b0dd9",
       "name": "Beckett Plumbing",
       "niche": "plumbing",
@@ -592,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": "ov-d0f0f074-148a-4f25-a82a-2892a2f9d0bb",
       "name": "C & C Plumbing Inc.",
       "niche": "plumbing",
@@ -616,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 22,
       "id": "ov-7fb9511f-8abe-4108-bfbb-29b792a37a15",
       "name": "Patriot Plumbing",
       "niche": "plumbing",
@@ -640,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 23,
       "id": "ov-e953881b-8a8d-4477-a0dc-db11a6e71a41",
       "name": "Hydro Jetting Econo",
       "niche": "plumbing",
@@ -664,34 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
-      "id": "ov-02d6faa2-ef8f-4d4b-b85f-5f88f9044399",
-      "name": "Barajas Pool And Spa Plumbing, Concrete And Repair Inc.",
-      "niche": "plumbing",
-      "citySlug": "lancaster",
-      "stateCode": "CA",
-      "address": "44309 Sundell Ave, Lancaster, CA, 93536-5954",
-      "phone": "(661) 917-9524",
-      "email": "barajaspoolandspa@gmail.com",
-      "website": "http://www.barajaspoolandspa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 46.83,
-      "openingHours": null,
-      "lat": 34.68777,
-      "lon": -118.17152,
-      "categories": [
-        "swimming_pool"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1243477368999399",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 29,
+      "rank": 24,
       "id": "ov-4cea4a64-0d7d-4c03-9a04-12380c03a814",
       "name": "Abe Lincoln Plumbing",
       "niche": "plumbing",
@@ -708,14 +588,14 @@
       "lat": 34.65203,
       "lon": -118.1462,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "id": "ov-029985a7-b5d4-41c2-81b2-4772139d09cb",
       "name": "Wolf Rooter Service",
       "niche": "plumbing",
@@ -735,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/162423687110796",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "id": "ov-b51c55a4-c616-4cc2-a559-4d5113f6c6f1",
       "name": "Roto-Rooter Lancaster, CA",
       "niche": "plumbing",
@@ -759,11 +639,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooter",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "id": "ov-b694bd3e-a933-4634-a3a8-26ebc60a2a05",
       "name": "A V Water Heaters And Plumbing",
       "niche": "plumbing",
@@ -783,11 +663,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1001788286526585",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "id": "ov-a550d531-e5a4-4d8c-9cd1-817648fcbf38",
       "name": "Absolute Best Service Plumbing Inc.",
       "niche": "plumbing",
@@ -807,8 +687,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111871988643765",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -98.5253,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 213,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -31,16 +31,16 @@
       "website": "https://www.patriotplumbing-tx.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 70.29,
+      "score": 71.29,
       "openingHours": "24/7",
       "lat": 29.53857,
       "lon": -98.56845,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104931147558611",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/rotorooterplumbing/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -111,8 +111,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/776193582502189",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
+      "id": "ov-87a4cfce-cc1c-4b3c-9aee-c6749bf393c7",
+      "name": "Arnold Moos Company Plumbing Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "11326 I-35, San Antonio, TX, 78233",
+      "phone": "(210) 655-5112",
+      "email": "jimm@arnoldmoos.com",
+      "website": "https://www.arnoldmoos.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.27,
+      "openingHours": null,
+      "lat": 29.54232,
+      "lon": -98.3742,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-320e3d57-be8b-4490-a8e4-de428f97278f",
       "name": "Richard's Plumbing & Repair",
       "niche": "plumbing",
@@ -160,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "ov-8e3fbe30-cf53-4ac4-9a5b-883d0a32366f",
       "name": "Alamo Plumbing Solutions",
       "niche": "plumbing",
@@ -183,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/227719593957409",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "ov-30338d90-d261-4cc3-b023-d1d167cf0410",
       "name": "Roland's Plumbing Service",
       "niche": "plumbing",
@@ -207,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/249096378628157",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "ov-68ad6f4f-933b-48b4-993a-b856cccffd8a",
       "name": "All Plumbing Services",
       "niche": "plumbing",
@@ -231,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/191772334198346",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "ov-e1842386-3675-4169-978b-83002b457786",
       "name": "Advanced Flow Technologies",
       "niche": "plumbing",
@@ -255,11 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/577694975610472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-0ef75556-f5c4-401a-a570-a045b383e789",
       "name": "Ady's Plumbing",
       "niche": "plumbing",
@@ -279,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/407771325751408",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-bac2fadd-6b15-4ef6-8db1-cfd75ff5c0ab",
       "name": "Plumbing Concepts",
       "niche": "plumbing",
@@ -303,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156696197703361",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "ov-12aa72b1-b233-457f-9f60-825a051af42f",
       "name": "Barraza Plumbing",
       "niche": "plumbing",
@@ -328,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "ov-108c633e-f6c1-4346-9298-bb6644a1ef78",
       "name": "Morrison Supply",
       "niche": "plumbing",
@@ -351,11 +375,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/134793683237269",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "ov-fee4cfa5-9bdf-4b24-ad1b-154711c7917b",
       "name": "Ethos Inc.",
       "niche": "plumbing",
@@ -375,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/238752619328701",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "ov-2cda007a-5394-4696-85e8-66d0895ed4fa",
       "name": "Comfort-Air Engineering & Primo Plumbing",
       "niche": "plumbing",
@@ -399,11 +423,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/116983195028601",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "ov-e4756c45-ef94-4f39-b95d-129a14a13a8f",
       "name": "Richard's Plumbing",
       "niche": "plumbing",
@@ -424,10 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-9b78fbd7-8c7c-42c8-8abb-fb8e8a9fee95",
       "name": "MMR Plumbing LLC",
       "niche": "plumbing",
@@ -447,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105863818846565",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-ff669606-e06a-4faa-812a-35f989cb2b6e",
       "name": "Drain Power Plumbing & Electrical",
       "niche": "plumbing",
@@ -471,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/492487327282328",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-34bf7113-9f6a-414a-979b-dc8ddd3886de",
       "name": "Longoria Tunneling and Plumbing Services",
       "niche": "plumbing",
@@ -495,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1299916483203592",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-454e0100-1fe7-4beb-86be-48ac544a000d",
       "name": "Gill Plumbing Services",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-08087114-0f71-40d9-8c6a-15c45fae177f",
       "name": "Hydrostatic Plumbing & Air",
       "niche": "plumbing",
@@ -543,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/106983448764490",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-e9d78bc7-064e-4f9c-94be-b009aa68fd27",
       "name": "Premier PROS Plumbing & HVAC",
       "niche": "plumbing",
@@ -564,14 +588,14 @@
       "lat": 29.38559,
       "lon": -98.40456,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-22a0a74c-89da-48de-8aff-8529cd8003a5",
       "name": "Aramendia Plumbing Heating & Air",
       "niche": "plumbing",
@@ -591,11 +615,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/588880561162678",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-fd0fe3c9-2591-46fb-ac6a-b07d716f87ea",
       "name": "Plumbing MD",
       "niche": "plumbing",
@@ -615,35 +639,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.instagram.com/plumbingmdsa",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 26,
-      "id": "ov-61da16f0-c2aa-444b-a2f1-c0f7e7fa2a4a",
-      "name": "Absolute Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "11706 Quailbrook, San Antonio, TX, 78253",
-      "phone": "(210) 460-1527",
-      "email": "info@absoluteplumbingsa.com",
-      "website": "http://www.absoluteplumbingsa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 64.69,
-      "openingHours": null,
-      "lat": 29.43885,
-      "lon": -98.72012,
-      "categories": [
-        "corporate_or_business_office"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/498359346844365",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 27,
+      "id": "ov-83603480-d0a9-46be-8334-904faa70cfa2",
+      "name": "Benjamin Franklin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "Benjamin Franklin Plumbing, 12712 O'Connor Rd, San Antonio, TX, 78233",
+      "phone": "(210) 201-1566",
+      "email": "servicesatx@benjaminfranklinplumbing.com",
+      "website": "https://www.benjaminfranklinplumbing.com/northeast-san-antonio",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.89,
+      "openingHours": null,
+      "lat": 29.55538,
+      "lon": -98.38185,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 28,
       "id": "ov-c6e1ca60-7271-47a0-af29-5bc59101c7e1",
       "name": "Blue Lion Plumbing",
       "niche": "plumbing",
@@ -663,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/407812786258159",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "ov-66958b67-2983-4886-8e4b-5d2c74b60e07",
       "name": "Gentry Plumbing Services",
       "niche": "plumbing",
@@ -687,11 +711,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105868972067153",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "ov-b829f2e9-7f6e-4b5c-8037-b284ba21748f",
       "name": "Chavarria's Plumbing of SA, Inc.",
       "niche": "plumbing",
@@ -712,10 +736,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 31,
+      "id": "ov-54d1b3d0-29a2-4f1d-b2ba-8a7e4911e21c",
+      "name": "J.C. Enriquez and Son Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "13355 Rolling Crk, San Antonio, TX, 78253",
+      "phone": "(210) 679-6020",
+      "email": "info@weplumbtoplease.com",
+      "website": "https://www.jcenriquezplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.28,
+      "openingHours": null,
+      "lat": 29.43506,
+      "lon": -98.76182,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 32,
       "id": "ov-46228314-7f99-4fbf-ace6-6ec57d9c7eac",
       "name": "Opiela Mechanical Inc",
       "niche": "plumbing",
@@ -735,11 +783,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/115966591889477",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 33,
       "id": "ov-7ee43ab2-eae8-4fb2-94aa-133396a1bcbd",
       "name": "Camacho's Plumbing Services",
       "niche": "plumbing",
@@ -760,10 +808,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 34,
       "id": "ov-457397d9-1249-42a3-a62f-183916e9cdc1",
       "name": "Shavano Pool Co.",
       "niche": "plumbing",
@@ -784,10 +832,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 33,
+      "rank": 35,
       "id": "ov-d2de73d4-efcb-4e10-bab7-2a8ff81de576",
       "name": "Rushmore Plumbing",
       "niche": "plumbing",
@@ -807,11 +855,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1494629814114488",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 34,
+      "rank": 36,
       "id": "ov-ca685e22-53a1-41ff-92dd-9ef541eba13f",
       "name": "Legend Plumbing & Rooter",
       "niche": "plumbing",
@@ -831,11 +879,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/729896177043479",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 35,
+      "rank": 37,
       "id": "ov-d0d524b1-23f8-4b7a-a47a-07791df0c4d4",
       "name": "Elbel Plumbing",
       "niche": "plumbing",
@@ -855,11 +903,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/740516285980475",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 36,
+      "rank": 38,
       "id": "ov-b410a616-55ce-44d7-a185-2c032abf8154",
       "name": "Apollo Air Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -879,11 +927,35 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105282509210180",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 37,
+      "rank": 39,
+      "id": "ov-2948a68f-c5bc-4cdb-875d-e6471598a27a",
+      "name": "SewerTV Hydro Jetting and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "17922 via del arbol, San Antonio, TX, 78257",
+      "phone": "(210) 500-9840",
+      "email": null,
+      "website": "https://sewertvplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.58,
+      "openingHours": "24/7",
+      "lat": 29.60556,
+      "lon": -98.56306,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 40,
       "id": "ov-14d993b1-9baa-49ab-ae6f-747896dd0200",
       "name": "Rosenberg Plumbing & Air",
       "niche": "plumbing",
@@ -903,35 +975,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/186383328054715",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 38,
-      "id": "ov-2948a68f-c5bc-4cdb-875d-e6471598a27a",
-      "name": "SewerTV Hydro Jetting and Plumbing",
+      "rank": 41,
+      "id": "ov-ada2ca26-1483-4aa5-99a7-8d55d9c8b261",
+      "name": "All City Plumbing Repairs",
       "niche": "plumbing",
       "citySlug": "san-antonio",
       "stateCode": "TX",
-      "address": "17922 via del arbol, San Antonio, TX, 78257",
-      "phone": "(210) 500-9840",
+      "address": "1331 Basse Rd Ste 2, San Antonio, TX, 78212-1053",
+      "phone": "(210) 734-7444",
       "email": null,
-      "website": "https://sewertvplumbing.com/",
+      "website": "https://www.allcityplumbingsa.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 59.58,
-      "openingHours": "24/7",
-      "lat": 29.60556,
-      "lon": -98.56306,
+      "score": 59.63,
+      "openingHours": "Mo-Fr 07:30-18:00, Sa 07:30-13:30",
+      "lat": 29.48846,
+      "lon": -98.50578,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 39,
+      "rank": 42,
+      "id": "ov-66b2173a-0835-4660-893a-bb873253df06",
+      "name": "Smith and Sons Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2118 Mannix Dr # 101, San Antonio, TX, 78217-5914",
+      "phone": "(210) 338-0046",
+      "email": "peter@smithandsonstx.com",
+      "website": "http://smithandsonstx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 59.48,
+      "openingHours": null,
+      "lat": 29.58328,
+      "lon": -98.36568,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 43,
       "id": "ov-20ffd2f8-23e0-4d92-b928-7cffafb03600",
       "name": "George Plumbing Co.",
       "niche": "plumbing",
@@ -952,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 40,
+      "rank": 44,
       "id": "ov-526fb35b-ef92-4802-8b2f-8556f749e251",
       "name": "A Snap Plumbing",
       "niche": "plumbing",
@@ -975,11 +1071,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/989583797745607",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 41,
+      "rank": 45,
       "id": "ov-a913617a-0e83-4fc2-ab67-6a527edc2bf2",
       "name": "Specia Plumbing & Electric",
       "niche": "plumbing",
@@ -1000,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 46,
       "id": "ov-533e0c29-7eea-46b1-a570-59f94aac3609",
       "name": "Leaky’s Plumbing, Heating & A/C",
       "niche": "plumbing",
@@ -1020,14 +1116,14 @@
       "lat": 29.48204,
       "lon": -98.54135,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 47,
       "id": "ov-b13259f0-56fe-40f4-b38e-a177381f56d9",
       "name": "AL Plumbing LLC",
       "niche": "plumbing",
@@ -1047,11 +1143,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1182852601882856",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 48,
       "id": "ov-94ed1a34-0dd0-47f6-8cbd-5453e6a58543",
       "name": "Casanova Plumbing",
       "niche": "plumbing",
@@ -1072,10 +1168,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 49,
       "id": "ov-3a7a502f-b68d-4f43-85f9-11d2dfb9154f",
       "name": ": Texas Star Plumbing Inc.",
       "niche": "plumbing",
@@ -1096,10 +1192,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 50,
       "id": "ov-808aa250-b15b-40a7-858d-bffeeb2a8c3f",
       "name": "PlumbSmart",
       "niche": "plumbing",
@@ -1120,10 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 51,
       "id": "ov-fa0ca4cc-99ba-4cc2-b12e-198b26e75890",
       "name": "Coverall Plumbing LLC",
       "niche": "plumbing",
@@ -1140,14 +1236,14 @@
       "lat": 29.43311,
       "lon": -98.51398,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 52,
       "id": "ov-d72c18d1-614c-4788-8f0a-fa1a4e88e638",
       "name": "Goettl Air Conditioning and Plumbing - San Antonio TX",
       "niche": "plumbing",
@@ -1168,10 +1264,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 49,
+      "rank": 53,
       "id": "ov-e0b803b2-443a-4f77-a4bd-c66684456ccf",
       "name": "AAA Auger, San Antonio",
       "niche": "plumbing",
@@ -1192,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 50,
+      "rank": 54,
       "id": "ov-5e16e2ca-30ca-411e-b9aa-bb42ee93a25f",
       "name": "Benchmark Plumbing",
       "niche": "plumbing",
@@ -1215,11 +1311,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/722771057851727",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 51,
+      "rank": 55,
       "id": "ov-25ac52b5-177a-4412-8c5e-fa946c064062",
       "name": "1 Affordable Backflow Testing and Plumbing Services",
       "niche": "plumbing",
@@ -1236,38 +1332,14 @@
       "lat": 29.47916,
       "lon": -98.59182,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 52,
-      "id": "ov-90340252-65fc-44d2-972e-34b18a38246d",
-      "name": "Hughes Supply Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "4510 Rittiman Rd, San Antonio, TX, 78218",
-      "phone": "(210) 590-1291",
-      "email": null,
-      "website": "http://hajoca.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 57.28,
-      "openingHours": null,
-      "lat": 29.4837,
-      "lon": -98.40498,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1843334212596983",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 53,
+      "rank": 56,
       "id": "ov-49e5550f-36dd-41cd-8777-4226844be564",
       "name": "Will's Plumbing Testing Service",
       "niche": "plumbing",
@@ -1288,10 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 57,
       "id": "ov-5f69aeb7-4533-4870-82fb-0e4808e4dce6",
       "name": "Gibson Plumbing Co",
       "niche": "plumbing",
@@ -1311,11 +1383,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/163479307005013",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 58,
       "id": "ov-d2dd3475-d508-4ded-8a7d-68a94c135344",
       "name": "Andre's Pro Plumbing Llc",
       "niche": "plumbing",
@@ -1336,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 59,
       "id": "ov-c04fdb8a-1542-436d-8a78-8a967fd8d665",
       "name": "Coppera Plumbing & Commercial Services",
       "niche": "plumbing",
@@ -1360,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
+      "rank": 60,
       "id": "ov-3f87f221-cfde-4e6a-8fd0-fe7f5964fda1",
       "name": "Diamond Plumbing Inc",
       "niche": "plumbing",
@@ -1384,10 +1456,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 58,
+      "rank": 61,
       "id": "ov-b1ab8509-4890-4c32-94cf-715734cdbf11",
       "name": "City Base Plumbing",
       "niche": "plumbing",
@@ -1408,10 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
+      "rank": 62,
       "id": "ov-b6afbc64-ff80-4bae-b197-fbb11ab43ea4",
       "name": "Myers Repair Services",
       "niche": "plumbing",
@@ -1432,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 60,
+      "rank": 63,
       "id": "ov-25d48a4b-8880-452d-8ca4-9cecdb29f33d",
       "name": "G & I Plumbing",
       "niche": "plumbing",
@@ -1455,11 +1527,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/111274741972128",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 64,
       "id": "ov-12ec789d-6b31-43ce-9b22-e0697b43bf47",
       "name": "ASAP Plumbing Service",
       "niche": "plumbing",
@@ -1479,11 +1551,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/344827068708155",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 65,
       "id": "ov-260a43f6-dbd1-4709-9052-4355dd50db4e",
       "name": "Medina Best Plumbing",
       "niche": "plumbing",
@@ -1503,11 +1575,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/168873013199018",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 66,
       "id": "ov-f0d16bc7-5f9a-4ac6-93e1-6c93fdd02bef",
       "name": "On Time Elmer Plumbing",
       "niche": "plumbing",
@@ -1528,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 67,
       "id": "ov-3ce80950-485a-4f15-9a0e-8c61348609d9",
       "name": "Precision Plumbing Solutions LLC",
       "niche": "plumbing",
@@ -1551,11 +1623,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/110514985075532",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
+      "rank": 68,
       "id": "ov-4c026d32-72de-4af0-b010-2d5025ae394c",
       "name": "Somerville Backflow",
       "niche": "plumbing",
@@ -1575,35 +1647,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1084544098236224",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 66,
-      "id": "ov-3ab00f02-dd49-406f-a7d9-9647e6ea3814",
-      "name": "Radiant Plumbing & Air Conditioning",
+      "rank": 69,
+      "id": "ov-14caed60-52c5-4e68-8288-79c7de8afaf0",
+      "name": "Mulder Plumbing Services",
       "niche": "plumbing",
       "citySlug": "san-antonio",
       "stateCode": "TX",
-      "address": "10927 Wye Dr Ste 102, San Antonio, TX, 78217",
-      "phone": "(210) 796-4614",
+      "address": "10927 Wye Dr Ste 106, San Antonio, TX, 78217",
+      "phone": "(726) 727-3995",
       "email": null,
-      "website": "https://radiantplumbing.com/san-antonio/?utm_source=yext&utm_medium=businesslisting&utm_campaign=stx-brand_yextnetwork_1023&utm_content=stx-brand",
+      "website": "http://www.mulderservices.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 56.62,
       "openingHours": null,
-      "lat": 29.53936,
-      "lon": -98.41494,
+      "lat": 29.53952,
+      "lon": -98.4154,
       "categories": [
-        "hvac_service"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 70,
       "id": "ov-cf6bcea4-9270-4ce8-b427-0b99736711d9",
       "name": "Right Connection Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 71,
       "id": "ov-1c8a4172-ad18-4d0c-b8ae-ba20fd329ef2",
       "name": "Moore Supply",
       "niche": "plumbing",
@@ -1647,11 +1719,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/307607209272378",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 72,
       "id": "ov-2d9728eb-013d-4579-aba0-9f9b24d6a386",
       "name": "Reliant Plumbing of San Antonio",
       "niche": "plumbing",
@@ -1672,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 73,
       "id": "ov-8007b6cf-e9c4-4c2f-ab83-76fda0b5a1ca",
       "name": "Zepeda Plumbing & Heating",
       "niche": "plumbing",
@@ -1696,10 +1768,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
+      "rank": 74,
       "id": "ov-c48be74f-259d-4573-b907-2468552d8b30",
       "name": "J. R.'s Plumbing",
       "niche": "plumbing",
@@ -1720,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 72,
+      "rank": 75,
       "id": "ov-506c8548-f71b-4518-bc93-62108a510ce1",
       "name": "Purpose Plumbing And Handyman Services",
       "niche": "plumbing",
@@ -1740,14 +1812,14 @@
       "lat": 29.51968,
       "lon": -98.37889,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 73,
+      "rank": 76,
       "id": "ov-0e34d171-cab2-413b-bc95-3afb0e7abd0d",
       "name": "Texas Plumbing Diagnostics",
       "niche": "plumbing",
@@ -1768,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 74,
+      "rank": 77,
       "id": "ov-2e0ca8f5-d8e3-4b15-b4f0-e49a46136f0d",
       "name": "Steve's Plumbing",
       "niche": "plumbing",
@@ -1792,34 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 75,
-      "id": "ov-55c833b3-a5a2-465a-af15-f712ba126bbb",
-      "name": "Performance Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "3700 Fredericksburg Rd Ste 116, San Antonio, TX, 78201-3266",
-      "phone": "(210) 778-1461",
-      "email": null,
-      "website": "http://www.performanceplumbingsa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.36,
-      "openingHours": null,
-      "lat": 29.48205,
-      "lon": -98.54135,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 76,
+      "rank": 78,
       "id": "ov-e6769c23-b058-4d96-a1eb-f108e53908cc",
       "name": "All Pro Plumbing Co.",
       "niche": "plumbing",
@@ -1840,10 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 77,
+      "rank": 79,
       "id": "ov-197ae116-3c76-4150-ab6c-c2cb0d9b5f2e",
       "name": "Harrell Plumbing",
       "niche": "plumbing",
@@ -1864,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 78,
+      "rank": 80,
       "id": "ov-f10a3b1b-1f7b-4786-94b7-f52d2a95ffad",
       "name": "Silver Star Plumbing",
       "niche": "plumbing",
@@ -1888,34 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
-      "id": "ov-87a4cfce-cc1c-4b3c-9aee-c6749bf393c7",
-      "name": "Arnold Moos Company Plumbing Heating & Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "11326 I-35, San Antonio, TX, 78233",
-      "phone": "(210) 655-5112",
-      "email": null,
-      "website": "https://www.arnoldmoos.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 29.54232,
-      "lon": -98.3742,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 80,
+      "rank": 81,
       "id": "ov-d7eba975-6a81-4591-9e4f-98f5015cd7d0",
       "name": "Gallos Plumbing Service",
       "niche": "plumbing",
@@ -1936,10 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "id": "ov-c5507b61-9bde-4e84-8c04-f3de8267bd79",
       "name": "Advance Plumbing",
       "niche": "plumbing",
@@ -1959,11 +1983,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/158271637537219",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "id": "ov-598031bd-5e7f-4e5b-9a04-0a49d41c0901",
       "name": "4M Plumbing",
       "niche": "plumbing",
@@ -1984,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "id": "ov-63890a36-2819-44f0-9249-f53af1eb6b93",
       "name": "o5 Plumbing, LLC",
       "niche": "plumbing",
@@ -2008,10 +2032,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "id": "ov-fc7802e2-067e-4aec-a6e1-70a25ca6ae73",
       "name": "1-800-Plumber +Air",
       "niche": "plumbing",
@@ -2032,10 +2056,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "id": "ov-cf306b5f-7b29-4d32-a84c-4fa1a5ca1069",
       "name": "Omega Plumbing & Drain",
       "niche": "plumbing",
@@ -2056,10 +2080,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "id": "ov-93efc26d-962c-4d06-9e42-da1aea9e7789",
       "name": "J A Plumbing Heating & Air Conditioning",
       "niche": "plumbing",
@@ -2080,10 +2104,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "id": "ov-188eb33f-52e9-4cd0-895d-c92b850c9b85",
       "name": "JBG Plumbing",
       "niche": "plumbing",
@@ -2104,58 +2128,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 88,
-      "id": "ov-2d4588d1-6c0c-49a1-9cd2-f0cdd98971ee",
-      "name": "Accurate Leak and Line - San Antonio",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "1100 NW Loop 410, Ste 700, San Antonio, TX, 78213",
-      "phone": "(210) 503-1814",
-      "email": null,
-      "website": "https://www.accurateleak.com/san-antonio/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.98,
-      "openingHours": null,
-      "lat": 29.51983,
-      "lon": -98.50922,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 89,
-      "id": "ov-1d591316-ee41-4d78-ae57-7e3c184d2307",
-      "name": "Reece Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "1666 S San Marcos, San Antonio, TX, 78207",
-      "phone": "(210) 212-5410",
-      "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.95,
-      "openingHours": null,
-      "lat": 29.40905,
-      "lon": -98.51089,
-      "categories": [
-        "home_decor_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 90,
       "id": "ov-c4f1ed3f-c022-47d4-8269-04b075dd6944",
       "name": "Promasters Construction",
       "niche": "plumbing",
@@ -2176,10 +2152,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "id": "ov-b0b14ee4-e019-46ba-9bde-28e4c2e154d3",
       "name": "Ambition Plumbing & Drain Services",
       "niche": "plumbing",
@@ -2196,38 +2172,14 @@
       "lat": 29.52725,
       "lon": -98.49422,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 92,
-      "id": "ov-569596e4-ba94-4f1a-b00c-3ab622d08111",
-      "name": "All Plumbing Services & Rooter Inc.",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "9650 Datapoint Dr Ste 106, San Antonio, TX, 78229-2060",
-      "phone": "(210) 384-0600",
-      "email": null,
-      "website": "https://www.allplumbingsrvc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.82,
-      "openingHours": null,
-      "lat": 29.52712,
-      "lon": -98.564,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 93,
+      "rank": 91,
       "id": "ov-2e16195a-eefb-4e2b-849e-77c681e5c994",
       "name": "Martin Bauml Plumbing Co Inc",
       "niche": "plumbing",
@@ -2248,10 +2200,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 94,
+      "rank": 92,
       "id": "ov-c8e1e1b1-d3c8-4318-b12b-61d0b5586f66",
       "name": "A-1 Call/Flowmaster Plumbing",
       "niche": "plumbing",
@@ -2272,10 +2224,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 93,
       "id": "ov-3bfa5926-3171-4d51-8631-0d2b7dd943ac",
       "name": "Graef Plumbing",
       "niche": "plumbing",
@@ -2296,58 +2248,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
-      "id": "ov-cf7158bd-6f1f-4b28-bb52-7cca3b0b2a26",
-      "name": "Mai Vu Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "3442 Copeland, San Antonio, TX, 78219-2404",
-      "phone": "(210) 393-1488",
-      "email": null,
-      "website": "https://maivuplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.64,
-      "openingHours": null,
-      "lat": 29.44398,
-      "lon": -98.4292,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 97,
-      "id": "ov-353fcd96-e345-4abd-9459-bb42af698896",
-      "name": "All City Plumbing",
-      "niche": "plumbing",
-      "citySlug": "san-antonio",
-      "stateCode": "TX",
-      "address": "1213 Basse Road, 1, San Antonio, TX, 78212",
-      "phone": "(210) 734-7444",
-      "email": null,
-      "website": "https://www.allcityplumbingsa.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.62,
-      "openingHours": null,
-      "lat": 29.48841,
-      "lon": -98.50326,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 98,
+      "rank": 94,
       "id": "ov-f02016f6-a98b-4f37-bccc-f469ec0d2943",
       "name": "Primo Plumbing Inc",
       "niche": "plumbing",
@@ -2368,10 +2272,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
+      "rank": 95,
       "id": "ov-f919c3e2-50f8-4741-b5b2-33cb97d0e611",
       "name": "1st Call Plumbing Heating & Air",
       "niche": "plumbing",
@@ -2391,11 +2295,11 @@
         "hvac_service"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1stcallsa",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 100,
+      "rank": 96,
       "id": "ov-3b40901b-6761-4c7a-ad7f-b8beccf20f97",
       "name": "Satex Plumbing Inc.",
       "niche": "plumbing",
@@ -2416,7 +2320,2815 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-a0683a03-4c60-4cb4-a4a3-a92fd0587780",
+      "name": "AAA Home Services Chimney & Dryer Vent Cleaning, Aaron's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "7711 Eckhert Rd, Suite 106-107, San Antonio, TX, 78240",
+      "phone": "(210) 496-6056",
+      "email": null,
+      "website": "https://www.myaaahomeservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.51,
+      "openingHours": null,
+      "lat": 29.51077,
+      "lon": -98.62452,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-ac200554-0ca2-4b2d-8c8f-ac59ac6863b7",
+      "name": "A & M Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "115 Terrell Ave, San Antonio, TX, 78214",
+      "phone": "(210) 449-9588",
+      "email": null,
+      "website": "https://aandmplumbingtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.47,
+      "openingHours": null,
+      "lat": 29.36785,
+      "lon": -98.49414,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-354d2bb6-ac87-4437-9f88-4f0ea49814c5",
+      "name": "A-ram Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "7139 Eckhert Rd, San Antonio, TX, 78238-1243",
+      "phone": "(210) 256-2181",
+      "email": null,
+      "website": "http://aramplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.47,
+      "openingHours": null,
+      "lat": 29.50551,
+      "lon": -98.63203,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-d961a0ff-32a7-491f-8d71-e58c1f3b483c",
+      "name": "Stafford Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "7374 Caribou, San Antonio, TX, 78238-1230",
+      "phone": "(210) 680-2052",
+      "email": null,
+      "website": "http://www.stafford-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.47,
+      "openingHours": null,
+      "lat": 29.50221,
+      "lon": -98.63394,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-a3d109da-0d44-4e0d-a2e0-3554cb750c9d",
+      "name": "Ashley Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4336 Director Dr, San Antonio, TX, 78219",
+      "phone": "(210) 337-2931",
+      "email": null,
+      "website": "http://ashleyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.44,
+      "openingHours": null,
+      "lat": 29.43868,
+      "lon": -98.41042,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-eac7b70b-92f8-454d-95b7-8b1327265981",
+      "name": "Plumber Joe's",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5320 S Presa St, San Antonio, TX, 78223-2536",
+      "phone": "(210) 888-8888",
+      "email": null,
+      "website": "http://www.plumberjoes.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.38,
+      "openingHours": null,
+      "lat": 29.36775,
+      "lon": -98.47025,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-67e02128-5771-47b3-be9b-f711b98afba3",
+      "name": "Big City Plumbing, Llc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4274 Gatecrest, San Antonio, TX, 78217-4831",
+      "phone": "(210) 499-1010",
+      "email": null,
+      "website": "https://bigcityplumbingsa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.31,
+      "openingHours": null,
+      "lat": 29.52079,
+      "lon": -98.40875,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-7f0ee742-cc43-4fc4-973f-0ceb698fd14d",
+      "name": "Murray Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4430 Centergate St, San Antonio, TX, 78217-4806",
+      "phone": "(210) 277-7177",
+      "email": null,
+      "website": "https://www.murrayplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.28,
+      "openingHours": null,
+      "lat": 29.52022,
+      "lon": -98.40436,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-63dd29f8-47e1-4252-a0e8-4f43232c2252",
+      "name": "210-plumber",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9355 Bandera Rd Ste 112, San Antonio, TX, 78250-2565",
+      "phone": "(210) 758-6237",
+      "email": null,
+      "website": "https://210plumber.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.25,
+      "openingHours": null,
+      "lat": 29.52936,
+      "lon": -98.64381,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-4912cafd-23fd-4d69-80f0-1e4e10d9bc2c",
+      "name": "Bluefrog Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5417 Bandera Rd Ste 607, San Antonio, TX, 78238-1963",
+      "phone": "(210) 903-9957",
+      "email": null,
+      "website": "https://www.restoration1mohavecounty.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.22,
+      "openingHours": null,
+      "lat": 29.48177,
+      "lon": -98.59248,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 107,
+      "id": "ov-362a8462-ae2a-4095-9346-06c1c616ebc0",
+      "name": "Red Brass Plumbing & Drain LLC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5806 Wales St, San Antonio, TX, 78223",
+      "phone": "(210) 899-4823",
+      "email": null,
+      "website": "http://www.redbrassplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.19,
+      "openingHours": null,
+      "lat": 29.36873,
+      "lon": -98.43269,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 108,
+      "id": "ov-d0b7bc27-52c3-4cf2-b73c-5a589df93c1f",
+      "name": "Guarantee Plumbing & Ac, Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4848 Whirlwind Dr, San Antonio, TX, 78217-3715",
+      "phone": "(210) 825-3542",
+      "email": null,
+      "website": "https://guaranteeplumbingtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.16,
+      "openingHours": null,
+      "lat": 29.52948,
+      "lon": -98.39553,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 109,
+      "id": "ov-b0542c85-588c-4029-8351-69be643baf98",
+      "name": "Quest Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4738 Shavano Oak Ste 1, San Antonio, TX, 78249-4041",
+      "phone": "(210) 227-8378",
+      "email": null,
+      "website": "https://www.questplumbingnj.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.15,
+      "openingHours": null,
+      "lat": 29.58839,
+      "lon": -98.5761,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 110,
+      "id": "ov-fb4c20af-eb06-4d24-8f13-6b4ebfaababb",
+      "name": "Vamvoras, Ltd.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4734 Shavano Oak, San Antonio, TX, 78249-4019",
+      "phone": "(210) 341-2004",
+      "email": null,
+      "website": "https://www.vamvoras.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.15,
+      "openingHours": null,
+      "lat": 29.58868,
+      "lon": -98.57598,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 111,
+      "id": "ov-a3ee7da4-d172-4437-9d26-ce95cb51b9ab",
+      "name": "Fidelis Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4703 Shavano Oak Ste 100, San Antonio, TX, 78249-4023",
+      "phone": "(800) 371-1910",
+      "email": null,
+      "website": "https://fidelisplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.12,
+      "openingHours": null,
+      "lat": 29.59026,
+      "lon": -98.57719,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 112,
+      "id": "ov-8451eb87-f274-4190-bbd1-7f59d0b5909b",
+      "name": "Basin Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2935 Thousand Oaks Dr Ste 6-234, San Antonio, TX, 78247-3563",
+      "phone": "(210) 468-1481",
+      "email": null,
+      "website": "https://basinplumbingsa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.1,
+      "openingHours": null,
+      "lat": 29.57737,
+      "lon": -98.43888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 113,
+      "id": "ov-a6e20020-2b5a-4dcb-96f5-7921fe86ce48",
+      "name": "Mission Plumbing Heating & Air Conditioning Co., Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "15440 Tradesman, San Antonio, TX, 78249-1319",
+      "phone": "(210) 493-7057",
+      "email": null,
+      "website": "https://www.mphac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.1,
+      "openingHours": null,
+      "lat": 29.58921,
+      "lon": -98.58583,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 114,
+      "id": "ov-d0aa9533-e907-4617-b3a8-d27da84619d8",
+      "name": "Kelso Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5250 Sherri Ann Rd, San Antonio, TX, 78233",
+      "phone": "(210) 655-3573",
+      "email": null,
+      "website": "http://kelsoplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.09,
+      "openingHours": null,
+      "lat": 29.52817,
+      "lon": -98.38677,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 115,
+      "id": "ov-8d63e6fe-e56e-4494-8c66-070ef1e481d2",
+      "name": "Jilly Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1846 N Loop 1604 W Ste 205, San Antonio, TX, 78248",
+      "phone": "(210) 960-9263",
+      "email": null,
+      "website": "https://jillyplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.03,
+      "openingHours": null,
+      "lat": 29.6067,
+      "lon": -98.52152,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 116,
+      "id": "ov-44297980-029f-456c-a0ac-3df4793165d1",
+      "name": "Mr. Plumber Plumbing Co.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "21750 Hardy Oak Boulevard, San Antonio, TX, 78258",
+      "phone": "(210) 684-7010",
+      "email": null,
+      "website": "https://www.mrplumbersa.com/plumbing-services/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.96,
+      "openingHours": null,
+      "lat": 29.645,
+      "lon": -98.49167,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 117,
+      "id": "ov-50b020aa-9100-4ec7-b4dd-eb9133dccd19",
+      "name": "Last Call Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "6517 Crestway Dr, San Antonio, TX, 78239",
+      "phone": "(210) 946-2255",
+      "email": null,
+      "website": "http://lastcallplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.87,
+      "openingHours": null,
+      "lat": 29.52471,
+      "lon": -98.35974,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 118,
+      "id": "ov-ef325153-4eae-4ec8-a31b-42b891c3e81a",
+      "name": "Beyer Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10665 Shaenfield Rd Ste 121, San Antonio, TX, 78254",
+      "phone": "(210) 245-8053",
+      "email": null,
+      "website": "https://beyerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.79,
+      "openingHours": null,
+      "lat": 29.51871,
+      "lon": -98.70139,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 119,
+      "id": "osm-node-13572938889",
+      "name": "Crown Plumbing & Water Damage Restoration",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "16170 Jones Maltsberger Road, San Antonio, TX 78247",
+      "phone": "(210) 809-6414",
+      "email": null,
+      "website": "https://crownrestoration.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.78,
+      "openingHours": "24/7",
+      "lat": 29.59025,
+      "lon": -98.43846,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/13572938889",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 120,
+      "id": "ov-e6aec280-fcb5-4b54-8270-3d549b7838e0",
+      "name": "Immediate Response Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "13106 Lookout Rdg, San Antonio, TX, 78233-5114",
+      "phone": "(210) 496-6900",
+      "email": null,
+      "website": "https://immediateresponseplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.76,
+      "openingHours": null,
+      "lat": 29.56097,
+      "lon": -98.37037,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 121,
+      "id": "ov-e168cce4-210c-47ad-91b0-4c55fb51e771",
+      "name": "A&A Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "13138 Lookout Run, San Antonio, TX, 78233",
+      "phone": "(210) 239-8924",
+      "email": null,
+      "website": "http://www.aaplumbingsa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.75,
+      "openingHours": null,
+      "lat": 29.56168,
+      "lon": -98.3699,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 122,
+      "id": "ov-7202ed2c-c4bc-4414-a81d-8c42dd02c837",
+      "name": "Caliente Plumbing, Heating & Air",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "16106 University Oak, San Antonio, TX, 78249-4058",
+      "phone": "(210) 779-0307",
+      "email": "calientehotwater@gmail.com",
+      "website": "http://calienteplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.75,
+      "openingHours": null,
+      "lat": 29.58863,
+      "lon": -98.57735,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 123,
+      "id": "ov-8fa7d5c5-00bd-42a7-8231-8846dba9615e",
+      "name": "Air & Plumbing Today",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2439 Boardwalk, San Antonio, TX, 78217",
+      "phone": "(210) 519-5959",
+      "email": null,
+      "website": "http://www.airtodayheatandac.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.73,
+      "openingHours": null,
+      "lat": 29.59483,
+      "lon": -98.40185,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 124,
+      "id": "ov-261fe1b1-cee2-4bdc-a13e-cb1d34fe11bd",
+      "name": "Parker & Sons Plumbing & AC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "6335 Camp Bullis Rd Ste B42, San Antonio, TX, 78257",
+      "phone": "(210) 236-9838",
+      "email": null,
+      "website": "http://www.parkerandsonsplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.62,
+      "openingHours": null,
+      "lat": 29.62814,
+      "lon": -98.60743,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 125,
+      "id": "ov-6d5a5fe4-a4d7-434f-8770-a009b368fecc",
+      "name": "Bryco Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "14117 Toepperwein Rd, San Antonio, TX, 78233-4034",
+      "phone": "(210) 655-2552",
+      "email": null,
+      "website": "https://www.brycoplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.6,
+      "openingHours": null,
+      "lat": 29.56803,
+      "lon": -98.35571,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 126,
+      "id": "ov-201cb9b9-f7a4-43aa-883e-433ab9a9d18c",
+      "name": "Mai Vu Plumbing & Construction",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "14060 Nacogdoches Rd, San Antonio, TX, 78247",
+      "phone": "(210) 393-1488",
+      "email": null,
+      "website": "http://www.maivupc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.6,
+      "openingHours": null,
+      "lat": 29.57046,
+      "lon": -98.35796,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 127,
+      "id": "ov-bed8fa24-4c8f-40ea-bfe8-91428e32dac9",
+      "name": "Amaris Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "16715 Martins Ferry St, San Antonio, TX, 78247",
+      "phone": "(210) 514-6930",
+      "email": null,
+      "website": "http://amarisplumbingllc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.46,
+      "openingHours": null,
+      "lat": 29.59154,
+      "lon": -98.35855,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 128,
+      "id": "ov-bec1526a-045e-4e84-8581-0ec332d327af",
+      "name": "Aramendia Plumbing, Heating and Air",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "17327 Green Mountain Rd, San Antonio, TX, 78247",
+      "phone": "(210) 654-1034",
+      "email": null,
+      "website": "https://www.aramendia.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.44,
+      "openingHours": null,
+      "lat": 29.60171,
+      "lon": -98.36588,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 129,
+      "id": "ov-d50171c6-fcbb-4cc0-9009-b7b67e81b64e",
+      "name": "Bluebonnet Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1917 El Monte Blvd, San Antonio, TX, 78201",
+      "phone": "(210) 934-5468",
+      "email": null,
+      "website": "https://www.bluebonnet-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.28,
+      "openingHours": null,
+      "lat": 29.48525,
+      "lon": -98.52718,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 130,
+      "id": "ov-cefbc6cf-f527-4fb8-a5e0-518fe3cdd3b9",
+      "name": "Foundation Plumbing Services, LLC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9546 US Highway 87 E Ste 2B, San Antonio, TX, 78263",
+      "phone": "(210) 232-4004",
+      "email": null,
+      "website": "https://foundationplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.19,
+      "openingHours": null,
+      "lat": 29.37495,
+      "lon": -98.30026,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 131,
+      "id": "ov-6d4f924b-d72d-4abb-9616-0753e4e41f2c",
+      "name": "JL Hearn Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "219 Deer Cross Lane, San Antonio, TX, 78260",
+      "phone": "(210) 405-5339",
+      "email": null,
+      "website": "https://jlhearnplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.15,
+      "openingHours": null,
+      "lat": 29.68447,
+      "lon": -98.4939,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 132,
+      "id": "ov-5b791177-18a1-4eaa-a229-3b2b65f7f4ab",
+      "name": "O'haver Plumbing, Ltd",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "18615 FM 2252, San Antonio, TX, 78266-2795",
+      "phone": "(210) 651-0112",
+      "email": null,
+      "website": "https://www.ohaverplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 54.03,
+      "openingHours": null,
+      "lat": 29.61356,
+      "lon": -98.32091,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 133,
+      "id": "ov-2c0a5503-73db-4208-aac7-8750f2f95ada",
+      "name": "Leon Springs Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "8811 Apache Trl, San Antonio, TX, 78255",
+      "phone": "(210) 698-3149",
+      "email": null,
+      "website": "http://leonspringstx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.98,
+      "openingHours": null,
+      "lat": 29.67079,
+      "lon": -98.65887,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 134,
+      "id": "ov-2cbbf284-51e4-413d-9238-752b55de6b70",
+      "name": "Quarter Moon Plumbing, Ac & Heating",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "18838 FM 2252, San Antonio, TX, 78266-3008",
+      "phone": "(210) 651-5899",
+      "email": null,
+      "website": "https://quartermoonplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.96,
+      "openingHours": null,
+      "lat": 29.61509,
+      "lon": -98.31358,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 135,
+      "id": "ov-c1863779-2e21-48af-ae54-164b454fbdac",
+      "name": "Express",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2749 Oak Island Dr, San Antonio, TX, 78264",
+      "phone": "(210) 446-4363",
+      "email": null,
+      "website": "http://plumbersinsanantoniotx.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.85,
+      "openingHours": null,
+      "lat": 29.22029,
+      "lon": -98.55796,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 136,
+      "id": "ov-04fe5741-9729-4dda-8327-b4a73e6c1845",
+      "name": "Chambliss Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1875 E Borgfeld Dr, San Antonio, TX, 78260-2146",
+      "phone": "(210) 802-2439",
+      "email": null,
+      "website": "https://chamblissplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.76,
+      "openingHours": null,
+      "lat": 29.71444,
+      "lon": -98.46157,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 137,
+      "id": "ov-ec6d5e3a-2964-447b-b89b-6ebda758a5d1",
+      "name": "3 Rivers Plumbing San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "21724 Tommy Trl Drive, San Antonio, TX, 78266",
+      "phone": "(210) 880-1970",
+      "email": null,
+      "website": "https://3riversplumbingsanantonio.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.75,
+      "openingHours": "24/7",
+      "lat": 29.63524,
+      "lon": -98.33308,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 138,
+      "id": "ov-3c97801f-efc4-4188-a236-5251d7b41c7e",
+      "name": "Pauly's Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "331 Ferris Ave, San Antonio, TX, 78220",
+      "phone": "(210) 573-2657",
+      "email": null,
+      "website": "https://www.paulysplumbingco.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.43,
+      "openingHours": null,
+      "lat": 29.41448,
+      "lon": -98.43221,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 139,
+      "id": "ov-fdf9904d-e62d-457c-b6ef-6e56db931f53",
+      "name": "Dilmak Services Heating, Air Conditioning, and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "15302 E Loop 1604 S, San Antonio, TX, 78223",
+      "phone": "(210) 649-3333",
+      "email": "dilmak@dilmakair.com",
+      "website": "http://www.dilmakair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.42,
+      "openingHours": null,
+      "lat": 29.26912,
+      "lon": -98.3028,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 140,
+      "id": "ov-0a0445ce-558e-4ef9-be0d-983c6c986f08",
+      "name": "Angel Plumbing A-Z Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "6902 Quail Pne, San Antonio, TX, 78250",
+      "phone": "(210) 643-0275",
+      "email": null,
+      "website": "http://www.angelplumbingsa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 53.3,
+      "openingHours": null,
+      "lat": 29.49832,
+      "lon": -98.64318,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 141,
+      "id": "ov-4478a974-526e-41af-a3e0-cd361cdf7293",
+      "name": "Texas Drain Masters",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "7 Sable Clf, San Antonio, TX, 78258",
+      "phone": "(978) 440-0014",
+      "email": null,
+      "website": "https://sanantoniodrainmasters.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 52.33,
+      "openingHours": null,
+      "lat": 29.65859,
+      "lon": -98.48872,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 142,
+      "id": "ov-ba7c7b76-b67b-4846-84d0-44088234bf3a",
+      "name": "Word Of Mouth Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1343 Alpine Pond, San Antonio, TX, 78260",
+      "phone": "(830) 443-5009",
+      "email": null,
+      "website": "https://www.wordofmouthtx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.95,
+      "openingHours": null,
+      "lat": 29.69032,
+      "lon": -98.47404,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 143,
+      "id": "ov-c0bdc591-785b-4ad4-af80-00d800b7bda2",
+      "name": "F.i.g. Custom Plumbing, Llc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "821 Capitol Ave, San Antonio, TX, 78201-5201",
+      "phone": "(512) 935-5200",
+      "email": null,
+      "website": "http://www.figplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 51.37,
+      "openingHours": null,
+      "lat": 29.45944,
+      "lon": -98.51413,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 144,
+      "id": "osm-node-10914584093",
+      "name": "Alamo Water Softeners",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "3823 Thousand Oaks Drive, San Antonio, TX 78217",
+      "phone": "(830) 461-7232",
+      "email": null,
+      "website": "https://www.alamowatersofteners.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.93,
+      "openingHours": null,
+      "lat": 29.56107,
+      "lon": -98.42064,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/10914584093",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 145,
+      "id": "ov-c407e5d3-7936-488a-829d-2d7b1e439e35",
+      "name": "Hj Otis Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "11814 Warfield St, San Antonio, TX, 78216-3213",
+      "phone": "(210) 349-3355",
+      "email": null,
+      "website": "http://www.hjotisplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.53,
+      "openingHours": null,
+      "lat": 29.54936,
+      "lon": -98.49509,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 146,
+      "id": "ov-74fefd5f-7f22-45e5-9568-0e91439b3886",
+      "name": "Airco Air Conditioning, Electrical And Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10751 Sentinel St, San Antonio, TX, 78217-3813",
+      "phone": "(210) 442-8889",
+      "email": null,
+      "website": "https://aircosanantonio.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 50.39,
+      "openingHours": null,
+      "lat": 29.5384,
+      "lon": -98.4459,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 147,
+      "id": "ov-6f08b0c9-3ba5-40ee-9406-26695b70e262",
+      "name": "River City A/C & Heating & Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5504 Bandera Rd, San Antonio, TX, 78238-1943",
+      "phone": "(210) 437-2158",
+      "email": "valeria.rivercity@gmail.com",
+      "website": "http://www.rc-services.biz/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.82,
+      "openingHours": null,
+      "lat": 29.48014,
+      "lon": -98.59483,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 148,
+      "id": "ov-236c36a4-8080-46c4-b14f-419275832e1f",
+      "name": "Premier Pro HVAC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "122 Ryan Dr, San Antonio, TX, 78223-2334",
+      "phone": "(210) 322-8232",
+      "email": "office@premierplumbing.us",
+      "website": "http://www.premierplumbing.us/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.69,
+      "openingHours": null,
+      "lat": 29.37123,
+      "lon": -98.44091,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 149,
+      "id": "ov-a82e5ebc-e72a-44fc-a2fc-1d48fe77b459",
+      "name": "Schliesing Plumbing & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2013 West Ave, San Antonio, TX, 78201-2868",
+      "phone": "(210) 736-1603",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.44,
+      "openingHours": null,
+      "lat": 29.47986,
+      "lon": -98.52622,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 150,
+      "id": "ov-b03a7090-03f9-45d7-b474-4e7eb52d6217",
+      "name": "Reliable Plumbers San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "14 Burwood Ln, San Antonio, TX, 78216-7080",
+      "phone": "(726) 200-4958",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.23,
+      "openingHours": null,
+      "lat": 29.49397,
+      "lon": -98.50546,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 151,
+      "id": "ov-87af9d41-0b6c-4d16-b958-63e04b3d6e6a",
+      "name": "Gilmenn Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "14546 Brook Hollow Blvd PMB 153, San Antonio, TX, 78232-3810",
+      "phone": "(210) 339-2789",
+      "email": null,
+      "website": "http://www.gilmennplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 48.08,
+      "openingHours": null,
+      "lat": 29.57927,
+      "lon": -98.47496,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 152,
+      "id": "ov-014e1788-6d54-4ef3-9b26-107a14bed4c3",
+      "name": "Ortega Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "3114 Royalton Dr, San Antonio, TX, 78228",
+      "phone": "(210) 838-6102",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.94,
+      "openingHours": null,
+      "lat": 29.46745,
+      "lon": -98.59267,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 153,
+      "id": "ov-6c202625-f037-4078-9306-d75734bc0eba",
+      "name": "George's Sewer Service",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "521 Thompson Pl, San Antonio, TX, 78225",
+      "phone": "(210) 922-9700",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.8,
+      "openingHours": null,
+      "lat": 29.39441,
+      "lon": -98.52722,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 154,
+      "id": "ov-86afba11-5453-4247-9b9c-915f951bf7f4",
+      "name": "First Aid Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "125 Jasmine Ln, San Antonio, TX, 78237",
+      "phone": "(210) 549-9943",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.75,
+      "openingHours": null,
+      "lat": 29.4087,
+      "lon": -98.58337,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 155,
+      "id": "ov-00ca53cc-08de-4fc6-8959-3187b8761774",
+      "name": "Bluefrog Plumbing + Drain of San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "115 E Rhapsody Dr, San Antonio, TX, 78216",
+      "phone": "(210) 775-2233",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.68,
+      "openingHours": null,
+      "lat": 29.5435,
+      "lon": -98.49416,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 156,
+      "id": "ov-3190cd95-25ae-4802-9b33-f4b41b8bc186",
+      "name": "All San Antonio Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1215 Mckinley Ave, San Antonio, TX, 78210",
+      "phone": "(210) 685-8843",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.61,
+      "openingHours": null,
+      "lat": 29.39234,
+      "lon": -98.46718,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 157,
+      "id": "ov-7fd6f6e2-203b-4f23-a211-dcbd10d63426",
+      "name": "Aaa Affordable Plumbing Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1812 Grandstand Dr, San Antonio, TX, 78238-4505",
+      "phone": "(210) 680-3343",
+      "email": null,
+      "website": "http://aaaaffordableplumbingandair.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.57,
+      "openingHours": null,
+      "lat": 29.45689,
+      "lon": -98.62095,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 158,
+      "id": "ov-25c0779e-f2af-41ea-a05c-eb2c19f3bcc2",
+      "name": "Christianson Air Conditioning and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "18981 Marbach Ln, San Antonio, TX, 78266",
+      "phone": "(210) 651-1212",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.43,
+      "openingHours": null,
+      "lat": 29.61585,
+      "lon": -98.32865,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 159,
+      "id": "ov-9b6be335-01f1-4144-b29c-0a5d6938bec3",
+      "name": "Plumbit Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10650 Culebra Rd Ste 104-511, San Antonio, TX, 78251-4949",
+      "phone": "(210) 984-0058",
+      "email": null,
+      "website": "http://plumbitplumbingservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.26,
+      "openingHours": null,
+      "lat": 29.49243,
+      "lon": -98.70193,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 160,
+      "id": "ov-02a9bbba-b22b-48e4-b42c-12a4ebfd8fec",
+      "name": "Roadrunner Plumbing & Air",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4706 College Park, San Antonio, TX, 78249",
+      "phone": "(210) 343-1162",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.17,
+      "openingHours": null,
+      "lat": 29.58607,
+      "lon": -98.57796,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 161,
+      "id": "ov-3cf9fb44-7e06-4238-a277-39bd0dd61b0e",
+      "name": "Jon Wayne Heating & Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9272 US Highway 87 E, San Antonio, TX, 78263-6105",
+      "phone": "(210) 293-6700",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.15,
+      "openingHours": null,
+      "lat": 29.3762,
+      "lon": -98.30605,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 162,
+      "id": "ov-f7bb6958-b280-492f-97a7-efd0fb8b2158",
+      "name": "Lawton Commercial Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4815 Quarry Run, San Antonio, TX, 78249-4570",
+      "phone": "(866) 487-9911",
+      "email": null,
+      "website": "http://www.lawtonpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.08,
+      "openingHours": null,
+      "lat": 29.58395,
+      "lon": -98.58072,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 163,
+      "id": "ov-cad59d98-2fb3-428a-86f6-fb1d8609a7c0",
+      "name": "Miller Plumbing Co",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4755 Broom St, San Antonio, TX, 78217-3708",
+      "phone": "(210) 656-0316",
+      "email": null,
+      "website": "https://www.millerplumbingcr.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 47.08,
+      "openingHours": null,
+      "lat": 29.52726,
+      "lon": -98.3967,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 164,
+      "id": "ov-1bbe64bf-7337-4ddc-8ebf-4cb39b245447",
+      "name": "FIG Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9575 New World, San Antonio, TX, 78239",
+      "phone": "(210) 465-1815",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.8,
+      "openingHours": null,
+      "lat": 29.52869,
+      "lon": -98.35371,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 165,
+      "id": "ov-d2da7df8-df38-4535-a26a-0a06cd972605",
+      "name": "Tietze Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10545 Fm 1560 N, San Antonio, TX, 78254",
+      "phone": "(210) 688-3350",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.61,
+      "openingHours": null,
+      "lat": 29.54207,
+      "lon": -98.71113,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 166,
+      "id": "ov-ef5ad19b-ef7d-4b1c-a08c-9e5c4821d36a",
+      "name": "Xpert Plumbing Service",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1834 Jackson Keller Rd, San Antonio, TX, 78213-2517",
+      "phone": "(210) 444-9075",
+      "email": "service@xpertplumbing.com",
+      "website": "http://xpertplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.48,
+      "openingHours": null,
+      "lat": 29.4167,
+      "lon": -98.5,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 167,
+      "id": "ov-ff60c91c-b97a-43d3-a70a-164827636b97",
+      "name": "Ben Franklin Plumbing of San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "16018 University Oak, San Antonio, TX, 78249-4068",
+      "phone": "(210) 227-1776",
+      "email": "amber.gaige@benfranklinplumbing.com",
+      "website": "http://www.punctualplumbersanantonio.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.19,
+      "openingHours": null,
+      "lat": 29.58673,
+      "lon": -98.57726,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 168,
+      "id": "ov-9a0dc56f-0980-4a50-b0e4-055e4116b50d",
+      "name": "Very Good Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "6703 Hinesville Dr, San Antonio, TX, 78240-2870",
+      "phone": "(210) 868-5517",
+      "email": "contact@verygoodplumbing.co",
+      "website": "https://verygoodplumbing.co/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 46.15,
+      "openingHours": null,
+      "lat": 29.5307,
+      "lon": -98.61773,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 169,
+      "id": "ov-f446a5a2-fa83-46fc-b081-e525af8b1a05",
+      "name": "Peppermint Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "11720 Warfield St, San Antonio, TX, 78216-3211",
+      "phone": "(830) 830-6468",
+      "email": "info@peppermintplumbing.com",
+      "website": "http://www.peppermintplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.62,
+      "openingHours": null,
+      "lat": 29.54822,
+      "lon": -98.49631,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 170,
+      "id": "ov-94748ae0-9c9b-4600-b4d8-e7f96f702207",
+      "name": "A&B Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "15670 Stuart Rd Lot 12, San Antonio, TX, 78223",
+      "phone": "(210) 876-5336",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.39,
+      "openingHours": null,
+      "lat": 29.2687,
+      "lon": -98.28306,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 171,
+      "id": "ov-03d2b7b4-82ea-45d0-a397-d5069b126159",
+      "name": "Orbital Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "19179 Blanco Rd, San Antonio, TX, 78258-4009",
+      "phone": "(210) 915-6621",
+      "email": "delsonroseme@orbital-pluming.com",
+      "website": "http://www.orbital-plumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.1,
+      "openingHours": null,
+      "lat": 29.62062,
+      "lon": -98.51344,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 172,
+      "id": "ov-6800e0a3-59e8-4f4f-bdbd-101dc84388f3",
+      "name": "King of Drains TX",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10221 Desert Sands St, San Antonio, TX, 78216",
+      "phone": "(210) 390-6688",
+      "email": "kingofdrainstx1@gmail.com",
+      "website": "https://kingofdrainstx.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.02,
+      "openingHours": null,
+      "lat": 29.53403,
+      "lon": -98.49328,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 173,
+      "id": "ov-a2314b8f-6de2-40b9-bf61-f31646cb4c3f",
+      "name": "Cornerstone Plumbing Solutions",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9110 N Loop 1604 W, San Antonio, TX, 78249-3397",
+      "phone": "(512) 766-5615",
+      "email": "cornerstoneplumbingsolutions@gmail.com",
+      "website": "http://cornerstoneplumbingsolutions.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.98,
+      "openingHours": null,
+      "lat": 29.58879,
+      "lon": -98.39845,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 174,
+      "id": "ov-a8152934-9ef9-4ee5-95b7-277a197de8f1",
+      "name": "Buffalo Plumbing Company",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1500 S Zarzamora St Ste 137, San Antonio, TX, 78207-7283",
+      "phone": "(210) 990-2833",
+      "email": null,
+      "website": "http://buffaloplumbingcompany.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.91,
+      "openingHours": null,
+      "lat": 29.41273,
+      "lon": -98.5287,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 175,
+      "id": "ov-41125cf1-15f3-41f2-9759-a05db8bdc21c",
+      "name": "Air & Drain Works",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "8106 SW Loop 410, San Antonio, TX, 78242",
+      "phone": "(210) 255-3640",
+      "email": "info@drainworkstx.com",
+      "website": "https://www.drainworkstx.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.89,
+      "openingHours": null,
+      "lat": 29.34532,
+      "lon": -98.62608,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 176,
+      "id": "ov-8dfa9674-ae0c-4f67-8391-db8963edf41f",
+      "name": "Blue Ribbon Cooling Heating Plumbing and Electrical",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "401 E Sonterra Blvd, San Antonio, TX, 78258-4073",
+      "phone": "(737) 225-3706",
+      "email": "office@blueribbonservices.com",
+      "website": "http://www.blueribbonservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.5,
+      "openingHours": null,
+      "lat": 29.61681,
+      "lon": -98.48724,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 177,
+      "id": "ov-70d18209-c05f-4f68-a348-37e7b8add07e",
+      "name": "J & M Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5301 S Flores St, San Antonio, TX, 78214-3586",
+      "phone": "(210) 923-8895",
+      "email": null,
+      "website": "https://jdsplumbinginc.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.44,
+      "openingHours": null,
+      "lat": 29.37328,
+      "lon": -98.49834,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 178,
+      "id": "ov-6c70357f-76fb-4ad2-9ec2-1be742fef1a6",
+      "name": "A-tex Plumbing & Utilities",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1006 Central Pkwy S, San Antonio, TX, 78232-5021",
+      "phone": "(210) 209-2839",
+      "email": null,
+      "website": "http://www.atexplumbingofsanantonio.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.28,
+      "openingHours": null,
+      "lat": 29.5677,
+      "lon": -98.47982,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 179,
+      "id": "ov-b5682f9a-5e1c-479a-ba29-4a5d0651b303",
+      "name": "Drainworks",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4719 Broom St, San Antonio, TX, 78217-3708",
+      "phone": "(210) 255-1114",
+      "email": null,
+      "website": "https://drainworksmd.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.1,
+      "openingHours": null,
+      "lat": 29.52729,
+      "lon": -98.39891,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 180,
+      "id": "ov-917daf8c-0fa1-4a24-855f-c9e0d2dd457a",
+      "name": "Craftsman Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1229 W Blanco Rd, San Antonio, TX, 78232-1013",
+      "phone": null,
+      "email": null,
+      "website": "https://www.craftsmanplumbingsa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.97,
+      "openingHours": null,
+      "lat": 29.60271,
+      "lon": -98.51138,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 181,
+      "id": "ov-dbaff1d7-b55f-47da-a882-bc26965deaac",
+      "name": "Nc Industries. Electrical, Plumbing, Hvac, General Constructions",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1380 Pantheon Way Ste 390, San Antonio, TX, 78232-2293",
+      "phone": "(210) 570-3520",
+      "email": null,
+      "website": "http://simonsacelectric.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.97,
+      "openingHours": null,
+      "lat": 29.59616,
+      "lon": -98.47449,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 182,
+      "id": "ov-3d0b2f0d-41d9-40f0-8daf-30816bd689e7",
+      "name": "2nd Opinion Plumbing Service",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "6531 Fm 78 Ste 110, San Antonio, TX, 78244-1456",
+      "phone": "(210) 248-6708",
+      "email": null,
+      "website": "http://2ndopinionplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.89,
+      "openingHours": null,
+      "lat": 29.4817,
+      "lon": -98.35973,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 183,
+      "id": "ov-b92e6965-c5d5-4314-8863-756c80156b6e",
+      "name": "Proud Pops Plumbing, Air & Electric",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "3540 N Loop 1604 E, San Antonio, TX, 78247",
+      "phone": "(210) 762-6338",
+      "email": "support@proudpops.com",
+      "website": "https://proudpops.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.2,
+      "openingHours": null,
+      "lat": 29.59865,
+      "lon": -98.42644,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 184,
+      "id": "ov-9fd26a53-39f3-4132-b597-a5375b3ee00d",
+      "name": "Jim's Plumbing Now",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "13103 Lookout Run, San Antonio, TX, 78233",
+      "phone": "(726) 842-7137",
+      "email": "info@jimsplumbingnow.com",
+      "website": "https://www.jimsplumbingnow.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.05,
+      "openingHours": null,
+      "lat": 29.5608,
+      "lon": -98.36967,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 185,
+      "id": "ov-3cefee49-3aaa-4f7c-9cff-f27f3b4202c0",
+      "name": "Zeus Plumbing Inc",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "24123 Boerne Stage Rd Ste 206, San Antonio, TX, 78255-9406",
+      "phone": "(210) 533-3733",
+      "email": null,
+      "website": "http://www.zeusplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.03,
+      "openingHours": null,
+      "lat": 29.66602,
+      "lon": -98.63528,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 186,
+      "id": "ov-a5941129-119d-4675-b847-ae37f45e41f4",
+      "name": "1-Tom-Plumber",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "11549 Old Perrin Beitel Rd, San Antonio, TX, 78217",
+      "phone": "(726) 226-2235",
+      "email": "sanantonio@1tomplumber.com",
+      "website": "https://www.1tomplumber.com/sanantonio/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.74,
+      "openingHours": null,
+      "lat": 29.54655,
+      "lon": -98.41238,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 187,
+      "id": "ov-0118fb6d-4f67-4193-815c-7f97b7613575",
+      "name": "Glenn Graham Plumbing, Inc.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9085 Bandera Rd, San Antonio, TX, 78250-2556",
+      "phone": "(210) 239-5653",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.17,
+      "openingHours": null,
+      "lat": 29.52761,
+      "lon": -98.64235,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 188,
+      "id": "ov-1ff39d16-9d55-4e38-baf4-2c85d00921ac",
+      "name": "Bueno Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9834 Perrin Beitel Rd Ste 2, San Antonio, TX, 78217-3527",
+      "phone": "(210) 838-1652",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.24,
+      "openingHours": null,
+      "lat": 29.53042,
+      "lon": -98.41078,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 189,
+      "id": "ov-de7dea97-eae7-46a3-a8ca-69bb5487d06a",
+      "name": "Roto-Rooter North San Antonio, TX",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "3603 Metro Pkwy, San Antonio, TX, 78247",
+      "phone": null,
+      "email": null,
+      "website": "https://www.rotorooter.com/northsanantonio/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.46,
+      "openingHours": null,
+      "lat": 29.42519,
+      "lon": -98.4946,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 190,
+      "id": "ov-17f49b72-5f95-44c1-bd20-60667f186bfc",
+      "name": "Juan's Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10730 Potranco Rd, San Antonio, TX, 78251-3327",
+      "phone": "(210) 514-3476",
+      "email": "juansplumbing4sa@gmail.com",
+      "website": "https://juansplumbing4sa.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.27,
+      "openingHours": null,
+      "lat": 29.43391,
+      "lon": -98.70519,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 191,
+      "id": "ov-6e9fd1db-15d8-41ca-a374-43b110e220e8",
+      "name": "Professional Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "119 Braniff Dr, San Antonio, TX, 78216-3302",
+      "phone": "(210) 342-5542",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.56,
+      "openingHours": null,
+      "lat": 29.54566,
+      "lon": -98.49321,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 192,
+      "id": "ov-dd1a4bf8-4a65-4af1-bff1-89836cb38b8c",
+      "name": "Mr. Rooter Plumbing of West San Antonio - Alamo Ranch",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "1872 Grandstand Dr, San Antonio, TX, 78238",
+      "phone": "(210) 796-2792",
+      "email": null,
+      "website": "https://www.mrrooter.com/west-san-antonio-alamo-ranch/?cid=LSTL_MRR000179",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.53,
+      "openingHours": null,
+      "lat": 29.45766,
+      "lon": -98.62032,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 193,
+      "id": "ov-bf11e57c-d289-4d2d-971d-5fed2b7b6ce0",
+      "name": "Nick D’s Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4152 Waterfall Cv, San Antonio, TX, 78223",
+      "phone": "(726) 246-1367",
+      "email": "nickdsplumbingllc@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.96,
+      "openingHours": null,
+      "lat": 29.27764,
+      "lon": -98.41087,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 194,
+      "id": "ov-a7b312ef-9182-464f-8d65-ddca9b7180b2",
+      "name": "Franco's Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "7115 W Beverly Mae Dr, San Antonio, TX, 78229-4943",
+      "phone": "(210) 412-5688",
+      "email": "francosplumbingservices@yahoo.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.75,
+      "openingHours": null,
+      "lat": 29.50154,
+      "lon": -98.58414,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 195,
+      "id": "ov-bf71cd51-2632-425c-8f52-b25111011948",
+      "name": "A+ Plumbing San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "2747 SE Military Dr, San Antonio, TX, 78223-4585",
+      "phone": "(726) 200-1285",
+      "email": null,
+      "website": "http://plumbersanantoniotexas.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.64,
+      "openingHours": null,
+      "lat": 29.35281,
+      "lon": -98.44888,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 196,
+      "id": "ov-d6fbb3c0-c12d-482c-9d3d-e76aedddc208",
+      "name": "Mc Kinstry Co",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "20658 Stone Oak Pkwy, San Antonio, TX, 78258-7344",
+      "phone": "(210) 301-7174",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 38.37,
+      "openingHours": null,
+      "lat": 29.64914,
+      "lon": -98.46126,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 197,
+      "id": "ov-07aca535-5a42-42b3-aa3c-00a6e367fd2f",
+      "name": "Lone Star Plumber & Drain San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "8666 Huebner Rd, San Antonio, TX, 78240",
+      "phone": "(210) 756-3144",
+      "email": null,
+      "website": "https://lonestarplumberanddrainsanantonio.shop/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.63,
+      "openingHours": null,
+      "lat": 29.52018,
+      "lon": -98.60108,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 198,
+      "id": "ov-25d9e801-ea96-4725-94ab-19d943de7911",
+      "name": "G & S Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "606 W Cypress St, San Antonio, TX, 78212-5001",
+      "phone": "(254) 253-5935",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.13,
+      "openingHours": null,
+      "lat": 29.44028,
+      "lon": -98.50082,
+      "categories": [
+        "water_heater_installation_repair"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 199,
+      "id": "ov-6e65f49e-bcc2-4d1c-a397-8700af735a15",
+      "name": "Goetz Plumbing Company, LLC.",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "18847 Redland Rd, San Antonio, TX, 78259-3679",
+      "phone": "(210) 490-4450",
+      "email": null,
+      "website": "http://www.goetzplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.92,
+      "openingHours": null,
+      "lat": 29.6151,
+      "lon": -98.4497,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 200,
+      "id": "ov-9470cfa4-4aa7-447c-a367-c2c107f6e856",
+      "name": "Vera Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4208 Culebra Rd, San Antonio, TX, 78228-4558",
+      "phone": "(210) 432-8753",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.86,
+      "openingHours": null,
+      "lat": 29.44814,
+      "lon": -98.58826,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 201,
+      "id": "ov-b4823f81-0f58-4702-87cb-7743d7b3288e",
+      "name": "Roadrunner Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10801 Nacogdoches Rd, San Antonio, TX, 78217-2850",
+      "phone": "(833) 276-6312",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.24,
+      "openingHours": null,
+      "lat": 29.53826,
+      "lon": -98.42467,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 202,
+      "id": "ov-fc6ed627-d53c-41d3-847b-935cfbced835",
+      "name": "Mcneel Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "4726 Broom St, San Antonio, TX, 78217-3709",
+      "phone": "(210) 552-2120",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.09,
+      "openingHours": null,
+      "lat": 29.5266,
+      "lon": -98.39803,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 203,
+      "id": "ov-95d14c96-b484-45b2-aa4d-d110a8c98038",
+      "name": "Air Condition Plumbing Specialist",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "5122 Leonhardt Rd, San Antonio, TX, 78233-5922",
+      "phone": "(210) 946-3003",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.89,
+      "openingHours": null,
+      "lat": 29.54823,
+      "lon": -98.38824,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 204,
+      "id": "ov-98238825-3ce5-4ad6-901f-156cb29bbe86",
+      "name": "PlumbingPro San Antonio",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "10427 Perrin Beitel #106, San Antonio, TX, 78217",
+      "phone": "(210) 988-1750",
+      "email": null,
+      "website": "http://plumbingpro.pro/north-san-antonio-tx",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.45,
+      "openingHours": null,
+      "lat": 29.53511,
+      "lon": -98.41176,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 205,
+      "id": "ov-1210576e-58e6-4341-9619-edf227339e46",
+      "name": "PrimeLine Plumbing LLC",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "14618 Emerio Dr, San Antonio, TX, 78253-2233",
+      "phone": "(210) 876-4417",
+      "email": "primelineplumbing@yahoo.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.14,
+      "openingHours": null,
+      "lat": 29.42458,
+      "lon": -98.49461,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 206,
+      "id": "ov-5c34f34a-dcd3-4e44-965b-e498a0bc3003",
+      "name": "Eager Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "8131 W Hausman Rd Ste 111, San Antonio, TX, 78249",
+      "phone": "(830) 246-2101",
+      "email": "info@eagerplumbingtx.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 34.51,
+      "openingHours": null,
+      "lat": 29.57096,
+      "lon": -98.64824,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 207,
+      "id": "ov-fba1d797-caca-4dac-bd84-8b745f905900",
+      "name": "JDN Plumbing & Drain Pros",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "18835 FM 2252, San Antonio, TX, 78266-2729",
+      "phone": "(726) 206-6219",
+      "email": null,
+      "website": "http://www.jdnplumbinganddrainpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 33.43,
+      "openingHours": null,
+      "lat": 29.61729,
+      "lon": -98.31499,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 208,
+      "id": "ov-e7032b78-5b35-45c5-ab95-80e45f799d73",
+      "name": "American Auger Plumbing & Drain Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "9207 Marbach Rd, San Antonio, TX, 78245",
+      "phone": "(210) 801-4775",
+      "email": null,
+      "website": "http://americanaugerplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 30.71,
+      "openingHours": null,
+      "lat": 29.41842,
+      "lon": -98.66663,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 209,
+      "id": "ov-6dd14cae-5524-4bd7-8621-5a0c0a99b1e5",
+      "name": "Jerry's PIPE CHECK Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "203 Sims Ave, San Antonio, TX, 78225-2370",
+      "phone": "(210) 739-5362",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 28.98,
+      "openingHours": null,
+      "lat": 29.38406,
+      "lon": -98.51286,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 210,
+      "id": "ov-fa043bec-716f-4266-b9a3-97f4a5f3df41",
+      "name": "CAPPS Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "3326 Stoney Sq, San Antonio, TX, 78247-3972",
+      "phone": "(830) 980-6306",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 27.27,
+      "openingHours": null,
+      "lat": 29.55869,
+      "lon": -98.44075,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 211,
+      "id": "ov-6834765b-3ff4-46d1-90b5-0e95f8acdbdb",
+      "name": "San Antonio Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "689 E Pyron Ave, San Antonio, TX, 78214",
+      "phone": "(210) 934-8606",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 26.7,
+      "openingHours": null,
+      "lat": 29.36305,
+      "lon": -98.48212,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 212,
+      "id": "ov-bb1bc37f-9f8e-44cf-96ff-78ba6ea5294c",
+      "name": "Austin Rooter",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "broadway, San Antonio, TX",
+      "phone": "(888) 491-9567",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 25.5,
+      "openingHours": null,
+      "lat": 29.36305,
+      "lon": -98.48212,
+      "categories": [
+        "building_or_construction_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 213,
+      "id": "ov-afbdb6b0-1f89-40af-b43d-b5669e759ef7",
+      "name": "Accurate Plumbing",
+      "niche": "plumbing",
+      "citySlug": "san-antonio",
+      "stateCode": "TX",
+      "address": "227 Grobe Rd, San Antonio, TX, 78220",
+      "phone": "(210) 359-7081",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 22.24,
+      "openingHours": null,
+      "lat": 29.40306,
+      "lon": -98.41917,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,9 +14,9 @@
     "lon": -91.7608,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,10 +40,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-5c9e731b-f06b-4f2a-97ad-e9378fa83218",
+      "name": "Plumb Supply Company",
+      "niche": "plumbing",
+      "citySlug": "rolla",
+      "stateCode": "MO",
+      "address": "11208 Twitty Dr, Rolla, MO, 65401",
+      "phone": "(573) 364-5211",
+      "email": "riback@riback.com",
+      "website": "http://www.plumbsupply.com/location/rolla/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 64.31,
+      "openingHours": null,
+      "lat": 37.96267,
+      "lon": -91.75935,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-ba2a14b5-337b-4555-a124-8ac5be90525f",
       "name": "Black's Sewer Line Cleaning LLC",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/699523370213281",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-a0ccaf9e-223e-4be2-a396-f20b6a0ea0d7",
       "name": "Nu-way Plumbing Llc",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-43c42e3a-3497-404c-849b-4a04c7ba011b",
       "name": "Flett Plumbing",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-7e99d389-24d2-49f5-bcd0-be81f9f94cc7",
-      "name": "Plumb Supply Company",
-      "niche": "plumbing",
-      "citySlug": "rolla",
-      "stateCode": "MO",
-      "address": "11208 Twitty Dr, Rolla, MO, 65401",
-      "phone": "(573) 364-5211",
-      "email": null,
-      "website": "http://www.plumbsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.34,
-      "openingHours": null,
-      "lat": 37.96893,
-      "lon": -91.75597,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1198586363655676",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -196,10 +196,10 @@
       "address": "12005 State Route HH, Rolla, MO, 65401-6421",
       "phone": "(573) 842-8759",
       "email": "expressplumbing1971@yahoo.com",
-      "website": "https://www.instagram.com/express24hr?igsh=dnI4NTc3ZzZqc3Fz&utm_source=qr",
+      "website": null,
       "rating": null,
       "reviewCount": 0,
-      "score": 50.29,
+      "score": 42.29,
       "openingHours": null,
       "lat": 37.96611,
       "lon": -91.76482,
@@ -207,35 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1224829530949490",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
-      "id": "ov-41354baa-1444-4f8b-b36a-a17085a54f97",
-      "name": "Riback Supply Co.",
-      "niche": "plumbing",
-      "citySlug": "rolla",
-      "stateCode": "MO",
-      "address": "1601 Iowa St, Rolla, MO, 65401-2465",
-      "phone": "(573) 364-5211",
-      "email": "riback@riback.com",
-      "website": "https://www.plumbsupply.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 50.1,
-      "openingHours": null,
-      "lat": 37.95724,
-      "lon": -91.7639,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/511668775591548",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 10,
       "id": "ov-112b4086-8df6-4623-858f-a27521553805",
       "name": "Pace Plumbing LLC",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2392547471031607",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-7d11c15a-3de2-43e3-a60c-65a9fed19fc3",
       "name": "Sew Dreamy",
       "niche": "plumbing",
@@ -279,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/291071147631618",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

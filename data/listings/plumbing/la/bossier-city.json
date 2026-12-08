@@ -14,36 +14,12 @@
     "lon": -93.6666,
     "timezone": "America/Chicago"
   },
-  "totalBusinesses": 14,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-27131401-4274-40df-8aa8-2ebda8244121",
-      "name": "Louisana Plumbing LLC",
-      "niche": "plumbing",
-      "citySlug": "bossier-city",
-      "stateCode": "LA",
-      "address": "2600 Brown St, Bossier City, LA, 71111",
-      "phone": "(318) 742-1086",
-      "email": "clarence@louisianaplumbingllc.com",
-      "website": "http://www.louisianaplumbingllc.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.33,
-      "openingHours": null,
-      "lat": 32.57651,
-      "lon": -93.71819,
-      "categories": [
-        "shopping"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/benfrankplumbla",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-e94aa72e-e245-44b8-9d67-c391b904a71b",
       "name": "Mark Johnson & Sons Plumbing",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-3151732e-6255-48f5-a12b-b00cef210d1a",
       "name": "Branch Brothers Plumbing Inc",
       "niche": "plumbing",
@@ -88,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-62be86d8-460e-4053-b739-22a43cb7ae8f",
       "name": "Robert Brown Plumbing, Llc",
       "niche": "plumbing",
@@ -112,34 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
-      "id": "ov-fb5c1be4-571a-480d-973f-b4d6ce2ed861",
-      "name": "Roto-rooter Plumbing & Drain Services",
-      "niche": "plumbing",
-      "citySlug": "bossier-city",
-      "stateCode": "LA",
-      "address": "4925 Shed Rd, Bossier City, LA, 71111-5441",
-      "phone": "(318) 209-3700",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.27,
-      "openingHours": null,
-      "lat": 32.55236,
-      "lon": -93.66275,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "id": "ov-7f930426-7cae-42a6-8fdc-211635fbb9da",
       "name": "Oswalt's Sewer Rooter & Plumbing Repair",
       "niche": "plumbing",
@@ -160,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "id": "ov-86eb59ae-6c06-4435-9a65-c0d0fc7f22ca",
       "name": "Plumbing Services Llc",
       "niche": "plumbing",
@@ -184,10 +136,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "id": "ov-0d3cc91a-f8e6-40e4-b8b9-69202fae7687",
+      "name": "Roto-Rooter Bossier City, LA",
+      "niche": "plumbing",
+      "citySlug": "bossier-city",
+      "stateCode": "LA",
+      "address": "4925 Shed Road, Bossier City, LA, 71111",
+      "phone": "(318) 746-6741",
+      "email": null,
+      "website": "https://www.rotorooter.com/bossiercityla/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.98,
+      "openingHours": null,
+      "lat": 32.51599,
+      "lon": -93.73212,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-5eaad1b4-c7e0-440f-9682-496bae22afcd",
       "name": "A.C.T. Plumbing",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-fb736655-21cc-4b0b-bd56-d6ec4b945a71",
       "name": "Ark La Flow Plumbing",
       "niche": "plumbing",
@@ -223,7 +199,7 @@
       "website": "https://www.arklaflowplumbingllc.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 44.98,
+      "score": 50.98,
       "openingHours": null,
       "lat": 32.53037,
       "lon": -93.72175,
@@ -232,58 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-0d3cc91a-f8e6-40e4-b8b9-69202fae7687",
-      "name": "Roto-Rooter Bossier City, LA",
-      "niche": "plumbing",
-      "citySlug": "bossier-city",
-      "stateCode": "LA",
-      "address": "4925 Shed Road, Bossier City, LA, 71111",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/bossiercityla/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.38,
-      "openingHours": null,
-      "lat": 32.51599,
-      "lon": -93.73212,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterBossierCityLA",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
-      "id": "ov-8f6b9c40-d2ac-4d24-a6c8-7b4e2c3608be",
-      "name": "Murray Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "bossier-city",
-      "stateCode": "LA",
-      "address": "4925 Shed Rd, Bossier City, LA, 71111-5441",
-      "phone": "(318) 746-6741",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.17,
-      "openingHours": null,
-      "lat": 32.55236,
-      "lon": -93.66275,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": "ov-c86a2928-7f58-4a30-acfe-c2df278d542c",
       "name": "Cornell Plumbing Super Rooter",
       "niche": "plumbing",
@@ -304,10 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 10,
       "id": "ov-6890e706-2a23-4157-826e-45c30d1eb70d",
       "name": "Bossier Elite Plumbing and Air",
       "niche": "plumbing",
@@ -327,32 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/261387467051724",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
-      "id": "ov-101a5cfb-fb64-41f3-bb82-3578ea8a25fd",
-      "name": "Giants Plumbing Llc",
-      "niche": "plumbing",
-      "citySlug": "bossier-city",
-      "stateCode": "LA",
-      "address": "1010 Contractors Cir Ste C, Bossier City, LA, 71111-3657",
-      "phone": null,
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 30.98,
-      "openingHours": null,
-      "lat": 32.53037,
-      "lon": -93.72175,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,12 +14,36 @@
     "lon": -117.4599,
     "timezone": "America/Los_Angeles"
   },
-  "totalBusinesses": 20,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 17,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-abb471c4-e962-4982-88f1-b7fec9a2c995",
+      "name": "AAVCO Plumbing, Heating & Air Conditioning - Fontana",
+      "niche": "plumbing",
+      "citySlug": "fontana",
+      "stateCode": "CA",
+      "address": "7655 Sierra Ave, Fontana, CA, 92336",
+      "phone": "(909) 332-2558",
+      "email": "jprevost@familytieshvacp.com",
+      "website": "https://www.aavcoservices.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.3,
+      "openingHours": null,
+      "lat": 34.11469,
+      "lon": -117.43584,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-92dfabc9-be71-44c8-9ec1-343c9cd2c7d7",
       "name": "Inland Empire Windustrial Company",
       "niche": "plumbing",
@@ -39,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100660808342868",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-32d45a05-9481-4aef-a87f-644e841659eb",
       "name": "4JE Plumbing",
       "niche": "plumbing",
@@ -63,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1693609234280998",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-f0352069-a77c-4c91-87a9-6eb4d4e228e4",
       "name": "Bobby Blue Plumbing",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-7a98474b-a6ec-491b-a6f2-17a075f27eda",
       "name": "A O Dowd Plumbing Inc. - Serving Fontana, Ranch Cucamonga And Surrounding areas",
       "niche": "plumbing",
@@ -112,10 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ov-799c8a8f-4c9f-4452-acb7-e620d3a87070",
       "name": "Meza Plumbing",
       "niche": "plumbing",
@@ -136,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "ov-32e82c9e-4ecd-46c5-bd65-ffbbcb6f46d9",
       "name": "RMG Plumbing",
       "niche": "plumbing",
@@ -160,55 +184,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-abb471c4-e962-4982-88f1-b7fec9a2c995",
-      "name": "AAVCO Plumbing, Heating & Air Conditioning - Fontana",
-      "niche": "plumbing",
-      "citySlug": "fontana",
-      "stateCode": "CA",
-      "address": "7655 Sierra Ave, Fontana, CA, 92336",
-      "phone": "(909) 332-2558",
-      "email": null,
-      "website": "https://www.aavcoservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.3,
-      "openingHours": null,
-      "lat": 34.11469,
-      "lon": -117.43584,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
-      "id": "ov-c8f03a96-8de7-42a3-b31c-09225d5b9e53",
-      "name": "Anthony's Plumbing",
+      "id": "osm-node-14382637815",
+      "name": "The Backflow Testers of Fontana",
       "niche": "plumbing",
       "citySlug": "fontana",
       "stateCode": "CA",
-      "address": "6714 Almeria St, Fontana, CA, 92336",
-      "phone": "(909) 823-3807",
+      "address": "16870 Arrow Boulevard, Fontana, CA 92335",
+      "phone": "(909) 341-1747",
       "email": null,
-      "website": "http://www.anthonyplumber.com/",
+      "website": "https://www.backflowtestersfontana.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.21,
-      "openingHours": null,
-      "lat": 34.13196,
-      "lon": -117.46028,
+      "score": 56.18,
+      "openingHours": "Mo-Su 06:00-24:00",
+      "lat": 34.0998,
+      "lon": -117.43653,
       "categories": [
-        "bathtub_and_sink_repair"
+        "plumbing"
       ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "source": "openstreetmap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14382637815",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -231,8 +231,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/651152471994248",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
@@ -256,34 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 11,
-      "id": "osm-node-14382637815",
-      "name": "The Backflow Testers of Fontana",
-      "niche": "plumbing",
-      "citySlug": "fontana",
-      "stateCode": "CA",
-      "address": "16870 Arrow Boulevard, Fontana, CA 92335",
-      "phone": "(909) 341-1747",
-      "email": null,
-      "website": "https://www.backflowtestersfontana.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.28,
-      "openingHours": "Mo-Su 06:00-24:00",
-      "lat": 34.0998,
-      "lon": -117.43653,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14382637815",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 12,
       "id": "ov-24913ddc-7704-44d8-a396-b04892068436",
       "name": "Rooter 66 Plumbing Sewer and Drain Cleaning",
       "niche": "plumbing",
@@ -300,38 +276,14 @@
       "lat": 34.0897,
       "lon": -117.43573,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-d847cee1-1f10-4350-977d-a7720dc4c3ae",
-      "name": "Anthony's Plumbing & Rooter",
-      "niche": "plumbing",
-      "citySlug": "fontana",
-      "stateCode": "CA",
-      "address": "6714 Almeria St, Fontana, CA, 92336",
-      "phone": "(909) 823-3807",
-      "email": null,
-      "website": "http://anthonyplumber.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 54.11,
-      "openingHours": null,
-      "lat": 34.13116,
-      "lon": -117.46526,
-      "categories": [
-        "bathtub_and_sink_repair"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "id": "ov-55fc1166-d521-4469-a357-bd6c62f11ad8",
       "name": "My Fontana Plumber",
       "niche": "plumbing",
@@ -348,14 +300,14 @@
       "lat": 34.15072,
       "lon": -117.47546,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "id": "ov-3ac9306f-fa7f-4d9d-95fa-447e154a8e76",
       "name": "Tony's Rooter Service",
       "niche": "plumbing",
@@ -375,11 +327,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/403146559871403",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "ov-d69788e2-c8eb-427b-bca0-baa0bd721951",
       "name": "Jorod Plumbing Restoration",
       "niche": "plumbing",
@@ -399,11 +351,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114542408688833",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "ov-ff671c83-f44c-42a0-91c2-fc9023fd5780",
       "name": "HD Plumbing",
       "niche": "plumbing",
@@ -424,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "ov-1e6ce311-801a-4558-9668-13c36004cf87",
       "name": "Snitram Plumbing",
       "niche": "plumbing",
@@ -448,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "ov-be91313e-92ee-43b9-ac39-b0b0ebf0f600",
       "name": "Drain Surgeon, Inc.",
       "niche": "plumbing",
@@ -471,32 +423,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/972220502652199",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 20,
-      "id": "ov-a33755ac-2d35-4d45-9fe6-c5b68f55fb2b",
-      "name": "Family Ties Air, Plumbing, & Drain",
-      "niche": "plumbing",
-      "citySlug": "fontana",
-      "stateCode": "CA",
-      "address": "7655 Sierra Ave, Fontana, CA, 92336-2018",
-      "phone": "(951) 379-3737",
-      "email": "jprevost@familytieshvacp.com",
-      "website": "https://www.familytieshvacp.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 44.96,
-      "openingHours": null,
-      "lat": 34.11473,
-      "lon": -117.43552,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1124131390793749",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

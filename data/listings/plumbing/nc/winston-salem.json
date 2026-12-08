@@ -14,9 +14,9 @@
     "lon": -80.2611,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 31,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 27,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -39,11 +39,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/114730624845959",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
+      "id": "ov-70c6b327-a74d-4511-bf98-8394096cc0f0",
+      "name": "Blaze Plumbing and Electrical - Triad",
+      "niche": "plumbing",
+      "citySlug": "winston-salem",
+      "stateCode": "NC",
+      "address": "1411 Plaza West Road, Winston-Salem, NC, 27103",
+      "phone": "(919) 626-8112",
+      "email": null,
+      "website": "https://blazeair.com/triangle/areas-served/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 60.99,
+      "openingHours": "24/7",
+      "lat": 36.07658,
+      "lon": -80.3071,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": "https://www.twitter.com/BlazeAirInc",
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
       "id": "ov-266c55d3-63e6-415a-81f3-3fac8c53789c",
       "name": "Pf Plumbing",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-ae2b6f1d-6a0b-478d-afd0-32b211768ef5",
       "name": "Pendergrass & Holder Plumbing",
       "niche": "plumbing",
@@ -88,55 +112,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 4,
-      "id": "ov-70c6b327-a74d-4511-bf98-8394096cc0f0",
-      "name": "Blaze Plumbing and Electrical - Triad",
-      "niche": "plumbing",
-      "citySlug": "winston-salem",
-      "stateCode": "NC",
-      "address": "1411 Plaza West Road, Winston-Salem, NC, 27103",
-      "phone": "(919) 626-8112",
-      "email": null,
-      "website": "https://blazeair.com/triangle/areas-served/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.99,
-      "openingHours": null,
-      "lat": 36.07658,
-      "lon": -80.3071,
-      "categories": [
-        "hvac_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/BlazeAirInc",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
-      "id": "ov-bdf6708c-24e6-4d8e-98e3-624529f347ec",
-      "name": "Reece Plumbing",
+      "id": "ov-87b8fc66-e4d5-4189-a009-d8392fb2195d",
+      "name": "Roto-Rooter Winston-Salem, NC",
       "niche": "plumbing",
       "citySlug": "winston-salem",
       "stateCode": "NC",
-      "address": "260 Olive St, Winston-Salem, NC, 27103",
-      "phone": "(336) 765-9480",
+      "address": "4265 Brownsboro Rd, #206, Winston Salem, NC, 27106",
+      "phone": "(743) 229-3567",
       "email": null,
-      "website": "https://www.reece.com/divisions/plumbing",
+      "website": "https://www.rotorooter.com/winstonsalemnc/",
       "rating": null,
       "reviewCount": 0,
-      "score": 56.19,
+      "score": 56.41,
       "openingHours": null,
-      "lat": 36.08239,
-      "lon": -80.29859,
+      "lat": 36.09482,
+      "lon": -80.24341,
       "categories": [
-        "shopping"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -184,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -208,7 +208,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 9,
@@ -232,34 +232,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 10,
-      "id": "ov-1b30e740-e5cd-4ed4-8492-5fdeb64272ea",
-      "name": "Roto-rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "winston-salem",
-      "stateCode": "NC",
-      "address": "4265 Brownsboro Rd Ste 206, Winston Salem, NC, 27106-3425",
-      "phone": "(743) 229-3567",
-      "email": null,
-      "website": "https://www.rotorooter.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.08,
-      "openingHours": null,
-      "lat": 36.14887,
-      "lon": -80.27285,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
       "id": "ov-2c044409-166c-4088-9356-d1515e07a36e",
       "name": "Go Green Plumbing, Heating, Air & Electrical",
       "niche": "plumbing",
@@ -280,10 +256,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "ov-b19dec5f-282a-4ef6-89f1-4a9bec596f46",
       "name": "Dyer's Plumbing",
       "niche": "plumbing",
@@ -304,10 +280,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "ov-5bd6b2f1-1bbb-4c59-b465-9fed0bc17c3a",
       "name": "A-1 Plumbing Services & Repair Specialist",
       "niche": "plumbing",
@@ -328,10 +304,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "ov-37b7d96d-047e-4dab-b476-7a4c88b0d11a",
       "name": "JJ's Plumbing Y2K",
       "niche": "plumbing",
@@ -352,10 +328,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "ov-19661d7e-d7de-4427-99f2-2f8dee9f47b7",
       "name": "Forsyth Rooter Service",
       "niche": "plumbing",
@@ -376,10 +352,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "ov-c6017e5a-8b73-4d61-87e9-9b0bdaa5306d",
       "name": "Dease Plumbing",
       "niche": "plumbing",
@@ -400,10 +376,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "ov-277b14fb-3dde-417b-ae8b-e895df614643",
       "name": "Bodenheimer Plumbing Services, Inc.",
       "niche": "plumbing",
@@ -424,10 +400,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "ov-3f02f0a9-02d6-402a-8ec2-e7dffb66e1d7",
       "name": "Smith Plumbing LLC",
       "niche": "plumbing",
@@ -444,14 +420,14 @@
       "lat": 36.01652,
       "lon": -80.31646,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "ov-996fc9f3-333e-48a3-904c-8237d5ac46f9",
       "name": "All-Star Plumbing",
       "niche": "plumbing",
@@ -472,34 +448,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
-      "id": "osm-node-14130412336",
-      "name": "Blaze Plumbing & Electrical",
-      "niche": "plumbing",
-      "citySlug": "winston-salem",
-      "stateCode": "NC",
-      "address": "1411 Plaza West Road, Winston Salem, NC 27103",
-      "phone": "(919) 626-8112",
-      "email": null,
-      "website": "https://blazeair.com/triangle/areas-served/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.99,
-      "openingHours": "24/7",
-      "lat": 36.07658,
-      "lon": -80.30705,
-      "categories": [
-        "plumber"
-      ],
-      "source": "openstreetmap",
-      "sourceUrl": "https://www.openstreetmap.org/node/14130412336",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 21,
+      "rank": 19,
       "id": "ov-e3e57b52-fc77-4c07-883c-90aa00e00a0e",
       "name": "Murray Supply Company Showroom",
       "niche": "plumbing",
@@ -519,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/446065042244972",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 20,
       "id": "ov-ab3b1bca-5f1f-46e2-b4ab-1ca207023bbd",
       "name": "Mr. Rooter Plumbing Of Winston Salem",
       "niche": "plumbing",
@@ -544,10 +496,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "ov-ebc628bf-6f76-47e7-8c2c-61b2889be620",
       "name": "Hemric HVAC Refrigeration and Plumbing",
       "niche": "plumbing",
@@ -567,11 +519,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/566041730083037",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "ov-54dddabd-800c-4b7e-ae54-d370fbeea38b",
       "name": "Plumbing Repair Of The Triad",
       "niche": "plumbing",
@@ -592,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "ov-dbe6d264-3f72-4fd0-8c7f-d28ade9ae0e2",
       "name": "Noland Company",
       "niche": "plumbing",
@@ -616,58 +568,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
-      "id": "ov-87b8fc66-e4d5-4189-a009-d8392fb2195d",
-      "name": "Roto-Rooter Winston-Salem, NC",
-      "niche": "plumbing",
-      "citySlug": "winston-salem",
-      "stateCode": "NC",
-      "address": "4265 Brownsboro Rd, #206, Winston Salem, NC, 27106",
-      "phone": null,
-      "email": null,
-      "website": "https://www.rotorooter.com/winstonsalemnc/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 40.82,
-      "openingHours": null,
-      "lat": 36.09482,
-      "lon": -80.24341,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterWinstonSalemNC/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 27,
-      "id": "ov-3b7990cf-6854-46ef-a406-77c8143f4137",
-      "name": "Mason's Plumbing Inc",
-      "niche": "plumbing",
-      "citySlug": "winston-salem",
-      "stateCode": "NC",
-      "address": "2960 Griffith Rd Ste 9, Winston Salem, NC, 27103-6869",
-      "phone": "(336) 766-6132",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 39.57,
-      "openingHours": null,
-      "lat": 36.03292,
-      "lon": -80.31695,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 28,
+      "rank": 24,
       "id": "ov-89b1e31f-b182-4bd8-8e91-41a9ef470c15",
       "name": "Sink Plumbing & Electrical",
       "niche": "plumbing",
@@ -688,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 25,
       "id": "ov-e1206244-e2c5-49dd-a7dc-df35c0342b0b",
       "name": "Coe Electric & Plumbing",
       "niche": "plumbing",
@@ -712,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 26,
       "id": "ov-b849e99a-7760-49fd-83a2-385152212fef",
       "name": "Elliott Plumbing",
       "niche": "plumbing",
@@ -736,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 27,
       "id": "ov-faac0a6d-4304-4748-a1fb-3fecd428b28f",
       "name": "Louis Plumbing",
       "niche": "plumbing",
@@ -759,8 +663,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/104782068972366",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

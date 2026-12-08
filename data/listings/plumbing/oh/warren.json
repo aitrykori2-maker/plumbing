@@ -14,12 +14,36 @@
     "lon": -80.8174,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 11,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 10,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-702103dc-bef9-4f37-9491-6c240c68f8d3",
+      "name": "AK Water Works Plumbing & Drain",
+      "niche": "plumbing",
+      "citySlug": "warren",
+      "stateCode": "OH",
+      "address": "4248 N River Rd NE, Warren, OH, 44484",
+      "phone": "(330) 574-6106",
+      "email": "contact@akwaterworks.net",
+      "website": "https://www.akwaterworks.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 63.96,
+      "openingHours": null,
+      "lat": 41.23807,
+      "lon": -80.75258,
+      "categories": [
+        "contractor"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-bae27af8-b474-4b95-bc41-1ec35ece1cae",
       "name": "Moody Plumbing",
       "niche": "plumbing",
@@ -40,10 +64,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ov-41bb83ef-0a17-4ea7-a05c-773cdb00c103",
       "name": "Holton Inc",
       "niche": "plumbing",
@@ -64,10 +88,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ov-347942e4-0a41-414a-9e5c-93a6bab07f86",
       "name": "Mac Plumbing, Inc.",
       "niche": "plumbing",
@@ -88,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "ov-54247da2-f92a-49ec-a1ac-986891422a61",
       "name": "Dudley Plumbing",
       "niche": "plumbing",
@@ -112,31 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 5,
-      "id": "ov-702103dc-bef9-4f37-9491-6c240c68f8d3",
-      "name": "AK Water Works Plumbing & Drain",
-      "niche": "plumbing",
-      "citySlug": "warren",
-      "stateCode": "OH",
-      "address": "4248 N River Rd NE, Warren, OH, 44484",
-      "phone": "(330) 574-6106",
-      "email": null,
-      "website": "https://www.akwaterworks.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.96,
-      "openingHours": null,
-      "lat": 41.23807,
-      "lon": -80.75258,
-      "categories": [
-        "contractor"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,34 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
-      "id": "ov-cfca213c-b5f1-47a0-b96f-281bde64c43a",
-      "name": "AK Water Works & HVAC",
-      "niche": "plumbing",
-      "citySlug": "warren",
-      "stateCode": "OH",
-      "address": "4248 N River Rd NE, Warren, OH, 44484",
-      "phone": "(330) 574-1507",
-      "email": "contact@akwaterworks.net",
-      "website": "https://www.akwaterworks.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 49.47,
-      "openingHours": null,
-      "lat": 41.26506,
-      "lon": -80.74993,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105685904184764",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
       "id": "ov-e3369811-267a-4c06-acb6-15ad900fe9a8",
       "name": "North Park Services Llc",
       "niche": "plumbing",
@@ -208,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "ov-be4bc3c7-34e1-4274-be4b-225724af1a9c",
       "name": "Economy Drain Service",
       "niche": "plumbing",
@@ -231,11 +207,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1107694089375379",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "ov-f2cf251c-ad79-47aa-80bc-ddab2b548f95",
       "name": "Lordstown Energy",
       "niche": "plumbing",
@@ -255,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1630203233905530",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "ov-f53808d4-e0b0-43f3-8cea-05250d57593b",
       "name": "Hydro-Flow Sewer and Drain",
       "niche": "plumbing",
@@ -279,8 +255,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/206580993453188",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

@@ -14,36 +14,12 @@
     "lon": -80.2542,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 7,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 5,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-9d66288d-8997-4093-a6fb-4e3301b652eb",
-      "name": "Ferguson",
-      "niche": "plumbing",
-      "citySlug": "tamarac",
-      "stateCode": "FL",
-      "address": "9439 W Commercial Blvd, Tamarac, FL, 33351",
-      "phone": "(954) 726-3951",
-      "email": "chris.guida@ferguson.com",
-      "website": "https://www.ferguson.com/store/fl/tamarac/plumbingpvf-0140",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.7,
-      "openingHours": null,
-      "lat": 26.19535,
-      "lon": -80.27862,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156575421954394",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-3574e10e-38c8-4c9f-81ba-5a8c0dbafa23",
       "name": "Cec Plumbing, Inc.",
       "niche": "plumbing",
@@ -64,10 +40,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-414cb94c-a7f3-4372-882f-10075fc6d75d",
       "name": "Ace Quality Plumbing",
       "niche": "plumbing",
@@ -87,11 +63,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1545104495609019",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "ov-5a3b97eb-2d67-498a-8433-42cd5b588084",
       "name": "Dynamic Plumbing Technology",
       "niche": "plumbing",
@@ -111,11 +87,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103109419383686",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "ov-73a697c2-4857-49ab-9f1a-88b84eb6f1ee",
       "name": "Coastal Plumbing & Mechanical Service",
       "niche": "plumbing",
@@ -136,10 +112,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "ov-d5601f0c-cd2e-4bc8-abb6-67dc4d3d0f4c",
       "name": "Brian's Plumbing & Sprinklers",
       "niche": "plumbing",
@@ -156,35 +132,11 @@
       "lat": 26.21126,
       "lon": -80.2509,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
-      "id": "ov-97fc9291-ae3a-44e9-8797-e04bba7c3d9d",
-      "name": "Florida State Pipefitters",
-      "niche": "plumbing",
-      "citySlug": "tamarac",
-      "stateCode": "FL",
-      "address": "7154 N University Dr, Tamarac, FL, 33321-2916",
-      "phone": "(954) 818-6210",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 37.44,
-      "openingHours": null,
-      "lat": 26.21098,
-      "lon": -80.2523,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

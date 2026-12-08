@@ -14,12 +14,36 @@
     "lon": -82.7623,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 8,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
+      "id": "ov-f5df1efb-405f-4400-b877-3e615765e6f7",
+      "name": "JohnSmith Plumbing Heating and Air Conditioning",
+      "niche": "plumbing",
+      "citySlug": "tarpon-springs",
+      "stateCode": "FL",
+      "address": "400 Roosevelt Blvd Ste A, Tarpon Springs, FL, 34689",
+      "phone": "(727) 934-1956",
+      "email": "dispatch@johnsmithplumbing.net",
+      "website": "http://www.johnsmithplumbing.net/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.44,
+      "openingHours": null,
+      "lat": 28.16235,
+      "lon": -82.75636,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 2,
       "id": "ov-8a02ec18-e0c6-447d-969e-b8b049f9959a",
       "name": "Ace Leak Detection and Video",
       "niche": "plumbing",
@@ -39,32 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/409316805769001",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
-      "id": "ov-f5df1efb-405f-4400-b877-3e615765e6f7",
-      "name": "JohnSmith Plumbing Heating and Air Conditioning",
-      "niche": "plumbing",
-      "citySlug": "tarpon-springs",
-      "stateCode": "FL",
-      "address": "400 Roosevelt Blvd Ste A, Tarpon Springs, FL, 34689",
-      "phone": "(727) 934-1956",
-      "email": null,
-      "website": "http://www.johnsmithplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.44,
-      "openingHours": null,
-      "lat": 28.16235,
-      "lon": -82.75636,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,8 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/243801277429",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 8,
@@ -207,32 +207,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1230107550183650",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-8e06d806-1b2d-49e2-a7f7-56daa7cf148d",
-      "name": "John Smith Plumbing, Inc.",
-      "niche": "plumbing",
-      "citySlug": "tarpon-springs",
-      "stateCode": "FL",
-      "address": "PO Box 681, Tarpon Springs, FL, 34688",
-      "phone": "(727) 934-1956",
-      "email": "dispatch@johnsmithplumbing.net",
-      "website": "http://johnsmithplumbers.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.36,
-      "openingHours": null,
-      "lat": 28.14068,
-      "lon": -82.69069,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1036376536235156",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

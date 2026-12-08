@@ -14,36 +14,12 @@
     "lon": -82.985,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 100,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 106,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-cc7a176f-6063-417e-aa89-b9bebf384345",
-      "name": "Plumb Hall",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "2027 Coffey Rd, Columbus, OH, 43210",
-      "phone": "(614) 292-6446",
-      "email": "scsc@osu.edu",
-      "website": "https://www.eventseeker.com/venue/767051-plumb-hall-columbus-oh",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 68.3,
-      "openingHours": null,
-      "lat": 40.00368,
-      "lon": -83.02671,
-      "categories": [
-        "campus_building"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/108929685847217",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 2,
       "id": "ov-050b84ff-54e0-457d-b877-aeff85809a18",
       "name": "Roto-Rooter Plumbing & Water Cleanup of Columbus",
       "niche": "plumbing",
@@ -63,11 +39,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/RotoRooterColumbus/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "ov-c9f81d29-ab40-458e-9cf4-dc8762c38e48",
       "name": "Carpenter Mechanical",
       "niche": "plumbing",
@@ -87,11 +63,59 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/100213129354565",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 3,
+      "id": "ov-d8c65593-0668-45e1-b608-a6dc15b5c7ab",
+      "name": "Roto-Rooter West Columbus, OH",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "455 Industrial Mile Rd, # D4, Columbus, OH, 43228",
+      "phone": "(614) 328-4221",
+      "email": "rr.social@rrsc.com",
+      "website": "https://www.rotorooter.com/westcolumbus/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.29,
+      "openingHours": null,
+      "lat": 39.96251,
+      "lon": -83.00323,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
+      "id": "ov-53a3a464-1520-4fdd-aa29-13bb8222aa6e",
+      "name": "Bexley Plumbing & Drain",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "655 N Cassady Ave, Columbus, OH, 43219",
+      "phone": "(614) 350-0474",
+      "email": "inbound@bexleyplumbingdrain.com",
+      "website": "http://www.bexleyplumbingdrain.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.15,
+      "openingHours": null,
+      "lat": 39.98346,
+      "lon": -82.9323,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 5,
       "id": "ov-8e7f71a5-2031-4d38-93c4-27aa4f728068",
       "name": "A Plumbing Inc",
       "niche": "plumbing",
@@ -111,11 +135,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1418485588445694",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "id": "ov-69890d2b-1d71-43d9-9581-8bf17282bb2c",
+      "name": "J. A. M. Plumbing & Drains LLC",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1285 Studer Ave, Columbus, OH, 43206",
+      "phone": "(614) 429-1975",
+      "email": "plum4u365@aol.com",
+      "website": "http://plumbingservicecolumbus.oh-biz.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 66.05,
+      "openingHours": null,
+      "lat": 39.93931,
+      "lon": -82.9657,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 7,
       "id": "ov-b2f777d6-91fc-4678-9d28-3a869746f731",
       "name": "Fraley Plumbing and Repair",
       "niche": "plumbing",
@@ -136,10 +184,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "ov-f75b3a2b-8505-4105-90fb-91b72b7b50b2",
       "name": "Armenian Heating, Air & Plumbing Co.",
       "niche": "plumbing",
@@ -160,10 +208,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "ov-92a846d4-37c7-4965-bf07-49e210c67e7e",
       "name": "Terra Plumbing",
       "niche": "plumbing",
@@ -183,11 +231,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/885265074927266",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "ov-58f76a63-312c-4e5e-a99c-1bfc2483a4c6",
       "name": "Gunther Plumbing",
       "niche": "plumbing",
@@ -207,11 +255,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1060479027403720",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "id": "ov-9711cf13-4b08-49ff-ba35-b0b96c75b01a",
       "name": "A Better Drain",
       "niche": "plumbing",
@@ -231,35 +279,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1651665008455934",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 10,
-      "id": "ov-d1024c6f-8792-491b-9dea-5de0a3c475d1",
-      "name": "Roto-Rooter Plumbing & Water Cleanup",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "455 Industrial Mile Road, Columbus, OH, 43228",
-      "phone": "(614) 328-4221",
-      "email": "rr.social@rrsc.com",
-      "website": "https://www.rotorooter.com/westcolumbus/?utm_source=Google&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 65.4,
-      "openingHours": null,
-      "lat": 39.94377,
-      "lon": -83.11456,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.pinterest.com/RotoRooter1/",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "id": "ov-aed062b5-a8b0-457f-bc8b-0d5e4442c684",
       "name": "Columbus Plumbing Company",
       "niche": "plumbing",
@@ -279,11 +303,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/297605970863746",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "ov-fb003f2d-9323-4353-b576-e4e1ad8c21d7",
       "name": "Mansfield's Heating, Cooling and Plumbing",
       "niche": "plumbing",
@@ -304,34 +328,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 13,
-      "id": "ov-28f8b429-3736-4e49-89da-503af884dd83",
-      "name": "The Rooter Works Plumbing and Drains",
+      "rank": 14,
+      "id": "ov-2d0d1c59-8e70-4ef3-bc7f-ab5ca05ee4cb",
+      "name": "Apex Pros Plumbing, Electric, Heating, and Air",
       "niche": "plumbing",
       "citySlug": "columbus",
       "stateCode": "OH",
-      "address": "6665 Huntley Rd Ste D, Columbus, OH, 43229",
-      "phone": "(614) 412-3324",
+      "address": "6663 Huntley Rd, Columbus, OH, 43229-1033",
+      "phone": "(614) 810-8576",
+      "email": "service@apexpros.com",
+      "website": "https://apexpros.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 65.3,
+      "openingHours": null,
+      "lat": 40.10259,
+      "lon": -83.00053,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 15,
+      "id": "ov-c22ad6f2-e9bb-4cae-98fc-302a996cff14",
+      "name": "Paramount Services - Columbus",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "6665 Huntley Rd, Columbus, OH, 43229-1044",
+      "phone": "(614) 908-4609",
       "email": "rooterwork4975@mail99calls.com",
       "website": "http://www.therooterworks.com/",
       "rating": null,
       "reviewCount": 0,
       "score": 65.29,
       "openingHours": null,
-      "lat": 40.10291,
-      "lon": -82.99899,
+      "lat": 40.10308,
+      "lon": -83.00012,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "ov-08dfec40-932d-428b-9d4b-c47056e63815",
       "name": "Service Experts Columbus",
       "niche": "plumbing",
@@ -351,11 +399,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1040097236077485",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "ov-1c405ad6-a12c-4b4d-ae46-c9b302b5994d",
       "name": "Wolfe & Sons Heating & Cooling",
       "niche": "plumbing",
@@ -375,59 +423,35 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/373504826097298",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 16,
-      "id": "ov-8f2aab8e-6bfd-4350-9528-a06e6c1dd40e",
-      "name": "C. Anderson Plumbing",
+      "rank": 18,
+      "id": "ov-97b9348f-e783-4f83-8246-9ca83a52d26b",
+      "name": "Madison Plumbing Company",
       "niche": "plumbing",
       "citySlug": "columbus",
       "stateCode": "OH",
       "address": "3156 El Greco Dr, Columbus, OH, 43204",
       "phone": "(614) 313-7806",
       "email": "info@candersonplumbing.com",
-      "website": "http://candersonplumbing.com/",
+      "website": "http://www.madisonplumbingspl.com/",
       "rating": null,
       "reviewCount": 0,
-      "score": 62.24,
+      "score": 63.6,
       "openingHours": null,
-      "lat": 39.97784,
-      "lon": -83.08998,
+      "lat": 39.97762,
+      "lon": -83.08989,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/154913108428261",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 17,
-      "id": "ov-eff3e68d-d9d0-4031-be55-d01e517ef17b",
-      "name": "JAM Plumbing/Drains",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1285 STUDER AVE., Columbus, OH, 43206",
-      "phone": "(614) 900-6688",
-      "email": "plum4u365@aol.com",
-      "website": "http://jamplumbing.net/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 61.55,
-      "openingHours": null,
-      "lat": 39.93929,
-      "lon": -82.96558,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.twitter.com/jamechanicalplu",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 18,
+      "rank": 19,
       "id": "ov-ea1fec83-740f-4d32-b700-553adeceeef9",
       "name": "G&M Plumbing & Heating, Inc.",
       "niche": "plumbing",
@@ -447,11 +471,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/476541252546657",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "ov-01f20f47-ab5e-4590-8011-bf4e94597aed",
       "name": "Columbus Winnelson Co",
       "niche": "plumbing",
@@ -471,11 +495,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/126619210724688",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "ov-19debd1e-5ab6-443c-9af9-a7370005c6a0",
       "name": "Bassett Services: Heating, Cooling, Plumbing, & Electrical",
       "niche": "plumbing",
@@ -496,10 +520,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "ov-f48c0f35-3e3c-48a7-9327-363466f01a97",
       "name": "Cpr Drain Cleaning",
       "niche": "plumbing",
@@ -520,10 +544,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "ov-33297919-834c-4bab-aa10-de6da10404aa",
       "name": "Embark Asset Solutions",
       "niche": "plumbing",
@@ -543,11 +567,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/815670131887773",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "ov-829784ce-ec5a-4527-87a9-487b8fc1eb03",
       "name": "Atlas Butler Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -568,10 +592,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "ov-e352968e-cdeb-4cec-9d3f-79dff7bfa7d4",
       "name": "Logan Services A/c, Heat & Plumbing",
       "niche": "plumbing",
@@ -592,10 +616,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": "ov-61977b59-3454-4e14-b196-ce3a8961267d",
       "name": "Custom Care Plumbing, Drains and Construction",
       "niche": "plumbing",
@@ -616,10 +640,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": "ov-14a70b05-4e6c-4f27-99ee-03df23b7e524",
       "name": "Only Water Heaters",
       "niche": "plumbing",
@@ -640,10 +664,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": "ov-f144dfc0-f573-44d2-8de2-623f7ca103d7",
       "name": "Ward Custom Plumbing",
       "niche": "plumbing",
@@ -663,11 +687,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/156344414566136",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "ov-f3e8384f-490d-41d5-998e-d75a84f4f3af",
       "name": "Evolved Plumbing And Mechanical, Llc",
       "niche": "plumbing",
@@ -688,10 +712,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": "ov-90ea6b39-9492-498d-b169-ea67f9ed8d00",
       "name": "Bozman Plumbing Co Inc",
       "niche": "plumbing",
@@ -712,10 +736,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "ov-944acf17-a5b4-43d6-838b-36dbf84bd4de",
       "name": "Benjamin Franklin Plumbing",
       "niche": "plumbing",
@@ -736,10 +760,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "ov-710c4c7f-74ef-4d66-9152-7cf715bdee44",
       "name": "Drains N Pipes, LLC",
       "niche": "plumbing",
@@ -760,10 +784,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "ov-e41bcc3e-04b7-46f6-9c9a-4a55a74f470f",
       "name": "Muetzel Plumbing, Heating & Cooling",
       "niche": "plumbing",
@@ -784,31 +808,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 33,
-      "id": "ov-04297b5f-28af-4536-913c-ec645f223204",
-      "name": "The Service Company | Plumbing & Drains",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "655 N Cassady Ave Ste 3, Columbus, OH, 43219",
-      "phone": "(614) 342-6393",
-      "email": null,
-      "website": "https://tscplumbing.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.15,
-      "openingHours": null,
-      "lat": 39.9837,
-      "lon": -82.93222,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 34,
@@ -832,10 +832,34 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 35,
+      "id": "ov-75367d0e-9b5f-414b-a30e-bb804a577ea1",
+      "name": "Gutridge",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "2000 E Fulton St, Columbus, OH, 43205-2534",
+      "phone": "(614) 252-0420",
+      "email": null,
+      "website": "https://www.gutridge.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 56.12,
+      "openingHours": null,
+      "lat": 39.95446,
+      "lon": -82.94822,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 36,
       "id": "ov-93d5a0cb-49fb-4a91-91bc-79d8dd6ffc83",
       "name": "Bill Wilbur & Son Plumbing",
       "niche": "plumbing",
@@ -856,31 +880,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 36,
-      "id": "ov-778859b8-e2c5-4a56-8a41-2a920dadc90e",
-      "name": "Plumbers & Pipefitters Local",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1250 Kinnear Rd, Columbus, OH, 43212-1154",
-      "phone": "(614) 486-2912",
-      "email": null,
-      "website": "https://ualocal189.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.1,
-      "openingHours": null,
-      "lat": 39.9987,
-      "lon": -83.04157,
-      "categories": [
-        "labor_union"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 37,
@@ -904,7 +904,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 38,
@@ -928,7 +928,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 39,
@@ -952,7 +952,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 40,
@@ -972,38 +972,14 @@
       "lat": 39.93732,
       "lon": -82.98293,
       "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 41,
-      "id": "ov-69890d2b-1d71-43d9-9581-8bf17282bb2c",
-      "name": "J. A. M. Plumbing & Drains LLC",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1285 Studer Ave, Columbus, OH, 43206",
-      "phone": "(614) 429-1975",
-      "email": null,
-      "website": "http://plumbingservicecolumbus.oh-biz.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 56.05,
-      "openingHours": null,
-      "lat": 39.93931,
-      "lon": -82.9657,
-      "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "ov-d6e02482-7bf5-4e19-a722-20689f03e362",
       "name": "Mb Plumbing",
       "niche": "plumbing",
@@ -1024,10 +1000,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "id": "ov-3b9d5e18-32a8-4521-b4d0-f5a0e552bf85",
       "name": "SewerQuest Drain Cleaning",
       "niche": "plumbing",
@@ -1048,10 +1024,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": "ov-8a642c86-40ae-4aa6-92d0-eb6f581630b3",
       "name": "Sewer Pro",
       "niche": "plumbing",
@@ -1072,10 +1048,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "ov-b1595b31-8684-461c-884f-80d07e81e6bf",
       "name": "Calhoun Plumbing",
       "niche": "plumbing",
@@ -1096,10 +1072,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "ov-72279eb0-009b-44fa-a4c5-e501177ec401",
       "name": "Fritz Baumann & Sons, Inc.",
       "niche": "plumbing",
@@ -1120,10 +1096,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "ov-b889b080-dccf-49b5-badc-3d9c8d0a23ab",
       "name": "Z Excavation & Plumbing",
       "niche": "plumbing",
@@ -1144,10 +1120,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "ov-33aa46bf-bc41-4938-9330-fb2e1be3b5f8",
       "name": "Bci Mechanical Contracting",
       "niche": "plumbing",
@@ -1168,7 +1144,31 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 48,
+      "id": "ov-3f1f3e59-4873-478d-8ea3-3f07178a98f0",
+      "name": "DrainMaster Drain Cleaning & Sewer Line Repair",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "4696 Trabue Rd, Columbus, OH, 43228",
+      "phone": "(614) 276-1510",
+      "email": null,
+      "website": "https://www.drainmasterohio.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.92,
+      "openingHours": null,
+      "lat": 39.96824,
+      "lon": -82.90931,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 49,
@@ -1188,11 +1188,11 @@
       "lat": 40.00817,
       "lon": -82.9072,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 50,
@@ -1216,34 +1216,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 51,
-      "id": "ov-f6baa380-158b-4e9d-8f9b-6c3e5b7c0ebf",
-      "name": "Plumbers and Factory Supplies",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "2645 Morse Rd, Columbus, OH, 43231",
-      "phone": "(614) 478-2645",
-      "email": null,
-      "website": "http://plumbersandfactory.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.75,
-      "openingHours": null,
-      "lat": 40.05746,
-      "lon": -82.94918,
-      "categories": [
-        "warehouse_club_store"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/166457116698658",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 52,
       "id": "ov-ac565b6b-0a7b-43f1-b0b2-67af78f76901",
       "name": "Accurate Heating, Cooling & Plumbing",
       "niche": "plumbing",
@@ -1264,10 +1240,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "id": "ov-62d84363-a581-4fec-b033-28922f4a4282",
       "name": "R & B Sewer & Drain Cleaning",
       "niche": "plumbing",
@@ -1287,11 +1263,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/509882779094002",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "id": "ov-55cd3d52-3edf-457c-a09d-37777063a47d",
       "name": "Gahanna Plumbing & Drain",
       "niche": "plumbing",
@@ -1312,10 +1288,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "id": "ov-60a01125-3149-483b-9b3b-843e8d0d9a0e",
       "name": "Regal Plumbing & Heating Co.",
       "niche": "plumbing",
@@ -1336,10 +1312,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "id": "ov-a8912c5d-71d0-4f5c-bd5e-b625cb77df4a",
       "name": "Plumbing Solutions Inc",
       "niche": "plumbing",
@@ -1360,34 +1336,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 57,
-      "id": "ov-670bc776-cff9-4630-8c7a-3940195618d0",
-      "name": "Plumbing & Drain Professionals",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "374 Morrison Rd, Columbus, OH, 43213",
-      "phone": "(614) 776-0998",
-      "email": null,
-      "website": "https://www.plumbinganddrainpro.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.49,
-      "openingHours": null,
-      "lat": 39.98513,
-      "lon": -82.85541,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 58,
+      "rank": 56,
       "id": "ov-505ecebf-e04a-44f1-86b4-44332f6d1824",
       "name": "G-Tech Plumbing",
       "niche": "plumbing",
@@ -1408,34 +1360,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 59,
-      "id": "ov-85ebc666-b5f6-4003-a786-befada88200b",
-      "name": "Plumbing Columbus & Drainage Clean",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "4300 Janitrol Rd #110, Columbus, OH, 43228",
-      "phone": "(380) 234-4382",
-      "email": null,
-      "website": "https://columbusplumberservices.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.46,
-      "openingHours": null,
-      "lat": 39.96308,
-      "lon": -83.11499,
-      "categories": [
-        "professional_service"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 60,
+      "rank": 57,
       "id": "ov-ad3363e7-3a2f-4464-be5b-6e28ecca4b4d",
       "name": "Diaz Remodeling LLC",
       "niche": "plumbing",
@@ -1456,10 +1384,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 61,
+      "rank": 58,
       "id": "ov-97aaa786-70e1-4369-976d-083cab1aea66",
       "name": "CJS Heating, Cooling, Plumbing, & Electrical",
       "niche": "plumbing",
@@ -1480,10 +1408,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 62,
+      "rank": 59,
       "id": "ov-bc81808f-7334-48c4-8dd3-763077c8b832",
       "name": "Trombold Equipment",
       "niche": "plumbing",
@@ -1504,10 +1432,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 63,
+      "rank": 60,
       "id": "ov-2c9dfc76-e571-4084-93bf-9cb7f72746cb",
       "name": "TRANSIT & FLOW",
       "niche": "plumbing",
@@ -1527,11 +1455,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/635542642983286",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 64,
+      "rank": 61,
       "id": "ov-6dff5d8e-ca8f-4f01-91ee-d55d47ba5c3b",
       "name": "The Waterworks Plumbing, Drain, Heating & Cooling",
       "niche": "plumbing",
@@ -1552,34 +1480,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 65,
-      "id": "ov-e779a0a2-c636-4d8d-a52e-7888a91af205",
-      "name": "Apex Pros Plumbing, Electrical, Heating And Air",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "6663 Huntley Rd Ste M, Columbus, OH, 43229-1040",
-      "phone": "(614) 654-0344",
-      "email": null,
-      "website": "https://apexpros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 55.29,
-      "openingHours": null,
-      "lat": 40.10288,
-      "lon": -82.9991,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 66,
+      "rank": 62,
       "id": "ov-286b60c6-9b20-4091-915d-ec75726b5923",
       "name": "Doc Thompson Plumbing",
       "niche": "plumbing",
@@ -1600,10 +1504,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 67,
+      "rank": 63,
       "id": "ov-daedf4fa-ce24-447b-9d72-5ec9773cc3a0",
       "name": "Five Star Columbus Plumbing",
       "niche": "plumbing",
@@ -1624,10 +1528,58 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 68,
+      "rank": 64,
+      "id": "ov-894f4b4a-cc66-4ec4-8b21-afd9c119d30d",
+      "name": "Roto-Rooter Plumbing & Water Cleanup",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "4998 W Broad St # 10, Columbus, OH, 43228",
+      "phone": "(614) 328-5000",
+      "email": null,
+      "website": "https://www.rotorooter.com/westcolumbus/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.27,
+      "openingHours": null,
+      "lat": 39.9525,
+      "lon": -83.13447,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 65,
+      "id": "ov-7bf65725-9071-49ca-b1c0-0fa8025efd8d",
+      "name": "Riteway Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1316 Applewick Dr, Columbus, OH, 43228",
+      "phone": "(614) 599-3343",
+      "email": null,
+      "website": "http://www.plumbingtheriteway.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 55.09,
+      "openingHours": null,
+      "lat": 39.92588,
+      "lon": -83.14331,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 66,
       "id": "ov-ea173d90-2d3b-469c-bee0-14a3047b396d",
       "name": "Drain Cleaning Columbus OH",
       "niche": "plumbing",
@@ -1648,10 +1600,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 69,
+      "rank": 67,
       "id": "ov-7bc6cd26-00c0-448d-97fc-46fac0ae7c62",
       "name": "The Windsor Companies",
       "niche": "plumbing",
@@ -1671,11 +1623,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/417977702376557",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 70,
+      "rank": 68,
       "id": "ov-ce8bcd0f-0b1a-443a-9aee-3af78895a93e",
       "name": "Mike Baumann Plumbing, Inc.",
       "niche": "plumbing",
@@ -1696,82 +1648,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 71,
-      "id": "ov-97b9348f-e783-4f83-8246-9ca83a52d26b",
-      "name": "Madison Plumbing Company",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "3156 El Greco Dr, Columbus, OH, 43204",
-      "phone": "(614) 313-7806",
-      "email": null,
-      "website": "http://www.madisonplumbingspl.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.6,
-      "openingHours": null,
-      "lat": 39.97762,
-      "lon": -83.08989,
-      "categories": [
-        "plumber"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 72,
-      "id": "ov-f8b5c9cf-5cac-4e75-a7e6-1ff349380c17",
-      "name": "Apex Plumbing, Heating, and Air Pros",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "6663 Huntley Rd Ste M, Columbus, OH, 43229",
-      "phone": "(614) 810-8576",
-      "email": null,
-      "website": "https://apexpros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 53.2,
-      "openingHours": null,
-      "lat": 40.10286,
-      "lon": -82.98394,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 73,
-      "id": "ov-a7a4abb6-a8b5-4b00-bd41-6165182089a4",
-      "name": "Riteway Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1316 Applewick Dr, Columbus, OH, 43228",
-      "phone": "(614) 599-3343",
-      "email": null,
-      "website": "http://plumbingtheriteway.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 52.7,
-      "openingHours": null,
-      "lat": 39.90651,
-      "lon": -83.43003,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 74,
+      "rank": 69,
       "id": "ov-e618b087-eed9-4688-990f-806befe63668",
       "name": "Miller-Ranney Plumbing",
       "niche": "plumbing",
@@ -1791,83 +1671,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/411840852357027",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 75,
-      "id": "ov-3f1f3e59-4873-478d-8ea3-3f07178a98f0",
-      "name": "DrainMaster Drain Cleaning & Sewer Line Repair",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "4696 Trabue Rd, Columbus, OH, 43228",
-      "phone": "(614) 276-1510",
-      "email": null,
-      "website": "https://www.drainmasterohio.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.42,
-      "openingHours": null,
-      "lat": 39.96824,
-      "lon": -82.90931,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 76,
-      "id": "ov-2d0d1c59-8e70-4ef3-bc7f-ab5ca05ee4cb",
-      "name": "Apex Pros Plumbing, Electric, Heating, and Air",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "6663 Huntley Rd, Columbus, OH, 43229-1033",
-      "phone": "(614) 810-8576",
-      "email": "service@apexpros.com",
-      "website": "https://apexpros.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.06,
-      "openingHours": null,
-      "lat": 40.10259,
-      "lon": -83.00053,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/103396331838482",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 77,
-      "id": "ov-75367d0e-9b5f-414b-a30e-bb804a577ea1",
-      "name": "Gutridge",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "2000 E Fulton St, Columbus, OH, 43205-2534",
-      "phone": "(614) 252-0420",
-      "email": null,
-      "website": "https://www.gutridge.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 51.03,
-      "openingHours": null,
-      "lat": 39.95446,
-      "lon": -82.94822,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 78,
+      "rank": 70,
       "id": "ov-ed758615-bd0b-424f-9c3e-a6402c42626b",
       "name": "Upper Arlington Plumbing & Drain",
       "niche": "plumbing",
@@ -1888,10 +1696,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 79,
+      "rank": 71,
       "id": "ov-3a573150-e58c-4cb5-a6b0-bc5d07b43d44",
       "name": "1 Plumbing Repair",
       "niche": "plumbing",
@@ -1911,11 +1719,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/559019440944317",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 80,
+      "rank": 72,
       "id": "ov-40c3af80-ab9e-4f73-82a3-fb0c324cd601",
       "name": "Kronos Mechanical",
       "niche": "plumbing",
@@ -1936,10 +1744,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 81,
+      "rank": 73,
       "id": "ov-b1bf3e29-6bd2-44af-9d7f-4b7602f44672",
       "name": "Solar Brokers",
       "niche": "plumbing",
@@ -1959,11 +1767,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/112762123598902",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 82,
+      "rank": 74,
       "id": "ov-2f4f6945-9487-4a05-a7dd-34acc4f7ed9f",
       "name": "Mcdermott Plumbing",
       "niche": "plumbing",
@@ -1984,10 +1792,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 83,
+      "rank": 75,
       "id": "ov-4fecb0ef-05e7-4106-a773-15369e3a425a",
       "name": "Mcatee Plumbing Heating & Cooling",
       "niche": "plumbing",
@@ -2008,34 +1816,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 84,
-      "id": "ov-9e64949f-2b7e-42b6-9260-bb7d88201f5b",
-      "name": "Gutridge Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1111 Rarig Ave, Columbus, OH, 43219-2357",
-      "phone": "(614) 252-0420",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.06,
-      "openingHours": null,
-      "lat": 39.99427,
-      "lon": -82.92322,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 85,
+      "rank": 76,
       "id": "ov-241ddfca-2886-45f5-93c6-74f6b4561d05",
       "name": "Donley Plumbing",
       "niche": "plumbing",
@@ -2056,10 +1840,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 86,
+      "rank": 77,
       "id": "ov-542a2d0a-8d0b-4ba2-8583-278217ff7ff2",
       "name": "Drain Brains Llc",
       "niche": "plumbing",
@@ -2080,10 +1864,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 87,
+      "rank": 78,
       "id": "ov-bdf4d1eb-3e47-42c1-8221-5886d8321379",
       "name": "Aggressive Mechanical",
       "niche": "plumbing",
@@ -2104,34 +1888,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 88,
-      "id": "ov-8cf0af0d-38f7-4d51-b94e-ec49c50af539",
-      "name": "Columbus Sewerage & Drainage",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1250 Fairwood Ave, Columbus, OH, 43206-3372",
-      "phone": "(614) 645-7175",
-      "email": null,
-      "website": "https://www.columbus.gov/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.93,
-      "openingHours": null,
-      "lat": 39.94068,
-      "lon": -82.95384,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 89,
+      "rank": 79,
       "id": "ov-555d5dbf-dcf1-43e7-96ae-d93f00b02b53",
       "name": "DrainSlayer",
       "niche": "plumbing",
@@ -2152,10 +1912,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 90,
+      "rank": 80,
       "id": "ov-74a606bc-db11-4ebe-949c-c6a8c5eb474b",
       "name": "PTI Plumbing",
       "niche": "plumbing",
@@ -2176,10 +1936,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 91,
+      "rank": 81,
       "id": "ov-c392ffa8-c785-455a-9714-e940b657a381",
       "name": "Backflow Guy",
       "niche": "plumbing",
@@ -2200,58 +1960,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 92,
-      "id": "ov-b52e808a-b8b9-456a-a1b4-f4a1fa015edb",
-      "name": "614-Plumber",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "372 Morrison Rd Unit G, Columbus, OH, 43213",
-      "phone": "(614) 467-8565",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.5,
-      "openingHours": null,
-      "lat": 39.98468,
-      "lon": -82.85569,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 93,
-      "id": "ov-3f4fb4d5-b038-4297-a420-45a7fcd9ccdc",
-      "name": "Drainmaster",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "4696 Trabue Rd, Columbus, OH, 43228-9447",
-      "phone": "(614) 739-8464",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 47.42,
-      "openingHours": null,
-      "lat": 39.98492,
-      "lon": -83.12354,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 94,
+      "rank": 82,
       "id": "ov-d89df1bf-0789-42d4-9772-cc608395874c",
       "name": "Barnett Mechanical Services, Llc",
       "niche": "plumbing",
@@ -2272,10 +1984,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 95,
+      "rank": 83,
       "id": "ov-3fb67617-6285-491d-9915-f01a460fb966",
       "name": "H & M Plumbing Co",
       "niche": "plumbing",
@@ -2296,10 +2008,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 96,
+      "rank": 84,
       "id": "ov-b4b34f9f-817e-4c62-961b-169b34ce8ac5",
       "name": "Trusty Sewer & Drain",
       "niche": "plumbing",
@@ -2319,11 +2031,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/505740152632671",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 97,
+      "rank": 85,
       "id": "ov-318e6fac-e216-4dff-b04e-5d94e0d71505",
       "name": "Aim Green Restoration",
       "niche": "plumbing",
@@ -2343,11 +2055,11 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/105298721752321",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 98,
+      "rank": 86,
       "id": "ov-db43de6c-f2fd-40d3-870c-45fa19067b44",
       "name": "A STERLING PLUMBING & DRAINS",
       "niche": "plumbing",
@@ -2364,38 +2076,14 @@
       "lat": 39.9033,
       "lon": -82.99709,
       "categories": [
-        "plumber"
+        "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 99,
-      "id": "ov-45c2c49d-6962-4e85-8709-2e6cc8e3b9aa",
-      "name": "Capital Plumbing",
-      "niche": "plumbing",
-      "citySlug": "columbus",
-      "stateCode": "OH",
-      "address": "1659 Watkins Rd, Columbus, OH, 43207",
-      "phone": "(614) 654-5716",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 45.52,
-      "openingHours": null,
-      "lat": 39.90197,
-      "lon": -82.95137,
-      "categories": [
-        "hydraulic_equipment_supplier"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 100,
+      "rank": 87,
       "id": "ov-8cd95936-54c1-4988-918f-23a8a48ec862",
       "name": "A1 Pro Services LLC",
       "niche": "plumbing",
@@ -2415,8 +2103,464 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/529928386862559",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 88,
+      "id": "ov-30e0cfd9-843f-46e9-bffd-69a11650c9e4",
+      "name": "Bedrock Plumbing of Ohio",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "3905 Business Park Dr, Columbus, OH, 43204-5022",
+      "phone": "(614) 706-0480",
+      "email": "serviceoh@bedrockplumbers.com",
+      "website": "http://bedrockplumbersoh.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 45.01,
+      "openingHours": null,
+      "lat": 39.97684,
+      "lon": -83.10727,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 89,
+      "id": "ov-ddbfae24-344a-4e91-b625-7d5c605ae004",
+      "name": "Only Drains",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1992 Britains Ln, Columbus, OH, 43224-5611",
+      "phone": "(614) 901-3470",
+      "email": null,
+      "website": "https://www.onlydrains.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.93,
+      "openingHours": null,
+      "lat": 40.03449,
+      "lon": -82.961,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 90,
+      "id": "ov-4c10800c-73b8-4783-a6e7-c3e6b19fe689",
+      "name": "Eastside Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "2046 Britains Ln, Columbus, OH, 43224-5612",
+      "phone": "(614) 633-7561",
+      "email": null,
+      "website": "https://www.eastsideplumbingofohio.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.92,
+      "openingHours": null,
+      "lat": 40.03475,
+      "lon": -82.96056,
+      "categories": [
+        "hvac_service"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 91,
+      "id": "ov-11290d19-0d46-4db0-a722-6b1af2e660fe",
+      "name": "Gray Mechanical Commercial Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "3242 E 11th Ave, Columbus, OH, 43219-3736",
+      "phone": "(740) 625-6545",
+      "email": "rachelm@gray-mech.com",
+      "website": "http://www.gray-mech.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 44.67,
+      "openingHours": null,
+      "lat": 39.99052,
+      "lon": -82.91814,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 92,
+      "id": "ov-627bb632-7504-4e39-8ebd-655c357e7fe3",
+      "name": "Safe Electric and Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "3208 Morse Rd, Columbus, OH, 43231",
+      "phone": "(614) 267-4111",
+      "email": "office@callsafe.com",
+      "website": "https://callsafe.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 43.03,
+      "openingHours": null,
+      "lat": 40.05934,
+      "lon": -82.93461,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 93,
+      "id": "ov-b6aa4866-acdc-4d02-9b31-e63aea6672e2",
+      "name": "Alibrando Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1342 Lockbourne Rd, Columbus, OH, 43206-3241",
+      "phone": "(614) 444-0007",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 42.46,
+      "openingHours": null,
+      "lat": 39.93832,
+      "lon": -82.96391,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 94,
+      "id": "ov-02026501-a223-405f-bf30-a9eb21b2d2d7",
+      "name": "Allegiant Plumbing Services",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "2162 McKinley Ave, Columbus, OH, 43204-3417",
+      "phone": "(614) 824-5002",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 41.36,
+      "openingHours": null,
+      "lat": 39.96814,
+      "lon": -83.06014,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 95,
+      "id": "ov-2afe16ee-bc02-49f3-b58c-65c78f8884a2",
+      "name": "The Local Plumber LLC",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "461 Industry Dr, Columbus, OH, 43204",
+      "phone": "(614) 230-6086",
+      "email": "trevor@localplumbercolumbus.com",
+      "website": "https://localplumbercolumbus.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 40.64,
+      "openingHours": null,
+      "lat": 39.96356,
+      "lon": -83.08984,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 96,
+      "id": "ov-96dd9844-849a-4541-bdde-14771ebbc951",
+      "name": "Glass Plumbing Co Llc",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1745 W 5th Ave, Columbus, OH, 43212-2320",
+      "phone": "(614) 488-4413",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.92,
+      "openingHours": null,
+      "lat": 39.9888,
+      "lon": -83.05323,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 97,
+      "id": "ov-516891a4-7a1f-4dd7-8237-6c99ad0596c1",
+      "name": "Abram Contractors",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "4873 Sullivant Ave, Columbus, OH, 43228-1956",
+      "phone": "(614) 954-5025",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.17,
+      "openingHours": null,
+      "lat": 39.94097,
+      "lon": -83.12944,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 98,
+      "id": "ov-3e076715-3d4e-4d21-b00d-7ebf4baffa09",
+      "name": "M J Baumann Co Inc",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "6400 Broughton Ave, Columbus, OH, 43213-1524",
+      "phone": "(614) 759-7100",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 39.17,
+      "openingHours": null,
+      "lat": 39.98685,
+      "lon": -82.82847,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 99,
+      "id": "ov-70b4403d-237c-41a4-921b-09d250cbcdc6",
+      "name": "Righter Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1687 E Hudson St, Columbus, OH, 43211-1623",
+      "phone": "(614) 447-0827",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.15,
+      "openingHours": null,
+      "lat": 40.013,
+      "lon": -82.96326,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 100,
+      "id": "ov-46848ef7-4f9b-46c7-ab63-b29f2cd5f17b",
+      "name": "Aqua-flo Plumbing & Mechanical",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "2587 N High St, Columbus, OH, 43202-2555",
+      "phone": "(614) 268-0484",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.11,
+      "openingHours": null,
+      "lat": 40.01501,
+      "lon": -83.01204,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 101,
+      "id": "ov-11d20fbc-3866-4ce7-8836-7d9b4eb2f3bb",
+      "name": "Ohio Building Maintenance",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "620 Alum Creek Dr Ste 308, Columbus, OH, 43205-1653",
+      "phone": "(614) 385-5850",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 37.01,
+      "openingHours": null,
+      "lat": 39.9555,
+      "lon": -82.94389,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 102,
+      "id": "ov-c667c256-3228-4587-bbc2-d4eb79a40c52",
+      "name": "Clean Cut Installs",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "1990 Britains Ln, Columbus, OH, 43224-5611",
+      "phone": "(614) 452-0057",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.92,
+      "openingHours": null,
+      "lat": 40.03454,
+      "lon": -82.961,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 103,
+      "id": "ov-aea4781c-e908-4f5d-9338-bc2c7288e07b",
+      "name": "Reliable Basement & Drain",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "2808 Banwick Rd, Columbus, OH, 43232-3845",
+      "phone": "(614) 231-8960",
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.64,
+      "openingHours": null,
+      "lat": 39.92579,
+      "lon": -82.92209,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 104,
+      "id": "ov-866597ca-4a8a-4b22-b5b7-13f33122ba70",
+      "name": "Stonebridge Plumbing",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "Columbus, 3600 Enterprise Ave, Columbus, OH, 43204",
+      "phone": "(614) 551-2357",
+      "email": "stonebridgeplumbing77@gmail.com",
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 36.05,
+      "openingHours": null,
+      "lat": 39.97774,
+      "lon": -83.0962,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 105,
+      "id": "ov-fe388bcc-2ae4-4f4e-bbe9-d07f0063e331",
+      "name": "Total Pro Plumbing & Drain Cleaning",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "6534 Singletree Dr, Columbus, OH, 43229-1119",
+      "phone": null,
+      "email": null,
+      "website": "https://totalproplumbing.com/",
+      "rating": null,
+      "reviewCount": 0,
+      "score": 35.24,
+      "openingHours": null,
+      "lat": 40.09907,
+      "lon": -82.99123,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
+    },
+    {
+      "rank": 106,
+      "id": "ov-0c1fe88e-2b1f-4bd4-9631-2203de5d026d",
+      "name": "Prolink Plumbing Llc",
+      "niche": "plumbing",
+      "citySlug": "columbus",
+      "stateCode": "OH",
+      "address": "187 W Johnstown Rd, Columbus, OH, 43230-5714",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "rating": null,
+      "reviewCount": 0,
+      "score": 27.58,
+      "openingHours": null,
+      "lat": 40.01717,
+      "lon": -82.88508,
+      "categories": [
+        "plumbing"
+      ],
+      "source": "overture-maps",
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

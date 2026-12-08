@@ -14,9 +14,9 @@
     "lon": -80.9316,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 9,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
@@ -40,7 +40,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -64,7 +64,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -87,8 +87,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1912839472276989",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,7 +136,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
@@ -159,8 +159,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/1347550038441472",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 7,
@@ -183,56 +183,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/891627857370997",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 8,
-      "id": "ov-b66592be-3e06-46aa-a445-d94572732198",
-      "name": "ARS / Rescue Rooter Hilton Head",
-      "niche": "plumbing",
-      "citySlug": "bluffton",
-      "stateCode": "SC",
-      "address": "2 Plantation Park Dr, Bluffton, SC, 29910",
-      "phone": null,
-      "email": null,
-      "website": "http://ars.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 43.72,
-      "openingHours": null,
-      "lat": 32.26976,
-      "lon": -80.86673,
-      "categories": [
-        "electrician"
-      ],
-      "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 9,
-      "id": "ov-f59b4943-0004-4d9f-a6cc-d8136a864b08",
-      "name": "Plumb Cabinetry, LLC",
-      "niche": "plumbing",
-      "citySlug": "bluffton",
-      "stateCode": "SC",
-      "address": null,
-      "phone": "(843) 707-6135",
-      "email": "plumbcabinetry@gmail.com",
-      "website": "http://plumbcabinetry.com/",
-      "rating": null,
-      "reviewCount": 0,
-      "score": 35.87,
-      "openingHours": null,
-      "lat": 32.2371,
-      "lon": -80.86145,
-      "categories": [
-        "countertop_installation"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/563936617476184",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }

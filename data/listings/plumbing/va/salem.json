@@ -14,19 +14,19 @@
     "lon": -80.0555,
     "timezone": "America/New_York"
   },
-  "totalBusinesses": 8,
-  "scrapedAt": "2026-12-07T17:54:33.275Z",
-  "rankingMethod": "Strictly includes plumbing businesses verified to be located in this city (zero cross-city padding), ranked best-to-least by published reviews & ratings, listing confidence, and public contact completeness.",
+  "totalBusinesses": 7,
+  "scrapedAt": "2026-12-08T18:24:32.516Z",
+  "rankingMethod": "Strictly includes verified plumbing companies located inside this city, deduplicated by name, phone, and address, and ordered by listing confidence, public contact completeness, published reviews when available, and proximity.",
   "businesses": [
     {
       "rank": 1,
-      "id": "ov-ab85c0ee-6471-4b25-bba2-011ec2e896bf",
-      "name": "Classic Plumbing Solutions",
+      "id": "ov-e4b6835a-bd8b-4815-8271-efc9d14cd274",
+      "name": "Special Plumbing",
       "niche": "plumbing",
       "citySlug": "salem",
       "stateCode": "VA",
-      "address": "923 Florida Street, Salem, VA, 24153",
-      "phone": "(540) 375-7378",
+      "address": "923 Florida St, Salem, VA, 24153",
+      "phone": "(540) 302-6197",
       "email": "renee@classicplumbingsolutions.com",
       "website": "https://www.classicplumbingsolutions.com/",
       "rating": null,
@@ -34,13 +34,13 @@
       "score": 66.52,
       "openingHours": null,
       "lat": 37.28311,
-      "lon": -80.04822,
+      "lon": -80.04823,
       "categories": [
         "plumbing"
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 2,
@@ -63,8 +63,8 @@
         "plumbing"
       ],
       "source": "overture-maps",
-      "sourceUrl": "https://www.facebook.com/2281712635408726",
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "sourceUrl": null,
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 3,
@@ -88,7 +88,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 4,
@@ -112,7 +112,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 5,
@@ -136,34 +136,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
       "rank": 6,
-      "id": "ov-e4b6835a-bd8b-4815-8271-efc9d14cd274",
-      "name": "Special Plumbing",
-      "niche": "plumbing",
-      "citySlug": "salem",
-      "stateCode": "VA",
-      "address": "923 Florida St, Salem, VA, 24153",
-      "phone": "(540) 302-6197",
-      "email": null,
-      "website": null,
-      "rating": null,
-      "reviewCount": 0,
-      "score": 48.52,
-      "openingHours": null,
-      "lat": 37.28311,
-      "lon": -80.04823,
-      "categories": [
-        "plumbing"
-      ],
-      "source": "overture-maps",
-      "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
-    },
-    {
-      "rank": 7,
       "id": "ov-c14b7fa5-7da8-4930-ae31-b69fce716c54",
       "name": "Big Time Plumbing",
       "niche": "plumbing",
@@ -184,10 +160,10 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "ov-a7d20b16-d158-4315-b0e1-12fb7329351b",
       "name": "Hill's Plumbing & Backhoe Service",
       "niche": "plumbing",
@@ -208,7 +184,7 @@
       ],
       "source": "overture-maps",
       "sourceUrl": null,
-      "scrapedAt": "2026-12-07T17:54:33.275Z"
+      "scrapedAt": "2026-12-08T18:24:32.516Z"
     }
   ]
 }
