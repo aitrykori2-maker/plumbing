@@ -1,15 +1,15 @@
-name: Daily Bing IndexNow Drip-Feed
+name: Hourly Bing IndexNow Drip-Feed
 
 on:
   schedule:
-    # Runs once daily at 14:00 UTC (change batch size below to 50 or 100)
-    - cron: "0 14 * * *"
+    # Runs every hour on the hour (20 URLs/hour = 480 URLs/day)
+    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       batch_size:
         description: "Number of URLs to submit in this run"
         required: false
-        default: "100"
+        default: "20"
 
 permissions:
   contents: write
@@ -29,12 +29,12 @@ jobs:
       - name: Install tsx
         run: npm install --no-save tsx
 
-      - name: Submit next batch to Bing IndexNow
+      - name: Submit next 20 URLs to Bing IndexNow
         env:
           # Set your custom domain here (or in GitHub Repo Variables as SITE_URL)
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || 'https://plumbingcompanies.online' }}
         run: |
-          BATCH="${{ github.event.inputs.batch_size || '100' }}"
+          BATCH="${{ github.event.inputs.batch_size || '20' }}"
           npx tsx scripts/ping-indexnow.ts --live --batch "$BATCH"
 
       - name: Save submitted URL progress
@@ -42,5 +42,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/indexnow-submitted.json
-          git diff --staged --quiet || git commit -m "chore: record IndexNow drip batch"
+          git diff --staged --quiet || git commit -m "chore: record hourly IndexNow batch"
           git push
