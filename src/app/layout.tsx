@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
   },
+  verification: {
+    other: {
+      "msvalidate.01": "CE2D48AB8E2F8B8A78772A01CB25138D",
+    },
+  },
 };
 
 export default function RootLayout({

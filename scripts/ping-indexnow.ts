@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const INDEXNOW_KEY = "c4f9b7e2a81d4c3f9e5a6b1d2c8f7a4e";
+const INDEXNOW_KEY = "7a05c99dcbcd457b97bd1d3429af300c";
 const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://plumbingcompanies.online"
 ).replace(/\/$/, "");
