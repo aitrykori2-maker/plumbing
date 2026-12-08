@@ -3,7 +3,7 @@ import path from "node:path";
 
 const INDEXNOW_KEY = "c4f9b7e2a81d4c3f9e5a6b1d2c8f7a4e";
 const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://us-service-directory.pages.dev"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://plumbingcompanies.online"
 ).replace(/\/$/, "");
 
 const TRACKER_PATH = path.join(process.cwd(), "data", "indexnow-submitted.json");

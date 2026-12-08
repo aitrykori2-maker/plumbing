@@ -5,8 +5,8 @@ export const SITE = {
   tagline: "Ranked local plumbers across 2,200+ US cities",
   description:
     "Find strictly local, top-ranked plumbing companies across 2,216 US cities. Compare verified phone numbers, emails, websites, 25 plumbing repair guides, and 8 free plumbing calculators.",
-  // Set NEXT_PUBLIC_SITE_URL in Cloudflare Pages / Netlify env vars when connecting a custom domain.
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://us-service-directory.pages.dev").replace(
+  // Set NEXT_PUBLIC_SITE_URL in Cloudflare Pages / Netlify env vars if you change domains.
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://plumbingcompanies.online").replace(
     /\/$/,
     ""
   ),

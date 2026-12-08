@@ -32,7 +32,7 @@ jobs:
       - name: Submit next batch to Bing IndexNow
         env:
           # Set your custom domain here (or in GitHub Repo Variables as SITE_URL)
-          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || 'https://us-service-directory.pages.dev' }}
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || 'https://plumbingcompanies.online' }}
         run: |
           BATCH="${{ github.event.inputs.batch_size || '100' }}"
           npx tsx scripts/ping-indexnow.ts --live --batch "$BATCH"
