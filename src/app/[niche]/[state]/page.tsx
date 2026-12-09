@@ -104,7 +104,7 @@ export default async function StatePage({ params }: { params: Params }) {
             {fmt(stats.cityCount)} {stats.cityCount === 1 ? "city" : "cities"} in {state.state}.
             {stateGuide ? ` Typical ${state.state} plumber rates run ${stateGuide.hourlyRange}.` : ""}
           </p>
-          <dl className="mt-8 grid max-w-2xl grid-cols-3 gap-3">
+          <dl className="mt-8 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-3">
             {[
               { label: stats.cityCount === 1 ? "City covered" : "Cities covered", value: fmt(stats.cityCount) },
               { label: "Plumbing companies", value: fmt(stats.totalListings) },
@@ -112,8 +112,13 @@ export default async function StatePage({ params }: { params: Params }) {
                 label: "Typical hourly rate",
                 value: stateGuide ? stateGuide.hourlyRange.replace("/hr", "") : "$85 – $155",
               },
-            ].map((s) => (
-              <div key={s.label} className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            ].map((s, idx) => (
+              <div
+                key={s.label}
+                className={`rounded-xl border border-slate-200 bg-slate-50 p-4 ${
+                  idx === 2 ? "col-span-2 sm:col-span-1" : ""
+                }`}
+              >
                 <dt className="text-xs text-slate-500">{s.label}</dt>
                 <dd className="mt-1 text-xl font-semibold text-slate-900 sm:text-2xl">{s.value}</dd>
               </div>

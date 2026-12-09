@@ -36,7 +36,7 @@ export default function RepipeCostCalc() {
 - PEX-A vs Copper Savings: ~${Money(pexSavings)}`;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,400px)_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <h2 className="font-semibold text-slate-900">Home specifications</h2>
         <div className="mt-4 space-y-4">

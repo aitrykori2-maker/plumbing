@@ -7,15 +7,15 @@ const STYLES: Record<number, string> = {
 export default function RankBadge({ rank }: { rank: number }) {
   return (
     <div
-      className={`flex h-12 w-12 shrink-0 flex-col items-center justify-center rounded-xl ring-1 sm:h-14 sm:w-14 ${
+      className={`flex h-11 w-11 shrink-0 flex-col items-center justify-center rounded-xl ring-1 sm:h-14 sm:w-14 ${
         STYLES[rank] ?? "bg-white text-slate-500 ring-slate-200"
       }`}
       aria-label={`Rank ${rank}`}
     >
-      <span className="text-[10px] font-medium uppercase leading-none tracking-wider opacity-70">
+      <span className="text-[9px] font-medium uppercase leading-none tracking-wider opacity-70 sm:text-[10px]">
         Rank
       </span>
-      <span className="mt-0.5 text-lg font-semibold leading-none sm:text-xl">#{rank}</span>
+      <span className="mt-0.5 text-base font-semibold leading-none sm:text-xl">#{rank}</span>
     </div>
   );
 }

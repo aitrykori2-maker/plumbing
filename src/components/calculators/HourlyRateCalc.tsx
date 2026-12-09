@@ -62,7 +62,7 @@ export default function HourlyRateCalc() {
 - Billable Hours: ${annualBillableHours} hrs/yr`;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,420px)_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)]">
       {/* Inputs panel */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">

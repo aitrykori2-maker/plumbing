@@ -212,12 +212,12 @@ export default async function CityPage({ params }: { params: Params }) {
         </div>
       </header>
 
-      <div className="shell grid gap-8 py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <div>
+      <div className="shell grid grid-cols-1 gap-8 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0">
           <ListingBrowser listings={listings} cityName={place} />
         </div>
 
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside className="min-w-0 space-y-6 lg:sticky lg:top-24 lg:self-start">
           {/* Local State Licensing & Climate Card */}
           {stateGuide && (
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">

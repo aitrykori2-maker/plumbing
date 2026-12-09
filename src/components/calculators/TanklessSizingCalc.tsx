@@ -57,7 +57,7 @@ export default function TanklessSizingCalc() {
 - Recommendation: ${recommendation}`;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,400px)_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <h2 className="font-semibold text-slate-900">Your home &amp; peak demand</h2>
 

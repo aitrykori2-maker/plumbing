@@ -51,7 +51,7 @@ export default function ProfitMarginCalc() {
 - Gross Margin: ${trueMargin.toFixed(1)}% | Markup: ${trueMarkup.toFixed(1)}%`;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,400px)_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <h2 className="font-semibold text-slate-900">Calculate by</h2>
         <div className="mt-3 grid grid-cols-2 gap-2 rounded-xl bg-slate-100 p-1">

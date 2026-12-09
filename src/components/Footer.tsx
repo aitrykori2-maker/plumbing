@@ -17,7 +17,7 @@ export default function Footer({ topCities, states, cityCount, businessCount }: 
 
   return (
     <footer className="mt-auto border-t border-slate-200 bg-slate-50">
-      <div className="shell grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="shell grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div className="space-y-4">
           <Logo />
           <p className="max-w-sm text-sm leading-relaxed text-slate-500">

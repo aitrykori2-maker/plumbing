@@ -55,9 +55,9 @@ export default function CityMapView({
 
   return (
     <div className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white">
-      <div className="grid lg:grid-cols-[1fr_300px]">
+      <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_300px]">
         {/* Interactive pin canvas + OSM live map */}
-        <div className="relative flex flex-col">
+        <div className="relative flex min-w-0 flex-col">
           <div className="relative h-80 w-full bg-slate-100 sm:h-96">
             <iframe
               title={`Map of plumbing companies in ${cityName}`}

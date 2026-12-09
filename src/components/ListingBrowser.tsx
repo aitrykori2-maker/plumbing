@@ -117,11 +117,11 @@ export default function ListingBrowser({
   );
 
   return (
-    <div>
+    <div className="w-full min-w-0">
       {/* Filter, Sort & List/Map Bar (sticky on desktop so mobile keeps full scroll viewport) */}
-      <div className="-mx-4 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-4 md:sticky md:top-16 md:z-20">
+      <div className="rounded-2xl border border-slate-200 bg-white/95 p-3.5 backdrop-blur sm:p-4 md:sticky md:top-16 md:z-20">
         <div className="flex flex-col gap-3 md:flex-row md:items-center">
-          <div className="relative flex-1">
+          <div className="relative min-w-0 flex-1">
             <Search
               className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"
               aria-hidden
@@ -141,7 +141,7 @@ export default function ListingBrowser({
             />
           </div>
 
-          <div className="flex items-center justify-between gap-2 sm:justify-end">
+          <div className="flex flex-wrap items-center justify-between gap-2 sm:flex-nowrap sm:justify-end">
             <label className="flex min-w-0 flex-1 items-center gap-2 text-sm text-slate-500 sm:flex-initial">
               <span className="hidden sm:inline">Sort</span>
               <select
@@ -155,7 +155,7 @@ export default function ListingBrowser({
               </select>
             </label>
 
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5">
+            <div className="inline-flex shrink-0 rounded-lg border border-slate-200 bg-slate-50 p-0.5">
               <button
                 type="button"
                 onClick={() => setView("list")}
@@ -178,7 +178,7 @@ export default function ListingBrowser({
           </div>
         </div>
 
-        <div role="group" aria-label="Filter listings" className="mt-3 flex gap-2 overflow-x-auto pb-0.5">
+        <div role="group" aria-label="Filter listings" className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {visibleChips.map((k) => {
             const on = filter === k;
             return (
@@ -319,9 +319,9 @@ export default function ListingBrowser({
               </div>
             </div>
 
-            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {compareList.map((b) => (
-                <div key={b.id} className="flex flex-col rounded-xl border border-slate-200 p-4">
+                <div key={b.id} className="flex min-w-0 flex-col rounded-xl border border-slate-200 p-4">
                   <div className="flex items-center justify-between">
                     <span className="rounded-md bg-blue-50 px-2 py-0.5 text-xs font-semibold text-blue-700">
                       Rank #{b.rank}

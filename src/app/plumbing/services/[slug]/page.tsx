@@ -136,8 +136,8 @@ export default async function SymptomGuidePage({ params }: { params: Params }) {
         </div>
       </header>
 
-      <div className="shell grid gap-10 py-12 lg:grid-cols-[minmax(0,1fr)_340px]">
-        <div className="space-y-10">
+      <div className="shell grid grid-cols-1 gap-10 py-10 sm:py-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="min-w-0 space-y-10">
           {/* Warning signs */}
           <section className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
             <div className="flex items-center gap-2.5">

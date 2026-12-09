@@ -49,7 +49,7 @@ export default function FlatRateCalc() {
 - Est. Gross Margin: ${grossMarginPct.toFixed(1)}%`;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,400px)_1fr]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
           <h2 className="font-semibold text-slate-900">Job inputs</h2>

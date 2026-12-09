@@ -139,8 +139,8 @@ export default async function CalculatorPage({ params }: { params: Params }) {
 
       {/* Internal Linking Bridge: Calculator -> Related Repair Guides -> Top City Money Pages */}
       <section className="border-t border-slate-200 bg-white">
-        <div className="shell grid gap-8 py-12 lg:grid-cols-2">
-          <div>
+        <div className="shell grid grid-cols-1 gap-8 py-12 lg:grid-cols-2">
+          <div className="min-w-0">
             <h2 className="text-lg font-semibold text-slate-900">Related plumbing repair guides</h2>
             <ul className="mt-4 space-y-2.5">
               {relatedGuides.map((g) => (
