@@ -54,6 +54,7 @@ export default function Footer({ topCities, states, cityCount, businessCount }: 
             2026 US Plumbing Data Report
           </FooterLink>
           <FooterLink href="/methodology/">Ranking Methodology</FooterLink>
+          <FooterLink href="/editorial-policy/">Editorial Policy</FooterLink>
           <FooterLink href="/about/">About {SITE.fullName}</FooterLink>
           <FooterLink href="/contact/">Contact &amp; Report Listing</FooterLink>
         </FooterCol>
@@ -74,9 +75,34 @@ export default function Footer({ topCities, states, cityCount, businessCount }: 
       </div>
 
       <div className="border-t border-slate-200">
-        <div className="shell flex flex-col gap-2 py-5 pb-24 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between md:pb-5">
-          <p>© {new Date().getFullYear()} {SITE.fullName}. All rights reserved.</p>
-          <p>Business data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation</p>
+        <div className="shell flex flex-col gap-3 py-5 pb-24 text-xs text-slate-500 md:pb-5">
+          <nav
+            aria-label="Legal & Policies"
+            className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-medium text-slate-600"
+          >
+            <Link href="/privacy-policy/" className="hover:text-blue-600">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-of-service/" className="hover:text-blue-600">
+              Terms of Service
+            </Link>
+            <Link href="/disclaimer/" className="hover:text-blue-600">
+              Disclaimer &amp; Disclosures
+            </Link>
+            <Link href="/cookie-policy/" className="hover:text-blue-600">
+              Cookie Policy
+            </Link>
+            <Link href="/editorial-policy/" className="hover:text-blue-600">
+              Editorial Policy
+            </Link>
+            <Link href="/contact/" className="hover:text-blue-600">
+              Contact Us
+            </Link>
+          </nav>
+          <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between">
+            <p>© {new Date().getFullYear()} {SITE.fullName}. All rights reserved.</p>
+            <p>Business data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation</p>
+          </div>
         </div>
       </div>
     </footer>

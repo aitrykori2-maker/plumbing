@@ -63,9 +63,11 @@ export default function AboutPage() {
           <h2 className="text-2xl font-semibold text-slate-900">How we stay free</h2>
           <p className="text-[15px] leading-relaxed text-slate-600">
             Using our directory, state license lookups, repair guides, and 8 plumbing calculators is
-            100% free with no account required. We earn a referral fee when homeowners choose to
-            call our optional 24/7 dispatch partner hotline at the top of directory pages. That
-            partnership never affects the organic order of companies listed in the directory below.
+            100% free with no account required. We support site operations through display
+            advertising (such as Google AdSense) and optional referral commissions when homeowners
+            choose to call our 24/7 dispatch partner line. Advertising and referral partnerships
+            never affect our editorial guides or the organic order of companies listed in our
+            directory.
           </p>
         </section>
 
@@ -93,12 +95,24 @@ export default function AboutPage() {
             </a>
             .
           </p>
-          <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
             <Link
               href="/methodology/"
               className="inline-flex items-center gap-1.5 text-blue-600 hover:text-blue-700"
             >
-              <Wrench className="h-4 w-4" aria-hidden /> Read Ranking Methodology
+              <Wrench className="h-4 w-4" aria-hidden /> Ranking Methodology
+            </Link>
+            <Link href="/editorial-policy/" className="text-slate-700 hover:text-blue-600">
+              Editorial Policy
+            </Link>
+            <Link href="/disclaimer/" className="text-slate-700 hover:text-blue-600">
+              Disclaimer &amp; Disclosures
+            </Link>
+            <Link href="/privacy-policy/" className="text-slate-700 hover:text-blue-600">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-of-service/" className="text-slate-700 hover:text-blue-600">
+              Terms of Service
             </Link>
           </div>
         </section>

@@ -16,7 +16,7 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const stats = getNicheStats("plumbing");
   const dataDate = new Date(stats.updatedAt);
-  const editorialDate = new Date("2026-12-08T00:00:00Z");
+  const editorialDate = new Date("2026-12-09T00:00:00Z");
 
   const niches = getActiveNiches();
   const states = getStates();
@@ -29,6 +29,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/about/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.6 },
     { url: `${SITE.url}/contact/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.5 },
     { url: `${SITE.url}/methodology/`, lastModified: editorialDate, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE.url}/editorial-policy/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.5 },
+    { url: `${SITE.url}/privacy-policy/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE.url}/terms-of-service/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE.url}/disclaimer/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE.url}/cookie-policy/`, lastModified: editorialDate, changeFrequency: "yearly", priority: 0.4 },
   ];
 
   for (const calc of CALCULATORS) {

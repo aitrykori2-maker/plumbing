@@ -124,6 +124,20 @@ export default async function SymptomGuidePage({ params }: { params: Params }) {
             {guide.h1}
           </h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">{guide.summary}</p>
+          <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
+            <span>
+              Prepared by the{" "}
+              <Link href="/editorial-policy/" className="font-medium text-slate-700 hover:text-blue-600 hover:underline">
+                {SITE.fullName} Editorial Team
+              </Link>
+            </span>
+            <span aria-hidden>·</span>
+            <span>Checked against IPC/UPC standards</span>
+            <span aria-hidden>·</span>
+            <Link href="/disclaimer/" className="hover:text-blue-600 hover:underline">
+              Safety &amp; pricing disclaimer
+            </Link>
+          </p>
 
           <CallDispatchBanner
             headline={`Need Help With ${guide.h1}?`}
