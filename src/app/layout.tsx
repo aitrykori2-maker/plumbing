@@ -26,6 +26,12 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+  },
   verification: {
     other: {
       "msvalidate.01": "CE2D48AB8E2F8B8A78772A01CB25138D",
@@ -53,6 +59,12 @@ export default function RootLayout({
           cityCount={stats.cities}
           businessCount={stats.uniqueBusinesses}
         />
+        <script async data-id="101516111" src="//static.getclicky.com/js" />
+        <noscript>
+          <p>
+            <img alt="Clicky" width={1} height={1} src="//in.getclicky.com/101516111ns.gif" />
+          </p>
+        </noscript>
       </body>
     </html>
   );
